@@ -1,0 +1,422 @@
+[
+  {
+    "id": "DKAB5-U2-01",
+    "level": "Kolay",
+    "topic": "2.1",
+    "question": "Günde kaç vakit farz namaz kılınır?",
+    "options": [
+      "Üç",
+      "Altı",
+      "Beş",
+      "Dört"
+    ],
+    "answer": 2,
+    "explanation": "Beş vakit namaz İslam’ın temel ibadetlerindendir."
+  },
+  {
+    "id": "DKAB5-U2-02",
+    "level": "Kolay",
+    "topic": "2.1",
+    "question": "Sabah namazının farzı kaç rekâttır?",
+    "options": [
+      "İki",
+      "Beş",
+      "Üç",
+      "Dört"
+    ],
+    "answer": 0,
+    "explanation": "Sabah namazının farzı iki rekâttır."
+  },
+  {
+    "id": "DKAB5-U2-03",
+    "level": "Kolay",
+    "topic": "2.1",
+    "question": "Hanefi uygulamasında vitir namazı hangi gruptadır?",
+    "options": [
+      "Farz-ı kifaye",
+      "Vacip",
+      "Nafile",
+      "Farz"
+    ],
+    "answer": 1,
+    "explanation": "Vitir Hanefi mezhebinde vaciptir."
+  },
+  {
+    "id": "DKAB5-U2-04",
+    "level": "Kolay",
+    "topic": "2.2",
+    "question": "Namazda Kâbe yönüne dönmeye ne denir?",
+    "options": [
+      "İstikbalikıble",
+      "Kıyam",
+      "Rükû",
+      "Kıraat"
+    ],
+    "answer": 0,
+    "explanation": "İstikbalikıble kıbleye yönelmektir."
+  },
+  {
+    "id": "DKAB5-U2-05",
+    "level": "Kolay",
+    "topic": "2.2",
+    "question": "Su bulunmadığında abdest yerine ne yapılabilir?",
+    "options": [
+      "Kıraat",
+      "Selam",
+      "Tekbir",
+      "Teyemmüm"
+    ],
+    "answer": 3,
+    "explanation": "Teyemmüm uygun şartlarda suyla temizliğin yerine geçer."
+  },
+  {
+    "id": "DKAB5-U2-06",
+    "level": "Kolay",
+    "topic": "2.2",
+    "question": "Namazda ayakta durmaya ne denir?",
+    "options": [
+      "Niyet",
+      "Rükû",
+      "Kıyam",
+      "Secde"
+    ],
+    "answer": 2,
+    "explanation": "Kıyam ayakta durmaktır."
+  },
+  {
+    "id": "DKAB5-U2-07",
+    "level": "Kolay",
+    "topic": "2.2",
+    "question": "Namazda Kur’an okumaya ne denir?",
+    "options": [
+      "Taharet",
+      "Kıraat",
+      "Vakit",
+      "Setriavret"
+    ],
+    "answer": 1,
+    "explanation": "Kıraat Kur’an okumaktır."
+  },
+  {
+    "id": "DKAB5-U2-08",
+    "level": "Kolay",
+    "topic": "2.2",
+    "question": "Namazın başında Allahüekber demeye ne denir?",
+    "options": [
+      "Son oturuş",
+      "İftitah tekbiri",
+      "Selam",
+      "Kamet"
+    ],
+    "answer": 1,
+    "explanation": "İftitah tekbiri namaza başlamayı ifade eder."
+  },
+  {
+    "id": "DKAB5-U2-09",
+    "level": "Kolay",
+    "topic": "2.3",
+    "question": "Abdest hangi alışkanlığı destekler?",
+    "options": [
+      "Temizlik",
+      "Savurganlık",
+      "Düzensizlik",
+      "Önyargı"
+    ],
+    "answer": 0,
+    "explanation": "Abdest düzenli temizliğe katkı sağlar."
+  },
+  {
+    "id": "DKAB5-U2-10",
+    "level": "Kolay",
+    "topic": "2.4",
+    "question": "Tahiyyat duası namazın hangi bölümünde okunur?",
+    "options": [
+      "Secdede",
+      "İftitah tekbirinde",
+      "Rükûda",
+      "Oturuşta"
+    ],
+    "answer": 3,
+    "explanation": "Tahiyyat namazın oturuşlarında okunur."
+  },
+  {
+    "id": "DKAB5-U2-11",
+    "level": "Orta",
+    "topic": "2.1",
+    "question": "Ramazan gecelerinde kılınan teravih hangi tür namaza örnektir?",
+    "options": [
+      "Nafile",
+      "Vacip",
+      "Farz",
+      "Farz-ı kifaye"
+    ],
+    "answer": 0,
+    "explanation": "Teravih nafile namazlar arasındadır."
+  },
+  {
+    "id": "DKAB5-U2-12",
+    "level": "Orta",
+    "topic": "2.2",
+    "question": "Ali abdestli olduğu hâlde namaz kılacağı yerde kir fark etti. Hangi şartı kontrol etmelidir?",
+    "options": [
+      "Kadeiahire",
+      "Necasetten taharet",
+      "İftitah tekbiri",
+      "Kıraat"
+    ],
+    "answer": 1,
+    "explanation": "Namaz yerinin temizliği necasetten taharettir."
+  },
+  {
+    "id": "DKAB5-U2-13",
+    "level": "Orta",
+    "topic": "2.2",
+    "question": "Zeynep akşam namazı için saati kontrol ediyor. Bu hangi hazırlık şartıdır?",
+    "options": [
+      "Setriavret",
+      "Vakit",
+      "Kıyam",
+      "Niyet"
+    ],
+    "answer": 1,
+    "explanation": "Her farz namazın belirli bir zamanı vardır."
+  },
+  {
+    "id": "DKAB5-U2-14",
+    "level": "Orta",
+    "topic": "2.2",
+    "question": "Abdestte başın bir kısmını ıslak elle sıvazlamak hangi işlemdir?",
+    "options": [
+      "Kıraat",
+      "Gusül",
+      "Mesh",
+      "Secde"
+    ],
+    "answer": 2,
+    "explanation": "Mesh ıslak elle sıvazlamaktır."
+  },
+  {
+    "id": "DKAB5-U2-15",
+    "level": "Orta",
+    "topic": "2.2",
+    "question": "Rükûdan doğrulan bir kişi iki secdeyi de yapınca neyi tamamlar?",
+    "options": [
+      "Guslü",
+      "Rekâtın temel hareketlerini",
+      "Namazın hazırlığını",
+      "Ezanı"
+    ],
+    "answer": 1,
+    "explanation": "Kıyam, kıraat, rükû ve iki secde bir rekâtın temel bölümleridir."
+  },
+  {
+    "id": "DKAB5-U2-16",
+    "level": "Orta",
+    "topic": "2.2",
+    "question": "Aşağıdaki davranışlardan hangisi namazı bozar?",
+    "options": [
+      "Namaz sırasında yemek",
+      "Kur’an okumak",
+      "Secde etmek",
+      "Rükû yapmak"
+    ],
+    "answer": 0,
+    "explanation": "Namaz sırasında yemek namazı bozar."
+  },
+  {
+    "id": "DKAB5-U2-17",
+    "level": "Orta",
+    "topic": "2.1",
+    "question": "Akşam ile yatsı namazlarının farz rekât sayıları sırasıyla kaçtır?",
+    "options": [
+      "3 ve 4",
+      "4 ve 2",
+      "4 ve 3",
+      "2 ve 4"
+    ],
+    "answer": 0,
+    "explanation": "Akşam üç, yatsı dört farz rekâttır."
+  },
+  {
+    "id": "DKAB5-U2-18",
+    "level": "Orta",
+    "topic": "2.3",
+    "question": "Bir öğrencinin namaz vakitlerine göre gününü planlaması hangi kazanımla ilişkilidir?",
+    "options": [
+      "Sorumluluktan kaçmak",
+      "Zamanı düzenli kullanmak",
+      "Gereksiz tüketim",
+      "Başkalarını küçümsemek"
+    ],
+    "answer": 1,
+    "explanation": "Vakit bilinci planlı yaşamı destekler."
+  },
+  {
+    "id": "DKAB5-U2-19",
+    "level": "Orta",
+    "topic": "2.3",
+    "question": "Cemaatle namazın toplumsal yönü hangisidir?",
+    "options": [
+      "Maddi kazancı garanti etmesi",
+      "İnsanları birbirinden uzaklaştırması",
+      "Yalnızca fiziksel güç kazandırması",
+      "Birlik ve dayanışmayı güçlendirmesi"
+    ],
+    "answer": 3,
+    "explanation": "Birlikte ibadet toplumsal bağları destekler."
+  },
+  {
+    "id": "DKAB5-U2-20",
+    "level": "Orta",
+    "topic": "2.4",
+    "question": "Tahiyyat duasının sonunda hangi inanç vurgulanır?",
+    "options": [
+      "Allah’ın birliği ve Hz. Muhammed’in elçiliği",
+      "Ticaret kuralları",
+      "Cami mimarisi",
+      "Mevsimlerin oluşumu"
+    ],
+    "answer": 0,
+    "explanation": "Duanın sonunda kelime-i şehadet anlamı yer alır."
+  },
+  {
+    "id": "DKAB5-U2-21",
+    "level": "Zor",
+    "topic": "2.2",
+    "question": "Bir öğrenci namaza hazırlık şartları listesine rükû ekliyor. Hatası nedir?",
+    "options": [
+      "Rükû hazırlık değil kılınış şartıdır.",
+      "Rükû namazla ilgisizdir.",
+      "Rükû yalnız guslün farzıdır.",
+      "Rükû yalnız cuma namazındadır."
+    ],
+    "answer": 0,
+    "explanation": "Rükû namaz sırasında yapılan bir farzdır."
+  },
+  {
+    "id": "DKAB5-U2-22",
+    "level": "Zor",
+    "topic": "2.2",
+    "question": "Su kullanmasına doktoru izin vermeyen kişi için hangi çıkarım uygundur?",
+    "options": [
+      "Teyemmüm dinin kolaylaştırıcı yönüne örnektir.",
+      "Kıbleye dönmek gerekmez.",
+      "Gusül her zaman zorunludur.",
+      "Namaz sorumluluğu tamamen ortadan kalkar."
+    ],
+    "answer": 0,
+    "explanation": "Teyemmüm su kullanılamadığında dinî kolaylık sağlar."
+  },
+  {
+    "id": "DKAB5-U2-23",
+    "level": "Zor",
+    "topic": "2.2",
+    "question": "Bir öğrenci iki rekâtlı namazı tekbir, kıyam, kıraat, secde, rükû şeklinde sıralıyor. Hangisi düzeltilmelidir?",
+    "options": [
+      "Rükû secdeden önce olmalıdır.",
+      "Tekbir son oturuşta olmalıdır.",
+      "Secde namazdan önce yapılmalıdır.",
+      "Kıraat niyetten önce olmalıdır."
+    ],
+    "answer": 0,
+    "explanation": "Rükû, kıraat sonrası ve secde öncesidir."
+  },
+  {
+    "id": "DKAB5-U2-24",
+    "level": "Zor",
+    "topic": "2.2",
+    "question": "Abdestli, temiz giyinmiş ve kıbleye dönmüş bir kişi namaz vaktinin henüz girmediğini fark ediyor. Ne yapmalıdır?",
+    "options": [
+      "Niyeti tamamen kaldırmalıdır.",
+      "Kıble yönünü değiştirmelidir.",
+      "Abdestini bozmalıdır.",
+      "Vaktin girmesini beklemelidir."
+    ],
+    "answer": 3,
+    "explanation": "Vakit farz namazın hazırlık şartıdır."
+  },
+  {
+    "id": "DKAB5-U2-25",
+    "level": "Zor",
+    "topic": "2.1",
+    "question": "Bir öğrenci cuma, vitir ve teravihi aynı gruba yazıyor. Hanefi uygulamasına göre doğru sınıflama nedir?",
+    "options": [
+      "Vacip, farz, nafile",
+      "Farz, nafile, vacip",
+      "Nafile, vacip, farz",
+      "Farz, vacip, nafile"
+    ],
+    "answer": 3,
+    "explanation": "Üçü farklı namaz gruplarına örnektir."
+  },
+  {
+    "id": "DKAB5-U2-26",
+    "level": "Zor",
+    "topic": "2.3",
+    "question": "Namaz kılan bir öğrenci arkadaşına haksızlık ettiğini fark edip özür diliyor. Bu hangi ilişkiyi gösterir?",
+    "options": [
+      "İbadetin maddi kazanç sağlamasını",
+      "İbadetin ahlaki davranışlara yansımasını",
+      "Haksızlığın önemsiz olduğunu",
+      "Namazın sadece hareketlerden ibaret oluşunu"
+    ],
+    "answer": 1,
+    "explanation": "İbadet ahlaki sorumlulukla bütünleşmelidir."
+  },
+  {
+    "id": "DKAB5-U2-27",
+    "level": "Zor",
+    "topic": "2.3",
+    "question": "Ankebut suresi 45. ayetin namazla ilgili mesajını hangi davranış örneklendirir?",
+    "options": [
+      "Eşyaya zarar vermek",
+      "Sözünde durmamak",
+      "Arkadaşını dışlamak",
+      "Haksızlık yapmaktan kaçınmak"
+    ],
+    "answer": 3,
+    "explanation": "Ayet namazın kötü davranışlardan uzaklaştıran yönünü vurgular."
+  },
+  {
+    "id": "DKAB5-U2-28",
+    "level": "Zor",
+    "topic": "2.4",
+    "question": "Tahiyyat duasındaki iyi kullara esenlik dileği hangi tutumla uyumludur?",
+    "options": [
+      "Yalnız kendi çıkarını düşünmek",
+      "Küskünlüğü artırmak",
+      "Başkalarının iyiliğini istemek",
+      "İnsanları ayırmak"
+    ],
+    "answer": 2,
+    "explanation": "Esenlik dileği başkalarına iyi niyetle yaklaşmayı destekler."
+  },
+  {
+    "id": "DKAB5-U2-29",
+    "level": "Zor",
+    "topic": "2.2",
+    "question": "Namazın hazırlık ve kılınış şartları arasındaki temel fark nedir?",
+    "options": [
+      "Kılınış şartları sadece abdestle ilgilidir.",
+      "Hazırlık şartları yalnız cuma günü geçerlidir.",
+      "İkisi de yalnız namaz bittikten sonra yapılır.",
+      "Birincisi namaz öncesi, ikincisi namaz sırasında yerine getirilir."
+    ],
+    "answer": 3,
+    "explanation": "Şartlar yerine getirildikleri aşamaya göre ayrılır."
+  },
+  {
+    "id": "DKAB5-U2-30",
+    "level": "Zor",
+    "topic": "2.4",
+    "question": "Namaz ünitesini en kapsamlı hangi cümle özetler?",
+    "options": [
+      "Sadece dua adlarını öğrenirim.",
+      "Yalnızca rekât sayılarını ezberlerim.",
+      "Namazı yalnız beden hareketleri olarak değerlendiririm.",
+      "Namazı şartlarıyla öğrenir, anlamını düşünür ve ahlaki mesajını hayatıma taşırım."
+    ],
+    "answer": 3,
+    "explanation": "Bu yaklaşım bilgi, uygulama, anlam ve değerleri birleştirir."
+  }
+]
