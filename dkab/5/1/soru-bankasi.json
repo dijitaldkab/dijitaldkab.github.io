@@ -1,0 +1,422 @@
+[
+  {
+    "id": "DKAB5-U1-01",
+    "level": "Kolay",
+    "topic": "1.1",
+    "question": "Dünya, yıldızlar ve gezegenleri kapsayan varlıklar bütününe ne denir?",
+    "options": [
+      "Atmosfer",
+      "Yörünge",
+      "Mevsim",
+      "Evren"
+    ],
+    "answer": 3,
+    "explanation": "Evren bütün bu varlıkları kapsar."
+  },
+  {
+    "id": "DKAB5-U1-02",
+    "level": "Kolay",
+    "topic": "1.1",
+    "question": "Aşağıdakilerden hangisi doğadaki düzenli işleyişe örnektir?",
+    "options": [
+      "Gece ile gündüzün birbirini izlemesi",
+      "Bir kalemin kırılması",
+      "Bir oyuncağın kaybolması",
+      "Bir defterin yırtılması"
+    ],
+    "answer": 0,
+    "explanation": "Gece ve gündüz düzenli olarak birbirini izler."
+  },
+  {
+    "id": "DKAB5-U1-03",
+    "level": "Kolay",
+    "topic": "1.2",
+    "question": "Allah’ın bir ve tek olduğuna inanmayı ifade eden kavram hangisidir?",
+    "options": [
+      "Tevhit",
+      "İbadet",
+      "Kıssa",
+      "Tecvid"
+    ],
+    "answer": 0,
+    "explanation": "Tevhit Allah’ın birliğini ifade eder."
+  },
+  {
+    "id": "DKAB5-U1-04",
+    "level": "Kolay",
+    "topic": "1.3",
+    "question": "Allah’ın güzel isimlerine verilen ortak ad nedir?",
+    "options": [
+      "Salavat",
+      "Kıssa",
+      "Esmayıhüsna",
+      "Besmele"
+    ],
+    "answer": 2,
+    "explanation": "Esmayıhüsna Allah’ın güzel isimleridir."
+  },
+  {
+    "id": "DKAB5-U1-05",
+    "level": "Kolay",
+    "topic": "1.3",
+    "question": "Allah’ın her şeyi bildiğini ifade eden isim hangisidir?",
+    "options": [
+      "Basir",
+      "Kadir",
+      "Semi",
+      "Alîm"
+    ],
+    "answer": 3,
+    "explanation": "Alîm Allah’ın sınırsız bilgisini anlatır."
+  },
+  {
+    "id": "DKAB5-U1-06",
+    "level": "Kolay",
+    "topic": "1.3",
+    "question": "Allah’ın her şeyi işitmesini ifade eden isim hangisidir?",
+    "options": [
+      "Kadir",
+      "Alîm",
+      "Semi",
+      "Ehad"
+    ],
+    "answer": 2,
+    "explanation": "Semi işitme ile ilgilidir."
+  },
+  {
+    "id": "DKAB5-U1-07",
+    "level": "Kolay",
+    "topic": "1.3",
+    "question": "Allah’ın her şeyi görmesini ifade eden isim hangisidir?",
+    "options": [
+      "Rahîm",
+      "Semi",
+      "Basir",
+      "Samed"
+    ],
+    "answer": 2,
+    "explanation": "Basir Allah’ın her şeyi gördüğünü ifade eder."
+  },
+  {
+    "id": "DKAB5-U1-08",
+    "level": "Kolay",
+    "topic": "1.3",
+    "question": "Allah’ın her şeye gücünün yetmesini ifade eden isim hangisidir?",
+    "options": [
+      "Kadir",
+      "Basir",
+      "Alîm",
+      "Semi"
+    ],
+    "answer": 0,
+    "explanation": "Kadir sınırsız kudreti ifade eder."
+  },
+  {
+    "id": "DKAB5-U1-09",
+    "level": "Kolay",
+    "topic": "1.4",
+    "question": "İhlas suresi kaç ayettir?",
+    "options": [
+      "İki",
+      "Dört",
+      "Üç",
+      "Beş"
+    ],
+    "answer": 1,
+    "explanation": "İhlas suresi dört ayetten oluşur."
+  },
+  {
+    "id": "DKAB5-U1-10",
+    "level": "Kolay",
+    "topic": "1.4",
+    "question": "Allah’ın hiçbir şeye muhtaç olmadığını anlatan isim hangisidir?",
+    "options": [
+      "Rahman",
+      "Semi",
+      "Samed",
+      "Basir"
+    ],
+    "answer": 2,
+    "explanation": "Samed Allah’ın hiçbir şeye ihtiyaç duymadığını ifade eder."
+  },
+  {
+    "id": "DKAB5-U1-11",
+    "level": "Orta",
+    "topic": "1.1",
+    "question": "Bir öğrenci yağmurun ardından bitkilerin canlandığını gözlemliyor. Bu gözlem hangi düşünceyi destekler?",
+    "options": [
+      "Doğada hiçbir düzen yoktur.",
+      "Doğadaki olaylar birbirleriyle ilişkilidir.",
+      "Bitkiler sudan hiç etkilenmez.",
+      "Yağmurun canlılarla ilişkisi yoktur."
+    ],
+    "answer": 1,
+    "explanation": "Su ve bitki yaşamı arasındaki ilişki doğal dengeye örnektir."
+  },
+  {
+    "id": "DKAB5-U1-12",
+    "level": "Orta",
+    "topic": "1.1",
+    "question": "Bir balığın suda yaşamaya uygun organlara sahip olması hangi konuya örnek verilebilir?",
+    "options": [
+      "Mevsimlerin sırası",
+      "Bütün canlıların aynı yapıda olması",
+      "Canlıların yaşam şartlarıyla uyumu",
+      "İnsanların sınırsız gücü"
+    ],
+    "answer": 2,
+    "explanation": "Canlıların yapısı yaşam ortamlarına uygun olabilir."
+  },
+  {
+    "id": "DKAB5-U1-13",
+    "level": "Orta",
+    "topic": "1.2",
+    "question": "Bir öğrenci yalnızca Allah’a ibadet ettiğini söylüyor. Bu davranış hangi inançla ilişkilidir?",
+    "options": [
+      "Tevhit",
+      "Mimari",
+      "Kıssa",
+      "Tecvid"
+    ],
+    "answer": 0,
+    "explanation": "Tevhit inancı ibadetin yalnız Allah’a yöneltilmesini gerektirir."
+  },
+  {
+    "id": "DKAB5-U1-14",
+    "level": "Orta",
+    "topic": "1.3",
+    "question": "Farklı canlıların su, hava ve besin gibi nimetlerden yararlanması en doğrudan hangi isimle ilişkilendirilebilir?",
+    "options": [
+      "Ehad",
+      "Basir",
+      "Semi",
+      "Rahman"
+    ],
+    "answer": 3,
+    "explanation": "Rahman tüm yaratılmışlara yönelik geniş merhameti anlatır."
+  },
+  {
+    "id": "DKAB5-U1-15",
+    "level": "Orta",
+    "topic": "1.3",
+    "question": "Allah’ın ahirette inanan kullarına özel ikramda bulunması hangi isimle özellikle ilişkilidir?",
+    "options": [
+      "Ehad",
+      "Basir",
+      "Semi",
+      "Rahîm"
+    ],
+    "answer": 3,
+    "explanation": "Kitap Rahîm ismini ahiretteki özel merhametle de ilişkilendirir."
+  },
+  {
+    "id": "DKAB5-U1-16",
+    "level": "Orta",
+    "topic": "1.3",
+    "question": "Elif içinden geçirdiği bir düşüncenin de Allah tarafından bilindiğine inanıyor. Hangi isim buna en uygun örnektir?",
+    "options": [
+      "Alîm",
+      "Kadir",
+      "Semi",
+      "Basir"
+    ],
+    "answer": 0,
+    "explanation": "Allah’ın bilgisi açık ve gizli olanı kapsar."
+  },
+  {
+    "id": "DKAB5-U1-17",
+    "level": "Orta",
+    "topic": "1.3",
+    "question": "Mert çok uzaktan gelen bir sesi duyamıyor. Allah’ın işitmesiyle ilgili hangi çıkarım doğrudur?",
+    "options": [
+      "Allah’ın işitmesi insanın işitmesi gibi sınırlı değildir.",
+      "Allah da uzak sesleri duyamaz.",
+      "Allah yalnız yüksek sesleri işitir.",
+      "İşitmek için Allah’ın kulağa ihtiyacı vardır."
+    ],
+    "answer": 0,
+    "explanation": "Semi ismi Allah’ın sınırlara bağlı olmadan işittiğini anlatır."
+  },
+  {
+    "id": "DKAB5-U1-18",
+    "level": "Orta",
+    "topic": "1.3",
+    "question": "Karanlıkta insanın görüşü azalabilir. Allah’ın Basir ismi hakkında hangi ifade uygundur?",
+    "options": [
+      "Allah yalnız aydınlıkta görür.",
+      "Allah görmek için göze ihtiyaç duyar.",
+      "Allah’ın görmesi insanla aynıdır.",
+      "Allah’ın görmesi ışığa bağlı değildir."
+    ],
+    "answer": 3,
+    "explanation": "Allah’ın görmesi yaratılmışların görme şartlarına bağlı değildir."
+  },
+  {
+    "id": "DKAB5-U1-19",
+    "level": "Orta",
+    "topic": "1.4",
+    "question": "Bir öğrenci kimse görmeden arkadaşına yardım ediyor ve övgü beklemiyor. Bu davranış hangi kavramla daha yakından ilgilidir?",
+    "options": [
+      "Kibir",
+      "Gösteriş",
+      "İhlas",
+      "Şirk"
+    ],
+    "answer": 2,
+    "explanation": "İhlas samimiyet ve Allah’ın hoşnutluğunu gözetmekle ilgilidir."
+  },
+  {
+    "id": "DKAB5-U1-20",
+    "level": "Orta",
+    "topic": "1.4",
+    "question": "İhlas suresindeki Ehad ve Samed isimleri birlikte hangi mesajı verir?",
+    "options": [
+      "Allah’ın benzerleri vardır.",
+      "Allah tektir ve hiçbir şeye muhtaç değildir.",
+      "Allah’ın bilgisi sınırlıdır.",
+      "Allah var olmak için başka varlıklara ihtiyaç duyar."
+    ],
+    "answer": 1,
+    "explanation": "Ehad birliği, Samed muhtaç olmamayı ifade eder."
+  },
+  {
+    "id": "DKAB5-U1-21",
+    "level": "Zor",
+    "topic": "1.1",
+    "question": "Deniz, su döngüsünü gözlemleyip bir çizim hazırlıyor. Arkadaşı ise hiç gözlem yapmadan sonucunu söylüyor. Ünitenin öğrenme yaklaşımına hangisi daha uygundur?",
+    "options": [
+      "İki öğrencinin de gerekçe göstermeden karar vermesi",
+      "Gözlem yapmanın gereksiz sayılması",
+      "Deniz’in gözlemler arasında ilişki kurup sonucunu açıklaması",
+      "Sadece çizimin güzel olmasının yeterli görülmesi"
+    ],
+    "answer": 2,
+    "explanation": "Ünite gözlem, ilişki kurma ve akıl yürütmeyi destekler."
+  },
+  {
+    "id": "DKAB5-U1-22",
+    "level": "Zor",
+    "topic": "1.1",
+    "question": "Bir öğrenci organların birbirini tamamlayan görevleri ile doğadaki su döngüsünü karşılaştırıyor. Ortak özellik hangisidir?",
+    "options": [
+      "Parçaların birbirleriyle ilişkili çalışarak dengeye katkı sağlaması",
+      "İkisinin de yalnız insan tarafından yönetilmesi",
+      "İkisinin de aynı organlardan oluşması",
+      "İkisinin de hiç değişmemesi"
+    ],
+    "answer": 0,
+    "explanation": "İki örnek de sistem içindeki uyum ve işleyişi düşündürür."
+  },
+  {
+    "id": "DKAB5-U1-23",
+    "level": "Zor",
+    "topic": "1.2",
+    "question": "Ayşe evrendeki düzeni incelerken İslam inancındaki yaratıcı anlayışıyla ilişki kuruyor. Hangi sonuç ünitenin yaklaşımına uygundur?",
+    "options": [
+      "Düzen üzerinde düşünmek Allah’ın varlığı ve birliğini anlamaya katkı sağlar.",
+      "Doğayı incelemek inanç konusunda düşünmeyi engeller.",
+      "Her düzenli olay ayrı bir ilah gerektirir.",
+      "Düzen yalnız insanların gücüyle sağlanır."
+    ],
+    "answer": 0,
+    "explanation": "Ünite evrendeki düzeni Allah’ın varlığı ve birliği ile ilişkilendirir."
+  },
+  {
+    "id": "DKAB5-U1-24",
+    "level": "Zor",
+    "topic": "1.2",
+    "question": "Bir kişi Allah’ın tek olduğunu söylüyor ama başka bir varlığı Allah’a denk kabul ediyor. Bu düşünce neden tevhit ile uyumlu değildir?",
+    "options": [
+      "Tevhit Allah’a eş ve ortak kabul etmemeyi gerektirir.",
+      "Tevhit yalnız doğayı gözlemlemektir.",
+      "Tevhit Allah’ın birliğinden söz etmez.",
+      "Tevhit yalnız güzel isimleri ezberlemektir."
+    ],
+    "answer": 0,
+    "explanation": "Tevhit birliğin yanı sıra eş ve ortağı reddetmeyi içerir."
+  },
+  {
+    "id": "DKAB5-U1-25",
+    "level": "Zor",
+    "topic": "1.3",
+    "question": "Zeynep bir iyiliği gizlice yapıyor. Allah’ın bunu gördüğünü ve bildiğini düşünüyor. Hangi iki isim bu düşünceyle doğrudan ilgilidir?",
+    "options": [
+      "Rahman ve Samed",
+      "Basir ve Alîm",
+      "Semi ve Ehad",
+      "Kadir ve Rahîm"
+    ],
+    "answer": 1,
+    "explanation": "Basir görmeyi, Alîm bilmeyi ifade eder."
+  },
+  {
+    "id": "DKAB5-U1-26",
+    "level": "Zor",
+    "topic": "1.3",
+    "question": "Bir arkadaşımız Allah’ın her şeyi bilmesini, insanın çok kitap okuyarak bilgi edinmesine benzetiyor. Bu benzetmenin eksik yönü hangisidir?",
+    "options": [
+      "Çok kitap okuyan insan her şeyi bilir.",
+      "İnsanın bilgisi sonradan edinilir ve sınırlıdır; Allah’ın bilgisi sınırsızdır.",
+      "İnsan hiçbir şey öğrenemez.",
+      "Allah’ın bilgisi kitap sayısına bağlıdır."
+    ],
+    "answer": 1,
+    "explanation": "Yaratılmışların bilgisi ile Allah’ın ilmi aynı değildir."
+  },
+  {
+    "id": "DKAB5-U1-27",
+    "level": "Zor",
+    "topic": "1.3",
+    "question": "Bir öğrenci “Allah duaları işitir; bunun için sesimi yükseltmem gerekmez.” diyor. Bu çıkarım en çok hangi gerekçeye dayanır?",
+    "options": [
+      "Dua ancak bağırarak yapılabilir.",
+      "Allah yalnız kalabalık ortamda işitir.",
+      "Allah yalnız yakındaki sesleri duyar.",
+      "Allah’ın işitmesi insanın işitme şartlarına bağlı değildir."
+    ],
+    "answer": 3,
+    "explanation": "Semi ismi sınırsız işitmeyi anlatır."
+  },
+  {
+    "id": "DKAB5-U1-28",
+    "level": "Zor",
+    "topic": "1.3",
+    "question": "Bir öğrenci Rahman ve Rahîm isimlerinin merhametle ilgili olduğunu öğreniyor. Bu bilgiyi davranışına yansıtması için en uygun örnek hangisidir?",
+    "options": [
+      "Arkadaşının hatasıyla alay etmesi",
+      "Yardıma ihtiyaç duyan canlılara şefkatle yaklaşması",
+      "Yalnız kendisine yararı olan kişilere yardım etmesi",
+      "İyilik yaptığında mutlaka ödül istemesi"
+    ],
+    "answer": 1,
+    "explanation": "Merhamet bilgisini şefkatli davranışla ilişkilendirmek uygun bir uygulamadır."
+  },
+  {
+    "id": "DKAB5-U1-29",
+    "level": "Zor",
+    "topic": "1.4",
+    "question": "İhlas suresinin mesajını anlatan bir afişte hangi cümle yer almalıdır?",
+    "options": [
+      "Allah’ın eşi ve benzeri yoktur; O hiçbir şeye muhtaç değildir.",
+      "Allah’ın varlığı başka varlıklara bağlıdır.",
+      "Allah’ın gücü belirli bir süreyle sınırlıdır.",
+      "Allah insanlar gibi doğar ve büyür."
+    ],
+    "answer": 0,
+    "explanation": "Sure Allah’ın tekliğini, benzersizliğini ve hiçbir şeye muhtaç olmadığını bildirir."
+  },
+  {
+    "id": "DKAB5-U1-30",
+    "level": "Zor",
+    "topic": "1.4",
+    "question": "Bir öğrenci ünitenin tamamını tek bir düşünceyle özetlemek istiyor. Hangisi en kapsamlı özettir?",
+    "options": [
+      "Evrendeki düzen üzerine düşünür, Allah’ın birliğini ve güzel isimlerini öğrenir, İhlas suresinin mesajını hayatımla ilişkilendiririm.",
+      "Yalnız gezegenlerin adlarını ezberlerim.",
+      "Sadece güzel isimlerin yazılışlarını öğrenirim.",
+      "İhlas suresini anlamını düşünmeden tekrarlarım."
+    ],
+    "answer": 0,
+    "explanation": "Bu seçenek dört öğrenme hedefini bir araya getirir."
+  }
+]
