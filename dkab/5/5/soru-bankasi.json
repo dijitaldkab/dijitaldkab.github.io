@@ -1,0 +1,482 @@
+[
+ {
+  "id": "DKAB5-U5-01",
+  "level": "Kolay",
+  "topic": "5.1",
+  "outcome": "Dinin mimarimize etkisini çözümleyebilme",
+  "sayfa": "164",
+  "question": "Bir toplumun zorunlu ihtiyaçlarının yanında kültürel, estetik ve dinî bakışını da yansıtan yapım tekniği ve sanatına ne ad verilir?",
+  "options": [
+   "Mimari",
+   "Minyatür",
+   "Tezhip",
+   "Hüsnühat"
+  ],
+  "answer": 0,
+  "explanation": "Mimari, “mimarlıkla ilgili olan” demektir; insanın yaşadığı yeri imar etme sanatıdır."
+ },
+ {
+  "id": "DKAB5-U5-02",
+  "level": "Kolay",
+  "topic": "5.1",
+  "outcome": "Dinin mimarimize etkisini çözümleyebilme",
+  "sayfa": "165",
+  "question": "Yolcuların konakladığı, dinlendiği ve yeme-içme ihtiyacını karşıladığı yapılara ne ad verilir?",
+  "options": [
+   "Medrese",
+   "Şifahane",
+   "Kervansaray",
+   "Sebil"
+  ],
+  "answer": 2,
+  "explanation": "Kervansaraylar yolda kalmışlar ve yolcular için yapılmıştır."
+ },
+ {
+  "id": "DKAB5-U5-03",
+  "level": "Kolay",
+  "topic": "5.1",
+  "outcome": "Dinin mimarimize etkisini çözümleyebilme",
+  "sayfa": "165",
+  "question": "Dinî ilimlerin, fen bilimlerinin ve sosyal bilimlerin okutulduğu eğitim kurumu hangisidir?",
+  "options": [
+   "Kervansaray",
+   "Medrese",
+   "İmarethane",
+   "Hamam"
+  ],
+  "answer": 1,
+  "explanation": "Medreseler, İslam’ın ilme verdiği önemin mimarideki yansımasıdır."
+ },
+ {
+  "id": "DKAB5-U5-04",
+  "level": "Kolay",
+  "topic": "5.1",
+  "outcome": "Dinin mimarimize etkisini çözümleyebilme",
+  "sayfa": "166",
+  "question": "Arap harfleriyle farklı üslup ve ölçülerde güzel yazı yazma sanatı hangisidir?",
+  "options": [
+   "Çini",
+   "Minyatür",
+   "Tezhip",
+   "Hüsnühat"
+  ],
+  "answer": 3,
+  "explanation": "Hüsnühat (hat), camilerin kubbe ve duvarlarını süsleyen güzel yazı sanatıdır."
+ },
+ {
+  "id": "DKAB5-U5-05",
+  "level": "Orta",
+  "topic": "5.1",
+  "outcome": "Dinin mimarimize etkisini çözümleyebilme",
+  "sayfa": "164",
+  "question": "Müslümanların kurduğu şehirlerde diğer yapılar genellikle hangi yapının çevresinde şekillenmiştir?",
+  "options": [
+   "Kervansaray",
+   "Cami",
+   "Hamam",
+   "Çarşı"
+  ],
+  "answer": 1,
+  "explanation": "İslam şehir anlayışında merkezde cami vardır; ihtiyaç duyulan diğer yapılar onun etrafında yer alır."
+ },
+ {
+  "id": "DKAB5-U5-06",
+  "level": "Orta",
+  "topic": "5.1",
+  "outcome": "Dinin mimarimize etkisini çözümleyebilme",
+  "sayfa": "165",
+  "question": "Zekât, sadaka ve infak ibadetlerinin mimariye yansıması olarak aşağıdakilerden hangisi gösterilebilir?",
+  "options": [
+   "Minare",
+   "Şadırvan",
+   "Medrese",
+   "Aşevi"
+  ],
+  "answer": 3,
+  "explanation": "Yardımlaşma ibadetleri aşevi, sebil ve kervansaray gibi yapıların ortaya çıkmasını sağlamıştır."
+ },
+ {
+  "id": "DKAB5-U5-07",
+  "level": "Orta",
+  "topic": "5.1",
+  "outcome": "Dinin mimarimize etkisini çözümleyebilme",
+  "sayfa": "166",
+  "question": "Dinî yapıların bazı bölgelerde taştan, bazılarında ahşaptan yapılmasının temel nedeni nedir?",
+  "options": [
+   "Bölgenin iklim ve çevre koşulları",
+   "Yapının hangi namaz için yapıldığı",
+   "Ustaların yaşı",
+   "Caminin minare sayısı"
+  ],
+  "answer": 0,
+  "explanation": "Yapı malzemesi, yapıldığı bölgenin iklim ve çevre koşullarından etkilenir."
+ },
+ {
+  "id": "DKAB5-U5-08",
+  "level": "Zor",
+  "topic": "5.1",
+  "outcome": "Dinin mimarimize etkisini çözümleyebilme",
+  "sayfa": "168",
+  "question": "Külliye gezisine katılan Elif şu notları alıyor: “Avluda şadırvan var. Külliyede bir aşevi ve bir medrese bulunuyor.” Bu notlar dinin mimariyi hangi açılardan etkilediğini gösterir?",
+  "options": [
+   "Ticaret, savunma, eğlence",
+   "Temizlik, yardımlaşma, ilim",
+   "Tarım, ulaşım, ticaret",
+   "Spor, sanat, yönetim"
+  ],
+  "answer": 1,
+  "explanation": "Şadırvan temizliği, aşevi yardımlaşmayı, medrese ilmi gösterir."
+ },
+ {
+  "id": "DKAB5-U5-09",
+  "level": "Zor",
+  "topic": "5.1",
+  "outcome": "Dinin mimarimize etkisini çözümleyebilme",
+  "sayfa": "164",
+  "question": "“Din kültürün özü, kültür ise dinin somut yansımasıdır.” Bu düşünceyi en iyi destekleyen örnek hangisidir?",
+  "options": [
+   "Müslümanların namaz için camiler, abdest için şadırvanlar yapması",
+   "Şehirlerde yolların genişletilmesi",
+   "Evlerin pencerelerinin büyük yapılması",
+   "Köprülerin taştan yapılması"
+  ],
+  "answer": 0,
+  "explanation": "İbadetler (din) camiler ve şadırvanlar gibi somut eserlerle (kültür) hayata yansımıştır."
+ },
+ {
+  "id": "DKAB5-U5-10",
+  "level": "Zor",
+  "topic": "5.1",
+  "outcome": "Dinin mimarimize etkisini çözümleyebilme",
+  "sayfa": "189",
+  "question": "Camilerin duvarlarına hat ile yazılar yazılması, kenarlarının tezhiple süslenmesi ve mihrapların desenlerle işlenmesi en çok hangi hadisle ilişkilendirilebilir?",
+  "options": [
+   "“Temizlik imanın yarısıdır.”",
+   "“Güzel söz sadakadır.”",
+   "“... Aranızda selamı yayın.”",
+   "“Şüphesiz ki Allah güzeldir, güzelliği sever...”"
+  ],
+  "answer": 3,
+  "explanation": "Müslümanlar en güzel duygularını sanatla ibadet mekânlarına yansıtmıştır."
+ },
+ {
+  "id": "DKAB5-U5-11",
+  "level": "Kolay",
+  "topic": "5.2",
+  "outcome": "Camilerin bölümlerini sınıflandırabilme",
+  "sayfa": "171",
+  "question": "“Secde edilen yer” anlamına gelen kavram hangisidir?",
+  "options": [
+   "Cami",
+   "Mescit",
+   "Mihrap",
+   "Minber"
+  ],
+  "answer": 1,
+  "explanation": "Mescit secde edilen yer, cami ise toplayan, bir araya getiren demektir."
+ },
+ {
+  "id": "DKAB5-U5-12",
+  "level": "Kolay",
+  "topic": "5.2",
+  "outcome": "Camilerin bölümlerini sınıflandırabilme",
+  "sayfa": "173",
+  "question": "Kâbe yönünü gösteren ve imamın namaz kıldırırken durduğu yer hangisidir?",
+  "options": [
+   "Minber",
+   "Şerefe",
+   "Mihrap",
+   "Vaaz kürsüsü"
+  ],
+  "answer": 2,
+  "explanation": "Mihrap kıble yönünü gösterir; bütün camilerde bulunur."
+ },
+ {
+  "id": "DKAB5-U5-13",
+  "level": "Kolay",
+  "topic": "5.2",
+  "outcome": "Camilerin bölümlerini sınıflandırabilme",
+  "sayfa": "174",
+  "question": "Müezzinin ezan okuduğu, sela verdiği, şerefesi olan yüksek ve ince yapı hangisidir?",
+  "options": [
+   "Kubbe",
+   "Şadırvan",
+   "Mihrap",
+   "Minare"
+  ],
+  "answer": 3,
+  "explanation": "Minare caminin dış bölümlerindendir."
+ },
+ {
+  "id": "DKAB5-U5-14",
+  "level": "Orta",
+  "topic": "5.2",
+  "outcome": "Camilerin bölümlerini sınıflandırabilme",
+  "sayfa": "171",
+  "question": "Hz. Peygamber’in hicret yolculuğu sırasında yaptırdığı ve inşasında kendisinin de çalıştığı mescit hangisidir?",
+  "options": [
+   "Kubâ Mescidi",
+   "Mescid-i Aksa",
+   "Mescid-i Haram",
+   "Süleymaniye Camii"
+  ],
+  "answer": 0,
+  "explanation": "Hz. Peygamber Kubâ’ya gelince Müslümanların namaz kıldığı yere mescit inşa ettirmiştir."
+ },
+ {
+  "id": "DKAB5-U5-15",
+  "level": "Orta",
+  "topic": "5.2",
+  "outcome": "Camilerin bölümlerini sınıflandırabilme",
+  "sayfa": "172",
+  "question": "Aşağıdakilerden hangisi caminin iç bölümlerinden biridir?",
+  "options": [
+   "Şerefe",
+   "Kubbe",
+   "Vaaz kürsüsü",
+   "Şadırvan"
+  ],
+  "answer": 2,
+  "explanation": "Mihrap, minber ve vaaz kürsüsü iç; kubbe, minare, şerefe ve şadırvan dış bölümlerdir."
+ },
+ {
+  "id": "DKAB5-U5-16",
+  "level": "Orta",
+  "topic": "5.2",
+  "outcome": "Camilerin bölümlerini sınıflandırabilme",
+  "sayfa": "171",
+  "question": "Günümüzde “cami” ile “mescit” arasındaki ayrım için hangisi doğrudur?",
+  "options": [
+   "Mescitlerde namaz kılınmaz.",
+   "Cami, cuma namazı kılınan daha geniş ibadet yeridir.",
+   "Camilerde ezan okunmaz.",
+   "Mescitler yalnızca Mekke’de bulunur."
+  ],
+  "answer": 1,
+  "explanation": "Okul ve iş yerlerindeki namaz yerlerine mescit, cuma namazı kılınan geniş mekânlara cami denir."
+ },
+ {
+  "id": "DKAB5-U5-17",
+  "level": "Orta",
+  "topic": "5.2",
+  "outcome": "Camilerin bölümlerini sınıflandırabilme",
+  "sayfa": "173",
+  "question": "Cuma ve bayram namazlarındaki hutbeler caminin hangi bölümünde okunur?",
+  "options": [
+   "Minber",
+   "Mihrap",
+   "Şerefe",
+   "Şadırvan"
+  ],
+  "answer": 0,
+  "explanation": "Minber, hatibin daha iyi görülmek ve duyulmak için çıktığı merdivenli yüksek yerdir."
+ },
+ {
+  "id": "DKAB5-U5-18",
+  "level": "Zor",
+  "topic": "5.2",
+  "outcome": "Camilerin bölümlerini sınıflandırabilme",
+  "sayfa": "172",
+  "question": "“Şüphesiz mescitler, Allah’ındır. O hâlde, Allah ile birlikte başkasına da kulluk etmeyin.” (Cin, 18) ayetinden hangi sonuç çıkarılabilir?",
+  "options": [
+   "Camiler yalnızca turistik yerlerdir.",
+   "Mescitlerde yalnızca bayram namazı kılınır.",
+   "Camiler ve mescitler yalnızca Allah’a kulluk edilen yerlerdir.",
+   "Mescit yapmak yalnızca hükümdarların görevidir."
+  ],
+  "answer": 2,
+  "explanation": "Ayet, mescitlerin tevhit inancına uygun olarak yalnızca Allah’a ibadet edilen yerler olduğunu bildirir."
+ },
+ {
+  "id": "DKAB5-U5-19",
+  "level": "Zor",
+  "topic": "5.2",
+  "outcome": "Camilerin bölümlerini sınıflandırabilme",
+  "sayfa": "174",
+  "question": "Cami çok kalabalık olduğu için cuma namazını avluda kılan Emre, caminin aşağıdaki bölümlerinden hangisini avludan göremez?",
+  "options": [
+   "Minare",
+   "Şadırvan",
+   "Kubbe",
+   "Mihrap"
+  ],
+  "answer": 3,
+  "explanation": "Mihrap caminin içinde, kıble duvarındadır; diğerleri dış bölümlerdir."
+ },
+ {
+  "id": "DKAB5-U5-20",
+  "level": "Zor",
+  "topic": "5.2",
+  "outcome": "Camilerin bölümlerini sınıflandırabilme",
+  "sayfa": "172",
+  "question": "Müslümanların cuma ve bayram namazlarında camilerde bir araya gelmesi en çok hangi sonucu doğurur?",
+  "options": [
+   "Kardeşlik bağlarının güçlenmesi",
+   "Camilerin daha büyük yapılması",
+   "Ezanın daha uzun okunması",
+   "Minarelerin çoğalması"
+  ],
+  "answer": 0,
+  "explanation": "Birbirinden haberdar olan Müslümanların arasındaki kardeşlik bağları güçlenir."
+ },
+ {
+  "id": "DKAB5-U5-21",
+  "level": "Kolay",
+  "topic": "5.3",
+  "outcome": "Kültürümüzde yer alan cami örneklerinin özellikleriyle ilgili mukayese yapabilme",
+  "sayfa": "177",
+  "question": "Yeryüzünün ilk mabedi olan ve Müslümanların kıblesi olan yapı hangisidir?",
+  "options": [
+   "Mescid-i Aksa",
+   "Kâbe",
+   "Mescid-i Nebevi",
+   "Kubâ Mescidi"
+  ],
+  "answer": 1,
+  "explanation": "Kâbe yeryüzünün ilk mabedidir; Kur’an’da Beytullah olarak anılır."
+ },
+ {
+  "id": "DKAB5-U5-22",
+  "level": "Kolay",
+  "topic": "5.3",
+  "outcome": "Kültürümüzde yer alan cami örneklerinin özellikleriyle ilgili mukayese yapabilme",
+  "sayfa": "178",
+  "question": "Müslümanların ilk kıblesi neresidir?",
+  "options": [
+   "Kâbe",
+   "Mescid-i Nebevi",
+   "Süleymaniye Camii",
+   "Mescid-i Aksa"
+  ],
+  "answer": 3,
+  "explanation": "Kıble değişikliği ayeti gelinceye kadar Müslümanlar Mescid-i Aksa’ya yönelerek namaz kılmıştır."
+ },
+ {
+  "id": "DKAB5-U5-23",
+  "level": "Kolay",
+  "topic": "5.3",
+  "outcome": "Kültürümüzde yer alan cami örneklerinin özellikleriyle ilgili mukayese yapabilme",
+  "sayfa": "180",
+  "question": "Osmanlı’da padişahların ve hanedan mensuplarının kendi imkânlarıyla yaptırdığı camilere ne ad verilir?",
+  "options": [
+   "Ulu cami",
+   "Namazgâh",
+   "Selatin camii",
+   "Mescit"
+  ],
+  "answer": 2,
+  "explanation": "Selatin, sultan kelimesinin çoğuludur; bu camilerin çoğunun birden fazla minaresi vardır."
+ },
+ {
+  "id": "DKAB5-U5-24",
+  "level": "Orta",
+  "topic": "5.3",
+  "outcome": "Kültürümüzde yer alan cami örneklerinin özellikleriyle ilgili mukayese yapabilme",
+  "sayfa": "179",
+  "question": "İslam şehirlerinde cuma namazının kılındığı ve şehrin en büyük ibadethanesi olarak inşa edilen camilere ne ad verilir?",
+  "options": [
+   "Ulu cami",
+   "Selatin camii",
+   "Mescit",
+   "Türbe"
+  ],
+  "answer": 0,
+  "explanation": "Ulu camilere cuma camisi ve cami-i kebir (büyük cami) de denir."
+ },
+ {
+  "id": "DKAB5-U5-25",
+  "level": "Orta",
+  "topic": "5.3",
+  "outcome": "Kültürümüzde yer alan cami örneklerinin özellikleriyle ilgili mukayese yapabilme",
+  "sayfa": "179",
+  "question": "Hz. Peygamber’in kabrinin de içinde bulunduğu mescit hangisidir?",
+  "options": [
+   "Mescid-i Aksa",
+   "Mescid-i Nebevi",
+   "Kubâ Mescidi",
+   "Mescid-i Haram"
+  ],
+  "answer": 1,
+  "explanation": "Mescid-i Nebevi “peygamber mescidi” demektir ve Medine’dedir."
+ },
+ {
+  "id": "DKAB5-U5-26",
+  "level": "Orta",
+  "topic": "5.3",
+  "outcome": "Kültürümüzde yer alan cami örneklerinin özellikleriyle ilgili mukayese yapabilme",
+  "sayfa": "180",
+  "question": "Taş işçiliğinin en güzel örneklerinden biri sayılan ve UNESCO Dünya Mirası listesinde yer alan yapı hangisidir?",
+  "options": [
+   "Bursa Yeşil Cami",
+   "Kastamonu Mahmut Bey Camii",
+   "İznik Yeşil Cami",
+   "Divriği Ulu Camii ve Darüşşifası"
+  ],
+  "answer": 3,
+  "explanation": "Divriği Ulu Camii ve Darüşşifası taş işçiliğinin; İznik Yeşil Cami ise çini sanatının seçkin örneklerindendir."
+ },
+ {
+  "id": "DKAB5-U5-27",
+  "level": "Zor",
+  "topic": "5.3",
+  "outcome": "Kültürümüzde yer alan cami örneklerinin özellikleriyle ilgili mukayese yapabilme",
+  "sayfa": "178",
+  "question": "Planını Hz. Davud’un hazırladığı, Hz. Süleyman’ın inşa ettiği, adı “uzak mescit” anlamına gelen ve isra yolculuğunun ulaştığı mescit hangisidir?",
+  "options": [
+   "Mescid-i Nebevi",
+   "Kubâ Mescidi",
+   "Mescid-i Aksa",
+   "Mescid-i Haram"
+  ],
+  "answer": 2,
+  "explanation": "“Aksa” uzak demektir; Mescid-i Aksa Mescid-i Haram’a uzaklığı nedeniyle bu adı almıştır."
+ },
+ {
+  "id": "DKAB5-U5-28",
+  "level": "Zor",
+  "topic": "5.3",
+  "outcome": "Kültürümüzde yer alan cami örneklerinin özellikleriyle ilgili mukayese yapabilme",
+  "sayfa": "178",
+  "question": "Hz. Peygamber’in “Sadece şu üç mescide yolculuk yapılır...” hadisinde sayılan mescitler arasında hangisi yoktur?",
+  "options": [
+   "Mescid-i Haram",
+   "Kubâ Mescidi",
+   "Mescid-i Nebevi",
+   "Mescid-i Aksa"
+  ],
+  "answer": 1,
+  "explanation": "Hadiste Mescid-i Haram, Mescid-i Aksa ve Mescid-i Nebevi sayılır."
+ },
+ {
+  "id": "DKAB5-U5-29",
+  "level": "Zor",
+  "topic": "5.3",
+  "outcome": "Kültürümüzde yer alan cami örneklerinin özellikleriyle ilgili mukayese yapabilme",
+  "sayfa": "182",
+  "question": "Erken Osmanlı döneminde yapılan Bursa Ulu Camii ile 16. yüzyılda yapılan Edirne Selimiye Camii karşılaştırıldığında hangisi ikisi için de söylenebilir?",
+  "options": [
+   "İkisi de Mimar Sinan tarafından yapılmıştır.",
+   "İkisi de Selçuklu döneminde yapılmıştır.",
+   "İkisi de tek minareli küçük mescitlerdir.",
+   "İkisinde de mihrap, minber ve minare gibi temel bölümler vardır."
+  ],
+  "answer": 3,
+  "explanation": "Camilerin mimari yapısı değişse de temel bölümleri varlığını korumuştur."
+ },
+ {
+  "id": "DKAB5-U5-30",
+  "level": "Zor",
+  "topic": "5.3",
+  "outcome": "Kültürümüzde yer alan cami örneklerinin özellikleriyle ilgili mukayese yapabilme",
+  "sayfa": "180",
+  "question": "Selimiye Camii’ni gezen Ece şu notları alıyor: “Tek büyük kubbe, dört ince minare, mihrap duvarında İznik çinileri, kubbede hat yazıları.” Bu notlardan hangisine ulaşılamaz?",
+  "options": [
+   "Camide çini sanatından yararlanılmıştır.",
+   "Camide hüsnühat sanatı kullanılmıştır.",
+   "Caminin yapıldığı yıl 1575’tir.",
+   "Caminin birden fazla minaresi vardır."
+  ],
+  "answer": 2,
+  "explanation": "Notlarda yapım tarihine dair bilgi yoktur; diğerleri notlardan çıkarılabilir."
+ }
+]
