@@ -1,0 +1,482 @@
+[
+ {
+  "id": "DKAB5-U4-01",
+  "level": "Kolay",
+  "topic": "4.1",
+  "outcome": "Peygamberlikle ilgili naklî delilleri kullanabilme",
+  "sayfa": "128",
+  "question": "Allah’tan aldığı emir ve yasakları insanlara bildiren elçilere ne ad verilir?",
+  "options": [
+   "Peygamber",
+   "Hafız",
+   "Ümmet",
+   "Kavim"
+  ],
+  "answer": 0,
+  "explanation": "Peygamberler Allah’tan haber getiren, emir ve yasakları insanlara bildiren elçilerdir."
+ },
+ {
+  "id": "DKAB5-U4-02",
+  "level": "Kolay",
+  "topic": "4.1",
+  "outcome": "Peygamberlikle ilgili naklî delilleri kullanabilme",
+  "sayfa": "128",
+  "question": "Peygamberlik görevi kimler arasındaki bir elçiliktir?",
+  "options": [
+   "Krallar ile halklar arasındaki",
+   "Allah ile insanlar arasındaki",
+   "Ülkeler arasındaki",
+   "Kabileler arasındaki"
+  ],
+  "answer": 1,
+  "explanation": "Peygamberlik, Allah ile insanlar arasındaki bir elçilik görevidir."
+ },
+ {
+  "id": "DKAB5-U4-03",
+  "level": "Kolay",
+  "topic": "4.1",
+  "outcome": "Peygamberlikle ilgili naklî delilleri kullanabilme",
+  "sayfa": "131",
+  "question": "Aşağıdakilerden hangisi peygamberlerin görevlerinden biri değildir?",
+  "options": [
+   "Allah’ın emirlerini duyurmak",
+   "İnsanları doğru yola davet etmek",
+   "Güzel ahlakıyla örnek olmak",
+   "Görevi karşılığında ücret istemek"
+  ],
+  "answer": 3,
+  "explanation": "Peygamberler görevlerini bir karşılık beklemeden yapar: “... Sizden hiçbir ücret istemiyorum...” (Şuara, 145)"
+ },
+ {
+  "id": "DKAB5-U4-04",
+  "level": "Orta",
+  "topic": "4.1",
+  "outcome": "Peygamberlikle ilgili naklî delilleri kullanabilme",
+  "sayfa": "128",
+  "question": "İnsan aklıyla evrenin bir yaratıcısı olduğunu anlayabilir. Ancak aşağıdakilerden hangisini öğrenmek için peygamberlerin bildirdiklerine ihtiyaç duyar?",
+  "options": [
+   "Evrende bir düzen bulunduğunu",
+   "Gece ile gündüzün birbirini izlediğini",
+   "Ahiret hayatının nasıl olacağını",
+   "Mevsimlerin değiştiğini"
+  ],
+  "answer": 2,
+  "explanation": "Niçin yaratıldığını, Allah’a karşı sorumluluklarını ve ahiretle ilgili konuları insan yalnızca aklıyla kavrayamaz."
+ },
+ {
+  "id": "DKAB5-U4-05",
+  "level": "Orta",
+  "topic": "4.1",
+  "outcome": "Peygamberlikle ilgili naklî delilleri kullanabilme",
+  "sayfa": "131",
+  "question": "“Biz, peygamberleri ancak müjdeleyiciler ve uyarıcılar olarak göndeririz...” (Kehf suresi 56. ayet) ayeti peygamberlerin hangi görevini vurgular?",
+  "options": [
+   "İyiliği müjdeleyip kötülüğe karşı uyarmak",
+   "Kâbe’yi onarmak",
+   "Ticaret yolları açmak",
+   "Kutsal kitapları çoğaltmak"
+  ],
+  "answer": 0,
+  "explanation": "Peygamberler iyilik yapanları müjdeler, kötülüklere karşı insanları uyarır."
+ },
+ {
+  "id": "DKAB5-U4-06",
+  "level": "Orta",
+  "topic": "4.1",
+  "outcome": "Peygamberlikle ilgili naklî delilleri kullanabilme",
+  "sayfa": "132",
+  "question": "Yüce Allah’ın insanlara rehber olarak peygamberler göndermesi O’nun hangi özelliğini gösterir?",
+  "options": [
+   "İnsanlara ihtiyaç duymasını",
+   "İnsanlara olan sevgi ve merhametini",
+   "Yalnızca bir topluma değer vermesini",
+   "İnsanları sınamaktan vazgeçmesini"
+  ],
+  "answer": 1,
+  "explanation": "Allah’ın peygamber göndermesi, insanlara olan sevgi ve merhametini gösterir."
+ },
+ {
+  "id": "DKAB5-U4-07",
+  "level": "Zor",
+  "topic": "4.1",
+  "outcome": "Peygamberlikle ilgili naklî delilleri kullanabilme",
+  "sayfa": "129",
+  "question": "“Rabbinin yoluna hikmetle, güzel öğütle çağır...” (Nahl, 125) ve “Onları bizim emrimizle doğru yolu gösteren önderler yaptık...” (Enbiya, 73) ayetlerinin ortak mesajı nedir?",
+  "options": [
+   "Peygamberler yalnızca geçmişi anlatmıştır.",
+   "Peygamberler insanlara ücretle ders vermiştir.",
+   "Peygamberler insanları zorla ikna etmiştir.",
+   "Peygamberler insanları doğru yola davet etmiştir."
+  ],
+  "answer": 3,
+  "explanation": "İki ayet de peygamberlerin insanları doğru yola davet eden rehberler olduğunu bildirir."
+ },
+ {
+  "id": "DKAB5-U4-08",
+  "level": "Zor",
+  "topic": "4.1",
+  "outcome": "Peygamberlikle ilgili naklî delilleri kullanabilme",
+  "sayfa": "130",
+  "question": "Selin’in öğretmeni sınıfa “Sözünüzü tutun.” derken kendisi de verdiği her sözü titizlikle yerine getiriyor. Öğretmenin bu tutumu peygamberlerin hangi özelliğine benzer?",
+  "options": [
+   "Mucizelerle desteklenmelerine",
+   "Öğütledikleri değerleri önce kendi hayatlarında uygulamalarına",
+   "Kutsal kitap getirmelerine",
+   "Ülülazm olarak anılmalarına"
+  ],
+  "answer": 1,
+  "explanation": "Peygamberler dürüstlük, adalet, merhamet gibi ilkeleri önce kendi hayatlarında uygulayarak örnek olmuştur."
+ },
+ {
+  "id": "DKAB5-U4-09",
+  "level": "Kolay",
+  "topic": "4.2",
+  "outcome": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "sayfa": "133",
+  "question": "Mücadele ve sabırlarının büyüklüğü nedeniyle Kur’an’da övülen beş büyük peygambere ne ad verilir?",
+  "options": [
+   "Ümmet",
+   "Hanif",
+   "Ülülazm",
+   "Kavim"
+  ],
+  "answer": 2,
+  "explanation": "Hz. Nuh, Hz. İbrahim, Hz. Musa, Hz. İsa ve Hz. Muhammed (sav) ülülazm peygamberlerdir."
+ },
+ {
+  "id": "DKAB5-U4-10",
+  "level": "Kolay",
+  "topic": "4.2",
+  "outcome": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "sayfa": "133",
+  "question": "Aşağıdakilerden hangisi ülülazm peygamberlerden biri değildir?",
+  "options": [
+   "Hz. Nuh",
+   "Hz. Musa",
+   "Hz. İsa",
+   "Hz. Yusuf"
+  ],
+  "answer": 3,
+  "explanation": "Ülülazm peygamberler: Hz. Nuh, Hz. İbrahim, Hz. Musa, Hz. İsa ve Hz. Muhammed (sav)."
+ },
+ {
+  "id": "DKAB5-U4-11",
+  "level": "Kolay",
+  "topic": "4.2",
+  "outcome": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "sayfa": "135",
+  "question": "Tufan sona erdiğinde Hz. Nuh’un gemisi hangi dağa oturmuştur?",
+  "options": [
+   "Cudi Dağı",
+   "Tur Dağı",
+   "Hira Dağı",
+   "Uhud Dağı"
+  ],
+  "answer": 0,
+  "explanation": "Sular çekilince gemi Cudi Dağı’na oturmuştur."
+ },
+ {
+  "id": "DKAB5-U4-12",
+  "level": "Kolay",
+  "topic": "4.2",
+  "outcome": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "sayfa": "140",
+  "question": "Hz. Musa’ya indirilen kutsal kitap hangisidir?",
+  "options": [
+   "İncil",
+   "Tevrat",
+   "Zebur",
+   "Kur’an-ı Kerim"
+  ],
+  "answer": 1,
+  "explanation": "Allah Hz. Musa’ya Tevrat’ı indirmiştir. İncil Hz. İsa’ya indirilmiştir."
+ },
+ {
+  "id": "DKAB5-U4-13",
+  "level": "Orta",
+  "topic": "4.2",
+  "outcome": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "sayfa": "135",
+  "question": "Hz. Nuh neden “insanlığın ikinci atası” olarak kabul edilir?",
+  "options": [
+   "Yeryüzündeki ilk insan olduğu için",
+   "En uzun yaşayan peygamber olduğu için",
+   "Tufandan sonra yeryüzünde hayat onunla kurtulanlarla yeniden başladığı için",
+   "İlk gemiyi yapan kişi olduğu için"
+  ],
+  "answer": 2,
+  "explanation": "Tufandan sonra yeryüzünde hayat yeniden başladığı için Hz. Nuh insanlığın ikinci atası kabul edilir."
+ },
+ {
+  "id": "DKAB5-U4-14",
+  "level": "Orta",
+  "topic": "4.2",
+  "outcome": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "sayfa": "137",
+  "question": "Hz. İbrahim putları kırdıktan sonra baltayı büyük putun boynuna asarak ne yapmak istemiştir?",
+  "options": [
+   "Kavmine putların hiçbir işe yaramadığını göstermek",
+   "Büyük putu daha güçlü göstermek",
+   "Baltayı saklamak",
+   "Bayram geleneğini sürdürmek"
+  ],
+  "answer": 0,
+  "explanation": "Halk “Bunların konuşmayacağını sen de bilirsin.” diyerek putların faydasızlığını itiraf etmiştir."
+ },
+ {
+  "id": "DKAB5-U4-15",
+  "level": "Orta",
+  "topic": "4.2",
+  "outcome": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "sayfa": "141",
+  "question": "Hz. Musa’nın duası üzerine ona yardımcı olması için peygamber olarak görevlendirilen kardeşi kimdir?",
+  "options": [
+   "Hz. Yahya",
+   "Hz. İsmail",
+   "Hz. Zekeriyya",
+   "Hz. Harun"
+  ],
+  "answer": 3,
+  "explanation": "Allah, Hz. Musa’nın kardeşi Hz. Harun’u da peygamber olarak görevlendirmiştir."
+ },
+ {
+  "id": "DKAB5-U4-16",
+  "level": "Orta",
+  "topic": "4.2",
+  "outcome": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "sayfa": "143",
+  "question": "Kur’an-ı Kerim’de Hz. İsa’nın yaratılışı hangi peygamberin yaratılışına benzetilir?",
+  "options": [
+   "Hz. Nuh",
+   "Hz. Adem",
+   "Hz. İbrahim",
+   "Hz. Musa"
+  ],
+  "answer": 1,
+  "explanation": "“... Allah katında İsa’nın durumu, Âdem’in durumu gibidir...” (Âl-i İmrân, 59)"
+ },
+ {
+  "id": "DKAB5-U4-17",
+  "level": "Orta",
+  "topic": "4.2",
+  "outcome": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "sayfa": "133",
+  "question": "Kur’an-ı Kerim’de peygamber kıssalarının anlatılmasının temel amacı nedir?",
+  "options": [
+   "Yalnızca tarihî bilgi vermek",
+   "Okuyanları eğlendirmek",
+   "İnsanlara öğüt vermek ve ders çıkarmalarını sağlamak",
+   "Surelerin uzunluğunu artırmak"
+  ],
+  "answer": 2,
+  "explanation": "Kıssaların amacı olayları anlatarak öğüt vermek ve insanların ders çıkarmasını sağlamaktır."
+ },
+ {
+  "id": "DKAB5-U4-18",
+  "level": "Zor",
+  "topic": "4.2",
+  "outcome": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "sayfa": "134",
+  "question": "Kavminin ileri gelenleri, yoksul müminleri yanından uzaklaştırması şartıyla iman edeceklerini söyleyince Hz. Nuh bu teklifi reddetti. Bu davranıştan çıkarılabilecek öğüt hangisidir?",
+  "options": [
+   "Zenginlerin isteği her zaman önceliklidir.",
+   "İnsanlar arasında ayrımcılık yapılmamalıdır.",
+   "Davet yalnızca yoksullara yapılmalıdır.",
+   "Tartışmadan kaçmak en doğru yoldur."
+  ],
+  "answer": 1,
+  "explanation": "Hz. Nuh kıssası insanlar arasında ayrımcılık yapılmaması gerektiğini öğütler."
+ },
+ {
+  "id": "DKAB5-U4-19",
+  "level": "Zor",
+  "topic": "4.2",
+  "outcome": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "sayfa": "139",
+  "question": "“Babalarımızı bunlara ibadet ediyor bulduk.” diyen kavmine Hz. İbrahim’in karşı çıkması, bugün bize en çok hangi öğüdü verir?",
+  "options": [
+   "Herkesin yaptığı her şey doğrudur.",
+   "Büyüklerimize hiç danışmamalıyız.",
+   "Başkalarını körü körüne taklit etmemeli, doğruyu araştırmalıyız.",
+   "Eski olan her şey terk edilmelidir."
+  ],
+  "answer": 2,
+  "explanation": "Hz. İbrahim kıssası, atalar ya da başkaları körü körüne taklit edilmemelidir öğüdünü verir."
+ },
+ {
+  "id": "DKAB5-U4-20",
+  "level": "Zor",
+  "topic": "4.2",
+  "outcome": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "sayfa": "141",
+  "question": "Hz. Musa ve Hz. Harun, zalim Firavun’u bile yumuşak bir üslupla tevhide davet etmiştir. Bu kıssaya uygun davranış hangisidir?",
+  "options": [
+   "Arkadaşı hata yaptığında onu nazik bir dille uyarmak",
+   "Tartışmada sesini yükselterek haklı çıkmak",
+   "Fikrine katılmayanla konuşmayı bırakmak",
+   "Yanlışı görünce sessiz kalmak"
+  ],
+  "answer": 0,
+  "explanation": "Doğru ve güzel olan anlatılırken yumuşak ve nazik bir üslup kullanılmalıdır."
+ },
+ {
+  "id": "DKAB5-U4-21",
+  "level": "Zor",
+  "topic": "4.2",
+  "outcome": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "sayfa": "143",
+  "question": "İsrailoğulları inkâr edip tuzak kurmalarına rağmen Hz. İsa davetini sabırla sürdürmüştür. Bu kıssadaki öğüt en çok hangi durumda örnek alınabilir?",
+  "options": [
+   "Bir işi zorlaşınca hemen bırakmakta",
+   "Haklı olduğu bir işte eleştirilere rağmen sabır ve kararlılıkla devam etmekte",
+   "Başkalarının sözlerine göre fikir değiştirmekte",
+   "Zorluk çıkaranlara aynı şekilde karşılık vermekte"
+  ],
+  "answer": 1,
+  "explanation": "İnsan görevini yerine getirirken sabırlı ve kararlı olmalıdır."
+ },
+ {
+  "id": "DKAB5-U4-22",
+  "level": "Zor",
+  "topic": "4.2",
+  "outcome": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "sayfa": "145",
+  "question": "Zeynep, peygamber kıssalarının ortak mesajını bir sloganla anlatmak istiyor. Aşağıdakilerden hangisi en uygun slogandır?",
+  "options": [
+   "Güçlü olan her zaman haklıdır.",
+   "Atalarının yolundan asla ayrılma.",
+   "Zor işten kaçmak akıllıcadır.",
+   "Sabır ve kararlılıkla iyiliğe çağır, yalnız Allah’a kulluk et."
+  ],
+  "answer": 3,
+  "explanation": "Kıssalarda tevhide davet, sabır, kararlılık ve iyiliği yayma ortak mesajlardır."
+ },
+ {
+  "id": "DKAB5-U4-23",
+  "level": "Kolay",
+  "topic": "4.3",
+  "outcome": "Kureyş suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "149",
+  "question": "Kureyş suresi adını nereden alır?",
+  "options": [
+   "Bir peygamberin adından",
+   "Mekke’de yaşayan bir kabileden",
+   "Bir dağın adından",
+   "Bir ağacın adından"
+  ],
+  "answer": 1,
+  "explanation": "Sure, adını Mekke’nin yerli halkı olan Kureyş kabilesinden alır."
+ },
+ {
+  "id": "DKAB5-U4-24",
+  "level": "Kolay",
+  "topic": "4.3",
+  "outcome": "Kureyş suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "149",
+  "question": "Kureyş suresi kaç ayetten oluşur?",
+  "options": [
+   "Üç",
+   "Beş",
+   "Dört",
+   "Yedi"
+  ],
+  "answer": 2,
+  "explanation": "Kureyş suresi dört ayettir."
+ },
+ {
+  "id": "DKAB5-U4-25",
+  "level": "Kolay",
+  "topic": "4.3",
+  "outcome": "Kureyş suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "149",
+  "question": "Kureyş kabilesi Mekke’de hangi hizmeti üstlenmişti?",
+  "options": [
+   "Kâbe’nin bakımını ve ziyaretçilere yemek-su dağıtımını",
+   "Medine’nin savunmasını",
+   "Kur’an’ın yazılmasını",
+   "Mısır ile savaşmayı"
+  ],
+  "answer": 0,
+  "explanation": "Kureyş Kâbe’nin bakımını üstlenmiş, ziyaretçilere yemek ve su dağıtmıştır."
+ },
+ {
+  "id": "DKAB5-U4-26",
+  "level": "Orta",
+  "topic": "4.3",
+  "outcome": "Kureyş suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "150",
+  "question": "Surede geçen “kış ve yaz seyahatleri” Kureyş kabilesinin hangi geçim kaynağına işaret eder?",
+  "options": [
+   "Tarım",
+   "Balıkçılık",
+   "El sanatları",
+   "Ticaret"
+  ],
+  "answer": 3,
+  "explanation": "Kureyş geçimini kış ve yaz yapılan ticari yolculuklarla sağlamıştır."
+ },
+ {
+  "id": "DKAB5-U4-27",
+  "level": "Orta",
+  "topic": "4.3",
+  "outcome": "Kureyş suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "149",
+  "question": "“Felya’büdû rabbe hâẕelbeyt” ayetinin anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Kış ve yaz seyahatleri onlara kolaylaştırıldı.",
+   "Şu evin (Kâbe’nin) Rabbine kulluk etsinler.",
+   "Onları açlıktan doyurdu.",
+   "Rahman ve Rahîm olan Allah’ın adıyla"
+  ],
+  "answer": 1,
+  "explanation": "Üçüncü ayet “şu evin (Kâbe’nin) Rabbine kulluk etsinler” anlamındadır."
+ },
+ {
+  "id": "DKAB5-U4-28",
+  "level": "Zor",
+  "topic": "4.3",
+  "outcome": "Kureyş suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "150",
+  "question": "Kureyş suresinde Kâbe’nin asıl sahibinin Allah olduğunun hatırlatılması hangi inanca vurgu yapar?",
+  "options": [
+   "Tevhit inancına",
+   "Atalara bağlılığa",
+   "Ticaretin kutsallığına",
+   "Kabile üstünlüğüne"
+  ],
+  "answer": 0,
+  "explanation": "Sure, nimet verenin yalnız Allah olduğunu ve yalnız O’na kulluk edilmesi gerektiğini (tevhit) vurgular."
+ },
+ {
+  "id": "DKAB5-U4-29",
+  "level": "Zor",
+  "topic": "4.3",
+  "outcome": "Kureyş suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "150",
+  "question": "Ahmet her yemekten sonra “Bizi doyuran Rabbimize şükürler olsun.” diyor. Bu davranış Kureyş suresinin hangi mesajıyla örtüşür?",
+  "options": [
+   "Ticaret en önemli geçim yoludur.",
+   "Yolculuklar yalnızca yazın yapılmalıdır.",
+   "Nimetler için yalnızca Allah’a şükredilmelidir.",
+   "Kâbe’yi ziyaret etmek yeterlidir."
+  ],
+  "answer": 2,
+  "explanation": "Kureyş suresini okuyan Müslüman nimet verenin Allah olduğunu bilir ve O’na şükreder."
+ },
+ {
+  "id": "DKAB5-U4-30",
+  "level": "Zor",
+  "topic": "4.3",
+  "outcome": "Kureyş suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "150",
+  "question": "Surede “açlıktan doyurma” ve “korkudan emin kılma” nimetlerinin hatırlatılmasının amacı nedir?",
+  "options": [
+   "Kureyş’in diğer kabilelerden üstün olduğunu göstermek",
+   "Ticaretin bırakılmasını istemek",
+   "Yalnızca Mekke’nin coğrafyasını anlatmak",
+   "Bu nimetleri verene kulluk ve şükre yöneltmek"
+  ],
+  "answer": 3,
+  "explanation": "Nimetler hatırlatılarak insan, bunları veren Allah’a kulluk ve şükre davet edilir."
+ }
+]
