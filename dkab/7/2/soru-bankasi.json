@@ -1,0 +1,482 @@
+[
+ {
+  "id": "DKAB7-U2-01",
+  "level": "Kolay",
+  "topic": "2.1",
+  "outcome": "Hac ve umre ibadetlerini çözümleyebilme",
+  "sayfa": "51",
+  "question": "Sözlükte “gitmek, yönelmek, ziyaret etmek” anlamına gelen ve imkânı olan Müslümanlara ömürde bir kez farz olan ibadet hangisidir?",
+  "options": [
+   "Umre",
+   "Hac",
+   "Kurban",
+   "Zekât"
+  ],
+  "answer": 1,
+  "explanation": "Hac, imkânı olan Müslümanlara ömürde bir kez farzdır (Âl-i İmran, 97)."
+ },
+ {
+  "id": "DKAB7-U2-02",
+  "level": "Kolay",
+  "topic": "2.1",
+  "outcome": "Hac ve umre ibadetlerini çözümleyebilme",
+  "sayfa": "52",
+  "question": "Kâbe’nin etrafında saat yönünün tersine bir tur dönmeye ne ad verilir?",
+  "options": [
+   "Şavt",
+   "Say",
+   "Vakfe",
+   "Mikat"
+  ],
+  "answer": 0,
+  "explanation": "Bir tura şavt, yedi şavtlık dönüşe tavaf denir."
+ },
+ {
+  "id": "DKAB7-U2-03",
+  "level": "Kolay",
+  "topic": "2.1",
+  "outcome": "Hac ve umre ibadetlerini çözümleyebilme",
+  "sayfa": "52",
+  "question": "Safa ile Merve tepeleri arasında yedi kez gidip gelmeye ne denir?",
+  "options": [
+   "Tavaf",
+   "Telbiye",
+   "Say",
+   "İhram"
+  ],
+  "answer": 2,
+  "explanation": "Say, Safa’da başlar ve Merve’de biter; dördü gidiş, üçü dönüş olmak üzere yedi defadır."
+ },
+ {
+  "id": "DKAB7-U2-04",
+  "level": "Kolay",
+  "topic": "2.1",
+  "outcome": "Hac ve umre ibadetlerini çözümleyebilme",
+  "sayfa": "52",
+  "question": "“Lebbeyk Allahümme lebbeyk…” diye başlayan ve ihrama girenlerin okuduğu duaya ne ad verilir?",
+  "options": [
+   "Tekbir",
+   "Kunut",
+   "Salavat",
+   "Telbiye"
+  ],
+  "answer": 3,
+  "explanation": "Telbiye, “Buyur Allah’ım, buyur!” anlamında bir duadır."
+ },
+ {
+  "id": "DKAB7-U2-05",
+  "level": "Kolay",
+  "topic": "2.2",
+  "outcome": "Kurban ibadetini yapılandırabilme",
+  "sayfa": "62",
+  "question": "Kurban sözlükte ne anlama gelir?",
+  "options": [
+   "Kendisiyle Allah’a yakınlaşılan şey",
+   "Paylaşılan yemek",
+   "Bayram sevinci",
+   "Kutsal yolculuk"
+  ],
+  "answer": 0,
+  "explanation": "Kurban sözlükte “kendisiyle Allah’a yakınlaşılan şey” demektir."
+ },
+ {
+  "id": "DKAB7-U2-06",
+  "level": "Kolay",
+  "topic": "2.2",
+  "outcome": "Kurban ibadetini yapılandırabilme",
+  "sayfa": "62",
+  "question": "Kurban hangi günlerde kesilir?",
+  "options": [
+   "Ramazan ayının son üç gününde",
+   "Kurban Bayramı’nın ilk üç gününde",
+   "Arife Günü sabahı",
+   "Yılın herhangi bir gününde"
+  ],
+  "answer": 1,
+  "explanation": "Kurban Zilhicce’nin 10, 11 ve 12. günleri, yani bayramın ilk üç gününde kesilir."
+ },
+ {
+  "id": "DKAB7-U2-07",
+  "level": "Kolay",
+  "topic": "2.2",
+  "outcome": "Kurban ibadetini yapılandırabilme",
+  "sayfa": "62",
+  "question": "Aşağıdakilerden hangisi kurban edilebilecek hayvanlardan değildir?",
+  "options": [
+   "Koyun",
+   "Deve",
+   "Tavuk",
+   "Manda"
+  ],
+  "answer": 2,
+  "explanation": "Koyun, keçi, sığır, manda ve deve kurban edilebilir; tavuk, kaz, ördek kurbanlık değildir."
+ },
+ {
+  "id": "DKAB7-U2-08",
+  "level": "Kolay",
+  "topic": "2.3",
+  "outcome": "Hac ve kurban ibadetinin kültürümüze yansımalarını müşahede edebilme",
+  "sayfa": "69",
+  "question": "Hacca gidecek kişinin evinin dış kapısının boyanıp dinî motiflerle süslenmesi geleneğine ne ad verilir?",
+  "options": [
+   "Arife çiçeği",
+   "Hacı ziyareti",
+   "Teşrik",
+   "Hacı kapısı"
+  ],
+  "answer": 3,
+  "explanation": "Bu gelenek “hacı kapısı” olarak bilinir ve bazı yörelerde hâlâ yaşatılır."
+ },
+ {
+  "id": "DKAB7-U2-09",
+  "level": "Kolay",
+  "topic": "2.3",
+  "outcome": "Hac ve kurban ibadetinin kültürümüze yansımalarını müşahede edebilme",
+  "sayfa": "70",
+  "question": "Arife Günü sabah namazından bayramın dördüncü günü ikindi namazına kadar farz namazların ardından getirilen tekbire ne denir?",
+  "options": [
+   "Teşrik tekbiri",
+   "İftitah tekbiri",
+   "Telbiye",
+   "Ezan"
+  ],
+  "answer": 0,
+  "explanation": "Bu tekbire teşrik tekbiri denir."
+ },
+ {
+  "id": "DKAB7-U2-10",
+  "level": "Kolay",
+  "topic": "2.4",
+  "outcome": "Kâfirun suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "75",
+  "question": "Kâfirun suresi kaç ayettir?",
+  "options": [
+   "Dört",
+   "Beş",
+   "Altı",
+   "Yedi"
+  ],
+  "answer": 2,
+  "explanation": "Kâfirun suresi Mekke’de inmiş altı ayetlik bir suredir."
+ },
+ {
+  "id": "DKAB7-U2-11",
+  "level": "Orta",
+  "topic": "2.1",
+  "outcome": "Hac ve umre ibadetlerini çözümleyebilme",
+  "sayfa": "56",
+  "question": "Aşağıdakilerden hangisi haccın farzlarından biridir?",
+  "options": [
+   "Say yapmak",
+   "Arafat’ta vakfe yapmak",
+   "Şeytan taşlamak",
+   "Veda tavafı yapmak"
+  ],
+  "answer": 1,
+  "explanation": "Haccın farzları ihram, Arafat vakfesi ve Kâbe’yi (ziyaret) tavaftır; diğerleri vaciptir."
+ },
+ {
+  "id": "DKAB7-U2-12",
+  "level": "Orta",
+  "topic": "2.1",
+  "outcome": "Hac ve umre ibadetlerini çözümleyebilme",
+  "sayfa": "53",
+  "question": "Kurban Bayramı’nın ilk günü şeytan taşlanan ve kurban kesilen yer neresidir?",
+  "options": [
+   "Arafat",
+   "Müzdelife",
+   "Safa",
+   "Mina"
+  ],
+  "answer": 3,
+  "explanation": "Mina, Mekke ile Arafat arasındadır; şeytan taşlama ve kurban kesimi burada yapılır."
+ },
+ {
+  "id": "DKAB7-U2-13",
+  "level": "Orta",
+  "topic": "2.1",
+  "outcome": "Hac ve umre ibadetlerini çözümleyebilme",
+  "sayfa": "58",
+  "question": "Umre ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Belirli bir vakti yoktur, hac günleri dışında yapılabilir.",
+   "Ömürde bir kez farzdır.",
+   "Arafat’ta vakfe yapılır.",
+   "Şeytan taşlama umrenin görevlerindendir."
+  ],
+  "answer": 0,
+  "explanation": "Umre sünnettir; belirli bir vakti yoktur. Vakfe ve şeytan taşlama yalnızca hacda vardır."
+ },
+ {
+  "id": "DKAB7-U2-14",
+  "level": "Orta",
+  "topic": "2.1",
+  "outcome": "Hac ve umre ibadetlerini çözümleyebilme",
+  "sayfa": "52",
+  "question": "Hac ve umre yolcularının ihrama girmeden geçemeyecekleri, Hz. Peygamber’in belirlediği sınır yerlerine ne ad verilir?",
+  "options": [
+   "Mikat",
+   "Mina",
+   "Mescid-i Haram",
+   "Arafat"
+  ],
+  "answer": 0,
+  "explanation": "Bu sınırlara mikat denir."
+ },
+ {
+  "id": "DKAB7-U2-15",
+  "level": "Orta",
+  "topic": "2.2",
+  "outcome": "Kurban ibadetini yapılandırabilme",
+  "sayfa": "62",
+  "question": "Kurbanlık hayvanların yaşlarıyla ilgili eşleştirmelerden hangisi doğrudur?",
+  "options": [
+   "Koyun – 2 yaş",
+   "Sığır – 1 yaş",
+   "Deve – 5 yaş",
+   "Keçi – 3 yaş"
+  ],
+  "answer": 2,
+  "explanation": "Koyun ve keçi 1, sığır ve manda 2, deve 5 yaşını doldurmuş olmalıdır."
+ },
+ {
+  "id": "DKAB7-U2-16",
+  "level": "Orta",
+  "topic": "2.2",
+  "outcome": "Kurban ibadetini yapılandırabilme",
+  "sayfa": "62",
+  "question": "Bir sığır en fazla kaç kişi adına ortak kurban edilebilir?",
+  "options": [
+   "İki",
+   "Beş",
+   "Üç",
+   "Yedi"
+  ],
+  "answer": 3,
+  "explanation": "Sığır, manda ve deve bir kişiden yedi kişiye kadar ortaklaşa kurban edilebilir."
+ },
+ {
+  "id": "DKAB7-U2-17",
+  "level": "Orta",
+  "topic": "2.2",
+  "outcome": "Kurban ibadetini yapılandırabilme",
+  "sayfa": "64",
+  "question": "Hz. Peygamber’in kurban etinin paylaşımıyla ilgili tavsiyesi aşağıdakilerden hangisidir?",
+  "options": [
+   "Etin tamamının ihtiyaç sahiplerine verilmesi",
+   "Etin üçe bölünüp ihtiyaç sahipleri, akraba-komşu ve aile arasında paylaşılması",
+   "Etin yalnızca aile içinde tüketilmesi",
+   "Etin satılıp parasının bağışlanması"
+  ],
+  "answer": 1,
+  "explanation": "Bir bölüm ihtiyaç sahiplerine, bir bölüm akraba ve komşulara verilir, kalan kısım aile içinde yenir."
+ },
+ {
+  "id": "DKAB7-U2-18",
+  "level": "Orta",
+  "topic": "2.3",
+  "outcome": "Hac ve kurban ibadetinin kültürümüze yansımalarını müşahede edebilme",
+  "sayfa": "72",
+  "question": "Yeni doğan bir çocuk için şükür amacıyla kesilen kurbana ne ad verilir?",
+  "options": [
+   "Adak",
+   "Akika",
+   "Udhiye",
+   "Teşrik"
+  ],
+  "answer": 1,
+  "explanation": "Yeni doğan çocuk için kesilen kurban akika kurbanıdır; hükmü sünnettir."
+ },
+ {
+  "id": "DKAB7-U2-19",
+  "level": "Orta",
+  "topic": "2.4",
+  "outcome": "Kâfirun suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "75",
+  "question": "Kâfirun suresinin iniş sebebi aşağıdakilerden hangisidir?",
+  "options": [
+   "Müşriklerin bir yıl Allah’a, bir yıl putlara ibadet teklifi",
+   "Fil ordusunun Kâbe’ye saldırması",
+   "Hicret yolculuğu",
+   "Mekke’nin fethi"
+  ],
+  "answer": 0,
+  "explanation": "Sure, müşriklerin bu teklifini reddetmek ve iman ile küfür arasındaki farkı ortaya koymak için inmiştir."
+ },
+ {
+  "id": "DKAB7-U2-20",
+  "level": "Orta",
+  "topic": "2.4",
+  "outcome": "Kâfirun suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "76",
+  "question": "“Leküm dînüküm veliye dîn” ayetinin anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Ben sizin kulluk ettiklerinize kulluk etmem.",
+   "De ki: Ey Kâfirler!",
+   "Siz de benim kulluk ettiğime kulluk edecek değilsiniz.",
+   "Sizin dininiz size, benim dinim de banadır."
+  ],
+  "answer": 3,
+  "explanation": "Kâfirun suresinin son ayetidir: “Sizin dininiz size, benim dinim de banadır.”"
+ },
+ {
+  "id": "DKAB7-U2-21",
+  "level": "Zor",
+  "topic": "2.1",
+  "outcome": "Hac ve umre ibadetlerini çözümleyebilme",
+  "sayfa": "59",
+  "question": "I. Tavaf yapılır. II. Vakfe yapılır. III. Say yapılır. IV. Şeytan taşlanır. Bunlardan hangileri hac ile umrenin ortak görevleridir?",
+  "options": [
+   "I ve II",
+   "I ve III",
+   "II ve IV",
+   "III ve IV"
+  ],
+  "answer": 1,
+  "explanation": "Tavaf ve say hem hacda hem umrede yapılır; vakfe ve şeytan taşlama yalnızca hacda vardır."
+ },
+ {
+  "id": "DKAB7-U2-22",
+  "level": "Zor",
+  "topic": "2.1",
+  "outcome": "Hac ve umre ibadetlerini çözümleyebilme",
+  "sayfa": "54",
+  "question": "Haccın yapılış sırasıyla ilgili hangisi doğrudur?",
+  "options": [
+   "Ziyaret tavafı → Arafat vakfesi → İhram",
+   "Şeytan taşlama → Arafat vakfesi → Müzdelife vakfesi",
+   "İhram → Arafat vakfesi → Müzdelife vakfesi",
+   "Veda tavafı → Kudüm tavafı → Say"
+  ],
+  "answer": 2,
+  "explanation": "Sıra: ihram, kudüm tavafı, Arafat vakfesi, Müzdelife vakfesi, şeytan taşlama, kurban, tıraş, ziyaret tavafı, say, veda tavafı."
+ },
+ {
+  "id": "DKAB7-U2-23",
+  "level": "Zor",
+  "topic": "2.1",
+  "outcome": "Hac ve umre ibadetlerini çözümleyebilme",
+  "sayfa": "57",
+  "question": "“Etrafımdaki herkesin aynı beyaz kıyafeti giymesi, kimsenin kimseden üstün olmadığını düşündürdü.” Genç hacının bu sözü haccın hangi uygulamasıyla ilgilidir?",
+  "options": [
+   "Say",
+   "Şeytan taşlama",
+   "Veda tavafı",
+   "İhram"
+  ],
+  "answer": 3,
+  "explanation": "İhram, eşitliği ve tevazuyu hatırlatır."
+ },
+ {
+  "id": "DKAB7-U2-24",
+  "level": "Zor",
+  "topic": "2.2",
+  "outcome": "Kurban ibadetini yapılandırabilme",
+  "sayfa": "62",
+  "question": "“Onların etleri ve kanları asla Allah’a ulaşmaz. Fakat O’na sizin takvanız ulaşır…” (Hac, 37) ayetinden hangi sonuç çıkarılabilir?",
+  "options": [
+   "Kurbanda asıl olan samimiyet ve Allah’a bağlılıktır.",
+   "Kurbanın eti dağıtılmamalıdır.",
+   "Kurban yalnızca zenginlere vaciptir.",
+   "Kurban kesmek yerine bağış yapılabilir."
+  ],
+  "answer": 0,
+  "explanation": "Ayet, kurbanda asıl önemli olanın takva, yani samimi bağlılık olduğunu bildirir."
+ },
+ {
+  "id": "DKAB7-U2-25",
+  "level": "Zor",
+  "topic": "2.2",
+  "outcome": "Kurban ibadetini yapılandırabilme",
+  "sayfa": "62",
+  "question": "Aşağıdakilerden hangisi kurban kesmekle yükümlü olmanın şartlarından değildir?",
+  "options": [
+   "Müslüman olmak",
+   "Mukim olmak",
+   "Hacca gitmiş olmak",
+   "Maddi durumu yeterli olmak"
+  ],
+  "answer": 2,
+  "explanation": "Şartlar: Müslüman, ergen, akıllı, hür, mukim olmak ve maddi durumu yeterli olmak. Hacca gitmiş olmak şart değildir."
+ },
+ {
+  "id": "DKAB7-U2-26",
+  "level": "Zor",
+  "topic": "2.2",
+  "outcome": "Kurban ibadetini yapılandırabilme",
+  "sayfa": "64",
+  "question": "“Kurban kesmek yerine parasını bir yardım kuruluşuna bağışlarsam kurban borcumu ödemiş olurum.” diyen birine hangi bilgi hatırlatılmalıdır?",
+  "options": [
+   "Bağış her zaman kurbandan üstündür.",
+   "Kurban kesmek yerine parasının bağışlanması kurbanın yerini tutmaz.",
+   "Kurban yalnızca hacda kesilir.",
+   "Kurban yalnızca bir kişi adına kesilir."
+  ],
+  "answer": 1,
+  "explanation": "Kurban, belirli günlerde hayvan kesmekle yerine getirilen bir ibadettir; parasını bağışlamak yerini tutmaz."
+ },
+ {
+  "id": "DKAB7-U2-27",
+  "level": "Zor",
+  "topic": "2.3",
+  "outcome": "Hac ve kurban ibadetinin kültürümüze yansımalarını müşahede edebilme",
+  "sayfa": "72",
+  "question": "Kurban çeşitleriyle ilgili hangisi doğrudur?",
+  "options": [
+   "Adak kurbanının etinden adak sahibi ve ailesi yiyemez.",
+   "Akika kurbanı vaciptir.",
+   "Şükür kurbanının etini yalnızca ihtiyaç sahipleri yiyebilir.",
+   "Adak kurbanı müstehaptır."
+  ],
+  "answer": 0,
+  "explanation": "Adak vaciptir ve etini adak sahibi ile ailesi dışındakiler yiyebilir; akika sünnet, şükür kurbanı müstehaptır."
+ },
+ {
+  "id": "DKAB7-U2-28",
+  "level": "Zor",
+  "topic": "2.3",
+  "outcome": "Hac ve kurban ibadetinin kültürümüze yansımalarını müşahede edebilme",
+  "sayfa": "70",
+  "question": "“– Hacdan ne getirdin? – Birlik ve beraberlik bilincini, zorluklara karşı sabrı, anlayış ve müsamahayı getirdim.” Bu konuşma hac ibadetiyle ilgili neyi vurgular?",
+  "options": [
+   "Haccın yalnızca ekonomik bir yolculuk olduğunu",
+   "Hac hediyelerinin önemini",
+   "Haccın kazandırdığı değerlerin hayata taşınmasını",
+   "Hacda alışverişin gerekliliğini"
+  ],
+  "answer": 2,
+  "explanation": "Hac, birlik, sabır ve müsamaha gibi değerleri hayata taşımayı sağlar."
+ },
+ {
+  "id": "DKAB7-U2-29",
+  "level": "Zor",
+  "topic": "2.4",
+  "outcome": "Kâfirun suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "78",
+  "question": "Kâfirun suresiyle ilgili aşağıdakilerden hangisi doğru değildir?",
+  "options": [
+   "İnanç konusunda net bir duruş örneği verir.",
+   "Müşriklerin baskılarına bir cevap niteliğindedir.",
+   "“Sizin dininiz size, benim dinim banadır.” ifadesi geçer.",
+   "Müslümanların başkalarının inancını benimsemesi gerektiğini anlatır."
+  ],
+  "answer": 3,
+  "explanation": "Sure, tevhitten taviz verilmeyeceğini bildirir; başkalarının inancını benimsemeyi değil, kendi inancında kararlılığı öğütler."
+ },
+ {
+  "id": "DKAB7-U2-30",
+  "level": "Zor",
+  "topic": "2.4",
+  "outcome": "Kâfirun suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "84",
+  "question": "Öğrencilerin Kâfirun suresiyle ilgili yorumlarından hangisi surenin anlamından çıkarılamaz?",
+  "options": [
+   "Müslüman inanç konusunda kararlı olmalıdır.",
+   "Müslümanlar yalnızca Allah’a kulluk etmelidir.",
+   "İman ile şirk arasında uzlaşma mümkün değildir.",
+   "Her türlü kötülükten Allah’a sığınmak emredilir."
+  ],
+  "answer": 3,
+  "explanation": "Kötülüklerden Allah’a sığınma Felak ve Nâs surelerinin konusudur; Kâfirun suresi tevhitte kararlılığı anlatır."
+ }
+]
