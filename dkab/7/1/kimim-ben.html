@@ -30,7 +30,7 @@ footer{text-align:center;font-size:13px;color:#52665E;padding:10px 14px 24px}
 <header><a href="../../../index.html">← Dosya merkezine dön</a><br><small>DİJİTAL DİN ÖĞRETİMİ ATÖLYESİ · TEVFİK CENGİZ</small>
 <h1>Kimim Ben?</h1><p>7. Sınıf DKAB | 1. ünite Melek ve Ahiret İnancı | 10 kart · ipuçlarından bul</p></header>
 <main><section class="panel" id="giris"><h2>Nasıl oynanır?</h2>
-<p>Her kartta ahlaki davranışlarla ilgili bir değer, bir kavram, bir peygamber ya da bir dua kendini anlatıyor. İpuçları en zordan en kolaya doğru açılır.
+<p>Her kartta ünitemizle ilgili bir kavram, bir kişi, bir kutsal metin ya da bir mekân kendini anlatıyor. İpuçları en zordan en kolaya doğru açılır.
 Ne kadar az ipucuyla bilirsen o kadar çok puan alırsın: 1 ipucuyla <b>5 puan</b>, 5 ipucuyla <b>1 puan</b>. Yanlış cevap 0 puandır.</p>
 <p class="kural">Klavye: <b>Boşluk</b> yeni ipucu · <b>1–4</b> seçenek · <b>Enter</b> sonraki kart. Sınıfta takım yarışması olarak da oynanabilir.</p>
 <div class="alt" style="margin-top:12px"><button class="ana" id="basla">Oyuna başla</button><button id="tam">Tam ekran</button></div></section>
@@ -59,7 +59,7 @@ acik=5;ciz();$("mesaj").textContent=ok?"Doğru! +"+p+" puan":"Cevap: "+c.cevap+"
 kayit.push([k+1,c.cevap,ok?(6-p)+". ipucu":"—",p]);$("sonraki").hidden=false;$("sonraki").focus()}
 function sonraki(){k++;if(k<sira.length)kart();else son()}
 function son(){$("oyun").hidden=true;$("sonuc").hidden=false;const en=sira.length*5;
-$("ozet").textContent="Toplam puanın: "+puan+" / "+en+". "+(puan>=en*0.8?"Harika, ahlaki davranışlar ünitesini çok iyi biliyorsun!":puan>=en*0.5?"Güzel! Bir tur daha oynayarak puanını artırabilirsin.":"Ders notlarını okuyup yeniden dene.");
+$("ozet").textContent="Toplam puanın: "+puan+" / "+en+". "+(puan>=en*0.8?"Harika, bu üniteyi çok iyi biliyorsun!":puan>=en*0.5?"Güzel! Bir tur daha oynayarak puanını artırabilirsin.":"Ders notlarını okuyup yeniden dene.");
 $("liste").innerHTML=kayit.map(r=>"<tr><td>"+r[0]+"</td><td>"+r[1]+"</td><td>"+r[2]+"</td><td>"+r[3]+"</td></tr>").join("")}
 $("basla").onclick=basla;$("tekrar").onclick=basla;$("ipucu").onclick=ipucu;$("sonraki").onclick=sonraki;
 $("tam").onclick=()=>{const d=document.documentElement;if(d.requestFullscreen)d.requestFullscreen().catch(()=>{})};
