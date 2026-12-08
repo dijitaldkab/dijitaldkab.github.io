@@ -1,0 +1,482 @@
+[
+ {
+  "id": "DKAB6-U1-01",
+  "level": "Kolay",
+  "topic": "1.1",
+  "outcome": "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme",
+  "sayfa": "15",
+  "question": "Farsça kökenli “peygamber” kelimesinin sözlük anlamı nedir?",
+  "options": [
+   "Haber getiren",
+   "Güvenilir kişi",
+   "Yol gösteren kitap",
+   "Doğru sözlü"
+  ],
+  "answer": 0,
+  "explanation": "Peygamber sözlükte “haber getiren” demektir; Allah’ın emir, yasak ve öğütlerini insanlara bildirmekle görevlidir."
+ },
+ {
+  "id": "DKAB6-U1-02",
+  "level": "Kolay",
+  "topic": "1.1",
+  "outcome": "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme",
+  "sayfa": "16",
+  "question": "Yeryüzündeki ilk insan ve ilk peygamber kimdir?",
+  "options": [
+   "Hz. Nuh",
+   "Hz. İbrahim",
+   "Hz. Âdem",
+   "Hz. Musa"
+  ],
+  "answer": 2,
+  "explanation": "İlk peygamber Hz. Âdem, son peygamber Hz. Muhammed’dir (sav)."
+ },
+ {
+  "id": "DKAB6-U1-03",
+  "level": "Kolay",
+  "topic": "1.1",
+  "outcome": "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme",
+  "sayfa": "19",
+  "question": "Peygamberlerin doğru sözlü ve dürüst olmalarına ne ad verilir?",
+  "options": [
+   "Fetanet",
+   "Sıdk",
+   "İsmet",
+   "Emanet"
+  ],
+  "answer": 1,
+  "explanation": "Sıdk doğruluk; emanet güvenilirlik; ismet günahtan korunmuşluk; fetanet akıllı ve zeki olmaktır."
+ },
+ {
+  "id": "DKAB6-U1-04",
+  "level": "Kolay",
+  "topic": "1.1",
+  "outcome": "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme",
+  "sayfa": "16",
+  "question": "Kur’an-ı Kerim’de adı geçen peygamber sayısı kaçtır?",
+  "options": [
+   "On",
+   "Yirmi beş",
+   "Yirmi sekiz",
+   "Kırk"
+  ],
+  "answer": 1,
+  "explanation": "Kur’an’da yirmi beş peygamberin adı geçer; ancak peygamberler bunlarla sınırlı değildir."
+ },
+ {
+  "id": "DKAB6-U1-05",
+  "level": "Kolay",
+  "topic": "1.2",
+  "outcome": "Vahyin gönderiliş amacını idrak edebilme",
+  "sayfa": "15",
+  "question": "Yüce Allah’ın emir ve hükümlerini peygamberlere bildirmesine ne ad verilir?",
+  "options": [
+   "Tebliğ",
+   "Mucize",
+   "Kıssa",
+   "Vahiy"
+  ],
+  "answer": 3,
+  "explanation": "Vahiy Allah’ın peygamberlere bildirmesi; tebliğ ise peygamberlerin vahyi insanlara iletmesidir."
+ },
+ {
+  "id": "DKAB6-U1-06",
+  "level": "Kolay",
+  "topic": "1.2",
+  "outcome": "Vahyin gönderiliş amacını idrak edebilme",
+  "sayfa": "24",
+  "question": "Kur’an’da geçmiş peygamberler ve milletlerle ilgili anlatılan ibretli ve tarihî olaylara ne ad verilir?",
+  "options": [
+   "Kıssa",
+   "Suhuf",
+   "Mucize",
+   "Risalet"
+  ],
+  "answer": 0,
+  "explanation": "Kur’an’daki mesajların bir kısmı kıssalar yoluyla anlatılmıştır."
+ },
+ {
+  "id": "DKAB6-U1-07",
+  "level": "Kolay",
+  "topic": "1.3",
+  "outcome": "İlahi kitaplarla ilgili bilgileri çözümleyebilme",
+  "sayfa": "30",
+  "question": "Hz. Davud’a gönderilen ilahi kitap hangisidir?",
+  "options": [
+   "Tevrat",
+   "İncil",
+   "Zebur",
+   "Kur’an-ı Kerim"
+  ],
+  "answer": 2,
+  "explanation": "Zebur Hz. Davud’a indirilmiştir; içinde dualar vardır."
+ },
+ {
+  "id": "DKAB6-U1-08",
+  "level": "Kolay",
+  "topic": "1.3",
+  "outcome": "İlahi kitaplarla ilgili bilgileri çözümleyebilme",
+  "sayfa": "30",
+  "question": "Kitap dışında bazı peygamberlere gönderilen sayfalara ne ad verilir?",
+  "options": [
+   "Mushaf",
+   "Kıssa",
+   "Mucize",
+   "Suhuf"
+  ],
+  "answer": 3,
+  "explanation": "Hz. Âdem, Hz. Şit, Hz. İdris ve Hz. İbrahim’e suhuf gönderilmiştir."
+ },
+ {
+  "id": "DKAB6-U1-09",
+  "level": "Kolay",
+  "topic": "1.4",
+  "outcome": "Felak suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "33",
+  "question": "Felak suresi adını aldığı “felak” kelimesinin anlamı nedir?",
+  "options": [
+   "Gece karanlığı",
+   "Sabah aydınlığı, şafak",
+   "İnsanlar",
+   "Kıskançlık"
+  ],
+  "answer": 1,
+  "explanation": "Sure adını ilk ayette geçen “sabah aydınlığı, şafak” anlamındaki “felak” kelimesinden alır."
+ },
+ {
+  "id": "DKAB6-U1-10",
+  "level": "Kolay",
+  "topic": "1.4",
+  "outcome": "Felak suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "33",
+  "question": "Felak ve Nâs surelerinin ikisine birden verilen ad hangisidir?",
+  "options": [
+   "Fatiha",
+   "Ayetü’l-kürsî",
+   "Muavvizeteyn",
+   "Amenerrasulü"
+  ],
+  "answer": 2,
+  "explanation": "Muavvizeteyn “kendileriyle Allah’a sığınılan iki sure” demektir."
+ },
+ {
+  "id": "DKAB6-U1-11",
+  "level": "Orta",
+  "topic": "1.1",
+  "outcome": "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme",
+  "sayfa": "19",
+  "question": "Peygamberlerin Allah tarafından her türlü günahtan korunmuş olmalarına ne ad verilir?",
+  "options": [
+   "Emanet",
+   "Fetanet",
+   "İsmet",
+   "Tebliğ"
+  ],
+  "answer": 2,
+  "explanation": "İsmet, peygamberlerin günahtan korunmuşluğudur."
+ },
+ {
+  "id": "DKAB6-U1-12",
+  "level": "Orta",
+  "topic": "1.1",
+  "outcome": "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme",
+  "sayfa": "16",
+  "question": "“... Allah, elçilik görevini kime vereceğini çok iyi bilir...” (Enam, 124) ayetinden hangi sonuç çıkarılabilir?",
+  "options": [
+   "Çok ibadet eden herkes peygamber olabilir.",
+   "Peygamberlik, Allah’ın seçtiği kişilere verdiği bir görevdir.",
+   "Peygamberler yalnızca Mekke’de gönderilmiştir.",
+   "Peygamberlerin sayısı yirmi beşle sınırlıdır."
+  ],
+  "answer": 1,
+  "explanation": "Peygamberlik Allah tarafından verilen bir görevdir; insanların tercihine ya da çabasına bağlı değildir."
+ },
+ {
+  "id": "DKAB6-U1-13",
+  "level": "Orta",
+  "topic": "1.1",
+  "outcome": "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme",
+  "sayfa": "19",
+  "question": "Hz. Muhammed’in (sav) en büyük mucizesi hangisidir?",
+  "options": [
+   "Ateşin onu yakmaması",
+   "Asasının yılana dönüşmesi",
+   "Kur’an-ı Kerim",
+   "Kayadan deve çıkarması"
+  ],
+  "answer": 2,
+  "explanation": "Hz. Peygamber “Bana verilen ise Allah’ın vahyettiği vahiy (Kur’an)’dir...” buyurmuştur. Diğerleri Hz. İbrahim, Hz. Musa ve Hz. Salih’in mucizeleridir."
+ },
+ {
+  "id": "DKAB6-U1-14",
+  "level": "Orta",
+  "topic": "1.1",
+  "outcome": "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme",
+  "sayfa": "19",
+  "question": "Aşağıdakilerden hangisi Hz. Süleyman’ın mucizelerindendir?",
+  "options": [
+   "Karıncanın dilinden anlaması",
+   "Ölüleri diriltmesi",
+   "Ateşte yanmaması",
+   "Asasının yılana dönüşmesi"
+  ],
+  "answer": 0,
+  "explanation": "Karıncanın dilinden anlamak Hz. Süleyman’a verilen bir mucizedir."
+ },
+ {
+  "id": "DKAB6-U1-15",
+  "level": "Orta",
+  "topic": "1.2",
+  "outcome": "Vahyin gönderiliş amacını idrak edebilme",
+  "sayfa": "24",
+  "question": "Allah’ın vahiy göndermesinin temel amacı hangisidir?",
+  "options": [
+   "Peygamberlerin zengin olmasını sağlamak",
+   "İnsanlara yalnızca tarih bilgisi vermek",
+   "Aklın kullanılmasını gereksiz kılmak",
+   "İnsanları doğru yola yönlendirerek dünya ve ahiret mutluluğunu sağlamak"
+  ],
+  "answer": 3,
+  "explanation": "Vahiy, insanları doğru yola ileterek dünya ve ahiret mutluluğuna ulaştırmak için gönderilmiştir."
+ },
+ {
+  "id": "DKAB6-U1-16",
+  "level": "Orta",
+  "topic": "1.2",
+  "outcome": "Vahyin gönderiliş amacını idrak edebilme",
+  "sayfa": "24",
+  "question": "Allah peygamberleri neden insanlar arasından seçmiştir?",
+  "options": [
+   "Vahyin insanlar tarafından daha iyi anlaşılması ve uygulanması için",
+   "Meleklerin görevlerini azaltmak için",
+   "Peygamberlerin yönetici olabilmesi için",
+   "İnsanların ibadet etmesine gerek kalmaması için"
+  ],
+  "answer": 0,
+  "explanation": "Toplumu yakından tanıyan peygamberler vahyi doğru iletmiş, nasıl uygulanacağını göstermiştir."
+ },
+ {
+  "id": "DKAB6-U1-17",
+  "level": "Orta",
+  "topic": "1.2",
+  "outcome": "Vahyin gönderiliş amacını idrak edebilme",
+  "sayfa": "25",
+  "question": "Kur’an-ı Kerim’de sabırlarıyla öne çıkan peygamberler hangileridir?",
+  "options": [
+   "Hz. Davud ve Hz. Süleyman",
+   "Hz. Yakub ve Hz. Eyyüb",
+   "Hz. Musa ve Hz. Harun",
+   "Hz. Zekeriyya ve Hz. Yahya"
+  ],
+  "answer": 1,
+  "explanation": "Hz. İbrahim teslimiyeti, Hz. Yakub ve Hz. Eyyüb sabrı, Hz. Yusuf iffeti ve affediciliğiyle öne çıkar."
+ },
+ {
+  "id": "DKAB6-U1-18",
+  "level": "Orta",
+  "topic": "1.3",
+  "outcome": "İlahi kitaplarla ilgili bilgileri çözümleyebilme",
+  "sayfa": "30",
+  "question": "İlahi kitapların gönderiliş sırası hangi seçenekte doğru verilmiştir?",
+  "options": [
+   "Zebur – Tevrat – İncil – Kur’an-ı Kerim",
+   "İncil – Tevrat – Zebur – Kur’an-ı Kerim",
+   "Tevrat – Zebur – İncil – Kur’an-ı Kerim",
+   "Tevrat – İncil – Zebur – Kur’an-ı Kerim"
+  ],
+  "answer": 2,
+  "explanation": "Sıra: Tevrat (Hz. Musa), Zebur (Hz. Davud), İncil (Hz. İsa), Kur’an-ı Kerim (Hz. Muhammed)."
+ },
+ {
+  "id": "DKAB6-U1-19",
+  "level": "Orta",
+  "topic": "1.3",
+  "outcome": "İlahi kitaplarla ilgili bilgileri çözümleyebilme",
+  "sayfa": "30",
+  "question": "Dili Aramice olan ilahi kitap hangisidir?",
+  "options": [
+   "Tevrat",
+   "Zebur",
+   "Kur’an-ı Kerim",
+   "İncil"
+  ],
+  "answer": 3,
+  "explanation": "Tevrat ve Zebur İbranice, İncil Aramice, Kur’an-ı Kerim Arapçadır."
+ },
+ {
+  "id": "DKAB6-U1-20",
+  "level": "Orta",
+  "topic": "1.4",
+  "outcome": "Felak suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "33",
+  "question": "Aşağıdakilerden hangisi Felak suresinde kendisinden Allah’a sığınılan kötülüklerden biri değildir?",
+  "options": [
+   "Karanlığı çöktüğü zaman gecenin şerri",
+   "Düğümlere üfürenlerin şerri",
+   "Kıskandığı vakit kıskanç kişinin şerri",
+   "Yolda kalmış yolcunun şerri"
+  ],
+  "answer": 3,
+  "explanation": "Surede yaratılmışların, gecenin, düğümlere üfürenlerin ve kıskanç kişinin şerrinden Allah’a sığınılır."
+ },
+ {
+  "id": "DKAB6-U1-21",
+  "level": "Zor",
+  "topic": "1.1",
+  "outcome": "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme",
+  "sayfa": "19",
+  "question": "“Peygamberler yaşadıkları toplumda çok güvenilen kişilerdi; insanlar emanetlerini onlara rahatlıkla bırakırdı.” Bu ifade peygamberlerin hangi özelliğini anlatır?",
+  "options": [
+   "Fetanet",
+   "Emanet",
+   "İsmet",
+   "Tebliğ"
+  ],
+  "answer": 1,
+  "explanation": "Emanet, peygamberlerin güvenilir olmalarıdır."
+ },
+ {
+  "id": "DKAB6-U1-22",
+  "level": "Zor",
+  "topic": "1.1",
+  "outcome": "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme",
+  "sayfa": "21",
+  "question": "“Biz her peygamberi, ancak kendi kavminin diliyle gönderdik ki onlara (Allah’ın emirlerini) iyice açıklasın...” (İbrahim, 4) ayetinden hangi sonuca ulaşılabilir?",
+  "options": [
+   "Peygamberler vahyi insanların anlayabileceği biçimde açıklamıştır.",
+   "Bütün peygamberler Arapça konuşmuştur.",
+   "Peygamberler yalnızca kendi ailelerine gönderilmiştir.",
+   "Vahiy peygamberlere yazılı olarak gelmiştir."
+  ],
+  "answer": 0,
+  "explanation": "Her peygamber kavminin diliyle gönderilmiş; böylece vahiy açık ve anlaşılır biçimde iletilmiştir."
+ },
+ {
+  "id": "DKAB6-U1-23",
+  "level": "Zor",
+  "topic": "1.1",
+  "outcome": "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme",
+  "sayfa": "16",
+  "question": "Adı Kur’an’da geçtiği hâlde peygamber olup olmadığına dair kesin bilgi bulunmayan kişi hangisidir?",
+  "options": [
+   "Hz. Zülkifl",
+   "Hz. Lokman",
+   "Hz. İdris",
+   "Hz. Elyesa"
+  ],
+  "answer": 1,
+  "explanation": "Hz. Lokman, Hz. Üzeyir ve Hz. Zülkarneyn’in peygamber olup olmadıkları kesin değildir; diğerleri yirmi beş peygamber arasındadır."
+ },
+ {
+  "id": "DKAB6-U1-24",
+  "level": "Zor",
+  "topic": "1.2",
+  "outcome": "Vahyin gönderiliş amacını idrak edebilme",
+  "sayfa": "25",
+  "question": "“Müjdeleyiciler ve uyarıcılar olarak peygamberler gönderdik ki peygamberlerden sonra insanların Allah’a karşı bir bahaneleri olmasın...” (Nisa, 165) Bu ayetten hangi sonuç çıkarılabilir?",
+  "options": [
+   "Peygamberler yalnızca müjde vermiştir.",
+   "Peygamberlerin uyarılarını dinlemek gerekli değildir.",
+   "İnsanlar sorumluluklarından “Haberimiz yoktu.” diyerek kaçamaz.",
+   "İnsanlar her bilgiye yalnızca akılla ulaşabilir."
+  ],
+  "answer": 2,
+  "explanation": "Peygamberler görev ve sorumlulukları bildirdiği için insanlar “Bizim bunlardan haberimiz yoktu.” bahanesini öne süremez."
+ },
+ {
+  "id": "DKAB6-U1-25",
+  "level": "Zor",
+  "topic": "1.2",
+  "outcome": "Vahyin gönderiliş amacını idrak edebilme",
+  "sayfa": "24",
+  "question": "“Ben kimim?”, “Hayatın anlamı nedir?”, “Ölümden sonra hayat var mı?” gibi soruların doğru cevaplarına ulaşmak için akla ek olarak insanın en çok neye ihtiyacı vardır?",
+  "options": [
+   "Mucizeye",
+   "Geleneklere",
+   "Kıssalara",
+   "Vahye"
+  ],
+  "answer": 3,
+  "explanation": "Akıl her şeyi tek başına kavrayamayabilir; Allah bu konularda doğru bilgiye ulaşılması için vahiy göndermiştir."
+ },
+ {
+  "id": "DKAB6-U1-26",
+  "level": "Zor",
+  "topic": "1.2",
+  "outcome": "Vahyin gönderiliş amacını idrak edebilme",
+  "sayfa": "18",
+  "question": "Hz. Peygamber “Ben namazı nasıl kılıyorsam siz de öyle kılın.” buyurmuştur. Bu söz peygamberlerin hangi görevini gösterir?",
+  "options": [
+   "İbadetleri uygulamalı olarak göstererek örnek olmak",
+   "Olağanüstü olaylar göstermek",
+   "Ahiret hakkında haber vermek",
+   "Toplumu yönetmek için kanun yazmak"
+  ],
+  "answer": 0,
+  "explanation": "Peygamberler ibadetleri bizzat uygulayarak göstermiş, insanların kolayca öğrenmesini sağlamıştır."
+ },
+ {
+  "id": "DKAB6-U1-27",
+  "level": "Zor",
+  "topic": "1.3",
+  "outcome": "İlahi kitaplarla ilgili bilgileri çözümleyebilme",
+  "sayfa": "30",
+  "question": "Kur’an-ı Kerim’i diğer ilahi kitaplardan ayıran özellik hangisidir?",
+  "options": [
+   "Bir peygambere gönderilmiş olması",
+   "Cebrail aracılığıyla gelmiş olması",
+   "Değişmeden günümüze ulaşan tek ilahi kitap olması",
+   "İçinde tevhit inancının bulunması"
+  ],
+  "answer": 2,
+  "explanation": "Önceki kitaplar tahrif edilmiştir; diğer seçenekler bütün ilahi kitaplar için ortaktır."
+ },
+ {
+  "id": "DKAB6-U1-28",
+  "level": "Zor",
+  "topic": "1.3",
+  "outcome": "İlahi kitaplarla ilgili bilgileri çözümleyebilme",
+  "sayfa": "31",
+  "question": "“İsrailoğulları’ndandır. Annesi Hz. Meryem’dir. Kur’an’da Mesih ve Ruhullah adlarıyla da anılır.” Tanıtılan peygambere gönderilen kitabın dili hangisidir?",
+  "options": [
+   "İbranice",
+   "Arapça",
+   "Farsça",
+   "Aramice"
+  ],
+  "answer": 3,
+  "explanation": "Tanıtılan Hz. İsa’dır; ona gönderilen İncil’in dili Aramicedir."
+ },
+ {
+  "id": "DKAB6-U1-29",
+  "level": "Zor",
+  "topic": "1.3",
+  "outcome": "İlahi kitaplarla ilgili bilgileri çözümleyebilme",
+  "sayfa": "31",
+  "question": "Ayşe: “Kur’an okumadan önce abdest alırım, okuduğum ayetlerin anlamını öğrenmeye çalışırım, öğütlerini hayatıma uygulamaya gayret ederim.” Ayşe’nin bu davranışları en çok neyi gösterir?",
+  "options": [
+   "Kur’an’ın yalnızca açılışlarda okunduğunu",
+   "Kur’an-ı Kerim’e saygı gösterdiğini",
+   "Kur’an’ın yalnızca ezberlenmek için indirildiğini",
+   "Diğer kitapların okunmaması gerektiğini"
+  ],
+  "answer": 1,
+  "explanation": "Abdest almak, anlayarak okumak ve uygulamak Kur’an’a saygının en önemli göstergelerindendir."
+ },
+ {
+  "id": "DKAB6-U1-30",
+  "level": "Zor",
+  "topic": "1.4",
+  "outcome": "Felak suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "35",
+  "question": "Başarısını kıskanan bir arkadaşı yüzünden üzülen Efe’ye öğretmeni Felak suresinin son ayetini hatırlatıyor. Öğretmen Efe’ye hangi mesajı vermek istemiştir?",
+  "options": [
+   "Kıskanç kişinin kötülüğüne karşı tedbirli olmalı ve Allah’a sığınmalısın.",
+   "Bütün insanlara koşulsuz güvenmelisin.",
+   "Başarılı olmaktan vazgeçmelisin.",
+   "Arkadaşını da kıskanarak karşılık vermelisin."
+  ],
+  "answer": 0,
+  "explanation": "Son ayet “Kıskandığı vakit kıskanç kişinin şerrinden!” sığınmayı öğretir; kişi hem tedbirli olur hem Allah’a sığınır."
+ }
+]
