@@ -1,0 +1,482 @@
+[
+ {
+  "id": "DKAB6-U3-01",
+  "level": "Kolay",
+  "topic": "3.1",
+  "outcome": "Doğru sözlü olmayı kendi hayatına yansıtabilme",
+  "sayfa": "78",
+  "question": "İnsanın iyi veya kötü diye nitelenmesine yol açan manevi özellikleri ve iradesiyle ortaya koyduğu davranışların bütününe ne denir?",
+  "options": [
+   "Ahlak",
+   "İbadet",
+   "Vatan",
+   "Millet"
+  ],
+  "answer": 0,
+  "explanation": "Ahlak sözlükte huylar, karakterler demektir; insanın iradesiyle yaptığı bilinçli bir seçimdir."
+ },
+ {
+  "id": "DKAB6-U3-02",
+  "level": "Kolay",
+  "topic": "3.1",
+  "outcome": "Doğru sözlü olmayı kendi hayatına yansıtabilme",
+  "sayfa": "80",
+  "question": "Hz. Muhammed’in (sav) peygamber olmadan önce dürüstlüğü sebebiyle anıldığı lakap hangisidir?",
+  "options": [
+   "Hatemülenbiya",
+   "Resul",
+   "el-Emin",
+   "Nebi"
+  ],
+  "answer": 2,
+  "explanation": "Hz. Peygamber dürüstlüğü ilke edinmiş, peygamberlikten önce “el-Emin” (güvenilir) diye anılmıştır."
+ },
+ {
+  "id": "DKAB6-U3-03",
+  "level": "Kolay",
+  "topic": "3.2",
+  "outcome": "Merhamet kavramını ayırt edebilme",
+  "sayfa": "84",
+  "question": "Bir canlının karşılaştığı kötü durumdan dolayı duyulan üzüntü ve acımaya ne ad verilir?",
+  "options": [
+   "Kibir",
+   "Merhamet",
+   "Kıskançlık",
+   "Öfke"
+  ],
+  "answer": 1,
+  "explanation": "Merhametli kişi acı ve sıkıntılar karşısında duyarsız kalmaz, onları gidermeye çalışır."
+ },
+ {
+  "id": "DKAB6-U3-04",
+  "level": "Kolay",
+  "topic": "3.2",
+  "outcome": "Merhamet kavramını ayırt edebilme",
+  "sayfa": "87",
+  "question": "Allah’ın dünyadaki bütün varlıklara merhamet ettiğini bildiren ismi hangisidir?",
+  "options": [
+   "Rahîm",
+   "Kuddûs",
+   "Rahman",
+   "Hâlık"
+  ],
+  "answer": 2,
+  "explanation": "Rahman ismi Allah’ın dünyada bütün varlıklara, Rahîm ismi ise ahirette inananlara merhametini ifade eder."
+ },
+ {
+  "id": "DKAB6-U3-05",
+  "level": "Kolay",
+  "topic": "3.3",
+  "outcome": "Adap ve nezaket kurallarını özetleyebilme",
+  "sayfa": "91",
+  "question": "“Edep” kelimesinin çoğulu olup toplumda kural hâlini almış güzel davranışları ifade eden kavram hangisidir?",
+  "options": [
+   "Ahlak",
+   "Örf",
+   "Nezaket",
+   "Adap"
+  ],
+  "answer": 3,
+  "explanation": "Adap, edep kelimesinin çoğuludur; nezaket ise insanlara kibar ve saygılı davranmaktır."
+ },
+ {
+  "id": "DKAB6-U3-06",
+  "level": "Kolay",
+  "topic": "3.3",
+  "outcome": "Adap ve nezaket kurallarını özetleyebilme",
+  "sayfa": "94",
+  "question": "İslam’daki selamlaşma adabına göre yürüyen kişi kime selam verir?",
+  "options": [
+   "Oturana",
+   "Araçta olana",
+   "Sayıca az olana",
+   "Kendinden küçüğe"
+  ],
+  "answer": 0,
+  "explanation": "Yürüyen oturana, araçta olan yaya olana, sayıca az olan çok olana, küçük büyüğe selam verir (Buhari)."
+ },
+ {
+  "id": "DKAB6-U3-07",
+  "level": "Kolay",
+  "topic": "3.4",
+  "outcome": "Vatanını sevmenin önemi hakkında çıkarım yapabilme",
+  "sayfa": "100",
+  "question": "Belli bir milletin hâkim güç olarak yaşadığı, sınırları belli toprak parçasına ne denir?",
+  "options": [
+   "Millet",
+   "Vatan",
+   "Bayrak",
+   "Kabile"
+  ],
+  "answer": 1,
+  "explanation": "Vatan, milleti geçmişiyle birleştirir ve geleceğe bağlar."
+ },
+ {
+  "id": "DKAB6-U3-08",
+  "level": "Kolay",
+  "topic": "3.4",
+  "outcome": "Vatanını sevmenin önemi hakkında çıkarım yapabilme",
+  "sayfa": "101",
+  "question": "Vatan savunması için savaşa katılan ve savaştan sağ dönen kişiye ne ad verilir?",
+  "options": [
+   "Şehit",
+   "Gazi",
+   "Muhacir",
+   "Ensar"
+  ],
+  "answer": 1,
+  "explanation": "Savaştan sağ dönen kişiye gazi, vatan için canını feda eden mümine şehit denir."
+ },
+ {
+  "id": "DKAB6-U3-09",
+  "level": "Kolay",
+  "topic": "3.5",
+  "outcome": "Kunut dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme",
+  "sayfa": "105",
+  "question": "Kunut duaları hangi namazda okunur?",
+  "options": [
+   "Vitir namazında",
+   "Bayram namazında",
+   "Cuma namazında",
+   "Sabah namazının sünnetinde"
+  ],
+  "answer": 0,
+  "explanation": "Kunut duaları yatsıdan sonra kılınan vitir namazının son rekâtında okunur."
+ },
+ {
+  "id": "DKAB6-U3-10",
+  "level": "Kolay",
+  "topic": "3.5",
+  "outcome": "Kunut dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme",
+  "sayfa": "105",
+  "question": "Kunut duaları okunarak Allah’tan özellikle ne dilenir?",
+  "options": [
+   "Zenginlik ve şöhret",
+   "Uzun bir tatil",
+   "Başkalarının kötülüğü",
+   "Yardım ve bağışlanma"
+  ],
+  "answer": 3,
+  "explanation": "Kunut dualarıyla Allah’a sığınılır, O’ndan yardım ve bağışlanma dilenir."
+ },
+ {
+  "id": "DKAB6-U3-11",
+  "level": "Orta",
+  "topic": "3.1",
+  "outcome": "Doğru sözlü olmayı kendi hayatına yansıtabilme",
+  "sayfa": "80",
+  "question": "“Ey iman edenler! Allah’a karşı gelmekten sakının ve doğru söz söyleyin ki Allah sizin işlerinizi düzeltsin ve günahlarınızı bağışlasın…” ayetine göre doğru sözlü olmanın sonucu hangisidir?",
+  "options": [
+   "Ticarette her zaman kâr etmek",
+   "İşlerin düzelmesi ve günahların bağışlanması",
+   "Hiç sorun yaşamamak",
+   "Herkesin övgüsünü kazanmak"
+  ],
+  "answer": 1,
+  "explanation": "Ayette doğru sözün karşılığı olarak işlerin düzeltilmesi ve günahların bağışlanması bildirilir (Ahzab, 70-71)."
+ },
+ {
+  "id": "DKAB6-U3-12",
+  "level": "Orta",
+  "topic": "3.1",
+  "outcome": "Doğru sözlü olmayı kendi hayatına yansıtabilme",
+  "sayfa": "81",
+  "question": "Hz. Şuayb’ın gönderildiği Medyen halkı aşağıdaki kötü davranışlardan hangisiyle bilinir?",
+  "options": [
+   "Ölçü ve tartıda hile yapmak",
+   "Gemiyle denize açılmamak",
+   "Kâbe’yi yıkmaya çalışmak",
+   "Tufan sırasında dağa çıkmak"
+  ],
+  "answer": 0,
+  "explanation": "Medyenliler alırken tam, satarken eksik ölçüp tartıyordu; Hz. Şuayb onları dürüst olmaya çağırdı."
+ },
+ {
+  "id": "DKAB6-U3-13",
+  "level": "Orta",
+  "topic": "3.2",
+  "outcome": "Merhamet kavramını ayırt edebilme",
+  "sayfa": "85",
+  "question": "Merhametin ortaya çıkmasında önemli yeri olan ve iyiyi kötüden ayırt etmeye yardımcı olan ahlaki duygu hangisidir?",
+  "options": [
+   "Kibir",
+   "Haset",
+   "Kin",
+   "Vicdan"
+  ],
+  "answer": 3,
+  "explanation": "Vicdan iyiyi kötüden ayırt etmeye yardım eder; şefkat ise acı çekene sevgiyle yaklaşmaktır."
+ },
+ {
+  "id": "DKAB6-U3-14",
+  "level": "Orta",
+  "topic": "3.2",
+  "outcome": "Merhamet kavramını ayırt edebilme",
+  "sayfa": "87",
+  "question": "“Ve seni ancak âlemlere rahmet olarak gönderdik.” ayetinde kimden söz edilmektedir?",
+  "options": [
+   "Hz. Şuayb’dan",
+   "Hz. Musa’dan",
+   "Hz. Muhammed’den (sav)",
+   "Hz. İsa’dan"
+  ],
+  "answer": 2,
+  "explanation": "Ayet (Enbiya, 107) son peygamber Hz. Muhammed’in (sav) merhametini bildirir."
+ },
+ {
+  "id": "DKAB6-U3-15",
+  "level": "Orta",
+  "topic": "3.3",
+  "outcome": "Adap ve nezaket kurallarını özetleyebilme",
+  "sayfa": "93",
+  "question": "Hz. Peygamber’in saydığı “müminin mümin üzerindeki altı hakkı” arasında hangisi yoktur?",
+  "options": [
+   "Hastalanınca ziyaret etmek",
+   "Davetine icabet etmek",
+   "Aksırınca hayır dua etmek",
+   "Her istediğini almak"
+  ],
+  "answer": 3,
+  "explanation": "Altı hak: hasta ziyareti, cenazeye katılmak, davete icabet, selam vermek, aksırana dua, samimi davranmak."
+ },
+ {
+  "id": "DKAB6-U3-16",
+  "level": "Orta",
+  "topic": "3.3",
+  "outcome": "Adap ve nezaket kurallarını özetleyebilme",
+  "sayfa": "94",
+  "question": "Kur’an-ı Kerim’e göre bize selam verildiğinde nasıl davranmalıyız?",
+  "options": [
+   "Daha güzeliyle ya da dengiyle karşılık vermeliyiz.",
+   "Yalnızca baş sallamalıyız.",
+   "Selam verenin yaşına göre karşılık verip vermemeye karar vermeliyiz.",
+   "Sessiz kalmalıyız."
+  ],
+  "answer": 0,
+  "explanation": "“Size bir selam verildiği zaman ya daha güzeliyle veya dengi ile karşılık verin...” (Nisa, 86)"
+ },
+ {
+  "id": "DKAB6-U3-17",
+  "level": "Orta",
+  "topic": "3.3",
+  "outcome": "Adap ve nezaket kurallarını özetleyebilme",
+  "sayfa": "96",
+  "question": "Aşağıdakilerden hangisi sosyal medya kullanırken uyulması gereken adap ve nezaket kurallarına uygundur?",
+  "options": [
+   "Ev adresini herkese açık paylaşmak",
+   "Arkadaşının fotoğrafını izinsiz paylaşmak",
+   "Paylaşmadan önce bilginin doğruluğunu kontrol etmek",
+   "Kızınca kırıcı yorumlar yazmak"
+  ],
+  "answer": 2,
+  "explanation": "Sosyal medyada bilginin doğruluğu kontrol edilir, kimlik bilgileri ve mahremiyet korunur, kırıcı sözlerden kaçınılır."
+ },
+ {
+  "id": "DKAB6-U3-18",
+  "level": "Orta",
+  "topic": "3.4",
+  "outcome": "Vatanını sevmenin önemi hakkında çıkarım yapabilme",
+  "sayfa": "100",
+  "question": "Aynı topraklarda yaşayan; aralarında din, dil, tarih, ülkü, gelenek ve görenek birliği olan insan topluluğuna ne denir?",
+  "options": [
+   "Vatan",
+   "Millet",
+   "Bayrak",
+   "Devlet"
+  ],
+  "answer": 1,
+  "explanation": "Millet, ortak değerlerle birbirine bağlanan insan topluluğudur."
+ },
+ {
+  "id": "DKAB6-U3-19",
+  "level": "Orta",
+  "topic": "3.5",
+  "outcome": "Kunut dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme",
+  "sayfa": "105",
+  "question": "Aşağıdakilerden hangisi “kunut” kelimesinin sözlük anlamlarından biri değildir?",
+  "options": [
+   "İtaat etmek",
+   "İbadet etmek",
+   "Ayakta durmak",
+   "Yolculuğa çıkmak"
+  ],
+  "answer": 3,
+  "explanation": "Kunut sözlükte itaat etmek, ibadet etmek ve ayakta durmak; terim olarak namazda Allah’a sığınıp dua etmektir."
+ },
+ {
+  "id": "DKAB6-U3-20",
+  "level": "Orta",
+  "topic": "3.5",
+  "outcome": "Kunut dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme",
+  "sayfa": "105",
+  "question": "“Allâhümme innâ nestaînüke” ifadesi hangi duanın başlangıcıdır ve anlamı nedir?",
+  "options": [
+   "Kunut Duası 1 – Allah’ım! Senden yardım isteriz.",
+   "Kunut Duası 2 – Allah’ım! Biz yalnız sana kulluk ederiz.",
+   "İftar duası – Allah’ım! Senin rızan için oruç tuttum.",
+   "Kunut Duası 2 – Allah’ım! Rahmetinin devamını dileriz."
+  ],
+  "answer": 0,
+  "explanation": "Birinci Kunut duası “Allâhümme innâ nestaînüke” (Allah’ım! Senden yardım isteriz) ile başlar."
+ },
+ {
+  "id": "DKAB6-U3-21",
+  "level": "Zor",
+  "topic": "3.1",
+  "outcome": "Doğru sözlü olmayı kendi hayatına yansıtabilme",
+  "sayfa": "78",
+  "question": "Bir kumaş tüccarı, çırağının fazladan aldığı beş akçeyi müşteriyi bulup geri verir ve helallik ister. Kral bu dürüstlükten etkilenip Müslüman olur, halkı da onu izler. Bu olaydan hangi sonuca ulaşılabilir?",
+  "options": [
+   "Ticarette küçük hileler önemsizdir.",
+   "Dürüstlük yalnızca tanıdıklara karşı gösterilir.",
+   "Doğru sözlü ve dürüst insanlar güzel örnek olarak çevrelerini etkiler.",
+   "İnsanlar yalnızca sözlerle ikna olur."
+  ],
+  "answer": 2,
+  "explanation": "Tüccarın dürüstlüğü güven doğurmuş ve İslam’ın tanınmasına vesile olmuştur."
+ },
+ {
+  "id": "DKAB6-U3-22",
+  "level": "Zor",
+  "topic": "3.1",
+  "outcome": "Doğru sözlü olmayı kendi hayatına yansıtabilme",
+  "sayfa": "82",
+  "question": "“Bir konuda seni tasdik ettiği hâlde kardeşine yalan söylemen ne kadar büyük bir ihanettir!” hadisinden hangi sonuç çıkarılır?",
+  "options": [
+   "Yalan, güvene dayanan dostluğu zedeler.",
+   "Dostlar arasında küçük yalanlar zararsızdır.",
+   "Yalnızca büyüklere doğru söylemek gerekir.",
+   "Güven ile doğruluk arasında ilişki yoktur."
+  ],
+  "answer": 0,
+  "explanation": "Kendisine inanan birine yalan söylemek güveni boşa çıkarır; bu yüzden ihanet olarak nitelenir."
+ },
+ {
+  "id": "DKAB6-U3-23",
+  "level": "Zor",
+  "topic": "3.2",
+  "outcome": "Merhamet kavramını ayırt edebilme",
+  "sayfa": "87",
+  "question": "Allah’ın “Rahîm” ismi aşağıdakilerden hangisini ifade eder?",
+  "options": [
+   "Dünyada bütün varlıklara merhamet etmesini",
+   "Ahirette inananlara merhamet edip onları bağışlamasını",
+   "Her şeyi yoktan yaratmasını",
+   "Her şeyi bilmesini"
+  ],
+  "answer": 1,
+  "explanation": "Rahman dünyadaki bütün varlıklara, Rahîm ahirette inananlara merhameti ifade eder; ikisi besmelede birlikte geçer."
+ },
+ {
+  "id": "DKAB6-U3-24",
+  "level": "Zor",
+  "topic": "3.2",
+  "outcome": "Merhamet kavramını ayırt edebilme",
+  "sayfa": "85",
+  "question": "Osmanlı mimarisinde camilerin, hanların ve çeşmelerin duvarlarına yapılan kuş evleri ve kuş sebilleri için hangisi söylenemez?",
+  "options": [
+   "Hayvanlara gösterilen merhametin mimariye yansımasıdır.",
+   "Kültürel miras ögesi olarak kabul edilir.",
+   "Dönemin doğaya bakışını belgeler.",
+   "Yalnızca süs amacıyla yapılmıştır."
+  ],
+  "answer": 3,
+  "explanation": "Kuş evleri ve sebilleri kuşların barınma ve su ihtiyacı için yapılmış; “merhamet mimarisi” olarak anılır."
+ },
+ {
+  "id": "DKAB6-U3-25",
+  "level": "Zor",
+  "topic": "3.3",
+  "outcome": "Adap ve nezaket kurallarını özetleyebilme",
+  "sayfa": "93",
+  "question": "Enes bin Malik: “On sene Peygamber’in yanındaydım, bana bir kerecik olsun ‘Öf!’ demedi...” Bu söz Hz. Peygamber’in hangi özelliğini öne çıkarır?",
+  "options": [
+   "Ticaretteki başarısını",
+   "Nezaketini ve yumuşak davranışını",
+   "Savaştaki cesaretini",
+   "Hitabetteki uzunluğunu"
+  ],
+  "answer": 1,
+  "explanation": "Hz. Peygamber adap ve nezaket kurallarına uyarak örnek olmuş, kimseyi kırmamıştır."
+ },
+ {
+  "id": "DKAB6-U3-26",
+  "level": "Zor",
+  "topic": "3.3",
+  "outcome": "Adap ve nezaket kurallarını özetleyebilme",
+  "sayfa": "97",
+  "question": "“Evlat! Besmele çek, sağ elinle ye, önünden ye!” öğüdünde aşağıdaki sofra kurallarından hangisi yer almaz?",
+  "options": [
+   "Yemeğe besmeleyle başlamak",
+   "Sağ elle yemek",
+   "Kendi önünden yemek",
+   "Yemekten sonra elleri yıkamak"
+  ],
+  "answer": 3,
+  "explanation": "El yıkama başka bir hadiste geçer; bu öğütte besmele, sağ el ve önünden yemek vardır."
+ },
+ {
+  "id": "DKAB6-U3-27",
+  "level": "Zor",
+  "topic": "3.3",
+  "outcome": "Adap ve nezaket kurallarını özetleyebilme",
+  "sayfa": "95",
+  "question": "Ali, duyduğu bir haberi doğruluğunu araştırmadan sınıf grubunda paylaşıyor. Ali’nin davranışını uyaran hadis hangisidir?",
+  "options": [
+   "“Yemekten önce ve sonra ellerinizi yıkayınız...”",
+   "“Aranızda selamı yayın.”",
+   "“Duyduğu her şeyi söylemesi, kişiye günah olarak yeter.”",
+   "“Müminin mümin üzerinde altı hakkı vardır...”"
+  ],
+  "answer": 2,
+  "explanation": "Doğruluğundan emin olunmayan bilgiyi aktarmamak iletişim adabının gereğidir."
+ },
+ {
+  "id": "DKAB6-U3-28",
+  "level": "Zor",
+  "topic": "3.4",
+  "outcome": "Vatanını sevmenin önemi hakkında çıkarım yapabilme",
+  "sayfa": "102",
+  "question": "Kıbrıs Barış Harekâtı’nın (1974) amacı aşağıdakilerden hangisidir?",
+  "options": [
+   "Kıbrıs Türklerini baskı ve katliamlardan kurtarmak, Ada’da barışı sağlamak",
+   "Yeni ticaret yolları açmak",
+   "Ada’yı turizme açmak",
+   "Bir spor turnuvası düzenlemek"
+  ],
+  "answer": 0,
+  "explanation": "Harekât, Rumların baskı ve katliamlarına maruz kalan Kıbrıs Türklerinin güvenliğini sağlamak için yapıldı."
+ },
+ {
+  "id": "DKAB6-U3-29",
+  "level": "Zor",
+  "topic": "3.4",
+  "outcome": "Vatanını sevmenin önemi hakkında çıkarım yapabilme",
+  "sayfa": "104",
+  "question": "Mehmet Akif Ersoy: “Sahipsiz olan vatanın batması haktır. Sen sahip çıkarsan bu vatan batmayacaktır.” Bu söze uygun davranan bir öğrenci barış zamanında ne yapar?",
+  "options": [
+   "Okul eşyalarını özensiz kullanır.",
+   "Derslerine çalışıp ülkesinin gelişmesine katkı sağlamayı hedefler.",
+   "Tarihî eserlerin üzerine yazı yazar.",
+   "Bayram törenlerine önem vermez."
+  ],
+  "answer": 1,
+  "explanation": "Vatanı korumak ve geliştirmek için çok çalışmak, sorumlulukları yerine getirmek gerekir."
+ },
+ {
+  "id": "DKAB6-U3-30",
+  "level": "Zor",
+  "topic": "3.5",
+  "outcome": "Kunut dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme",
+  "sayfa": "107",
+  "question": "Aşağıdakilerden hangisi Kunut dualarının anlamında yer almaz?",
+  "options": [
+   "Sana inanırız, sana tövbe ederiz.",
+   "Namazı yalnız senin için kılarız.",
+   "De ki: Sabahın Rabb’ine sığınırım.",
+   "Rahmetinin devamını ve çoğalmasını dileriz."
+  ],
+  "answer": 2,
+  "explanation": "“De ki: Sabahın Rabb’ine sığınırım.” Felak suresinin ilk ayetidir; diğerleri Kunut dualarındandır."
+ }
+]
