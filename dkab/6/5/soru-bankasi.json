@@ -1,0 +1,482 @@
+[
+ {
+  "id": "DKAB6-U5-01",
+  "level": "Kolay",
+  "topic": "5.1",
+  "outcome": "Geleneğimizde dinin izlerini özetleyebilme",
+  "sayfa": "146",
+  "question": "Bir toplumun maddi ve manevi değerlerinin bütününe ne ad verilir?",
+  "options": [
+   "Gelenek",
+   "Edebiyat",
+   "Musiki",
+   "Kültür"
+  ],
+  "answer": 3,
+  "explanation": "Bir toplumun maddi ve manevi değerlerinin bütünü kültürdür; din, kültürün temel unsurlarındandır."
+ },
+ {
+  "id": "DKAB6-U5-02",
+  "level": "Kolay",
+  "topic": "5.1",
+  "outcome": "Geleneğimizde dinin izlerini özetleyebilme",
+  "sayfa": "150",
+  "question": "Geleneğimizde “üç aylar” olarak bilinen aylar hangileridir?",
+  "options": [
+   "Muharrem, safer, rebiülevvel",
+   "Recep, şaban, ramazan",
+   "Şevval, zilkade, zilhicce",
+   "Ramazan, şevval, muharrem"
+  ],
+  "answer": 1,
+  "explanation": "Manevi duyguların yoğun yaşandığı recep, şaban ve ramazan aylarına üç aylar denir."
+ },
+ {
+  "id": "DKAB6-U5-03",
+  "level": "Kolay",
+  "topic": "5.1",
+  "outcome": "Geleneğimizde dinin izlerini özetleyebilme",
+  "sayfa": "155",
+  "question": "Ramazan ayında iki minare arasına asılan ışıklı yazılara ne ad verilir?",
+  "options": [
+   "Kandil",
+   "Levha",
+   "Mahya",
+   "Hat"
+  ],
+  "answer": 2,
+  "explanation": "Ramazana özgü bir gelenek olan mahyalarda genellikle dinî içerikli yazılar yer alır."
+ },
+ {
+  "id": "DKAB6-U5-04",
+  "level": "Kolay",
+  "topic": "5.1",
+  "outcome": "Geleneğimizde dinin izlerini özetleyebilme",
+  "sayfa": "156",
+  "question": "Muharrem ayının onuncu gününe ne ad verilir?",
+  "options": [
+   "Arefe",
+   "Kadir Gecesi",
+   "Berat",
+   "Aşure Günü"
+  ],
+  "answer": 3,
+  "explanation": "Aşure, Arapçadaki “aşere” (on) sayısından türemiştir."
+ },
+ {
+  "id": "DKAB6-U5-05",
+  "level": "Kolay",
+  "topic": "5.1",
+  "outcome": "Geleneğimizde dinin izlerini özetleyebilme",
+  "sayfa": "151",
+  "question": "Osmanlı’da verenin ve alanın birbirini görmeden yardımlaştığı, cami avlularında bulunan taşa ne denir?",
+  "options": [
+   "Sadaka taşı",
+   "Musalla taşı",
+   "Binek taşı",
+   "Sınır taşı"
+  ],
+  "answer": 0,
+  "explanation": "Sadaka taşına para bırakılır, ihtiyacı olan ihtiyacı kadarını alırdı; kimse kimseyi mahcup etmezdi."
+ },
+ {
+  "id": "DKAB6-U5-06",
+  "level": "Kolay",
+  "topic": "5.2",
+  "outcome": "Edebiyatımızda dinin izlerini özetleyebilme",
+  "sayfa": "160",
+  "question": "Hz. Muhammed’i (sav) övmek için yazılan şiirlere ne ad verilir?",
+  "options": [
+   "Tevhit",
+   "Münacat",
+   "Naat",
+   "Destan"
+  ],
+  "answer": 2,
+  "explanation": "Naat, Hz. Peygamber’i övmek amacıyla yazılan şiirdir."
+ },
+ {
+  "id": "DKAB6-U5-07",
+  "level": "Kolay",
+  "topic": "5.2",
+  "outcome": "Edebiyatımızda dinin izlerini özetleyebilme",
+  "sayfa": "160",
+  "question": "Mevlit olarak bilinen Vesiletü’n-Necat adlı eserin yazarı kimdir?",
+  "options": [
+   "Süleyman Çelebi",
+   "Yunus Emre",
+   "Mevlana",
+   "Hacı Bektaş Veli"
+  ],
+  "answer": 0,
+  "explanation": "Bursa’da yaşamış Süleyman Çelebi bu eseri Hz. Peygamber’e duyulan sevgiyi anlatmak için yazmıştır."
+ },
+ {
+  "id": "DKAB6-U5-08",
+  "level": "Kolay",
+  "topic": "5.3",
+  "outcome": "Musikimizde dinin izlerini özetleyebilme",
+  "sayfa": "166",
+  "question": "Müslümanları namaza çağırmak için okunan, sözleri sünnetle belirlenmiş çağrıya ne denir?",
+  "options": [
+   "Ezan",
+   "İlahi",
+   "Sala",
+   "Mevlit"
+  ],
+  "answer": 0,
+  "explanation": "Ezan, namaz vakitlerinde günde beş kez okunan namaza çağrıdır."
+ },
+ {
+  "id": "DKAB6-U5-09",
+  "level": "Kolay",
+  "topic": "5.3",
+  "outcome": "Musikimizde dinin izlerini özetleyebilme",
+  "sayfa": "166",
+  "question": "İslam tarihinde ezanı ilk okuyan sahabi kimdir?",
+  "options": [
+   "Hz. Ebu Bekir",
+   "Hz. Ömer",
+   "Hz. Ali",
+   "Bilal-i Habeşi"
+  ],
+  "answer": 3,
+  "explanation": "Ezan ilk kez güzel sesiyle bilinen Bilal-i Habeşi tarafından okunmuştur."
+ },
+ {
+  "id": "DKAB6-U5-10",
+  "level": "Kolay",
+  "topic": "5.3",
+  "outcome": "Musikimizde dinin izlerini özetleyebilme",
+  "sayfa": "166",
+  "question": "Bayramlarda hep bir ağızdan okunan tekbirin bestecisi kimdir?",
+  "options": [
+   "Süleyman Çelebi",
+   "Buhurizade Mustafa Itri Efendi",
+   "Âşık Veysel",
+   "Arif Nihat Asya"
+  ],
+  "answer": 1,
+  "explanation": "Şair, hattat ve bestekâr Itri’nin bestelediği tekbir bayramlarda okunur."
+ },
+ {
+  "id": "DKAB6-U5-11",
+  "level": "Orta",
+  "topic": "5.1",
+  "outcome": "Geleneğimizde dinin izlerini özetleyebilme",
+  "sayfa": "150",
+  "question": "Kandil gecelerinin bu adla anılmasının sebebi nedir?",
+  "options": [
+   "Osmanlı padişahı II. Selim zamanında minarelerde kandiller yakılması",
+   "Bu gecelerde kandil simidi yapılması",
+   "Bu gecelerin hepsinin ramazanda olması",
+   "Camilerde mevlit okunması"
+  ],
+  "answer": 0,
+  "explanation": "II. Selim zamanında bu gecelerde minarelerde kandiller yakıldığı için “kandil gecesi” denmiştir."
+ },
+ {
+  "id": "DKAB6-U5-12",
+  "level": "Orta",
+  "topic": "5.1",
+  "outcome": "Geleneğimizde dinin izlerini özetleyebilme",
+  "sayfa": "150",
+  "question": "Recep ayının yirmi yedinci gecesi hangi kandildir?",
+  "options": [
+   "Regaip Kandili",
+   "Berat Kandili",
+   "Miraç Kandili",
+   "Mevlit Kandili"
+  ],
+  "answer": 2,
+  "explanation": "Miraç Kandili recebin 27. gecesidir; Regaip recebin ilk cuma gecesi, Berat şabanın 15. gecesidir."
+ },
+ {
+  "id": "DKAB6-U5-13",
+  "level": "Orta",
+  "topic": "5.1",
+  "outcome": "Geleneğimizde dinin izlerini özetleyebilme",
+  "sayfa": "152",
+  "question": "Geçmişte mahalle bakkallarının veresiye defterine verilen ve hayırseverlerin gizlice borç ödediği defter hangisidir?",
+  "options": [
+   "Vakfiye",
+   "Zimem defteri",
+   "Hatıra defteri",
+   "Sicil defteri"
+  ],
+  "answer": 1,
+  "explanation": "Zimem “borçlar” demektir; hayırseverler kim olduklarını söylemeden borçların bir kısmını öderdi."
+ },
+ {
+  "id": "DKAB6-U5-14",
+  "level": "Orta",
+  "topic": "5.1",
+  "outcome": "Geleneğimizde dinin izlerini özetleyebilme",
+  "sayfa": "155",
+  "question": "Osmanlı’da iftardan sonra misafirlere ve ihtiyaç sahiplerine verilen para ve hediyelere ne ad verilirdi?",
+  "options": [
+   "Diş kirası",
+   "Bayram harçlığı",
+   "Fitre",
+   "Zekât"
+  ],
+  "answer": 0,
+  "explanation": "Saray ve konaklarda verilen iftarlardan sonra yapılan bu ikrama diş kirası denirdi."
+ },
+ {
+  "id": "DKAB6-U5-15",
+  "level": "Orta",
+  "topic": "5.1",
+  "outcome": "Geleneğimizde dinin izlerini özetleyebilme",
+  "sayfa": "155",
+  "question": "Çocukları oruca alıştırmak için günün bir kısmında oruç tutturma uygulamasına ne ad verilir?",
+  "options": [
+   "Muharrem orucu",
+   "Kaza orucu",
+   "Tekne orucu",
+   "Nafile oruç"
+  ],
+  "answer": 2,
+  "explanation": "Tekne orucunda çocuklar günün bir kısmında oruç tutarak ramazan coşkusuna katılır."
+ },
+ {
+  "id": "DKAB6-U5-16",
+  "level": "Orta",
+  "topic": "5.2",
+  "outcome": "Edebiyatımızda dinin izlerini özetleyebilme",
+  "sayfa": "159",
+  "question": "Allah’a yalvarma ve dua amacıyla yazılan şiirlere ne ad verilir?",
+  "options": [
+   "Naat",
+   "Münacat",
+   "Mevlit",
+   "Ağıt"
+  ],
+  "answer": 1,
+  "explanation": "Münacat dua şiiridir; tevhit ise Allah’ın varlığını ve birliğini anlatır."
+ },
+ {
+  "id": "DKAB6-U5-17",
+  "level": "Orta",
+  "topic": "5.2",
+  "outcome": "Edebiyatımızda dinin izlerini özetleyebilme",
+  "sayfa": "160",
+  "question": "Aşağıdaki eser–yazar eşleştirmelerinden hangisi doğrudur?",
+  "options": [
+   "Mesnevi – Yunus Emre",
+   "Divan-ı Hikmet – Mevlana",
+   "Makalat – Süleyman Çelebi",
+   "Divan-ı Hikmet – Hoca Ahmed Yesevi"
+  ],
+  "answer": 3,
+  "explanation": "Divan-ı Hikmet Yesevi’nin, Mesnevi Mevlana’nın, Makalat Hacı Bektaş Veli’nin eseridir."
+ },
+ {
+  "id": "DKAB6-U5-18",
+  "level": "Orta",
+  "topic": "5.2",
+  "outcome": "Edebiyatımızda dinin izlerini özetleyebilme",
+  "sayfa": "163",
+  "question": "Aşağıdaki atasözlerinden hangisinde dinin izleri açıkça görülür?",
+  "options": [
+   "Damlaya damlaya göl olur.",
+   "Allah dağına göre kar verir.",
+   "İşleyen demir pas tutmaz.",
+   "Bin bilsen de bir bilene danış."
+  ],
+  "answer": 1,
+  "explanation": "“Allah dağına göre kar verir.” atasözünde Allah’a güven ve dinî bir ifade yer alır."
+ },
+ {
+  "id": "DKAB6-U5-19",
+  "level": "Orta",
+  "topic": "5.3",
+  "outcome": "Musikimizde dinin izlerini özetleyebilme",
+  "sayfa": "166",
+  "question": "Farz namazdan hemen önce, ezan sözlerine “Kad kâmeti’s-salâh” eklenerek okunan çağrı hangisidir?",
+  "options": [
+   "Sala",
+   "Salavat",
+   "Kamet",
+   "Tekbir"
+  ],
+  "answer": 2,
+  "explanation": "Kamet, namazın başlamak üzere olduğunu bildirir."
+ },
+ {
+  "id": "DKAB6-U5-20",
+  "level": "Orta",
+  "topic": "5.3",
+  "outcome": "Musikimizde dinin izlerini özetleyebilme",
+  "sayfa": "166",
+  "question": "Önemli günleri ya da cenaze namazını duyurmak için minarelerden okunan dua hangisidir?",
+  "options": [
+   "Kamet",
+   "Mukabele",
+   "İlahi",
+   "Sala"
+  ],
+  "answer": 3,
+  "explanation": "Sala; cuma, bayram gibi önemli günleri ve cenaze namazlarını duyurmak için okunur."
+ },
+ {
+  "id": "DKAB6-U5-21",
+  "level": "Zor",
+  "topic": "5.1",
+  "outcome": "Geleneğimizde dinin izlerini özetleyebilme",
+  "sayfa": "151",
+  "question": "“Sadakaları … yoksullara verirken gizlerseniz bu sizin için daha da hayırlıdır.” (Bakara, 271) ayetinin geleneğimizdeki yansımalarına örnek olan ikili hangisidir?",
+  "options": [
+   "Mahya – kandil simidi",
+   "Sadaka taşı – zimem defteri",
+   "Aşure – tekne orucu",
+   "Mevlit – ilahi"
+  ],
+  "answer": 1,
+  "explanation": "Sadaka taşı ve zimem defterinde yardım, alanı mahcup etmeden gizlice yapılırdı."
+ },
+ {
+  "id": "DKAB6-U5-22",
+  "level": "Zor",
+  "topic": "5.1",
+  "outcome": "Geleneğimizde dinin izlerini özetleyebilme",
+  "sayfa": "147",
+  "question": "Aşağıdakilerden hangisi örf ve âdetlerde görülen dinin izlerine örnek değildir?",
+  "options": [
+   "Bebeğin kulağına ezan okunarak ad konması",
+   "Askerin tekbir ve dualarla uğurlanması",
+   "Kız istemeye “Allah’ın emri, Peygamber’in kavliyle” diye başlanması",
+   "Dilek için ağaca bez bağlanması"
+  ],
+  "answer": 3,
+  "explanation": "Ağaca bez bağlamak dinin onayladığı bir uygulama değildir; diğerleri dinî değerlerden beslenen geleneklerdir."
+ },
+ {
+  "id": "DKAB6-U5-23",
+  "level": "Zor",
+  "topic": "5.1",
+  "outcome": "Geleneğimizde dinin izlerini özetleyebilme",
+  "sayfa": "149",
+  "question": "Taziye geleneğimizde cenazeevinde bir süre yemek pişmez, komşular yemek götürür, yakında cenaze varsa düğün ertelenir. Bu uygulamalar en çok neyi gösterir?",
+  "options": [
+   "Üzüntülerin paylaşılmasını ve dayanışmayı",
+   "Ekonomik sıkıntıları",
+   "Yalnızca akrabalara yardım edildiğini",
+   "Düğünlerin önemsiz olduğunu"
+  ],
+  "answer": 0,
+  "explanation": "Kültürümüzde sevinçler kadar üzüntüler de paylaşılır; taziye dayanışmayı güçlendirir."
+ },
+ {
+  "id": "DKAB6-U5-24",
+  "level": "Zor",
+  "topic": "5.1",
+  "outcome": "Geleneğimizde dinin izlerini özetleyebilme",
+  "sayfa": "153",
+  "question": "Askere harçlık, köy okullarına kitap, öğrencilere mürekkep, göçmen kuşlara güvercinlik… Bu vakıf örneklerinden hangi sonuca ulaşılır?",
+  "options": [
+   "Vakıflar yalnızca cami yaptırmıştır.",
+   "Vakıflar sadece Osmanlı’da kurulmuştur.",
+   "Vakıflar insanların ve diğer canlıların ihtiyaçlarına göre çok çeşitli alanlarda hizmet vermiştir.",
+   "Vakıflar yalnızca zenginlere hizmet etmiştir."
+  ],
+  "answer": 2,
+  "explanation": "Vakıflar “hayırlı işlerde yarışma” anlayışıyla insanlara ve hayvanlara geniş bir alanda hizmet etmiştir; bugün de Kızılay, TDV gibi kurumlar vardır."
+ },
+ {
+  "id": "DKAB6-U5-25",
+  "level": "Zor",
+  "topic": "5.1",
+  "outcome": "Geleneğimizde dinin izlerini özetleyebilme",
+  "sayfa": "157",
+  "question": "Toplumumuzda Muhammed, Ahmed, Fatıma, Ali, Hasan, Hüseyin gibi isimlerin yaygın olarak verilmesi neyin göstergesidir?",
+  "options": [
+   "İsimlerin kısa ve kolay olmasının",
+   "Hz. Muhammed (sav) ve Ehlibeyt sevgisinin",
+   "Bu isimlerin yasal zorunluluk olmasının",
+   "Yabancı dillerin etkisinin"
+  ],
+  "answer": 1,
+  "explanation": "Hz. Peygamber’in ve aile bireylerinin isimlerini yaşatmak, dinin kültürümüzdeki izlerindendir."
+ },
+ {
+  "id": "DKAB6-U5-26",
+  "level": "Zor",
+  "topic": "5.2",
+  "outcome": "Edebiyatımızda dinin izlerini özetleyebilme",
+  "sayfa": "159",
+  "question": "İstiklal Marşı’nda ezan, şüheda, mabet gibi kavramların yer alması aşağıdakilerden hangisini gösterir?",
+  "options": [
+   "Edebiyatımızda dinin izlerini",
+   "Mimarimizde dinin izlerini",
+   "Musikimizin yalnızca halk müziğinden oluştuğunu",
+   "Şiirde dinî kavram kullanılamayacağını"
+  ],
+  "answer": 0,
+  "explanation": "Millî marşımızda dinî kavramların kullanılması edebiyatımızdaki dinî motiflere örnektir."
+ },
+ {
+  "id": "DKAB6-U5-27",
+  "level": "Zor",
+  "topic": "5.2",
+  "outcome": "Edebiyatımızda dinin izlerini özetleyebilme",
+  "sayfa": "163",
+  "question": "İslam’ın etkisiyle dilimize yerleşmiş dinî ifadeler deyim ve atasözlerinde de yer alır. Aşağıdakilerden hangisi bu duruma örnek olamaz?",
+  "options": [
+   "Zahmetsiz rahmet olmaz.",
+   "Cennete çevirmek",
+   "Allah’a emanet etmek",
+   "Ayağını yorganına göre uzatmak"
+  ],
+  "answer": 3,
+  "explanation": "“Ayağını yorganına göre uzatmak” deyiminde dinî bir ifade yoktur."
+ },
+ {
+  "id": "DKAB6-U5-28",
+  "level": "Zor",
+  "topic": "5.3",
+  "outcome": "Musikimizde dinin izlerini özetleyebilme",
+  "sayfa": "166",
+  "question": "Sabah ezanının saba, akşam ezanının segâh makamında okunması din ile hangisi arasındaki etkileşimin göstergesidir?",
+  "options": [
+   "Mimari",
+   "Musiki",
+   "Edebiyat",
+   "Eğitim"
+  ],
+  "answer": 1,
+  "explanation": "Ezanın farklı makamlarda okunması musikimizde dinin izlerine örnektir."
+ },
+ {
+  "id": "DKAB6-U5-29",
+  "level": "Zor",
+  "topic": "5.3",
+  "outcome": "Musikimizde dinin izlerini özetleyebilme",
+  "sayfa": "168",
+  "question": "Âşık Veysel’in türkülerinde Hak, Yaradan, Rabbülâlemin, kader gibi kavramlara sıkça rastlanır. Buna göre hangi yargıya doğrudan ulaşılır?",
+  "options": [
+   "Eserlerinde yalnızca ayetlere yer vermiştir.",
+   "Türkülerini başka kültürlerden almıştır.",
+   "Eserlerinde dinin izlerini yansıtmıştır.",
+   "Dini yalnızca şiirle anlatmak gerektiğini savunmuştur."
+  ],
+  "answer": 2,
+  "explanation": "Dinî kavramların türkülerde geçmesi musikimizde dinin izlerini gösterir."
+ },
+ {
+  "id": "DKAB6-U5-30",
+  "level": "Zor",
+  "topic": "5.3",
+  "outcome": "Musikimizde dinin izlerini özetleyebilme",
+  "sayfa": "168",
+  "question": "Okullarda ve camilerde Kur’an-ı Kerim’i ve ezanı güzel okuma yarışmalarının düzenlenmesinin topluma katkısı hangisidir?",
+  "options": [
+   "Duygu dünyamızı zenginleştirip beraberliği pekiştirmesi",
+   "Okul derslerinin yerini alması",
+   "Yalnızca yarışmacılara para kazandırması",
+   "Camilerin kapanmasına yol açması"
+  ],
+  "answer": 0,
+  "explanation": "Bu yarışmalar güzel ortamlar oluşturarak birlik ve beraberliğin pekişmesine katkı sağlar."
+ }
+]
