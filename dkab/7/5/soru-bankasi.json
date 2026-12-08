@@ -1,0 +1,482 @@
+[
+ {
+  "id": "DKAB7-U5-01",
+  "level": "Kolay",
+  "topic": "5.1",
+  "outcome": "Yahudilik hakkında bilgi toplayabilme",
+  "sayfa": "165",
+  "question": "Allah’ın Hz. Musa aracılığıyla İsrailoğulları’na gönderdiği dinin adı nedir?",
+  "options": [
+   "Hristiyanlık",
+   "Yahudilik",
+   "Budizm",
+   "Hinduizm"
+  ],
+  "answer": 1,
+  "explanation": "Yahudilik, Musevilik olarak da isimlendirilir."
+ },
+ {
+  "id": "DKAB7-U5-02",
+  "level": "Kolay",
+  "topic": "5.1",
+  "outcome": "Yahudilik hakkında bilgi toplayabilme",
+  "sayfa": "167",
+  "question": "Yahudilerin ibadet ettikleri yerlere ne ad verilir?",
+  "options": [
+   "Kilise",
+   "Mandir",
+   "Sinagog",
+   "Vihara"
+  ],
+  "answer": 2,
+  "explanation": "Yahudilerin ibadet yerlerine sinagog ya da havra denir."
+ },
+ {
+  "id": "DKAB7-U5-03",
+  "level": "Kolay",
+  "topic": "5.1",
+  "outcome": "Yahudilik hakkında bilgi toplayabilme",
+  "sayfa": "167",
+  "question": "Yahudilikte din görevlilerine verilen isim hangisidir?",
+  "options": [
+   "Haham",
+   "Papaz",
+   "Brahmin",
+   "Havari"
+  ],
+  "answer": 0,
+  "explanation": "Haham Yahudilikte, papaz Hristiyanlıkta din görevlisidir; brahminler Hinduizm’de din adamları kastıdır."
+ },
+ {
+  "id": "DKAB7-U5-04",
+  "level": "Kolay",
+  "topic": "5.2",
+  "outcome": "Hristiyanlık hakkında bilgi toplayabilme",
+  "sayfa": "170",
+  "question": "Hz. İsa’nın kendisine yardımcı olması için seçtiği on iki kişiden her birine ne ad verilir?",
+  "options": [
+   "Rahip",
+   "Havari",
+   "Haham",
+   "Misyoner"
+  ],
+  "answer": 1,
+  "explanation": "Hz. İsa’nın vefatından sonra havariler onun mesajlarını yaymaya devam etmiştir."
+ },
+ {
+  "id": "DKAB7-U5-05",
+  "level": "Kolay",
+  "topic": "5.2",
+  "outcome": "Hristiyanlık hakkında bilgi toplayabilme",
+  "sayfa": "172",
+  "question": "Hristiyanların ibadet ettikleri mabetlere ne ad verilir?",
+  "options": [
+   "Sinagog",
+   "Mandir",
+   "Vihara",
+   "Kilise"
+  ],
+  "answer": 3,
+  "explanation": "Büyük kiliselere katedral, çok küçük kiliselere şapel denir."
+ },
+ {
+  "id": "DKAB7-U5-06",
+  "level": "Kolay",
+  "topic": "5.3",
+  "outcome": "Hinduizm hakkında bilgi toplayabilme",
+  "sayfa": "177",
+  "question": "Hinduizm’de toplumun doğuştan dört sınıfa ayrılmasını ifade eden anlayış hangisidir?",
+  "options": [
+   "Kast sistemi",
+   "Teslis",
+   "Triratna",
+   "Şabat"
+  ],
+  "answer": 0,
+  "explanation": "Brahminler, kşatriyalar, vaisyalar ve sudralar dört kastı oluşturur."
+ },
+ {
+  "id": "DKAB7-U5-07",
+  "level": "Kolay",
+  "topic": "5.3",
+  "outcome": "Hinduizm hakkında bilgi toplayabilme",
+  "sayfa": "178",
+  "question": "Hinduizm’in en eski kutsal metinleri hangisidir?",
+  "options": [
+   "Tripitaka",
+   "Talmud",
+   "Vedalar",
+   "Tanah"
+  ],
+  "answer": 2,
+  "explanation": "Vedalar rahiplere ilham edildiğine inanılan metinlerdendir."
+ },
+ {
+  "id": "DKAB7-U5-08",
+  "level": "Kolay",
+  "topic": "5.4",
+  "outcome": "Budizm hakkında bilgi toplayabilme",
+  "sayfa": "181",
+  "question": "Budizm’in dayandığı Buda’nın asıl adı nedir?",
+  "options": [
+   "Siddharta Gautama",
+   "Brahma",
+   "Pavlus",
+   "İbni Meymun"
+  ],
+  "answer": 0,
+  "explanation": "“Uyanmış, aydınlanmış” anlamına gelen Buda ismi ona aydınlanmaya ulaştığı rivayet edildiği için verilmiştir."
+ },
+ {
+  "id": "DKAB7-U5-09",
+  "level": "Kolay",
+  "topic": "5.4",
+  "outcome": "Budizm hakkında bilgi toplayabilme",
+  "sayfa": "182",
+  "question": "Budizm’in kutsal metinlerine ne ad verilir?",
+  "options": [
+   "Vedalar",
+   "Tanah",
+   "Kitab-ı Mukaddes",
+   "Tripitaka"
+  ],
+  "answer": 3,
+  "explanation": "Tripitaka “üç sepet” demektir; Buda’nın ölümünden sonra sözlerini korumak için yazılmıştır."
+ },
+ {
+  "id": "DKAB7-U5-10",
+  "level": "Kolay",
+  "topic": "5.4",
+  "outcome": "Budizm hakkında bilgi toplayabilme",
+  "sayfa": "182",
+  "question": "Budizm’de insanın tüm acılardan, isteklerden ve karma çarkından kurtulmasını ifade eden kavram hangisidir?",
+  "options": [
+   "Samsara",
+   "Nirvana",
+   "Karma",
+   "Mandala"
+  ],
+  "answer": 1,
+  "explanation": "Budizm’in nihai hedefi kişiyi nirvanaya ulaştırmaktır."
+ },
+ {
+  "id": "DKAB7-U5-11",
+  "level": "Orta",
+  "topic": "5.1",
+  "outcome": "Yahudilik hakkında bilgi toplayabilme",
+  "sayfa": "166",
+  "question": "Yahudiliğin kutsal metinleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Yazılı metinlerine Talmud denir.",
+   "Tanah; Tora, Neviim ve Ketuvim bölümlerinden oluşur.",
+   "Kutsal metinlerinin tamamına Tripitaka denir.",
+   "Tevrat, Tanah’ın sözlü bölümüdür."
+  ],
+  "answer": 1,
+  "explanation": "Yazılı metinler Tanah, sözlü metinler Talmud’dur; Tevrat Tanah’ın en önemli bölümüdür."
+ },
+ {
+  "id": "DKAB7-U5-12",
+  "level": "Orta",
+  "topic": "5.1",
+  "outcome": "Yahudilik hakkında bilgi toplayabilme",
+  "sayfa": "167",
+  "question": "Yahudilikte cuma ikindiden cumartesi akşamına kadar süren haftalık dinlenme ve Tanrı’yı anma vaktine ne denir?",
+  "options": [
+   "Paskalya",
+   "Şabat",
+   "Divali",
+   "Vesak"
+  ],
+  "answer": 1,
+  "explanation": "Tevrat’a göre şabat Yahudiler için dinlenme ve Tanrı’yı anma günüdür."
+ },
+ {
+  "id": "DKAB7-U5-13",
+  "level": "Orta",
+  "topic": "5.1",
+  "outcome": "Yahudilik hakkında bilgi toplayabilme",
+  "sayfa": "166",
+  "question": "Aşağıdakilerden hangisi Tevrat’ta yer alan on emirden biri değildir?",
+  "options": [
+   "Öldürmeyeceksin.",
+   "Anne ve babana hürmet edeceksin.",
+   "Pazar gününü kutsal sayacaksın.",
+   "Yalancı şahitlik yapmayacaksın."
+  ],
+  "answer": 2,
+  "explanation": "On emirde kutsal sayılması istenen gün cumartesidir."
+ },
+ {
+  "id": "DKAB7-U5-14",
+  "level": "Orta",
+  "topic": "5.2",
+  "outcome": "Hristiyanlık hakkında bilgi toplayabilme",
+  "sayfa": "171",
+  "question": "Hristiyanlıkta Baba, Oğul ve Kutsal Ruh’tan oluşan üçleme inancına ne ad verilir?",
+  "options": [
+   "Teslis",
+   "Vaftiz",
+   "Ruhbanlık",
+   "Triratna"
+  ],
+  "answer": 0,
+  "explanation": "Teslis “üçleme” demektir; triratna Budizm’deki üç cevherdir."
+ },
+ {
+  "id": "DKAB7-U5-15",
+  "level": "Orta",
+  "topic": "5.2",
+  "outcome": "Hristiyanlık hakkında bilgi toplayabilme",
+  "sayfa": "171",
+  "question": "Hristiyanlıkta kişinin suya daldırılması veya üzerine su serpilmesiyle yapılan arınma törenine ne denir?",
+  "options": [
+   "Günah çıkarma",
+   "Ayin",
+   "Vaftiz",
+   "Misyonerlik"
+  ],
+  "answer": 2,
+  "explanation": "Hristiyan inancına göre vaftiz olan kişinin günahları affedilir; bebekler doğumlarının ilk haftasında vaftiz edilir."
+ },
+ {
+  "id": "DKAB7-U5-16",
+  "level": "Orta",
+  "topic": "5.2",
+  "outcome": "Hristiyanlık hakkında bilgi toplayabilme",
+  "sayfa": "172",
+  "question": "Yazarlarının adıyla anılan dört İncil arasında aşağıdakilerden hangisi yoktur?",
+  "options": [
+   "Matta",
+   "Markos",
+   "Luka",
+   "Talmud"
+  ],
+  "answer": 3,
+  "explanation": "Dört İncil Matta, Markos, Luka ve Yuhanna’dır; Talmud Yahudiliğin sözlü metinleridir."
+ },
+ {
+  "id": "DKAB7-U5-17",
+  "level": "Orta",
+  "topic": "5.3",
+  "outcome": "Hinduizm hakkında bilgi toplayabilme",
+  "sayfa": "177",
+  "question": "Hinduizm’deki Brahma, Vişnu ve Şiva üçlüsünün nitelikleri hangi seçenekte doğru verilmiştir?",
+  "options": [
+   "Brahma koruyucu – Vişnu yaratıcı – Şiva yok edici",
+   "Brahma yaratıcı – Vişnu koruyucu – Şiva yok edici",
+   "Brahma yok edici – Vişnu yaratıcı – Şiva koruyucu",
+   "Brahma yaratıcı – Vişnu yok edici – Şiva koruyucu"
+  ],
+  "answer": 1,
+  "explanation": "Halk arasında yaygın olan bu üçlüde Brahma yaratıcı, Vişnu koruyucu, Şiva yok edicidir."
+ },
+ {
+  "id": "DKAB7-U5-18",
+  "level": "Orta",
+  "topic": "5.3",
+  "outcome": "Hinduizm hakkında bilgi toplayabilme",
+  "sayfa": "178",
+  "question": "Hinduların en önemli iki bayramı hangileridir?",
+  "options": [
+   "Divali ve Holi",
+   "Noel ve Paskalya",
+   "Vesak ve Bodi",
+   "Roş Haşana ve Hanuka"
+  ],
+  "answer": 0,
+  "explanation": "Divali ekim-kasımda ışık bayramı, Holi şubatta bahar bayramı olarak kutlanır."
+ },
+ {
+  "id": "DKAB7-U5-19",
+  "level": "Orta",
+  "topic": "5.4",
+  "outcome": "Budizm hakkında bilgi toplayabilme",
+  "sayfa": "181",
+  "question": "Budizm’deki “triratna” (üç cevher) iman esaslarında aşağıdakilerden hangisi yer almaz?",
+  "options": [
+   "Buda’ya sığınmak",
+   "Dharma’ya sığınmak",
+   "Sangha’ya sığınmak",
+   "Vedalara sığınmak"
+  ],
+  "answer": 3,
+  "explanation": "Triratna Buda’ya, Dharma’ya (öğretiye) ve Sangha’ya (rahipler topluluğuna) sığınmaktır."
+ },
+ {
+  "id": "DKAB7-U5-20",
+  "level": "Orta",
+  "topic": "5.4",
+  "outcome": "Budizm hakkında bilgi toplayabilme",
+  "sayfa": "183",
+  "question": "Budizm’e ait dinî yapılara genellikle ne ad verilir?",
+  "options": [
+   "Vihara",
+   "Mandir",
+   "Sinagog",
+   "Manastır"
+  ],
+  "answer": 0,
+  "explanation": "Stupa ve pagoda da Budizm’in dinî yapılarındandır."
+ },
+ {
+  "id": "DKAB7-U5-21",
+  "level": "Zor",
+  "topic": "5.1",
+  "outcome": "Yahudilik hakkında bilgi toplayabilme",
+  "sayfa": "165",
+  "question": "Yahudilikteki Tanrı anlayışıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+  "options": [
+   "Tanrı’nın birliği inancına dayanır.",
+   "Tanrı özel olarak İsrailoğulları’nın koruyucusu kabul edilir.",
+   "Tevrat’ta Tanrı genellikle insana ait özelliklerle tasvir edilir.",
+   "Tanrı’nın üç kişilikte bir olduğuna inanılır."
+  ],
+  "answer": 3,
+  "explanation": "Üç kişilikte tek Tanrı (teslis) Hristiyanlığa ait bir inançtır."
+ },
+ {
+  "id": "DKAB7-U5-22",
+  "level": "Zor",
+  "topic": "5.1",
+  "outcome": "Yahudilik hakkında bilgi toplayabilme",
+  "sayfa": "165",
+  "question": "Yahudi olabilmek için İsrailoğulları’nın soyundan gelmek gerektiği bilgisi Yahudilikle ilgili neyi gösterir?",
+  "options": [
+   "Bütün insanlara çağrıda bulunduğunu",
+   "Dinî kimliğin yanı sıra bir millete mensup olmayı da ifade ettiğini",
+   "Kast sistemine dayandığını",
+   "Misyonerlik faaliyetleriyle yayıldığını"
+  ],
+  "answer": 1,
+  "explanation": "Yahudilik hem dinî hem de millî bir kimliktir."
+ },
+ {
+  "id": "DKAB7-U5-23",
+  "level": "Zor",
+  "topic": "5.2",
+  "outcome": "Hristiyanlık hakkında bilgi toplayabilme",
+  "sayfa": "172",
+  "question": "Ali: “Haftalık ayin pazar günü yapılır.” Elif: “Büyük kiliselere katedral denir.” Can: “Din adamlarına haham denir.” Ece: “Kutsal metinleri Tripitaka’dır.” Hristiyanlıkla ilgili hangi öğrencilerin bilgisi doğrudur?",
+  "options": [
+   "Ali ve Can",
+   "Elif ve Ece",
+   "Ali ve Elif",
+   "Can ve Ece"
+  ],
+  "answer": 2,
+  "explanation": "Hristiyanlıkta din adamlarına papaz veya rahip denir; kutsal metinleri Kitab-ı Mukaddes’tir."
+ },
+ {
+  "id": "DKAB7-U5-24",
+  "level": "Zor",
+  "topic": "5.2",
+  "outcome": "Hristiyanlık hakkında bilgi toplayabilme",
+  "sayfa": "171",
+  "question": "Ders kitabındaki bilgilere göre Hristiyanlıkla ilgili aşağıdakilerden hangisi söylenemez?",
+  "options": [
+   "Bugünkü hâlinin oluşmasında Pavlus’un düşünceleri etkili olmuştur.",
+   "Yahudi gelenekleriyle Yunan-Roma kültürünü birleştirmiştir.",
+   "Hz. İsa’nın getirdiği din zamanla tevhit inancından uzaklaşmıştır.",
+   "İncil, Hz. İsa hayattayken yazıya geçirilmiştir."
+  ],
+  "answer": 3,
+  "explanation": "İncil Hz. İsa hayattayken yazıya geçirilmemiş; vefatından sonra yazılan metinlerden dördü kabul edilmiştir."
+ },
+ {
+  "id": "DKAB7-U5-25",
+  "level": "Zor",
+  "topic": "5.3",
+  "outcome": "Hinduizm hakkında bilgi toplayabilme",
+  "sayfa": "177",
+  "question": "“Bir Hindu’nun hangi kastta doğacağını geçmiş yaşamındaki düşünce, söz ve eylemleri belirler.” Bu inanç hangi kavramla ifade edilir?",
+  "options": [
+   "Karma",
+   "Yoga",
+   "Om",
+   "Mandir"
+  ],
+  "answer": 0,
+  "explanation": "Karma, kişinin eylemlerinin gelecek yaşamındaki durumunu belirlemesidir; reenkarnasyon (samsara) ise yeniden doğum döngüsüdür."
+ },
+ {
+  "id": "DKAB7-U5-26",
+  "level": "Zor",
+  "topic": "5.3",
+  "outcome": "Hinduizm hakkında bilgi toplayabilme",
+  "sayfa": "177",
+  "question": "Hinduizm’deki kast sistemiyle ilgili aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Sınıflar arasında geçiş serbesttir.",
+   "Kişi kastını çalışarak değiştirebilir.",
+   "Kast doğumla kazanılır; sistem dışına itilenlere parya denir.",
+   "Kast sistemi Budizm’in temel inancıdır."
+  ],
+  "answer": 2,
+  "explanation": "Kast doğumla kazanıldığı için sınıflar arası geçişe izin verilmez."
+ },
+ {
+  "id": "DKAB7-U5-27",
+  "level": "Zor",
+  "topic": "5.3",
+  "outcome": "Hinduizm hakkında bilgi toplayabilme",
+  "sayfa": "178",
+  "question": "Hinduizm’deki ölü yakma geleneği hangi inanca dayanır?",
+  "options": [
+   "Ateşin arındırıcı olduğuna ve ruhun başka bir bedende varlığını sürdüreceğine",
+   "Ölümden sonra hiçbir şeyin kalmayacağına",
+   "Ateşin kötülüğü temsil ettiğine",
+   "Ölünün mutlaka Ganj Nehri’ne gömülmesi gerektiğine"
+  ],
+  "answer": 0,
+  "explanation": "Hindular bu uygulamayla bedenden ayrılan ruha yardım ettiklerine inanır."
+ },
+ {
+  "id": "DKAB7-U5-28",
+  "level": "Zor",
+  "topic": "5.4",
+  "outcome": "Budizm hakkında bilgi toplayabilme",
+  "sayfa": "182",
+  "question": "Budizm’deki dört temel hakikat: Acı hayatın temel özelliğidir → Acının nedeni arzulardır → Acıyı bitirmek arzulardan vazgeçmeye bağlıdır → ? Boşluğa hangisi gelmelidir?",
+  "options": [
+   "Nirvana yalnızca Tanrı’nın lütfuyla kazanılır.",
+   "Herkes kastının kurallarına uymalıdır.",
+   "Arzuların üstesinden gelmek sekiz dilimli yolu izlemekle mümkündür.",
+   "Kurtuluş için vaftiz olmak gerekir."
+  ],
+  "answer": 2,
+  "explanation": "Dördüncü hakikat sekiz dilimli yoldur."
+ },
+ {
+  "id": "DKAB7-U5-29",
+  "level": "Zor",
+  "topic": "5.4",
+  "outcome": "Budizm hakkında bilgi toplayabilme",
+  "sayfa": "182",
+  "question": "Budizm ile ilgili aşağıdakilerden hangisi yanlıştır?",
+  "options": [
+   "Buda’nın öğretilerine dayanır.",
+   "Yoga Budizm’in ritüellerindendir.",
+   "Kutsal metinlerine Tripitaka denir.",
+   "Budistlerin belirlenmiş haftalık bir ritüel günü vardır."
+  ],
+  "answer": 3,
+  "explanation": "Budizm’de ritüeller günlük, aylık ve yıllıktır; belirlenmiş haftalık ritüel günü yoktur."
+ },
+ {
+  "id": "DKAB7-U5-30",
+  "level": "Zor",
+  "topic": "5.4",
+  "outcome": "Budizm hakkında bilgi toplayabilme",
+  "sayfa": "183",
+  "question": "Din – sembol eşleştirmelerinden hangisi yanlıştır?",
+  "options": [
+   "Yahudilik – menora",
+   "Hristiyanlık – balık",
+   "Hinduizm – om",
+   "Budizm – haç"
+  ],
+  "answer": 3,
+  "explanation": "Haç Hristiyanlığın sembolüdür; Budizm’in sembolleri dharmaçakra, mandala ve vajradır."
+ }
+]
