@@ -1,0 +1,482 @@
+[
+ {
+  "id": "DKAB7-U4-01",
+  "level": "Kolay",
+  "topic": "4.1",
+  "outcome": "Hz. Muhammed’in (sav) Mekke’de yaşadıklarını yorumlayabilme",
+  "sayfa": "124",
+  "question": "Hz. Muhammed (sav) hangi yıl doğmuştur?",
+  "options": [
+   "571",
+   "610",
+   "622",
+   "632"
+  ],
+  "answer": 0,
+  "explanation": "Hz. Muhammed (sav) 20 Nisan 571’de (12 Rebiyülevvel) Mekke’de doğmuştur."
+ },
+ {
+  "id": "DKAB7-U4-02",
+  "level": "Kolay",
+  "topic": "4.1",
+  "outcome": "Hz. Muhammed’in (sav) Mekke’de yaşadıklarını yorumlayabilme",
+  "sayfa": "125",
+  "question": "Hz. Muhammed’e (sav) ilk vahiy nerede gelmiştir?",
+  "options": [
+   "Sevr Mağarası’nda",
+   "Hira Mağarası’nda",
+   "Kâbe’de",
+   "Safa Tepesi’nde"
+  ],
+  "answer": 1,
+  "explanation": "İlk vahiy 610’da Nur Dağı’ndaki Hira Mağarası’nda gelmiştir."
+ },
+ {
+  "id": "DKAB7-U4-03",
+  "level": "Kolay",
+  "topic": "4.1",
+  "outcome": "Hz. Muhammed’in (sav) Mekke’de yaşadıklarını yorumlayabilme",
+  "sayfa": "125",
+  "question": "İlk inen ayetlerde tekrarlanan ve İslam’ın ilme verdiği önemi gösteren emir hangisidir?",
+  "options": [
+   "Kalk!",
+   "Sabret!",
+   "Oku!",
+   "Yaz!"
+  ],
+  "answer": 2,
+  "explanation": "Alak suresinin ilk ayetlerinde “Oku!” emri tekrarlanır."
+ },
+ {
+  "id": "DKAB7-U4-04",
+  "level": "Kolay",
+  "topic": "4.1",
+  "outcome": "Hz. Muhammed’in (sav) Mekke’de yaşadıklarını yorumlayabilme",
+  "sayfa": "126",
+  "question": "Gizli davet döneminde Müslümanların toplanıp Kur’an öğrendikleri ev hangisidir?",
+  "options": [
+   "Darünnedve",
+   "Ebu Eyyüb Ensari’nin evi",
+   "Ebu Talib’in evi",
+   "Darülerkâm"
+  ],
+  "answer": 3,
+  "explanation": "Müslümanlar Safa Tepesi yakınındaki Erkam bin Ebülerkam’ın evinde (Darülerkâm) toplanırdı."
+ },
+ {
+  "id": "DKAB7-U4-05",
+  "level": "Kolay",
+  "topic": "4.2",
+  "outcome": "Hicret konusunu tarihsel bağlamda değerlendirebilme",
+  "sayfa": "134",
+  "question": "Hz. Muhammed (sav) ve Müslümanlar Mekke’den Medine’ye hangi yıl hicret etmiştir?",
+  "options": [
+   "622",
+   "610",
+   "615",
+   "630"
+  ],
+  "answer": 0,
+  "explanation": "Hicret 622 yılında gerçekleşmiştir."
+ },
+ {
+  "id": "DKAB7-U4-06",
+  "level": "Kolay",
+  "topic": "4.2",
+  "outcome": "Hicret konusunu tarihsel bağlamda değerlendirebilme",
+  "sayfa": "135",
+  "question": "Hz. Peygamber ve Hz. Ebu Bekir’in hicret sırasında müşrikleri yanıltmak için sığındıkları mağara hangisidir?",
+  "options": [
+   "Hira Mağarası",
+   "Sevr Mağarası",
+   "Uhud Mağarası",
+   "Nur Mağarası"
+  ],
+  "answer": 1,
+  "explanation": "Mekke’nin güneybatısındaki Sevr Mağarası’na sığınmışlardır."
+ },
+ {
+  "id": "DKAB7-U4-07",
+  "level": "Kolay",
+  "topic": "4.3",
+  "outcome": "Hz. Muhammed’in (sav) Medine Dönemi konusunu yapılandırabilme",
+  "sayfa": "140",
+  "question": "Mekke’den Medine’ye göç eden Müslümanlara ne ad verilir?",
+  "options": [
+   "Ensar",
+   "Ehlibeyt",
+   "Muhacir",
+   "Ehlisuffe"
+  ],
+  "answer": 2,
+  "explanation": "Hicret eden Mekkeli Müslümanlara muhacir denir."
+ },
+ {
+  "id": "DKAB7-U4-08",
+  "level": "Kolay",
+  "topic": "4.3",
+  "outcome": "Hz. Muhammed’in (sav) Medine Dönemi konusunu yapılandırabilme",
+  "sayfa": "140",
+  "question": "Muhacirlere yardım eden, onları evlerinde barındıran Medineli Müslümanlara ne ad verilir?",
+  "options": [
+   "Muhacir",
+   "Ensar",
+   "Müşrik",
+   "Kureyş"
+  ],
+  "answer": 1,
+  "explanation": "Medineli Müslümanlara ensar (yardım edenler) denir."
+ },
+ {
+  "id": "DKAB7-U4-09",
+  "level": "Kolay",
+  "topic": "4.3",
+  "outcome": "Hz. Muhammed’in (sav) Medine Dönemi konusunu yapılandırabilme",
+  "sayfa": "143",
+  "question": "Müslümanlar ile Mekkeli müşrikler arasındaki ilk savaş hangisidir?",
+  "options": [
+   "Uhud",
+   "Hendek",
+   "Huneyn",
+   "Bedir"
+  ],
+  "answer": 3,
+  "explanation": "İlk savaş 624’teki Bedir Savaşı’dır."
+ },
+ {
+  "id": "DKAB7-U4-10",
+  "level": "Kolay",
+  "topic": "4.4",
+  "outcome": "Nasr suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "149",
+  "question": "Nasr suresi kaç ayettir?",
+  "options": [
+   "Üç",
+   "Dört",
+   "Beş",
+   "Altı"
+  ],
+  "answer": 0,
+  "explanation": "Nasr suresi Medine’de inmiş üç ayetlik bir suredir."
+ },
+ {
+  "id": "DKAB7-U4-11",
+  "level": "Orta",
+  "topic": "4.1",
+  "outcome": "Hz. Muhammed’in (sav) Mekke’de yaşadıklarını yorumlayabilme",
+  "sayfa": "126",
+  "question": "İlk Müslümanlar ve Hz. Peygamber’e yakınlıkları ile ilgili eşleştirmelerden hangisi doğrudur?",
+  "options": [
+   "Zeyd bin Harise – yakın dostu",
+   "Hz. Ebu Bekir – evlatlığı",
+   "Hz. Ali – amcasının oğlu",
+   "Hz. Hatice – kızı"
+  ],
+  "answer": 2,
+  "explanation": "Hz. Hatice eşi, Zeyd bin Harise evlatlığı, Hz. Ali amcasının oğlu, Hz. Ebu Bekir yakın dostudur."
+ },
+ {
+  "id": "DKAB7-U4-12",
+  "level": "Orta",
+  "topic": "4.1",
+  "outcome": "Hz. Muhammed’in (sav) Mekke’de yaşadıklarını yorumlayabilme",
+  "sayfa": "129",
+  "question": "Hz. Hatice ile Ebu Talib’in vefat ettiği 620 yılına ne ad verilir?",
+  "options": [
+   "Hüzün Yılı",
+   "Fil Yılı",
+   "Fetih Yılı",
+   "Hicret Yılı"
+  ],
+  "answer": 0,
+  "explanation": "Hz. Peygamber’in en büyük destekçilerini kaybettiği bu yıla Hüzün Yılı denir."
+ },
+ {
+  "id": "DKAB7-U4-13",
+  "level": "Orta",
+  "topic": "4.1",
+  "outcome": "Hz. Muhammed’in (sav) Mekke’de yaşadıklarını yorumlayabilme",
+  "sayfa": "128",
+  "question": "Mekke’deki baskılar artınca bir grup Müslüman 615’te nereye hicret etmiştir?",
+  "options": [
+   "Yemen’e",
+   "Habeşistan’a",
+   "Taif’e",
+   "Şam’a"
+  ],
+  "answer": 1,
+  "explanation": "Müslümanlar adil hükümdar Necaşi’nin yönettiği Habeşistan’a göç etmiştir."
+ },
+ {
+  "id": "DKAB7-U4-14",
+  "level": "Orta",
+  "topic": "4.1",
+  "outcome": "Hz. Muhammed’in (sav) Mekke’de yaşadıklarını yorumlayabilme",
+  "sayfa": "130",
+  "question": "İsra olayında Hz. Peygamber Mescid-i Haram’dan hangi mescide götürülmüştür?",
+  "options": [
+   "Mescid-i Nebevi",
+   "Kuba Mescidi",
+   "Mescid-i Aksa",
+   "Mescid-i Kıbleteyn"
+  ],
+  "answer": 2,
+  "explanation": "İsra, Mescid-i Haram’dan Mescid-i Aksa’ya gece yolculuğudur (İsra, 1)."
+ },
+ {
+  "id": "DKAB7-U4-15",
+  "level": "Orta",
+  "topic": "4.2",
+  "outcome": "Hicret konusunu tarihsel bağlamda değerlendirebilme",
+  "sayfa": "135",
+  "question": "Hicret sırasında emanetleri sahiplerine teslim etmesi için Mekke’de bırakılan sahabi kimdir?",
+  "options": [
+   "Hz. Ebu Bekir",
+   "Hz. Ömer",
+   "Zeyd bin Harise",
+   "Hz. Ali"
+  ],
+  "answer": 3,
+  "explanation": "Hz. Peygamber, emanetleri sahiplerine ulaştırması için Hz. Ali’yi Mekke’de bıraktı."
+ },
+ {
+  "id": "DKAB7-U4-16",
+  "level": "Orta",
+  "topic": "4.2",
+  "outcome": "Hicret konusunu tarihsel bağlamda değerlendirebilme",
+  "sayfa": "137",
+  "question": "Aşağıdakilerden hangisi Hicret’in sonuçlarından biri değildir?",
+  "options": [
+   "İslam devletinin temelleri atıldı.",
+   "Müslümanlar ibadetlerini özgürce yapmaya başladı.",
+   "Müşriklerin baskısı arttı ve tebliğ durdu.",
+   "Hicret, hicri takvimin başlangıcı oldu."
+  ],
+  "answer": 2,
+  "explanation": "Hicret’ten sonra tebliğ hızlandı; Müslümanlar baskı ve zulümden kurtuldu."
+ },
+ {
+  "id": "DKAB7-U4-17",
+  "level": "Orta",
+  "topic": "4.3",
+  "outcome": "Hz. Muhammed’in (sav) Medine Dönemi konusunu yapılandırabilme",
+  "sayfa": "142",
+  "question": "Aşağıdakilerden hangisi Mescid-i Nebevi’nin işlevlerinden biri değildir?",
+  "options": [
+   "İbadet edilmesi",
+   "Eğitim verilmesi",
+   "Elçilerin ağırlanması",
+   "Pazar kurulup ticaret yapılması"
+  ],
+  "answer": 3,
+  "explanation": "Mescid; ibadet, eğitim, tedavi, karar alma, dava görme ve elçi ağırlama yeriydi."
+ },
+ {
+  "id": "DKAB7-U4-18",
+  "level": "Orta",
+  "topic": "4.3",
+  "outcome": "Hz. Muhammed’in (sav) Medine Dönemi konusunu yapılandırabilme",
+  "sayfa": "143",
+  "question": "Hendek Savaşı’nda Medine’nin kuzeyine hendek kazılması kimin tavsiyesiyle olmuştur?",
+  "options": [
+   "Selman Farisi",
+   "Hz. Hamza",
+   "Musab bin Umeyr",
+   "Ebu Eyyüb Ensari"
+  ],
+  "answer": 0,
+  "explanation": "Hendek kazma fikri Selman Farisi’nin tavsiyesidir."
+ },
+ {
+  "id": "DKAB7-U4-19",
+  "level": "Orta",
+  "topic": "4.3",
+  "outcome": "Hz. Muhammed’in (sav) Medine Dönemi konusunu yapılandırabilme",
+  "sayfa": "144",
+  "question": "Aşağıdakilerden hangisi Hudeybiye Antlaşması’nın maddelerinden biridir?",
+  "options": [
+   "Müslümanlar o yıl umre yapacaktır.",
+   "Antlaşma 10 yıl geçerli olacaktır.",
+   "Mekke’den Medine’ye kaçan biri geri verilmeyecektir.",
+   "Kabileler hiçbir tarafla ittifak yapamayacaktır."
+  ],
+  "answer": 1,
+  "explanation": "Antlaşma 10 yıl geçerliydi; Müslümanlar umreyi ertesi yıl yapacak, Mekke’den kaçan geri verilecek, kabileler istediği tarafla ittifak yapabilecekti."
+ },
+ {
+  "id": "DKAB7-U4-20",
+  "level": "Orta",
+  "topic": "4.4",
+  "outcome": "Nasr suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "150",
+  "question": "Nasr suresinde geçen “istiğfar” kavramının anlamı nedir?",
+  "options": [
+   "Allah’ı her türlü eksiklikten uzak tutmak",
+   "Allah’ı övmek, yüceltmek",
+   "Allah’ın yardımını beklemek",
+   "Allah’tan bağışlanma, af dilemek"
+  ],
+  "answer": 3,
+  "explanation": "İstiğfar af dilemek; tespih Allah’ı eksiklikten uzak tutmak; hamt Allah’ı övmektir."
+ },
+ {
+  "id": "DKAB7-U4-21",
+  "level": "Zor",
+  "topic": "4.1",
+  "outcome": "Hz. Muhammed’in (sav) Mekke’de yaşadıklarını yorumlayabilme",
+  "sayfa": "128",
+  "question": "Mekke Dönemi olaylarının kronolojik sıralaması hangisinde doğru verilmiştir?",
+  "options": [
+   "Boykot → İlk vahiy → Hüzün Yılı → Habeşistan’a hicret",
+   "İlk vahiy → Habeşistan’a hicret → Boykot → Hüzün Yılı",
+   "Habeşistan’a hicret → İlk vahiy → Hüzün Yılı → Boykot",
+   "İlk vahiy → Hüzün Yılı → Boykot → Habeşistan’a hicret"
+  ],
+  "answer": 1,
+  "explanation": "İlk vahiy (610) → Habeşistan’a hicret (615) → üç yıllık boykot → Hüzün Yılı (620)."
+ },
+ {
+  "id": "DKAB7-U4-22",
+  "level": "Zor",
+  "topic": "4.2",
+  "outcome": "Hicret konusunu tarihsel bağlamda değerlendirebilme",
+  "sayfa": "136",
+  "question": "Aşağıdakilerden hangisi Hicret’in sebeplerinden biri değildir?",
+  "options": [
+   "Müslümanların can güvenliğinin kalmaması",
+   "Medineli Müslümanların daveti",
+   "İbadetlerin engellenmesi",
+   "Mekke’nin fethedilmiş olması"
+  ],
+  "answer": 3,
+  "explanation": "Mekke’nin Fethi Hicret’ten sekiz yıl sonra, 630’da gerçekleşmiştir."
+ },
+ {
+  "id": "DKAB7-U4-23",
+  "level": "Zor",
+  "topic": "4.2",
+  "outcome": "Hicret konusunu tarihsel bağlamda değerlendirebilme",
+  "sayfa": "134",
+  "question": "“Zulme uğradıktan sonra Allah yolunda hicret edenlere gelince, elbette onları dünyada güzel bir şekilde yerleştiririz…” (Nahl, 41) ayetinden hangi sonuç çıkarılabilir?",
+  "options": [
+   "Allah, inancı uğruna fedakârlık edenleri mükâfatlandırır.",
+   "Hicret yalnızca ticaret amacıyla yapılır.",
+   "Zulme uğrayanlar yaşadıkları yeri terk etmemelidir.",
+   "Hicret edenler ahirette mükâfat almaz."
+  ],
+  "answer": 0,
+  "explanation": "Ayet, Allah yolunda hicret edenlere dünyada güzel bir yurt, ahirette daha büyük mükâfat vaat eder."
+ },
+ {
+  "id": "DKAB7-U4-24",
+  "level": "Zor",
+  "topic": "4.3",
+  "outcome": "Hz. Muhammed’in (sav) Medine Dönemi konusunu yapılandırabilme",
+  "sayfa": "141",
+  "question": "Hz. Peygamber’in Medine’de farklı topluluklarla Medine Sözleşmesi’ni yapmasının temel amacı aşağıdakilerden hangisidir?",
+  "options": [
+   "Medine’yi terk etmek",
+   "Yalnız Müslümanların haklarını korumak",
+   "Şehrin güvenliğini sağlamak ve herkesin hak ve özgürlüklerini güvenceye almak",
+   "Mekke ile savaş başlatmak"
+  ],
+  "answer": 2,
+  "explanation": "Sözleşme, şehirdeki herkesin hak ve özgürlüklerini yazılı olarak güvenceye alarak barış ve güvenliği amaçladı."
+ },
+ {
+  "id": "DKAB7-U4-25",
+  "level": "Zor",
+  "topic": "4.3",
+  "outcome": "Hz. Muhammed’in (sav) Medine Dönemi konusunu yapılandırabilme",
+  "sayfa": "159",
+  "question": "Medine Dönemi olaylarının kronolojik sıralaması hangisinde doğru verilmiştir?",
+  "options": [
+   "Medine Sözleşmesi → Bedir → Uhud → Hendek → Mekke’nin Fethi",
+   "Bedir → Medine Sözleşmesi → Hendek → Uhud → Mekke’nin Fethi",
+   "Uhud → Bedir → Hendek → Medine Sözleşmesi → Mekke’nin Fethi",
+   "Medine Sözleşmesi → Uhud → Bedir → Mekke’nin Fethi → Hendek"
+  ],
+  "answer": 0,
+  "explanation": "Medine Sözleşmesi (Hicret’ten hemen sonra) → Bedir (624) → Uhud (625) → Hendek (627) → Mekke’nin Fethi (630)."
+ },
+ {
+  "id": "DKAB7-U4-26",
+  "level": "Zor",
+  "topic": "4.3",
+  "outcome": "Hz. Muhammed’in (sav) Medine Dönemi konusunu yapılandırabilme",
+  "sayfa": "143",
+  "question": "Uhud Savaşı’nda Ayneyn Tepesi’ndeki okçuların görev yerlerini bırakmaları sonucunda yaşananlar aşağıdakilerden hangisinin önemini gösterir?",
+  "options": [
+   "Ganimet toplamanın",
+   "Komutana itaat ve disiplinin",
+   "Savaştan kaçmanın",
+   "Kalabalık ordunun"
+  ],
+  "answer": 1,
+  "explanation": "Okçuların emre uymaması yenilgiye yol açtı; olay itaatin ve görev disiplininin önemini gösterir."
+ },
+ {
+  "id": "DKAB7-U4-27",
+  "level": "Zor",
+  "topic": "4.3",
+  "outcome": "Hz. Muhammed’in (sav) Medine Dönemi konusunu yapılandırabilme",
+  "sayfa": "146",
+  "question": "Aşağıdakilerden hangisi Veda Hutbesi’nin mesajlarından biri değildir?",
+  "options": [
+   "Faiz yasaklanmıştır.",
+   "Üstünlük ancak takvadadır.",
+   "Kimse başkasının suçuyla suçlanamaz.",
+   "Kan davaları sürdürülmelidir."
+  ],
+  "answer": 3,
+  "explanation": "Veda Hutbesi’nde kan davaları yasaklanmıştır."
+ },
+ {
+  "id": "DKAB7-U4-28",
+  "level": "Zor",
+  "topic": "4.4",
+  "outcome": "Nasr suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "150",
+  "question": "Nasr suresine göre bir Müslümanın zafer ve başarı karşısındaki tutumu nasıl olmalıdır?",
+  "options": [
+   "Başarıyı yalnızca kendi gücüne bağlamalı",
+   "Rakiplerine üstünlük taslamalı",
+   "Allah’ı tespih edip O’na hamt etmeli ve bağışlanma dilemeli",
+   "Başarıdan sonra çalışmayı bırakmalı"
+  ],
+  "answer": 2,
+  "explanation": "Sure, zaferden sonra tespih, hamt ve istiğfarı emreder."
+ },
+ {
+  "id": "DKAB7-U4-29",
+  "level": "Zor",
+  "topic": "4.4",
+  "outcome": "Nasr suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "150",
+  "question": "Nasr suresinde Mekke’nin Fethi’nin gerçekleşmeden önce müjdelenmesi aşağıdakilerden hangisinin delillerindendir?",
+  "options": [
+   "Hz. Muhammed’in (sav) peygamberliğinin",
+   "Hicret’in sebeplerinin",
+   "Medine Sözleşmesi’nin",
+   "Hendek Savaşı’nın"
+  ],
+  "answer": 0,
+  "explanation": "Fethin önceden haber verilmesi Hz. Muhammed’in (sav) peygamberliğinin (nübüvvet) delillerindendir."
+ },
+ {
+  "id": "DKAB7-U4-30",
+  "level": "Zor",
+  "topic": "4.4",
+  "outcome": "Nasr suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "sayfa": "152",
+  "question": "Nasr suresiyle ilgili aşağıdakilerden hangisi doğru değildir?",
+  "options": [
+   "Üç ayettir ve Medine’de inmiştir.",
+   "Allah’ın yardımı ve fethi müjdeler.",
+   "Tespih, hamt ve istiğfarı emreder.",
+   "Adını “fetih” kelimesinden almıştır."
+  ],
+  "answer": 3,
+  "explanation": "Sure adını “yardım” anlamındaki “nasr” kelimesinden almıştır."
+ }
+]
