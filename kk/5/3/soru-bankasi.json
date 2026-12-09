@@ -1,0 +1,482 @@
+[
+ {
+  "id": "KK5-T3-01",
+  "level": "Kolay",
+  "topic": "KK.5.3.1",
+  "outcome": "Med harflerini sınıflandırabilme",
+  "sayfa": "80",
+  "question": "Hareketsiz elif hangi harekeden sonra med harfi olur?",
+  "options": [
+   "Üstün",
+   "Esre",
+   "Ötre",
+   "Cezim"
+  ],
+  "answer": 0,
+  "explanation": "Üstünlü harfin sesi, ardından gelen hareketsiz elifle uzar."
+ },
+ {
+  "id": "KK5-T3-02",
+  "level": "Kolay",
+  "topic": "KK.5.3.1",
+  "outcome": "Med harflerini sınıflandırabilme",
+  "sayfa": "83",
+  "question": "Ötreli harften sonra hangi hareketsiz harf onun sesini uzatır?",
+  "options": [
+   "Ya",
+   "Vav",
+   "Elif",
+   "Lâm"
+  ],
+  "answer": 1,
+  "explanation": "Ötre ve hareketsiz vav birlikte uzatma oluşturur."
+ },
+ {
+  "id": "KK5-T3-03",
+  "level": "Kolay",
+  "topic": "KK.5.3.2",
+  "outcome": "Okunuşla ilgili özel durumları telaffuz edebilme",
+  "sayfa": "90",
+  "question": "Harfin altındaki dikey uzatma işaretinin adı nedir?",
+  "options": [
+   "Âsar",
+   "Şedde",
+   "Çeker",
+   "Cezim"
+  ],
+  "answer": 2,
+  "explanation": "Çeker altta, âsar üsttedir."
+ },
+ {
+  "id": "KK5-T3-04",
+  "level": "Kolay",
+  "topic": "KK.5.3.2",
+  "outcome": "Okunuşla ilgili özel durumları telaffuz edebilme",
+  "sayfa": "98",
+  "question": "Sesi uzatmadan okumayı hangi terim anlatır?",
+  "options": [
+   "Med",
+   "Hamt",
+   "Tilavet",
+   "Kasır"
+  ],
+  "answer": 3,
+  "explanation": "Kasır işareti sesin uzatılmayacağını bildirir."
+ },
+ {
+  "id": "KK5-T3-05",
+  "level": "Kolay",
+  "topic": "KK.5.3.3",
+  "outcome": "Fatiha suresi ve Bakara suresi 1-24. ayetlerini yüzünden okuyabilme",
+  "sayfa": "105",
+  "question": "Yüzünden okuyan öğrenci ne yapar?",
+  "options": [
+   "Arapça metni gözle izleyerek okur.",
+   "Meali defterine geçirir.",
+   "Ezberden ayet numarası sayar.",
+   "Yalnızca kaydı dinler."
+  ],
+  "answer": 0,
+  "explanation": "Yüzünden okumada yazılı metin takip edilir."
+ },
+ {
+  "id": "KK5-T3-06",
+  "level": "Kolay",
+  "topic": "KK.5.3.3",
+  "outcome": "Fatiha suresi ve Bakara suresi 1-24. ayetlerini yüzünden okuyabilme",
+  "sayfa": "108",
+  "question": "Bakara suresinin ilk ayetinde hangi harfler yer alır?",
+  "options": [
+   "Elif, lâm, râ",
+   "Elif, lâm, mîm",
+   "Tâ, sîn, mîm",
+   "Hâ, mîm"
+  ],
+  "answer": 1,
+  "explanation": "İlk ayetteki kesik harfler elif, lâm ve mîmdir."
+ },
+ {
+  "id": "KK5-T3-07",
+  "level": "Kolay",
+  "topic": "KK.5.3.4",
+  "outcome": "Fatiha suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "110",
+  "question": "Fatiha’da hamd kime aittir?",
+  "options": [
+   "Yalnız insanlara",
+   "Bütün canlılara",
+   "Âlemlerin Rabbi Allah’a",
+   "Yalnız meleklere"
+  ],
+  "answer": 2,
+  "explanation": "İkinci ayetin meali hamdın Allah’a ait olduğunu bildirir."
+ },
+ {
+  "id": "KK5-T3-08",
+  "level": "Kolay",
+  "topic": "KK.5.3.4",
+  "outcome": "Fatiha suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "110",
+  "question": "Fatiha’da hangi yol istenir?",
+  "options": [
+   "En kısa yol",
+   "En kolay yol",
+   "En kalabalık yol",
+   "Doğru yol"
+  ],
+  "answer": 3,
+  "explanation": "Altıncı ayette doğru yola erişmek için dua edilir."
+ },
+ {
+  "id": "KK5-T3-09",
+  "level": "Kolay",
+  "topic": "KK.5.3.5",
+  "outcome": "Fatiha suresini tilavet edebilme",
+  "sayfa": "116",
+  "question": "Ezbere hazırlanan öğrenci doğru telaffuzu önce nasıl duyar?",
+  "options": [
+   "Ayetleri numaralayarak",
+   "Yalnız meal okuyarak",
+   "Öğretmeninin okuyuşunu dinleyerek",
+   "Başlığı yazarak"
+  ],
+  "answer": 2,
+  "explanation": "Örnek okuyuş harfin sesini ve süresini duymayı sağlar."
+ },
+ {
+  "id": "KK5-T3-10",
+  "level": "Kolay",
+  "topic": "KK.5.3.5",
+  "outcome": "Fatiha suresini tilavet edebilme",
+  "sayfa": "110",
+  "question": "Besmeleden sonra Fatiha’nın hangi bölümü gelir?",
+  "options": [
+   "Mâliki yevmi’d-dîn",
+   "İyyâke na‘büdü",
+   "İhdina’s-sırâta’l-müstakîm",
+   "Elhamdü lillâhi rabbi’l-âlemîn"
+  ],
+  "answer": 3,
+  "explanation": "İkinci ayet hamd ile başlar."
+ },
+ {
+  "id": "KK5-T3-11",
+  "level": "Orta",
+  "topic": "KK.5.3.1",
+  "outcome": "Med harflerini sınıflandırabilme",
+  "sayfa": "85",
+  "question": "فِيهِ kelimesinin ilk hecesini hangi ikili uzatır?",
+  "options": [
+   "Esre ve ya",
+   "Üstün ve elif",
+   "Ötre ve vav",
+   "Esre ve elif"
+  ],
+  "answer": 0,
+  "explanation": "Fe esrelidir, ardından hareketsiz ya gelir."
+ },
+ {
+  "id": "KK5-T3-12",
+  "level": "Orta",
+  "topic": "KK.5.3.1",
+  "outcome": "Med harflerini sınıflandırabilme",
+  "sayfa": "80",
+  "question": "قَالَ kelimesinde uzayan ses hangi harfe aittir?",
+  "options": [
+   "Lâm",
+   "Kaf",
+   "Vav",
+   "Ya"
+  ],
+  "answer": 1,
+  "explanation": "Elif, kendisinden önceki üstünlü kafın sesini uzatır."
+ },
+ {
+  "id": "KK5-T3-13",
+  "level": "Orta",
+  "topic": "KK.5.3.2",
+  "outcome": "Okunuşla ilgili özel durumları telaffuz edebilme",
+  "sayfa": "94",
+  "question": "اَلْحَمْدُ okunurken takının lâmı neden duyulur?",
+  "options": [
+   "Sonraki harf şemsîdir.",
+   "Kelime bir zamirdir.",
+   "Sonraki harf kamerîdir.",
+   "Lâm med harfidir."
+  ],
+  "answer": 2,
+  "explanation": "Kamerî harften önce takının lâmı cezimli okunur."
+ },
+ {
+  "id": "KK5-T3-14",
+  "level": "Orta",
+  "topic": "KK.5.3.2",
+  "outcome": "Okunuşla ilgili özel durumları telaffuz edebilme",
+  "sayfa": "96",
+  "question": "Besmelede Allah lafzındaki lâm neden ince okunur?",
+  "options": [
+   "Önceki harf ötrelidir.",
+   "Sonraki harf üstündür.",
+   "Kelime ayet başındadır.",
+   "Önceki harf esrelidir."
+  ],
+  "answer": 3,
+  "explanation": "Lafzatullahın lâmında önceki harekeye bakılır."
+ },
+ {
+  "id": "KK5-T3-15",
+  "level": "Orta",
+  "topic": "KK.5.3.3",
+  "outcome": "Fatiha suresi ve Bakara suresi 1-24. ayetlerini yüzünden okuyabilme",
+  "sayfa": "107",
+  "question": "Bakara’nın 5. ayetini bitiren öğrenci, 6. ayeti kitapta nerede bulur?",
+  "options": [
+   "107. sayfada",
+   "109. sayfada",
+   "110. sayfada",
+   "106. sayfanın sonunda"
+  ],
+  "answer": 0,
+  "explanation": "Bakara 6–16, s. 107’de yer alır."
+ },
+ {
+  "id": "KK5-T3-16",
+  "level": "Orta",
+  "topic": "KK.5.3.3",
+  "outcome": "Fatiha suresi ve Bakara suresi 1-24. ayetlerini yüzünden okuyabilme",
+  "sayfa": "105",
+  "question": "Arkadaşın Bakara’yı yüzünden okurken en yararlı takip hangisidir?",
+  "options": [
+   "Sadece sayfa numarası saymak",
+   "Duyduğun kelimeyi Arapça satırda bulmak",
+   "Başka bir ayeti ezberlemek",
+   "Metni kapatıp sıranı beklemek"
+  ],
+  "answer": 1,
+  "explanation": "Ses ile yazı eşleştikçe okumadaki güçlükler fark edilir."
+ },
+ {
+  "id": "KK5-T3-17",
+  "level": "Orta",
+  "topic": "KK.5.3.4",
+  "outcome": "Fatiha suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "110",
+  "question": "Fatiha’nın beşinci ayetinde hangi iki davranış birlikte anılır?",
+  "options": [
+   "Kulluk ve yardım dileme",
+   "Yolculuk ve dinlenme",
+   "Okuma ve yazma",
+   "Dinleme ve konuşma"
+  ],
+  "answer": 0,
+  "explanation": "Beşinci ayet kulluğu ve yardım dileğini Allah’a yöneltir."
+ },
+ {
+  "id": "KK5-T3-18",
+  "level": "Orta",
+  "topic": "KK.5.3.4",
+  "outcome": "Fatiha suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "110",
+  "question": "Din gününün sahibini anlatan ayetin okunuşu hangisidir?",
+  "options": [
+   "Errahmânirrahîm",
+   "Mâliki yevmi’d-dîn",
+   "İhdina’s-sırâta’l-müstakîm",
+   "Elhamdü lillâhi rabbi’l-âlemîn"
+  ],
+  "answer": 1,
+  "explanation": "Dördüncü ayetin mealinde din gününden söz edilir."
+ },
+ {
+  "id": "KK5-T3-19",
+  "level": "Orta",
+  "topic": "KK.5.3.5",
+  "outcome": "Fatiha suresini tilavet edebilme",
+  "sayfa": "116",
+  "question": "Bir ayeti ezberden okurken takıldığında ne yapman uygun olur?",
+  "options": [
+   "Tahmin ettiğin sesi sürdürmek",
+   "Ayeti atlamak",
+   "Metni açıp ilgili kısmı dinleyerek tekrarlamak",
+   "Yalnız son kelimeyi değiştirmek"
+  ],
+  "answer": 2,
+  "explanation": "Örnek okuyuş ve metin, hatanın yerini belirlemeyi sağlar."
+ },
+ {
+  "id": "KK5-T3-20",
+  "level": "Orta",
+  "topic": "KK.5.3.5",
+  "outcome": "Fatiha suresini tilavet edebilme",
+  "sayfa": "116",
+  "question": "İki ayeti ayrı ayrı doğru okudun. Sırayı pekiştirmek için ne yaparsın?",
+  "options": [
+   "Yalnız ayet numaralarını yazarım.",
+   "İki meali ters sırada okurum.",
+   "İkinci ayeti hep atlarım.",
+   "İlk ayetin sonundan ikinciye geçerek tekrar ederim."
+  ],
+  "answer": 3,
+  "explanation": "Birlikte tekrar, ayetler arasındaki geçişi pekiştirir."
+ },
+ {
+  "id": "KK5-T3-21",
+  "level": "Zor",
+  "topic": "KK.5.3.1",
+  "outcome": "Med harflerini sınıflandırabilme",
+  "sayfa": "80",
+  "question": "قَالُوا kelimesini inceleyen öğrenci hangi sonuca ulaşır?",
+  "options": [
+   "İlk elif uzatır, sondaki elif okunmaz.",
+   "İki elif de yeni hece oluşturur.",
+   "Yalnız sondaki elif uzatır.",
+   "İlk elif esreyi uzatır."
+  ],
+  "answer": 0,
+  "explanation": "Kafın üstünü elifle uzar. Çoğul vavından sonraki elif seslendirilmez."
+ },
+ {
+  "id": "KK5-T3-22",
+  "level": "Zor",
+  "topic": "KK.5.3.1",
+  "outcome": "Med harflerini sınıflandırabilme",
+  "sayfa": "83",
+  "question": "يَقُولُ ve فِيهِ farklı gruplardadır. Hangi gerekçe doğrudur?",
+  "options": [
+   "İkisinde de üstün-elif vardır.",
+   "Birinde ötre-vav, diğerinde esre-ya vardır.",
+   "Yalnız son harekeleri önemlidir.",
+   "Harf sayıları aynı olmalıdır."
+  ],
+  "answer": 1,
+  "explanation": "Grubu belirlemek için med harfiyle önceki hareke birlikte incelenir."
+ },
+ {
+  "id": "KK5-T3-23",
+  "level": "Zor",
+  "topic": "KK.5.3.2",
+  "outcome": "Okunuşla ilgili özel durumları telaffuz edebilme",
+  "sayfa": "95",
+  "question": "Bir öğrenci er-Rahmân sözünü okurken lâmı ayrıca seslendiriyor. Nasıl düzeltirsin?",
+  "options": [
+   "Râ kamerîdir, lâmı uzat.",
+   "Lâmı ötreyle oku.",
+   "Râ şemsîdir, lâmı söylemeden râ harfini şeddeli oku.",
+   "Râ yerine yalnız lâmı oku."
+  ],
+  "answer": 2,
+  "explanation": "Takıdaki lâm şemsî râ önünde seslendirilmez."
+ },
+ {
+  "id": "KK5-T3-24",
+  "level": "Zor",
+  "topic": "KK.5.3.2",
+  "outcome": "Okunuşla ilgili özel durumları telaffuz edebilme",
+  "sayfa": "100",
+  "question": "Geçişte iki he zamirinden ilkinin önünde harekeli, ikincisinin önünde cezimli harf var. Genel kural nedir?",
+  "options": [
+   "İkisi de uzar.",
+   "İlki uzamaz, ikincisi uzar.",
+   "İkisi de okunmaz.",
+   "İlki uzar, ikincisi uzamaz."
+  ],
+  "answer": 3,
+  "explanation": "Zamirin önündeki harfin harekeli olup olmadığına bakılır."
+ },
+ {
+  "id": "KK5-T3-25",
+  "level": "Zor",
+  "topic": "KK.5.3.3",
+  "outcome": "Fatiha suresi ve Bakara suresi 1-24. ayetlerini yüzünden okuyabilme",
+  "sayfa": "108",
+  "question": "Bakara 1’deki harfleri tek kelime gibi birleştiren arkadaşına ne gösterirsin?",
+  "options": [
+   "İlk harfin hiç okunmadığını",
+   "Bütün harflerin üstünlü olduğunu",
+   "Bu harflerin ayrı ayrı adlarıyla okunduğunu",
+   "Ayetin yalnız mealden okunacağını"
+  ],
+  "answer": 2,
+  "explanation": "Kesik harflerin isimlerini öğretmenin örnek okuyuşundan izleyebilirsin."
+ },
+ {
+  "id": "KK5-T3-26",
+  "level": "Zor",
+  "topic": "KK.5.3.3",
+  "outcome": "Fatiha suresi ve Bakara suresi 1-24. ayetlerini yüzünden okuyabilme",
+  "sayfa": "106",
+  "question": "Bakara 1–24’ü kitaptan kesintisiz izlemek için hangi sıra uygundur?",
+  "options": [
+   "106, 107, 108",
+   "109, 110, 111",
+   "108, 106, 107",
+   "108, 107, 106"
+  ],
+  "answer": 3,
+  "explanation": "Sırasıyla 1–5, 6–16 ve 17–24. ayetler okunur."
+ },
+ {
+  "id": "KK5-T3-27",
+  "level": "Zor",
+  "topic": "KK.5.3.4",
+  "outcome": "Fatiha suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "110",
+  "question": "Bir öğrenci altıncı ayeti sadece kendisi için dua diye açıklıyor. Mealden hangi söz bu yorumu düzeltir?",
+  "options": [
+   "Bizi doğru yola eriştir.",
+   "Din gününün sahibidir.",
+   "O, Rahman ve Rahîm’dir.",
+   "Hamd, âlemlerin Rabbi Allah’a mahsustur."
+  ],
+  "answer": 0,
+  "explanation": "Bizi sözü isteğin çoğul ifade edildiğini gösterir."
+ },
+ {
+  "id": "KK5-T3-28",
+  "level": "Zor",
+  "topic": "KK.5.3.4",
+  "outcome": "Fatiha suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "110",
+  "question": "Yedinci ayeti altıncı ayetle birlikte okuduğunda hangi ilişkiyi görürsün?",
+  "options": [
+   "Yeni bir surenin adı verilir.",
+   "İstenen yolun kimin yolu olduğu açıklanır.",
+   "Harflerin çıkış yeri anlatılır.",
+   "Okuma süresi belirlenir."
+  ],
+  "answer": 1,
+  "explanation": "Nimete erdirilenlerin yolu, önceki ayette istenen doğru yolu açıklar."
+ },
+ {
+  "id": "KK5-T3-29",
+  "level": "Zor",
+  "topic": "KK.5.3.5",
+  "outcome": "Fatiha suresini tilavet edebilme",
+  "sayfa": "116",
+  "question": "Surenin anlamını bilen bir öğrenci kıraatte bazı sesleri karıştırıyor. Hangi çalışma doğrudan yardımcı olur?",
+  "options": [
+   "Ayet numaralarını renklendirmek",
+   "Meali bir kez daha yazmak",
+   "Hatalı kısmı öğretmenden dinleyip ona yeniden okumak",
+   "Yalnız daha hızlı okumak"
+  ],
+  "answer": 2,
+  "explanation": "Sesli geri bildirim hatayı duyup düzeltme fırsatı verir."
+ },
+ {
+  "id": "KK5-T3-30",
+  "level": "Zor",
+  "topic": "KK.5.3.5",
+  "outcome": "Fatiha suresini tilavet edebilme",
+  "sayfa": "116",
+  "question": "Fatiha’yı ezberden tilavete hazır olduğunu en iyi hangi çalışma gösterir?",
+  "options": [
+   "Sadece ayet sayısını bilmek",
+   "Mealden bir kelime seçmek",
+   "Ses kaydını sessizce izlemek",
+   "Metni kapatıp ayetleri sırasıyla öğretmenine okumak"
+  ],
+  "answer": 3,
+  "explanation": "Ezberden tilavette sıra ve telaffuz birlikte gözlenebilir."
+ }
+]
