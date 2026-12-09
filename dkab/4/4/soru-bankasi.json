@@ -1,0 +1,482 @@
+[
+ {
+  "id": "DKAB4-U4-01",
+  "level": "Kolay",
+  "topic": "4.4.1",
+  "outcome": "Hz. Muhammed’in (s.a.v.) doğduğu çevrenin genel özelliklerini açıklar.",
+  "sayfa": "80",
+  "question": "Hz. Muhammed hangi şehirde doğmuştur?",
+  "options": [
+   "Mekke",
+   "Medine",
+   "Taif",
+   "Kudüs"
+  ],
+  "answer": 0,
+  "explanation": "Hz. Muhammed Arap Yarımadası’ndaki Mekke’de doğdu."
+ },
+ {
+  "id": "DKAB4-U4-02",
+  "level": "Kolay",
+  "topic": "4.4.1",
+  "outcome": "Hz. Muhammed’in (s.a.v.) doğduğu çevrenin genel özelliklerini açıklar.",
+  "sayfa": "80",
+  "question": "Yeryüzünde Allah’a ibadet için yapılmış ilk mabet hangisidir?",
+  "options": [
+   "Mescid-i Aksa",
+   "Kâbe",
+   "Mescid-i Nebevi",
+   "Kuba Mescidi"
+  ],
+  "answer": 1,
+  "explanation": "Kâbe yeryüzündeki ilk mabettir ve Müslümanların kıblesidir."
+ },
+ {
+  "id": "DKAB4-U4-03",
+  "level": "Kolay",
+  "topic": "4.4.2",
+  "outcome": "Hz. Muhammed’in (s.a.v.) aile büyüklerini tanır.",
+  "sayfa": "85",
+  "question": "Hz. Muhammed’in babasının adı nedir?",
+  "options": [
+   "Ebu Talib",
+   "Abdülmuttalib",
+   "Abdullah",
+   "Hamza"
+  ],
+  "answer": 2,
+  "explanation": "Babası Abdullah, oğlu doğmadan önce vefat etti."
+ },
+ {
+  "id": "DKAB4-U4-04",
+  "level": "Kolay",
+  "topic": "4.4.2",
+  "outcome": "Hz. Muhammed’in (s.a.v.) aile büyüklerini tanır.",
+  "sayfa": "86",
+  "question": "Hz. Muhammed’in sütannesi kimdir?",
+  "options": [
+   "Âmine",
+   "Fatıma",
+   "Ümmü Eymen",
+   "Halime"
+  ],
+  "answer": 3,
+  "explanation": "Hz. Muhammed dört yaşına kadar sütannesi Halime’nin yanında kaldı."
+ },
+ {
+  "id": "DKAB4-U4-05",
+  "level": "Kolay",
+  "topic": "4.4.3",
+  "outcome": "Hz. Muhammed’in (s.a.v.) doğumu, çocukluk ve gençlik yıllarını özetler.",
+  "sayfa": "87",
+  "question": "Hz. Muhammed hangi yılda doğmuştur?",
+  "options": [
+   "571",
+   "610",
+   "622",
+   "632"
+  ],
+  "answer": 0,
+  "explanation": "571 yılı Nisan ayında, Rebiyülevvel’in 12’sinde doğdu."
+ },
+ {
+  "id": "DKAB4-U4-06",
+  "level": "Kolay",
+  "topic": "4.4.4",
+  "outcome": "Hz. Muhammed’in (s.a.v.) çocukluk ve gençlik yıllarındaki davranışlarını kendi hayatı ile ilişkilendirir.",
+  "sayfa": "91",
+  "question": "Hz. Muhammed’e gençliğinde verilen “el-Emin” sıfatı ne anlama gelir?",
+  "options": [
+   "Cesur",
+   "Güvenilir",
+   "Cömert",
+   "Bilgin"
+  ],
+  "answer": 1,
+  "explanation": "el-Emin “güvenilir” demektir."
+ },
+ {
+  "id": "DKAB4-U4-07",
+  "level": "Kolay",
+  "topic": "4.4.5",
+  "outcome": "Hz. Muhammed’in (s.a.v.) Mekke ve Medine yıllarını özetler.",
+  "sayfa": "94",
+  "question": "İlk vahiy Hz. Muhammed’e nerede gelmiştir?",
+  "options": [
+   "Safa Tepesi’nde",
+   "Arafat’ta",
+   "Hira Dağı’nda",
+   "Taif’te"
+  ],
+  "answer": 2,
+  "explanation": "610 yılında Hira Dağı’nda Alak suresinin ilk beş ayeti geldi."
+ },
+ {
+  "id": "DKAB4-U4-08",
+  "level": "Kolay",
+  "topic": "4.4.5",
+  "outcome": "Hz. Muhammed’in (s.a.v.) Mekke ve Medine yıllarını özetler.",
+  "sayfa": "96",
+  "question": "Hz. Peygamber’in Mekke’den Medine’ye göçüne ne ad verilir?",
+  "options": [
+   "Miraç",
+   "Fetih",
+   "Veda",
+   "Hicret"
+  ],
+  "answer": 3,
+  "explanation": "622’deki bu göçe hicret denir; hicri takvim onunla başlar."
+ },
+ {
+  "id": "DKAB4-U4-09",
+  "level": "Kolay",
+  "topic": "4.4.6",
+  "outcome": "Salli ve Barik dualarını okur, anlamını söyler.",
+  "sayfa": "99",
+  "question": "Hz. Peygamber için yapılan ve ona duyulan sevgiyi gösteren dualara ne denir?",
+  "options": [
+   "Salavat",
+   "Tekbir",
+   "Besmele",
+   "Kelimeitevhit"
+  ],
+  "answer": 0,
+  "explanation": "Salli ve Barik duaları salavat dualarındandır."
+ },
+ {
+  "id": "DKAB4-U4-10",
+  "level": "Kolay",
+  "topic": "4.4.6",
+  "outcome": "Salli ve Barik dualarını okur, anlamını söyler.",
+  "sayfa": "99",
+  "question": "“Ev halkı” anlamına gelen ve Peygamberimizin ailesini ifade eden kavram hangisidir?",
+  "options": [
+   "Ensar",
+   "Ehlibeyt",
+   "Muhacir",
+   "Hanif"
+  ],
+  "answer": 1,
+  "explanation": "Ehlibeyt; Hz. Muhammed, Hz. Fatıma, Hz. Ali, Hz. Hasan ve Hz. Hüseyin’dir."
+ },
+ {
+  "id": "DKAB4-U4-11",
+  "level": "Orta",
+  "topic": "4.4.1",
+  "outcome": "Hz. Muhammed’in (s.a.v.) doğduğu çevrenin genel özelliklerini açıklar.",
+  "sayfa": "83",
+  "question": "İslam’dan önce putlara tapma, soyla övünme ve zayıfları ezmenin yaygın olduğu döneme ne denir?",
+  "options": [
+   "Hicret Dönemi",
+   "Medine Dönemi",
+   "Cahiliye Dönemi",
+   "Boykot Dönemi"
+  ],
+  "answer": 2,
+  "explanation": "Bu döneme Cahiliye Dönemi denir."
+ },
+ {
+  "id": "DKAB4-U4-12",
+  "level": "Orta",
+  "topic": "4.4.1",
+  "outcome": "Hz. Muhammed’in (s.a.v.) doğduğu çevrenin genel özelliklerini açıklar.",
+  "sayfa": "83–84",
+  "question": "Aşağıdakilerden hangisi İslam öncesi Mekke’nin ekonomik hayatıyla ilgilidir?",
+  "options": [
+   "Putlara tapılması",
+   "Kabilecilik",
+   "Kız çocuklarının dışlanması",
+   "Panayırların kurulması"
+  ],
+  "answer": 3,
+  "explanation": "Panayırlar ve ticaret ekonomik hayatla ilgilidir."
+ },
+ {
+  "id": "DKAB4-U4-13",
+  "level": "Orta",
+  "topic": "4.4.1",
+  "outcome": "Hz. Muhammed’in (s.a.v.) doğduğu çevrenin genel özelliklerini açıklar.",
+  "sayfa": "83",
+  "question": "Cahiliye Dönemi’nde puta tapmayı reddeden, Hz. İbrahim’in dinine bağlı kişilere ne denirdi?",
+  "options": [
+   "Hanif",
+   "Bedevi",
+   "Ensar",
+   "Muhacir"
+  ],
+  "answer": 0,
+  "explanation": "Bu kişilere hanif denirdi."
+ },
+ {
+  "id": "DKAB4-U4-14",
+  "level": "Orta",
+  "topic": "4.4.2",
+  "outcome": "Hz. Muhammed’in (s.a.v.) aile büyüklerini tanır.",
+  "sayfa": "85",
+  "question": "Hz. Muhammed’in kabilesi ve sülalesi hangisinde doğru verilmiştir?",
+  "options": [
+   "Sadoğulları – Zühreoğulları",
+   "Kureyş – Haşimoğulları",
+   "Kureyş – Zühreoğulları",
+   "Habeş – Haşimoğulları"
+  ],
+  "answer": 1,
+  "explanation": "Kabilesi Kureyş, sülalesi Haşimoğullarıdır."
+ },
+ {
+  "id": "DKAB4-U4-15",
+  "level": "Orta",
+  "topic": "4.4.3",
+  "outcome": "Hz. Muhammed’in (s.a.v.) doğumu, çocukluk ve gençlik yıllarını özetler.",
+  "sayfa": "88",
+  "question": "Mevlit kelimesinin anlamı nedir?",
+  "options": [
+   "Göç",
+   "Bayram",
+   "Doğum günü",
+   "Hutbe"
+  ],
+  "answer": 2,
+  "explanation": "Mevlit “doğum günü” demektir; Mevlit Kandili Rebiyülevvel’in 12. gecesidir."
+ },
+ {
+  "id": "DKAB4-U4-16",
+  "level": "Orta",
+  "topic": "4.4.3",
+  "outcome": "Hz. Muhammed’in (s.a.v.) doğumu, çocukluk ve gençlik yıllarını özetler.",
+  "sayfa": "90",
+  "question": "Hz. Muhammed dedesi vefat ettikten sonra kimin yanında büyümüştür?",
+  "options": [
+   "Sütannesi Halime",
+   "Amcası Hamza",
+   "Ümmü Eymen",
+   "Amcası Ebu Talib"
+  ],
+  "answer": 3,
+  "explanation": "Sekiz yaşından sonra amcası Ebu Talib onu kendi çocuklarından ayırmadan büyüttü."
+ },
+ {
+  "id": "DKAB4-U4-17",
+  "level": "Orta",
+  "topic": "4.4.4",
+  "outcome": "Hz. Muhammed’in (s.a.v.) çocukluk ve gençlik yıllarındaki davranışlarını kendi hayatı ile ilişkilendirir.",
+  "sayfa": "92",
+  "question": "Hz. Muhammed’in Hilfülfudul’a katılması onun hangi özelliğini gösterir?",
+  "options": [
+   "Haksızlığa karşı durup zayıfları korumasını",
+   "Ticarette çok kazanmasını",
+   "Şiirle ilgilenmesini",
+   "Yolculuğu sevmesini"
+  ],
+  "answer": 0,
+  "explanation": "Hilfülfudul zayıfların hakkını korumak için kurulan bir iyilik topluluğuydu."
+ },
+ {
+  "id": "DKAB4-U4-18",
+  "level": "Orta",
+  "topic": "4.4.5",
+  "outcome": "Hz. Muhammed’in (s.a.v.) Mekke ve Medine yıllarını özetler.",
+  "sayfa": "95",
+  "question": "Hz. Hatice ile Ebu Talib’in vefat ettiği yıla ne ad verilir?",
+  "options": [
+   "Fil Yılı",
+   "Hüzün Yılı",
+   "Hicret Yılı",
+   "Veda Yılı"
+  ],
+  "answer": 1,
+  "explanation": "Peş peşe yaşanan bu üzücü olaylardan dolayı Hüzün Yılı denir."
+ },
+ {
+  "id": "DKAB4-U4-19",
+  "level": "Orta",
+  "topic": "4.4.5",
+  "outcome": "Hz. Muhammed’in (s.a.v.) Mekke ve Medine yıllarını özetler.",
+  "sayfa": "96",
+  "question": "Hz. Peygamber’in Medine’de ilk iş olarak inşa ettiği yapı hangisidir?",
+  "options": [
+   "Kâbe",
+   "Mescid-i Aksa",
+   "Mescid-i Nebevi",
+   "Hira Mağarası"
+  ],
+  "answer": 2,
+  "explanation": "Mescid-i Nebevi ibadet, eğitim ve yönetim merkezi oldu."
+ },
+ {
+  "id": "DKAB4-U4-20",
+  "level": "Orta",
+  "topic": "4.4.6",
+  "outcome": "Salli ve Barik dualarını okur, anlamını söyler.",
+  "sayfa": "100",
+  "question": "Salli ve Barik dualarının son cümlesi hangisidir?",
+  "options": [
+   "Ve alâ âli-Muḥammed",
+   "Ve alâ âli-İbrâhîm",
+   "Kemâ salleyte alâ İbrâhîme",
+   "İnneke ḥamîdümmecîd"
+  ],
+  "answer": 3,
+  "explanation": "Her iki dua da “İnneke ḥamîdümmecîd” ile biter."
+ },
+ {
+  "id": "DKAB4-U4-21",
+  "level": "Zor",
+  "topic": "4.4.1",
+  "outcome": "Hz. Muhammed’in (s.a.v.) doğduğu çevrenin genel özelliklerini açıklar.",
+  "sayfa": "81",
+  "question": "Hz. İbrahim ve Hz. İsmail’in Kâbe’yi inşa ettikten sonra “Soyumuzdan… bir elçi çıkar.” diye dua etmeleri hangi olayla ilişkilidir?",
+  "options": [
+   "Hz. Muhammed’in peygamber olarak gönderilmesi",
+   "Fil ordusunun dağılması",
+   "Zemzemin bulunması",
+   "Hudeybiye Antlaşması"
+  ],
+  "answer": 0,
+  "explanation": "Peygamberimiz “Ben atam İbrahim’in duasıyım.” buyurmuştur."
+ },
+ {
+  "id": "DKAB4-U4-22",
+  "level": "Zor",
+  "topic": "4.4.2",
+  "outcome": "Hz. Muhammed’in (s.a.v.) aile büyüklerini tanır.",
+  "sayfa": "85–86",
+  "question": "Hz. Muhammed’in hayatındaki kişilerin sırası hangisinde doğrudur? (Kimin yanında büyüdü?)",
+  "options": [
+   "Ebu Talib → Halime → Abdülmuttalib → Âmine",
+   "Halime → Âmine → Abdülmuttalib → Ebu Talib",
+   "Âmine → Ebu Talib → Halime → Abdülmuttalib",
+   "Abdülmuttalib → Halime → Ebu Talib → Âmine"
+  ],
+  "answer": 1,
+  "explanation": "Önce sütannesi, sonra annesi, sonra dedesi, en son amcasının yanında büyüdü."
+ },
+ {
+  "id": "DKAB4-U4-23",
+  "level": "Zor",
+  "topic": "4.4.3",
+  "outcome": "Hz. Muhammed’in (s.a.v.) doğumu, çocukluk ve gençlik yıllarını özetler.",
+  "sayfa": "87–88",
+  "question": "Abdülmuttalib’in Ebrehe’ye “Ben develerin sahibiyim, Kâbe’nin ise sahibi Allah’tır.” demesi neyi gösterir?",
+  "options": [
+   "Kâbe’yi önemsemediğini",
+   "Develerini Kâbe’den çok sevdiğini",
+   "Allah’ın Kâbe’yi koruyacağına güvendiğini",
+   "Savaşmak istediğini"
+  ],
+  "answer": 2,
+  "explanation": "Abdülmuttalib, Allah’ın evini koruyacağına inanıyordu; fil ordusu kuşlarla dağıldı."
+ },
+ {
+  "id": "DKAB4-U4-24",
+  "level": "Zor",
+  "topic": "4.4.3",
+  "outcome": "Hz. Muhammed’in (s.a.v.) doğumu, çocukluk ve gençlik yıllarını özetler.",
+  "sayfa": "92",
+  "question": "Hz. Muhammed evlendikten sonra amcasının oğlu Hz. Ali’yi yanına almıştır. Bunun nedeni nedir?",
+  "options": [
+   "Ticarette ortak olmak",
+   "Medine’ye götürmek",
+   "Ona ticaret öğretmek",
+   "Kendisini büyüten amcasının geçim yükünü hafifletmek"
+  ],
+  "answer": 3,
+  "explanation": "Ebu Talib’e vefa göstererek ona destek olmak istedi."
+ },
+ {
+  "id": "DKAB4-U4-25",
+  "level": "Zor",
+  "topic": "4.4.4",
+  "outcome": "Hz. Muhammed’in (s.a.v.) çocukluk ve gençlik yıllarındaki davranışlarını kendi hayatı ile ilişkilendirir.",
+  "sayfa": "91",
+  "question": "Hacerülesved’in yerine konması olayında Hz. Muhammed’in tutumu bugün hangi davranışa örnek olabilir?",
+  "options": [
+   "Tartışmada herkesin katılacağı adil bir çözüm bulmak",
+   "Tartışmayı kazanmak için bağırmak",
+   "Sorunu görmezden gelmek",
+   "Kararı yalnızca kendisi için vermek"
+  ],
+  "answer": 0,
+  "explanation": "Örtüye bütün kabileleri ortak etti; kavga barışla sonuçlandı."
+ },
+ {
+  "id": "DKAB4-U4-26",
+  "level": "Zor",
+  "topic": "4.4.4",
+  "outcome": "Hz. Muhammed’in (s.a.v.) çocukluk ve gençlik yıllarındaki davranışlarını kendi hayatı ile ilişkilendirir.",
+  "sayfa": "90–91",
+  "question": "Aşağıdaki davranışlardan hangisi el-Emin sıfatıyla en az ilgilidir?",
+  "options": [
+   "Emanete sahip çıkmak",
+   "Uzun yolculuklara çıkmak",
+   "Şaka bile olsa yalan söylememek",
+   "Sözünde durmak"
+  ],
+  "answer": 1,
+  "explanation": "el-Emin güvenilirlikle ilgilidir; yolculuk bu sıfatla ilgili değildir."
+ },
+ {
+  "id": "DKAB4-U4-27",
+  "level": "Zor",
+  "topic": "4.4.5",
+  "outcome": "Hz. Muhammed’in (s.a.v.) Mekke ve Medine yıllarını özetler.",
+  "sayfa": "96",
+  "question": "I. Habeşistan’a hicret  II. Medine Sözleşmesi  III. Ensar–Muhacir kardeşliği — Hangileri Medine’de birlik ve beraberliği sağlamak için yapılmıştır?",
+  "options": [
+   "Yalnız I.",
+   "I. ve II.",
+   "II. ve III.",
+   "I, II. ve III."
+  ],
+  "answer": 2,
+  "explanation": "Habeşistan’a hicret Mekke Dönemi’ndedir; diğer ikisi Medine’de birlik içindir."
+ },
+ {
+  "id": "DKAB4-U4-28",
+  "level": "Zor",
+  "topic": "4.4.5",
+  "outcome": "Hz. Muhammed’in (s.a.v.) Mekke ve Medine yıllarını özetler.",
+  "sayfa": "97",
+  "question": "Hz. Peygamber Mekke’nin fethinde kendisine eziyet edenlere “Bugün size bir ceza yok, hepiniz serbestsiniz.” demiştir. Bu söz onun hangi özelliğini vurgular?",
+  "options": [
+   "Çalışkanlığını",
+   "Cesaretini",
+   "Zenginliğini",
+   "Merhametini ve affediciliğini"
+  ],
+  "answer": 3,
+  "explanation": "Herkesi affetmesi merhametinin göstergesidir; bu sayede birçok kişi Müslüman oldu."
+ },
+ {
+  "id": "DKAB4-U4-29",
+  "level": "Zor",
+  "topic": "4.4.5",
+  "outcome": "Hz. Muhammed’in (s.a.v.) Mekke ve Medine yıllarını özetler.",
+  "sayfa": "94–98",
+  "question": "Aşağıdaki olaylardan hangisi Mekke Dönemi’nde yaşanmıştır?",
+  "options": [
+   "Taif yolculuğu",
+   "Bedir Savaşı",
+   "Hudeybiye Antlaşması",
+   "Veda Haccı"
+  ],
+  "answer": 0,
+  "explanation": "Taif yolculuğu hicretten önce, Mekke Dönemi’ndedir."
+ },
+ {
+  "id": "DKAB4-U4-30",
+  "level": "Zor",
+  "topic": "4.4.6",
+  "outcome": "Salli ve Barik dualarını okur, anlamını söyler.",
+  "sayfa": "99",
+  "question": "Salli ve Barik dualarında Hz. İbrahim ve ailesinin de anılmasının nedeni nedir?",
+  "options": [
+   "Hz. İbrahim’in Medine’de yaşaması",
+   "Kâbe’yi inşa ederken soyundan gelecek peygamber için dua etmesi",
+   "Hz. İbrahim’in son peygamber olması",
+   "Hz. İbrahim’in Mekke’yi fethetmesi"
+  ],
+  "answer": 1,
+  "explanation": "Hz. İbrahim Kâbe’yi inşa ederken kendisinden sonraki nesil için dua etmişti."
+ }
+]
