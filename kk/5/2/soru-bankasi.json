@@ -1,0 +1,482 @@
+[
+ {
+  "id": "KK5-T2-01",
+  "level": "Kolay",
+  "topic": "KK.5.2.1",
+  "outcome": "Cezimi ve şeddeyi telaffuz edebilme",
+  "sayfa": "52",
+  "question": "Harfin üstüne konan küçük, yuvarlak işarete ne ad verilir?",
+  "options": [
+   "Cezim",
+   "Şedde",
+   "Tenvin",
+   "Ötre"
+  ],
+  "answer": 0,
+  "explanation": "Cezim harfin üstüne konan yuvarlak ve küçük bir işarettir."
+ },
+ {
+  "id": "KK5-T2-02",
+  "level": "Kolay",
+  "topic": "KK.5.2.1",
+  "outcome": "Cezimi ve şeddeyi telaffuz edebilme",
+  "sayfa": "52",
+  "question": "Cezimli harfe ne ad verilir?",
+  "options": [
+   "Kalın harf",
+   "Sakin harf",
+   "Peltek harf",
+   "Boğaz harfi"
+  ],
+  "answer": 1,
+  "explanation": "Cezimli harf harekesiz okunur ve “sakin harf” olarak adlandırılır."
+ },
+ {
+  "id": "KK5-T2-03",
+  "level": "Kolay",
+  "topic": "KK.5.2.1",
+  "outcome": "Cezimi ve şeddeyi telaffuz edebilme",
+  "sayfa": "55",
+  "question": "Ters “m” şekline benzeyen ve harfi iki kez okutan işaret hangisidir?",
+  "options": [
+   "Cezim",
+   "İki ötre",
+   "Şedde",
+   "Esre"
+  ],
+  "answer": 2,
+  "explanation": "Şedde, üzerinde bulunduğu harfi iki defa okutur."
+ },
+ {
+  "id": "KK5-T2-04",
+  "level": "Kolay",
+  "topic": "KK.5.2.1",
+  "outcome": "Cezimi ve şeddeyi telaffuz edebilme",
+  "sayfa": "53",
+  "question": "اَبْ ifadesinin okunuşu hangisidir?",
+  "options": [
+   "be",
+   "ebe",
+   "bi",
+   "eb"
+  ],
+  "answer": 3,
+  "explanation": "Üstünlü elif ile cezimli be birlikte “eb” okunur."
+ },
+ {
+  "id": "KK5-T2-05",
+  "level": "Kolay",
+  "topic": "KK.5.2.2",
+  "outcome": "Tenvini telaffuz edebilme",
+  "sayfa": "59",
+  "question": "Harekenin sesine “n” sesi ekleyen işarete ne ad verilir?",
+  "options": [
+   "Tenvin",
+   "Cezim",
+   "Şedde",
+   "Hemze"
+  ],
+  "answer": 0,
+  "explanation": "Tenvin iki üstün, iki esre veya iki ötre biçiminde yazılır ve “n” sesi ekler."
+ },
+ {
+  "id": "KK5-T2-06",
+  "level": "Kolay",
+  "topic": "KK.5.2.2",
+  "outcome": "Tenvini telaffuz edebilme",
+  "sayfa": "59",
+  "question": "Tenvin kelimenin neresinde bulunur?",
+  "options": [
+   "Başında",
+   "Sonunda",
+   "Yalnızca ortasında",
+   "Her yerinde"
+  ],
+  "answer": 1,
+  "explanation": "Tenvin kelimelerin sonlarında bulunur."
+ },
+ {
+  "id": "KK5-T2-07",
+  "level": "Kolay",
+  "topic": "KK.5.2.2",
+  "outcome": "Tenvini telaffuz edebilme",
+  "sayfa": "63",
+  "question": "Şapkalı vav şeklindeki tenvin hangisidir?",
+  "options": [
+   "İki üstün",
+   "İki esre",
+   "İki ötre",
+   "Şedde"
+  ],
+  "answer": 2,
+  "explanation": "İki ötre harfin üzerine konur ve şapkalı vav şeklindedir."
+ },
+ {
+  "id": "KK5-T2-08",
+  "level": "Kolay",
+  "topic": "KK.5.2.3",
+  "outcome": "Tahiyyat duasının anlamını yorumlayıp bu duayı ezberden okuyabilme",
+  "sayfa": "68",
+  "question": "Tahiyyat duası namazın hangi bölümünde okunur?",
+  "options": [
+   "Kıyamda",
+   "Rükûda",
+   "Secdede",
+   "Oturuşlarda"
+  ],
+  "answer": 3,
+  "explanation": "Tahiyyat namazların ilk ve son oturuşlarında okunur."
+ },
+ {
+  "id": "KK5-T2-09",
+  "level": "Kolay",
+  "topic": "KK.5.2.3",
+  "outcome": "Tahiyyat duasının anlamını yorumlayıp bu duayı ezberden okuyabilme",
+  "sayfa": "68",
+  "question": "Tahiyyat duası Hz. Peygamber’in hangi gecede Allah ile selamlaşmasını konu edinir?",
+  "options": [
+   "Miraç Gecesi",
+   "Kadir Gecesi",
+   "Berat Gecesi",
+   "Regaip Gecesi"
+  ],
+  "answer": 0,
+  "explanation": "Tahiyyat, Miraç Gecesi’ndeki selamlaşmayı konu edinir."
+ },
+ {
+  "id": "KK5-T2-10",
+  "level": "Kolay",
+  "topic": "KK.5.2.3",
+  "outcome": "Tahiyyat duasının anlamını yorumlayıp bu duayı ezberden okuyabilme",
+  "sayfa": "69",
+  "question": "Sevgi, şefkat ve merhamet anlamına gelen ve Tahiyyat duasında geçen kavram hangisidir?",
+  "options": [
+   "Bereket",
+   "Rahmet",
+   "Tahiyye",
+   "Resul"
+  ],
+  "answer": 1,
+  "explanation": "Rahmet sevgi, şefkat ve merhamettir."
+ },
+ {
+  "id": "KK5-T2-11",
+  "level": "Orta",
+  "topic": "KK.5.2.1",
+  "outcome": "Cezimi ve şeddeyi telaffuz edebilme",
+  "sayfa": "55",
+  "question": "Şeddeli harf için aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Kelimenin başında bulunur.",
+   "Hiç okunmaz.",
+   "Önce cezimli, sonra kendi harekesiyle okunur.",
+   "Yalnızca kalın harflerde kullanılır."
+  ],
+  "answer": 2,
+  "explanation": "Şedde harfi iki kez okutur: birincisi cezimli, ikincisi kendi harekesiyle."
+ },
+ {
+  "id": "KK5-T2-12",
+  "level": "Orta",
+  "topic": "KK.5.2.1",
+  "outcome": "Cezimi ve şeddeyi telaffuz edebilme",
+  "sayfa": "56",
+  "question": "رَبَّ kelimesinin okunuşu hangisidir?",
+  "options": [
+   "rabe",
+   "rebbe",
+   "rab",
+   "rabbe"
+  ],
+  "answer": 3,
+  "explanation": "ر kalındır, ب şeddeli olduğu için iki kez okunur: rab-be."
+ },
+ {
+  "id": "KK5-T2-13",
+  "level": "Orta",
+  "topic": "KK.5.2.1",
+  "outcome": "Cezimi ve şeddeyi telaffuz edebilme",
+  "sayfa": "54",
+  "question": "قُلْ kelimesi nasıl okunur?",
+  "options": [
+   "kul",
+   "kulu",
+   "kale",
+   "kula"
+  ],
+  "answer": 0,
+  "explanation": "ق ötreli, ل cezimlidir; cezimli harf harekesiz okunur: kul."
+ },
+ {
+  "id": "KK5-T2-14",
+  "level": "Orta",
+  "topic": "KK.5.2.1",
+  "outcome": "Cezimi ve şeddeyi telaffuz edebilme",
+  "sayfa": "55",
+  "question": "Aşağıdakilerden hangisi şeddeli harfle ilgili yanlış bir bilgidir?",
+  "options": [
+   "Ters “m”ye benzer.",
+   "Kelimenin başında bulunabilir.",
+   "Üzerinde ayrıca bir hareke de bulunur.",
+   "Harfi iki kez okutur."
+  ],
+  "answer": 1,
+  "explanation": "Şeddeli harf kelimenin başında bulunmaz."
+ },
+ {
+  "id": "KK5-T2-15",
+  "level": "Orta",
+  "topic": "KK.5.2.2",
+  "outcome": "Tenvini telaffuz edebilme",
+  "sayfa": "59",
+  "question": "İki üstün ince harfleri hangi sesle okutur?",
+  "options": [
+   "“an”",
+   "“in”",
+   "“en”",
+   "“un”"
+  ],
+  "answer": 2,
+  "explanation": "İki üstün ince harfleri “en”, kalın harfleri “an” sesiyle okutur."
+ },
+ {
+  "id": "KK5-T2-16",
+  "level": "Orta",
+  "topic": "KK.5.2.2",
+  "outcome": "Tenvini telaffuz edebilme",
+  "sayfa": "59",
+  "question": "بَشَرًا kelimesinin sonundaki elif için hangisi doğrudur?",
+  "options": [
+   "Uzatılarak okunur.",
+   "Kelimeye “i” sesi katar.",
+   "Şedde görevi görür.",
+   "Okunmaz; iki üstünü taşıyan destek eliftir."
+  ],
+  "answer": 3,
+  "explanation": "İki üstün, yuvarlak te dışında elif desteğiyle yazılır; bu elif okunmaz: beşeran."
+ },
+ {
+  "id": "KK5-T2-17",
+  "level": "Orta",
+  "topic": "KK.5.2.2",
+  "outcome": "Tenvini telaffuz edebilme",
+  "sayfa": "61",
+  "question": "صٍ ifadesinin okunuşu hangisidir?",
+  "options": [
+   "sın",
+   "sen",
+   "sun",
+   "san"
+  ],
+  "answer": 0,
+  "explanation": "ص kalındır; iki esre kalın harfi “in-ın” arası bir sesle okutur: sın."
+ },
+ {
+  "id": "KK5-T2-18",
+  "level": "Orta",
+  "topic": "KK.5.2.2",
+  "outcome": "Tenvini telaffuz edebilme",
+  "sayfa": "63",
+  "question": "قَمَرٌ kelimesinin okunuşu hangisidir?",
+  "options": [
+   "kamer",
+   "kamerun",
+   "kameran",
+   "kamerin"
+  ],
+  "answer": 1,
+  "explanation": "ر iki ötrelidir ve kalın okunur: kamerun."
+ },
+ {
+  "id": "KK5-T2-19",
+  "level": "Orta",
+  "topic": "KK.5.2.3",
+  "outcome": "Tahiyyat duasının anlamını yorumlayıp bu duayı ezberden okuyabilme",
+  "sayfa": "69",
+  "question": "Tahiyyat duasında “kul” ve “resul” kavramlarıyla kim nitelendirilir?",
+  "options": [
+   "Hz. İbrahim",
+   "Cebrail",
+   "Hz. Muhammed",
+   "Bütün melekler"
+  ],
+  "answer": 2,
+  "explanation": "Duanın sonunda Hz. Muhammed’in Allah’ın kulu ve elçisi olduğuna şahitlik edilir."
+ },
+ {
+  "id": "KK5-T2-20",
+  "level": "Orta",
+  "topic": "KK.5.2.3",
+  "outcome": "Tahiyyat duasının anlamını yorumlayıp bu duayı ezberden okuyabilme",
+  "sayfa": "69",
+  "question": "“Tahiyye” kelimesinin anlamı aşağıdakilerden hangisidir?",
+  "options": [
+   "Bağışlanma dilemek",
+   "Allah’ı eksikliklerden uzak tutmak",
+   "Şahitlik etmek",
+   "Selamlama, esenlik ve hayırlı ömür dileme"
+  ],
+  "answer": 3,
+  "explanation": "Tahiyye selamlama, sağlık ve esenlik temennisi demektir."
+ },
+ {
+  "id": "KK5-T2-21",
+  "level": "Zor",
+  "topic": "KK.5.2.1",
+  "outcome": "Cezimi ve şeddeyi telaffuz edebilme",
+  "sayfa": "58",
+  "question": "قَدَّمْتُ kelimesinde hangi işaretler birlikte kullanılmıştır?",
+  "options": [
+   "Şedde ve cezim",
+   "Yalnızca tenvin",
+   "Cezim ve tenvin",
+   "Yalnızca şedde"
+  ],
+  "answer": 0,
+  "explanation": "د şeddeli, م cezimlidir: kad-dem-tü."
+ },
+ {
+  "id": "KK5-T2-22",
+  "level": "Zor",
+  "topic": "KK.5.2.1",
+  "outcome": "Cezimi ve şeddeyi telaffuz edebilme",
+  "sayfa": "55",
+  "question": "Şeddeli bir harfi çözerek okumak isteyen öğrenci رَبَّ kelimesini nasıl ayırmalıdır?",
+  "options": [
+   "رَ + بَ",
+   "رَبْ + بَ",
+   "رْ + بَّ",
+   "رَ + بْ"
+  ],
+  "answer": 1,
+  "explanation": "Şeddeli harf önce cezimli (رَبْ), sonra kendi harekesiyle (بَ) okunur."
+ },
+ {
+  "id": "KK5-T2-23",
+  "level": "Zor",
+  "topic": "KK.5.2.1",
+  "outcome": "Cezimi ve şeddeyi telaffuz edebilme",
+  "sayfa": "58",
+  "question": "Aşağıdaki kelimelerin hangisinde hem cezim hem şedde vardır?",
+  "options": [
+   "قُلْ",
+   "رَبَّ",
+   "مِنْ",
+   "يُكَذِّبْ"
+  ],
+  "answer": 3,
+  "explanation": "يُكَذِّبْ kelimesinde ذ şeddeli, ب cezimlidir: yü-kez-zib."
+ },
+ {
+  "id": "KK5-T2-24",
+  "level": "Zor",
+  "topic": "KK.5.2.2",
+  "outcome": "Tenvini telaffuz edebilme",
+  "sayfa": "60",
+  "question": "Aşağıdakilerin hangisinde iki üstün elif desteği olmadan yazılmıştır?",
+  "options": [
+   "بَشَرًا",
+   "وَلَدًا",
+   "حَسَنَةً",
+   "اَحَدًا"
+  ],
+  "answer": 2,
+  "explanation": "Yuvarlak te (ة) taşıyan kelimelerde iki üstün elifsiz yazılır: haseneten."
+ },
+ {
+  "id": "KK5-T2-25",
+  "level": "Zor",
+  "topic": "KK.5.2.2",
+  "outcome": "Tenvini telaffuz edebilme",
+  "sayfa": "74",
+  "question": "عَبْدًا kelimesindeki işaretler sağdan sola sırasıyla hangileridir?",
+  "options": [
+   "Üstün + Şedde + İki ötre",
+   "Esre + Cezim + İki esre",
+   "Ötre + Cezim + Üstün",
+   "Üstün + Cezim + İki üstün"
+  ],
+  "answer": 3,
+  "explanation": "ع üstünlü, ب cezimli, د iki üstünlüdür: abden."
+ },
+ {
+  "id": "KK5-T2-26",
+  "level": "Zor",
+  "topic": "KK.5.2.2",
+  "outcome": "Tenvini telaffuz edebilme",
+  "sayfa": "66",
+  "question": "Aynı tenvin ince ve kalın harflerde farklı okunur. Buna göre hangisi doğrudur?",
+  "options": [
+   "بًا “ben”, طًا “tan” okunur.",
+   "كٌ “kun”, صٌ “sün” okunur.",
+   "تٍ “tın”, قٍ “kin” okunur.",
+   "بٌ “ban”, قًا “ken” okunur."
+  ],
+  "answer": 0,
+  "explanation": "İki üstün ince harfte “en”, kalın harfte “an” sesi verir: ben, tan."
+ },
+ {
+  "id": "KK5-T2-27",
+  "level": "Zor",
+  "topic": "KK.5.2.3",
+  "outcome": "Tahiyyat duasının anlamını yorumlayıp bu duayı ezberden okuyabilme",
+  "sayfa": "73",
+  "question": "Tahiyyat duasında aşağıdakilerden hangisine değinilmez?",
+  "options": [
+   "Bütün saygı ve güzel sözlerin Allah’a ait olduğuna",
+   "Kıyamet gününün ne zaman geleceğine",
+   "Allah’ın selam, rahmet ve bereketinin Peygamber’e olmasına",
+   "Allah’tan başka ilah olmadığına"
+  ],
+  "answer": 1,
+  "explanation": "Tahiyyat’ta kıyametin zamanından söz edilmez."
+ },
+ {
+  "id": "KK5-T2-28",
+  "level": "Zor",
+  "topic": "KK.5.2.3",
+  "outcome": "Tahiyyat duasının anlamını yorumlayıp bu duayı ezberden okuyabilme",
+  "sayfa": "69",
+  "question": "Tahiyyat duasında “Selam bize ve Allah’ın salih kullarına olsun.” denmesi hangi davranışı öğretir?",
+  "options": [
+   "Yalnızca kendimiz için dua etmeyi",
+   "Duayı gizli tutmayı",
+   "İyiliği bütün salih insanlar için de istemeyi",
+   "Selamlaşmayı yalnızca namazda yapmayı"
+  ],
+  "answer": 2,
+  "explanation": "Dua, esenliğin bütün salih kullara ulaşmasını dileyerek paylaşmayı öğretir."
+ },
+ {
+  "id": "KK5-T2-29",
+  "level": "Zor",
+  "topic": "KK.5.2.3",
+  "outcome": "Tahiyyat duasının anlamını yorumlayıp bu duayı ezberden okuyabilme",
+  "sayfa": "69",
+  "question": "Hz. Peygamber’in Tahiyyat’ı sahabeye “Kur’an’dan bir sure öğretir gibi” öğretmesi neyi gösterir?",
+  "options": [
+   "Duanın yalnızca bir kez okunacağını",
+   "Duanın namazla ilgisi olmadığını",
+   "Duanın ezberlenmesinin gerekmediğini",
+   "Bu duaya büyük önem verdiğini"
+  ],
+  "answer": 3,
+  "explanation": "Peygamberimiz Tahiyyat’ın doğru öğrenilmesine özen göstermiştir."
+ },
+ {
+  "id": "KK5-T2-30",
+  "level": "Zor",
+  "topic": "KK.5.2.3",
+  "outcome": "Tahiyyat duasının anlamını yorumlayıp bu duayı ezberden okuyabilme",
+  "sayfa": "73",
+  "question": "Tahiyyat duasının son cümlesi hangi kavramla doğrudan ilgilidir?",
+  "options": [
+   "Kelimeişehadet",
+   "İstiğfar",
+   "Tespih",
+   "İstiaze"
+  ],
+  "answer": 0,
+  "explanation": "“Eşhedü en lâ ilâhe illallâh ve eşhedü enne Muhammeden abdühû ve resûlüh” kelimeişehadettir."
+ }
+]
