@@ -1,0 +1,482 @@
+[
+ {
+  "id": "DKAB4-U3-01",
+  "level": "Kolay",
+  "topic": "4.3.1",
+  "outcome": "Bireyin güzel ahlaklı olmasında dinin rolünü fark eder.",
+  "sayfa": "58",
+  "question": "İnsanın iyi veya kötü olarak nitelendirilen huy ve davranışlarına ne denir?",
+  "options": [
+   "Ahlak",
+   "İbadet",
+   "Sevgi",
+   "Vicdan"
+  ],
+  "answer": 0,
+  "explanation": "Huy ve davranışlarımızın bütününe ahlak denir."
+ },
+ {
+  "id": "DKAB4-U3-02",
+  "level": "Kolay",
+  "topic": "4.3.1",
+  "outcome": "Bireyin güzel ahlaklı olmasında dinin rolünü fark eder.",
+  "sayfa": "58",
+  "question": "Müslümanlar için güzel ahlakta en güzel örnek kimdir?",
+  "options": [
+   "Hz. Âdem",
+   "Hz. Muhammed",
+   "Hz. Ebu Bekir",
+   "Hz. Aişe"
+  ],
+  "answer": 1,
+  "explanation": "“Allah’ın Resulü’nde sizin için güzel bir örnek vardır.” (Ahzab, 21)"
+ },
+ {
+  "id": "DKAB4-U3-03",
+  "level": "Kolay",
+  "topic": "4.3.1",
+  "outcome": "Bireyin güzel ahlaklı olmasında dinin rolünü fark eder.",
+  "sayfa": "58",
+  "question": "“Hakkı gözetmek, hak edene hakkını vermek” hangi ahlaki değerin anlamıdır?",
+  "options": [
+   "Sabır",
+   "Merhamet",
+   "Adalet",
+   "Cömertlik"
+  ],
+  "answer": 2,
+  "explanation": "Adalet, hakkı gözetmektir."
+ },
+ {
+  "id": "DKAB4-U3-04",
+  "level": "Kolay",
+  "topic": "4.3.2",
+  "outcome": "İnsani ilişkilerin gelişmesinde sevgi ve saygının önemini ve gerekliliğini savunur.",
+  "sayfa": "61",
+  "question": "Aşağıdakilerden hangisi sevgiyi geliştiren davranışlardan biri değildir?",
+  "options": [
+   "Hediyeleşmek",
+   "Selamlaşmak",
+   "Güler yüzlü olmak",
+   "Kavga etmek"
+  ],
+  "answer": 3,
+  "explanation": "Kavga etmek sevgiyi zayıflatır; diğerleri sevgiyi besler."
+ },
+ {
+  "id": "DKAB4-U3-05",
+  "level": "Kolay",
+  "topic": "4.3.2",
+  "outcome": "İnsani ilişkilerin gelişmesinde sevgi ve saygının önemini ve gerekliliğini savunur.",
+  "sayfa": "62",
+  "question": "İnsanlarla saygılı ilişkiler genellikle hangi davranışla başlar?",
+  "options": [
+   "Selamlaşma",
+   "Hediye isteme",
+   "Şikâyet etme",
+   "Susma"
+  ],
+  "answer": 0,
+  "explanation": "Saygılı ilişkiler ağı selamlaşmayla başlar."
+ },
+ {
+  "id": "DKAB4-U3-06",
+  "level": "Kolay",
+  "topic": "4.3.2",
+  "outcome": "İnsani ilişkilerin gelişmesinde sevgi ve saygının önemini ve gerekliliğini savunur.",
+  "sayfa": "66",
+  "question": "Akrabalık bağlarını yaşatmak ve akrabalarla iyi ilişkiler kurmak hangi kavramla ifade edilir?",
+  "options": [
+   "Ahlak",
+   "Sılayırahim",
+   "Adalet",
+   "Cömertlik"
+  ],
+  "answer": 1,
+  "explanation": "Sılayırahim, akrabalık bağlarını yaşatmaktır."
+ },
+ {
+  "id": "DKAB4-U3-07",
+  "level": "Kolay",
+  "topic": "4.3.2",
+  "outcome": "İnsani ilişkilerin gelişmesinde sevgi ve saygının önemini ve gerekliliğini savunur.",
+  "sayfa": "71",
+  "question": "Bilgimizi ve görgümüzü geliştiren, hayatımıza rehberlik eden kişiler kimlerdir?",
+  "options": [
+   "Komşularımız",
+   "Kuzenlerimiz",
+   "Öğretmenlerimiz",
+   "Oyun arkadaşlarımız"
+  ],
+  "answer": 2,
+  "explanation": "Öğretmenler hayatımıza rehberlik eder."
+ },
+ {
+  "id": "DKAB4-U3-08",
+  "level": "Kolay",
+  "topic": "4.3.3",
+  "outcome": "Fatiha suresini okur, anlamını söyler.",
+  "sayfa": "72",
+  "question": "Kur’an-ı Kerim’in ilk suresi hangisidir?",
+  "options": [
+   "Kevser",
+   "Nâs",
+   "İhlas",
+   "Fatiha"
+  ],
+  "answer": 3,
+  "explanation": "Kur’an Fatiha suresiyle başlar."
+ },
+ {
+  "id": "DKAB4-U3-09",
+  "level": "Kolay",
+  "topic": "4.3.3",
+  "outcome": "Fatiha suresini okur, anlamını söyler.",
+  "sayfa": "72",
+  "question": "Fatiha suresi besmeleyle birlikte kaç ayettir?",
+  "options": [
+   "Yedi",
+   "Beş",
+   "Dört",
+   "On"
+  ],
+  "answer": 0,
+  "explanation": "Fatiha besmeleyle birlikte yedi ayettir."
+ },
+ {
+  "id": "DKAB4-U3-10",
+  "level": "Kolay",
+  "topic": "4.3.3",
+  "outcome": "Fatiha suresini okur, anlamını söyler.",
+  "sayfa": "72",
+  "question": "Namazların her rekâtında okunan sure hangisidir?",
+  "options": [
+   "Bakara",
+   "Fatiha",
+   "Fil",
+   "Kevser"
+  ],
+  "answer": 1,
+  "explanation": "Fatiha suresi namazların her rekâtında okunur."
+ },
+ {
+  "id": "DKAB4-U3-11",
+  "level": "Orta",
+  "topic": "4.3.1",
+  "outcome": "Bireyin güzel ahlaklı olmasında dinin rolünü fark eder.",
+  "sayfa": "58",
+  "question": "“Ben güzel ahlakı tamamlamak için gönderildim.” hadisi neyi anlatır?",
+  "options": [
+   "Peygamberimizin güzel ahlakın tamamlayıcısı olduğunu",
+   "Ahlakın önemsiz olduğunu",
+   "Yalnızca ibadetin yeterli olduğunu",
+   "Ahlakın sonradan kazanılamayacağını"
+  ],
+  "answer": 0,
+  "explanation": "Hz. Muhammed, peygamberlerle gelen güzel ahlak zincirinin son halkasıdır."
+ },
+ {
+  "id": "DKAB4-U3-12",
+  "level": "Orta",
+  "topic": "4.3.1",
+  "outcome": "Bireyin güzel ahlaklı olmasında dinin rolünü fark eder.",
+  "sayfa": "58",
+  "question": "Dinin en temel amacı aşağıdakilerden hangisidir?",
+  "options": [
+   "İnsanları zengin etmek",
+   "Yalnızca kuralları ezberletmek",
+   "Allah’a imandan sonra güzel işlerle ahlakı güzelleştirmek",
+   "İnsanları birbirinden ayırmak"
+  ],
+  "answer": 2,
+  "explanation": "Dinin temel amacı iman ettikten sonra güzel işler yaparak ahlakı güzelleştirmektir."
+ },
+ {
+  "id": "DKAB4-U3-13",
+  "level": "Orta",
+  "topic": "4.3.1",
+  "outcome": "Bireyin güzel ahlaklı olmasında dinin rolünü fark eder.",
+  "sayfa": "59",
+  "question": "“…Sabrederek ve namaz kılarak Allah’tan yardım dileyin…” (Bakara, 153) ayetinde hangi ahlaki değer öne çıkar?",
+  "options": [
+   "Adalet",
+   "Cömertlik",
+   "Doğruluk",
+   "Sabır"
+  ],
+  "answer": 3,
+  "explanation": "Ayet sabrı ve namazı yardım dilemenin yolu olarak gösterir."
+ },
+ {
+  "id": "DKAB4-U3-14",
+  "level": "Orta",
+  "topic": "4.3.2",
+  "outcome": "İnsani ilişkilerin gelişmesinde sevgi ve saygının önemini ve gerekliliğini savunur.",
+  "sayfa": "60",
+  "question": "Kişinin varlıklara ölçülü, özenli ve dikkatli davranarak değer vermesine ne denir?",
+  "options": [
+   "Sevgi",
+   "Saygı",
+   "Huy",
+   "Fedakârlık"
+  ],
+  "answer": 1,
+  "explanation": "Saygı, ölçülü ve özenli davranarak değer vermektir."
+ },
+ {
+  "id": "DKAB4-U3-15",
+  "level": "Orta",
+  "topic": "4.3.2",
+  "outcome": "İnsani ilişkilerin gelişmesinde sevgi ve saygının önemini ve gerekliliğini savunur.",
+  "sayfa": "62",
+  "question": "“Size bir selam verildiği zaman, ondan daha güzeliyle veya aynı selamla karşılık verin…” ayeti hangi surededir?",
+  "options": [
+   "Nisa",
+   "Fatiha",
+   "Kalem",
+   "Nahl"
+  ],
+  "answer": 0,
+  "explanation": "Nisa suresi 86. ayet."
+ },
+ {
+  "id": "DKAB4-U3-16",
+  "level": "Orta",
+  "topic": "4.3.2",
+  "outcome": "İnsani ilişkilerin gelişmesinde sevgi ve saygının önemini ve gerekliliğini savunur.",
+  "sayfa": "64",
+  "question": "“Küçüğüne merhamet etmeyen, büyüğüne saygı göstermeyen bizden değildir.” hadisi en çok hangi ilişkiyle ilgilidir?",
+  "options": [
+   "İnsanın çevreyle ilişkisi",
+   "Komşunun eşyayla ilişkisi",
+   "Küçüklerle büyüklerin, örneğin kardeşlerin ilişkisi",
+   "Öğretmenin okulla ilişkisi"
+  ],
+  "answer": 2,
+  "explanation": "Hadis küçüklere sevgiyi, büyüklere saygıyı öğütler."
+ },
+ {
+  "id": "DKAB4-U3-17",
+  "level": "Orta",
+  "topic": "4.3.2",
+  "outcome": "İnsani ilişkilerin gelişmesinde sevgi ve saygının önemini ve gerekliliğini savunur.",
+  "sayfa": "68",
+  "question": "Aşağıdakilerden hangisi komşuluk ilişkilerini yıpratır?",
+  "options": [
+   "Hâl hatır sormak",
+   "İkramda bulunmak",
+   "Selam vermek",
+   "Gece gürültü yapmak"
+  ],
+  "answer": 3,
+  "explanation": "Gürültü yapmak komşuyu rahatsız eder."
+ },
+ {
+  "id": "DKAB4-U3-18",
+  "level": "Orta",
+  "topic": "4.3.2",
+  "outcome": "İnsani ilişkilerin gelişmesinde sevgi ve saygının önemini ve gerekliliğini savunur.",
+  "sayfa": "70",
+  "question": "“Kişi, arkadaşından bellidir.” atasözü bize ne öğütler?",
+  "options": [
+   "Arkadaş seçiminde dikkatli olmayı",
+   "Hiç arkadaş edinmemeyi",
+   "Çok sayıda arkadaş bulmayı",
+   "Arkadaşlarla yarışmayı"
+  ],
+  "answer": 0,
+  "explanation": "Arkadaşlarımız davranışlarımızı etkiler; güzel huylu arkadaş seçmeliyiz."
+ },
+ {
+  "id": "DKAB4-U3-19",
+  "level": "Orta",
+  "topic": "4.3.3",
+  "outcome": "Fatiha suresini okur, anlamını söyler.",
+  "sayfa": "72",
+  "question": "“Fatiha” kelimesinin anlamı nedir?",
+  "options": [
+   "Kapatmak",
+   "Açmak, başlamak",
+   "Övmek",
+   "Bağışlamak"
+  ],
+  "answer": 1,
+  "explanation": "Fatiha “açmak, açıklığa kavuşturmak, başlamak” demektir."
+ },
+ {
+  "id": "DKAB4-U3-20",
+  "level": "Orta",
+  "topic": "4.3.3",
+  "outcome": "Fatiha suresini okur, anlamını söyler.",
+  "sayfa": "72",
+  "question": "“Mâliki yevmiddîn” ayetinin anlamı nedir?",
+  "options": [
+   "Bizleri doğru yola ilet.",
+   "O, Rahman ve Rahîm’dir.",
+   "Hesap gününün sahibidir.",
+   "Rahman ve Rahîm olan Allah’ın adıyla."
+  ],
+  "answer": 2,
+  "explanation": "Mâlik sahip, yevmiddîn hesap günü demektir."
+ },
+ {
+  "id": "DKAB4-U3-21",
+  "level": "Zor",
+  "topic": "4.3.1",
+  "outcome": "Bireyin güzel ahlaklı olmasında dinin rolünü fark eder.",
+  "sayfa": "59",
+  "question": "“İman edip yararlı iş yapanlara gelince onlar da cennetliktirler…” (Bakara, 82) ayetinden hangi sonuca ulaşılır?",
+  "options": [
+   "Yalnızca iman yeterlidir; davranış önemsizdir.",
+   "Güzel davranışlar imandan ayrı düşünülmez.",
+   "Cennet yalnızca zenginlere aittir.",
+   "Ahlak sadece okulda önemlidir."
+  ],
+  "answer": 1,
+  "explanation": "Ayet iman ile güzel işleri birlikte anar; din güzel ahlakı ister."
+ },
+ {
+  "id": "DKAB4-U3-22",
+  "level": "Zor",
+  "topic": "4.3.1",
+  "outcome": "Bireyin güzel ahlaklı olmasında dinin rolünü fark eder.",
+  "sayfa": "58–59",
+  "question": "Aşağıdakilerden hangisi dinin güzel ahlaka yol göstermesine örnek değildir?",
+  "options": [
+   "Doğruluğu emretmesi",
+   "Yalanı yasaklaması",
+   "Merhameti öğütlemesi",
+   "Kibirlenmeyi övmesi"
+  ],
+  "answer": 3,
+  "explanation": "Din kibri yasaklar; doğruluk ve merhameti emreder."
+ },
+ {
+  "id": "DKAB4-U3-23",
+  "level": "Zor",
+  "topic": "4.3.2",
+  "outcome": "İnsani ilişkilerin gelişmesinde sevgi ve saygının önemini ve gerekliliğini savunur.",
+  "sayfa": "61",
+  "question": "“Sizden biri, kendisi için istediğini kardeşi için de istemedikçe gerçek anlamda iman etmiş olamaz.” hadisine göre saygının ölçütü nedir?",
+  "options": [
+   "Kendimiz için istediğimiz iyiliği başkası için de istemek",
+   "Yalnızca büyüklere saygı göstermek",
+   "Başkalarından saygı beklemek",
+   "Sadece tanıdıklara iyi davranmak"
+  ],
+  "answer": 0,
+  "explanation": "Saygının temel ölçütü, kendimiz için istediğimizi başkası için de istemektir."
+ },
+ {
+  "id": "DKAB4-U3-24",
+  "level": "Zor",
+  "topic": "4.3.2",
+  "outcome": "İnsani ilişkilerin gelişmesinde sevgi ve saygının önemini ve gerekliliğini savunur.",
+  "sayfa": "62",
+  "question": "“Sevgi ve saygı, bir duvarın taşlarını sağlamlaştıran harç gibidir.” Bu benzetmenin ana düşüncesi nedir?",
+  "options": [
+   "Duvar yapımında harç kullanılmalıdır.",
+   "Sevgi ve saygı yalnızca ailede önemlidir.",
+   "Sevgi ve saygı insanların birlik ve beraberliğini güçlendirir.",
+   "Saygı sevgiden daha önemlidir."
+  ],
+  "answer": 2,
+  "explanation": "Harç taşları bir arada tuttuğu gibi sevgi ve saygı da insanları bir arada tutar."
+ },
+ {
+  "id": "DKAB4-U3-25",
+  "level": "Zor",
+  "topic": "4.3.2",
+  "outcome": "İnsani ilişkilerin gelişmesinde sevgi ve saygının önemini ve gerekliliğini savunur.",
+  "sayfa": "68",
+  "question": "Hz. Aişe ikramda önce hangi komşudan başlayacağını sorunca Peygamberimiz ne cevap vermiştir?",
+  "options": [
+   "En zengin olandan",
+   "Kapısı sana en yakın olandan",
+   "En yaşlı olandan",
+   "Akraban olandan"
+  ],
+  "answer": 1,
+  "explanation": "“Kapısı sana en yakın olandan.” (Buhari, “Hibe”, 16)"
+ },
+ {
+  "id": "DKAB4-U3-26",
+  "level": "Zor",
+  "topic": "4.3.2",
+  "outcome": "İnsani ilişkilerin gelişmesinde sevgi ve saygının önemini ve gerekliliğini savunur.",
+  "sayfa": "65",
+  "question": "Bir arkadaşınız, yaşlı bir kişiyle alay edilen bir videoyu size gülme simgeleriyle gönderdi. En uygun davranış hangisidir?",
+  "options": [
+   "Videoyu başka arkadaşlara da göndermek",
+   "Videoya gülme simgesiyle cevap vermek",
+   "Hiçbir şey yapmadan videoyu saklamak",
+   "Videoyu yaymamak ve arkadaşına bunun saygısızlık olduğunu nazikçe söylemek"
+  ],
+  "answer": 3,
+  "explanation": "Güzel ahlak ilkeleri internette de geçerlidir; incitici paylaşımlara ortak olmayız."
+ },
+ {
+  "id": "DKAB4-U3-27",
+  "level": "Zor",
+  "topic": "4.3.2",
+  "outcome": "İnsani ilişkilerin gelişmesinde sevgi ve saygının önemini ve gerekliliğini savunur.",
+  "sayfa": "70",
+  "question": "Hucurat suresi 11–12. ayetlerde arkadaşlık ve insan ilişkileri için verilen öğütlerden hangisi yoktur?",
+  "options": [
+   "Alay etmemek",
+   "Kötü lakap takmamak",
+   "Dedikodu yapmamak",
+   "Arkadaşla hiç tartışmamak"
+  ],
+  "answer": 3,
+  "explanation": "Ayetlerde alay, kötü lakap, kötü zan, kusur araştırma ve dedikodu yasaklanır."
+ },
+ {
+  "id": "DKAB4-U3-28",
+  "level": "Zor",
+  "topic": "4.3.3",
+  "outcome": "Fatiha suresini okur, anlamını söyler.",
+  "sayfa": "76",
+  "question": "I. Bismillâhirraḥmânirraḥîm  II. Elḥamdülillâhi rabbilâlemîn  III. Erraḥmânirraḥîm  IV. Mâliki yevmiddîn  V. İyyâke na’budü ve iyyâke nesteîn  VI. Sırâtalleẕîne en’amte aleyhim…  VII. İhdinassırâtalmüstaḳîm — Hangi ikisinin yeri değişirse sıra doğru olur?",
+  "options": [
+   "I. ve II.",
+   "III. ve IV.",
+   "VI. ve VII.",
+   "V. ve VI."
+  ],
+  "answer": 2,
+  "explanation": "“İhdinassırâtalmüstaḳîm” 6., “Sırâtalleẕîne…” 7. ayettir."
+ },
+ {
+  "id": "DKAB4-U3-29",
+  "level": "Zor",
+  "topic": "4.3.3",
+  "outcome": "Fatiha suresini okur, anlamını söyler.",
+  "sayfa": "72",
+  "question": "“İyyâke na’budü ve iyyâke nesteîn” ayetini okuyan Müslüman neye söz vermiş olur?",
+  "options": [
+   "Yalnızca Allah’a kulluk edip yalnızca O’ndan yardım isteyeceğine",
+   "Her gün oruç tutacağına",
+   "Hesap gününün olmadığına",
+   "Yalnızca kendi gücüne güveneceğine"
+  ],
+  "answer": 0,
+  "explanation": "Anlamı: “Yalnızca sana kulluk eder ve yalnızca senden yardım dileriz.”"
+ },
+ {
+  "id": "DKAB4-U3-30",
+  "level": "Zor",
+  "topic": "4.3.3",
+  "outcome": "Fatiha suresini okur, anlamını söyler.",
+  "sayfa": "77",
+  "question": "Fatiha suresinde Yüce Allah’ın aşağıdaki isimlerinden hangisi geçmez?",
+  "options": [
+   "Rab",
+   "Rahman",
+   "Mâlik",
+   "Halık"
+  ],
+  "answer": 3,
+  "explanation": "Fatiha’da Allah; Rab, Rahman, Rahîm ve Mâlik isimleriyle anılır."
+ }
+]
