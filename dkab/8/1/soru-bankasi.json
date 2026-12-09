@@ -1,0 +1,482 @@
+[
+ {
+  "id": "DKAB8-U1-01",
+  "level": "Kolay",
+  "topic": "8.1.1",
+  "outcome": "Kader ve kaza inancını ayet ve hadislerle açıklar.",
+  "sayfa": "12",
+  "question": "Allah’ın sonsuz ilmi ve kudretiyle başlangıçtan sona evrende gerçekleşecek her şeyi takdir etmesine ne ad verilir?",
+  "options": [
+   "Kader",
+   "Kaza",
+   "Tevekkül",
+   "Rızık"
+  ],
+  "answer": 0,
+  "explanation": "Kader, Allah’ın evrende olacak her şeyi bilmesi, bir ölçü ve plana göre takdir etmesidir."
+ },
+ {
+  "id": "DKAB8-U1-02",
+  "level": "Kolay",
+  "topic": "8.1.1",
+  "outcome": "Kader ve kaza inancını ayet ve hadislerle açıklar.",
+  "sayfa": "12",
+  "question": "Ezelde takdir edilen şeyin, zamanı ve yeri geldiğinde Allah tarafından yaratılmasına ne denir?",
+  "options": [
+   "Kader",
+   "Kaza",
+   "Ecel",
+   "Sünnetullah"
+  ],
+  "answer": 1,
+  "explanation": "Kaza, takdir edilenin zamanı ve yeri gelince yaratılmasıdır."
+ },
+ {
+  "id": "DKAB8-U1-03",
+  "level": "Kolay",
+  "topic": "8.1.1",
+  "outcome": "Kader ve kaza inancını ayet ve hadislerle açıklar.",
+  "sayfa": "15",
+  "question": "Allah’ın evrendeki uyum ve düzeni sağlamak için koyduğu yasalara ne ad verilir?",
+  "options": [
+   "Tevekkül",
+   "Cüzi irade",
+   "Sünnetullah",
+   "Rızık"
+  ],
+  "answer": 2,
+  "explanation": "Bu yasalara sünnetullah veya âdetullah denir."
+ },
+ {
+  "id": "DKAB8-U1-04",
+  "level": "Kolay",
+  "topic": "8.1.2",
+  "outcome": "İnsanın ilmi, iradesi, sorumluluğu ile kader arasında ilişki kurar.",
+  "sayfa": "18",
+  "question": "Allah tarafından insana verilen sınırlı özgürlüğe ve tercih etme kabiliyetine ne denir?",
+  "options": [
+   "Külli irade",
+   "Kudret",
+   "Kader",
+   "Cüzi irade"
+  ],
+  "answer": 3,
+  "explanation": "Cüzi irade insanın sınırlı tercih özgürlüğüdür; külli irade Allah’ın sınırsız iradesidir."
+ },
+ {
+  "id": "DKAB8-U1-05",
+  "level": "Kolay",
+  "topic": "8.1.3",
+  "outcome": "Kaza ve kader ile ilgili kavramları analiz eder.",
+  "sayfa": "21",
+  "question": "Ömrün sona erdiği ana ne ad verilir?",
+  "options": [
+   "Ecel",
+   "Rızık",
+   "Kaza",
+   "Başarı"
+  ],
+  "answer": 0,
+  "explanation": "Ömür doğumdan ölüme kadar geçen süre, ecel ise ömrün sona erdiği andır."
+ },
+ {
+  "id": "DKAB8-U1-06",
+  "level": "Kolay",
+  "topic": "8.1.3",
+  "outcome": "Kaza ve kader ile ilgili kavramları analiz eder.",
+  "sayfa": "24",
+  "question": "Kişinin üzerine düşeni yapıp önlemini aldıktan sonra Allah’a güvenip sonucu O’ndan beklemesine ne denir?",
+  "options": [
+   "Kısmet",
+   "Tevekkül",
+   "Talih",
+   "Ecel"
+  ],
+  "answer": 1,
+  "explanation": "Tevekkül; güvenmek, dayanmak anlamına gelir ve önce tedbiri gerektirir."
+ },
+ {
+  "id": "DKAB8-U1-07",
+  "level": "Kolay",
+  "topic": "8.1.5",
+  "outcome": "Hz. Musa’nın (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "30",
+  "question": "Hz. Musa hangi ülkede dünyaya gelmiştir?",
+  "options": [
+   "Mısır",
+   "Medyen",
+   "Filistin",
+   "Yemen"
+  ],
+  "answer": 0,
+  "explanation": "Hz. Musa, Firavun’un hüküm sürdüğü Mısır’da doğmuştur."
+ },
+ {
+  "id": "DKAB8-U1-08",
+  "level": "Kolay",
+  "topic": "8.1.5",
+  "outcome": "Hz. Musa’nın (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "31",
+  "question": "Hz. Musa’nın, Firavun’a karşı mücadelesinde kendisine yardımcı olması için Allah’a dua ettiği kardeşi kimdir?",
+  "options": [
+   "Hz. Şuayb",
+   "Hz. Yusuf",
+   "Hz. Harun",
+   "Hz. İbrahim"
+  ],
+  "answer": 2,
+  "explanation": "Hz. Musa, daha açık konuşan kardeşi Hz. Harun’un yardımcı olarak gönderilmesini istemiştir (Kasas, 34)."
+ },
+ {
+  "id": "DKAB8-U1-09",
+  "level": "Kolay",
+  "topic": "8.1.6",
+  "outcome": "Ayetelkürsi’yi okur, anlamını söyler.",
+  "sayfa": "35",
+  "question": "Ayetelkürsi Kur’an-ı Kerim’de nerede yer alır?",
+  "options": [
+   "Âl-i İmran suresinin 159. ayeti",
+   "Nisa suresinin 135. ayeti",
+   "Mülk suresinin 3. ayeti",
+   "Bakara suresinin 255. ayeti"
+  ],
+  "answer": 3,
+  "explanation": "Ayetelkürsi, Bakara suresinin 255. ayetidir."
+ },
+ {
+  "id": "DKAB8-U1-10",
+  "level": "Kolay",
+  "topic": "8.1.6",
+  "outcome": "Ayetelkürsi’yi okur, anlamını söyler.",
+  "sayfa": "35",
+  "question": "Ayetelkürsi adını içinde geçen hangi kelimeden almıştır?",
+  "options": [
+   "Kürsi",
+   "Hay",
+   "Kayyum",
+   "Azîm"
+  ],
+  "answer": 0,
+  "explanation": "Ayet, içinde “kürsi” kelimesi geçtiği için bu adı almıştır."
+ },
+ {
+  "id": "DKAB8-U1-11",
+  "level": "Orta",
+  "topic": "8.1.1",
+  "outcome": "Kader ve kaza inancını ayet ve hadislerle açıklar.",
+  "sayfa": "15",
+  "question": "Su döngüsü, çekim yasası ve ısınan metallerin genleşmesi hangi tür yasalara örnektir?",
+  "options": [
+   "Biyolojik yasalar",
+   "Toplumsal yasalar",
+   "Fiziksel yasalar",
+   "Ahlaki yasalar"
+  ],
+  "answer": 2,
+  "explanation": "Madde ve enerjinin hareketi ve değişimiyle ilgili yasalar fiziksel yasalardır."
+ },
+ {
+  "id": "DKAB8-U1-12",
+  "level": "Orta",
+  "topic": "8.1.1",
+  "outcome": "Kader ve kaza inancını ayet ve hadislerle açıklar.",
+  "sayfa": "17",
+  "question": "“Adaletin olmadığı yerde barış ve huzur olmaz.” ifadesi sünnetullahın hangi türüyle ilgilidir?",
+  "options": [
+   "Fiziksel yasalar",
+   "Toplumsal yasalar",
+   "Biyolojik yasalar",
+   "Kimyasal yasalar"
+  ],
+  "answer": 1,
+  "explanation": "Toplumların düzeniyle ilgili sebep-sonuç ilişkileri toplumsal yasalardır; adalet bunların temelindedir."
+ },
+ {
+  "id": "DKAB8-U1-13",
+  "level": "Orta",
+  "topic": "8.1.2",
+  "outcome": "İnsanın ilmi, iradesi, sorumluluğu ile kader arasında ilişki kurar.",
+  "sayfa": "18",
+  "question": "Aşağıdakilerden hangisi külli irade kapsamında değerlendirilir?",
+  "options": [
+   "Ders çalışmaya karar vermek",
+   "Arkadaşına yardım etmek",
+   "Hangi anne babadan doğacağımız",
+   "Namaz kılmak"
+  ],
+  "answer": 2,
+  "explanation": "Nerede ve hangi anne babadan doğacağımız irademiz dışındadır; diğerleri cüzi iradeyle yapılır."
+ },
+ {
+  "id": "DKAB8-U1-14",
+  "level": "Orta",
+  "topic": "8.1.2",
+  "outcome": "İnsanın ilmi, iradesi, sorumluluğu ile kader arasında ilişki kurar.",
+  "sayfa": "19",
+  "question": "İnsanın davranışlarından sorumlu tutulmasının temel sebebi aşağıdakilerden hangisidir?",
+  "options": [
+   "Akıl ve irade sahibi olması",
+   "Uzun yaşaması",
+   "Zengin olması",
+   "Güçlü bir bedene sahip olması"
+  ],
+  "answer": 0,
+  "explanation": "İnsan akıl ve irade sahibi olduğu için tercihlerinden sorumludur."
+ },
+ {
+  "id": "DKAB8-U1-15",
+  "level": "Orta",
+  "topic": "8.1.3",
+  "outcome": "Kaza ve kader ile ilgili kavramları analiz eder.",
+  "sayfa": "23",
+  "question": "Rızıkla ilgili aşağıdaki davranışlardan hangisi doğru kader anlayışıyla bağdaşır?",
+  "options": [
+   "Çalışmadan rızkın gelmesini beklemek",
+   "Helal yoldan emek vererek kazanmak",
+   "Dilenerek geçinmek",
+   "Şans oyunlarıyla kazanç aramak"
+  ],
+  "answer": 1,
+  "explanation": "İslam rızkın helal yoldan, alın teri ve emekle kazanılmasını ister."
+ },
+ {
+  "id": "DKAB8-U1-16",
+  "level": "Orta",
+  "topic": "8.1.3",
+  "outcome": "Kaza ve kader ile ilgili kavramları analiz eder.",
+  "sayfa": "28",
+  "question": "Hastalandığında “Kaderimde ne varsa o olur.” diyerek tedaviyi ihmal eden kişi için ne söylenebilir?",
+  "options": [
+   "Doğru bir tevekkül örneği göstermiştir.",
+   "Sağlığını korumakla sorumlu olduğu hâlde bu sorumluluğu ihmal etmiştir.",
+   "Hz. Peygamber’in tavsiyesine uymuştur.",
+   "Külli iradeyi doğru anlamıştır."
+  ],
+  "answer": 1,
+  "explanation": "Hz. Peygamber “Tedavi olunuz.” buyurmuştur; tedaviyi ihmal etmek doğru kader anlayışıyla bağdaşmaz."
+ },
+ {
+  "id": "DKAB8-U1-17",
+  "level": "Orta",
+  "topic": "8.1.4",
+  "outcome": "Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular.",
+  "sayfa": "25",
+  "question": "“Bir şey olmaz, olursa da alın yazısı.” diyerek gerekli güvenlik önlemlerini almayan bir işveren için hangisi söylenebilir?",
+  "options": [
+   "Sorumluluktan kurtulmuştur.",
+   "Doğru tevekkül etmiştir.",
+   "Yanlış bir kader anlayışıyla sorumluluğunu ihmal etmiştir.",
+   "Sünnetullaha uygun davranmıştır."
+  ],
+  "answer": 2,
+  "explanation": "İhmal sonucu yaşanan iş kazaları kadere bağlanamaz; yasal ve manevi sorumluluk sürer."
+ },
+ {
+  "id": "DKAB8-U1-18",
+  "level": "Orta",
+  "topic": "8.1.4",
+  "outcome": "Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular.",
+  "sayfa": "25",
+  "question": "Hz. Peygamber’in “Önce onu (deveni) bağla, sonra Allah’a tevekkül et!” sözü aşağıdakilerden hangisini vurgular?",
+  "options": [
+   "Önce tedbir alınıp sonra Allah’a güvenilmesi gerektiğini",
+   "Yalnızca dua etmenin yeterli olduğunu",
+   "Tedbir almanın gereksiz olduğunu",
+   "Hayvanlara iyi bakılması gerektiğini"
+  ],
+  "answer": 0,
+  "explanation": "Gerçek tevekkül önce tedbir almak, sonra sonucu Allah’tan beklemektir."
+ },
+ {
+  "id": "DKAB8-U1-19",
+  "level": "Orta",
+  "topic": "8.1.5",
+  "outcome": "Hz. Musa’nın (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "32",
+  "question": "Aşağıdakilerden hangisi Hz. Musa’nın Allah’ın izniyle gösterdiği mucizelerden biridir?",
+  "options": [
+   "Ateşin onu yakmaması",
+   "Asasının yılana dönüşmesi",
+   "Ayın ikiye bölünmesi",
+   "Kuşlarla konuşması"
+  ],
+  "answer": 1,
+  "explanation": "Hz. Musa’nın asası yılana dönüşmüş, koynundan çıkardığı eli parlamıştır."
+ },
+ {
+  "id": "DKAB8-U1-20",
+  "level": "Orta",
+  "topic": "8.1.6",
+  "outcome": "Ayetelkürsi’yi okur, anlamını söyler.",
+  "sayfa": "34",
+  "question": "Ayetelkürsi’de geçen “Hay” ve “Kayyum” isimlerinin anlamı hangisinde doğru verilmiştir?",
+  "options": [
+   "Hay: Her şeyi bilen – Kayyum: Rızık veren",
+   "Hay: Yüce olan – Kayyum: Bağışlayan",
+   "Hay: Güç yetiren – Kayyum: Merhamet eden",
+   "Hay: Daima diri olan – Kayyum: Bütün varlığın idaresini yürüten"
+  ],
+  "answer": 3,
+  "explanation": "Hay daima diri olan, Kayyum bütün varlığın idaresini yürüten demektir."
+ },
+ {
+  "id": "DKAB8-U1-21",
+  "level": "Zor",
+  "topic": "8.1.1",
+  "outcome": "Kader ve kaza inancını ayet ve hadislerle açıklar.",
+  "sayfa": "12",
+  "question": "“Sabahı aydınlatan O’dur. Ve O; geceyi dinlenme zamanı, Güneş’i ve Ay’ı birer hesap ölçüsü kılmıştır. İşte bu, aziz ve alim olan Allah’ın takdiridir.” (Enam, 96) ayeti aşağıdakilerden hangisini vurgular?",
+  "options": [
+   "Evrendeki düzenin tesadüfen oluştuğunu",
+   "İnsan iradesinin sınırsız olduğunu",
+   "Kaza kavramının günlük dildeki kullanımını",
+   "Evrendeki ölçü ve düzenin Allah’ın takdiriyle gerçekleştiğini"
+  ],
+  "answer": 3,
+  "explanation": "Ayet, gece-gündüz ve gök cisimlerindeki ölçünün Allah’ın takdiri (kader) olduğunu bildirir."
+ },
+ {
+  "id": "DKAB8-U1-22",
+  "level": "Zor",
+  "topic": "8.1.2",
+  "outcome": "İnsanın ilmi, iradesi, sorumluluğu ile kader arasında ilişki kurar.",
+  "sayfa": "19",
+  "question": "Allah’ın, insanın hangi davranışı seçeceğini önceden bilmesiyle ilgili aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Bu bilgi insanı o davranışı yapmaya zorlar.",
+   "İnsan bu yüzden yaptıklarından sorumlu değildir.",
+   "Bu bilginin kişinin tercihi üzerinde etkisi yoktur; insan kendi iradesiyle seçer.",
+   "Allah insanın seçimlerini önceden bilmez."
+  ],
+  "answer": 2,
+  "explanation": "Allah’ın ilmi kuşatıcıdır ama zorlayıcı değildir; insan iradesiyle seçer, Allah o fiili yaratır."
+ },
+ {
+  "id": "DKAB8-U1-23",
+  "level": "Zor",
+  "topic": "8.1.3",
+  "outcome": "Kaza ve kader ile ilgili kavramları analiz eder.",
+  "sayfa": "21",
+  "question": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+  "options": [
+   "Ömür – Doğumdan ölüme kadar geçen süre",
+   "Ecel – Ömrün sona erdiği an",
+   "Rızık – Allah’ın canlılara verdiği maddi ve manevi nimetler",
+   "Tevekkül – Hiçbir önlem almadan sonucu beklemek"
+  ],
+  "answer": 3,
+  "explanation": "Tevekkül, önce gerekli önlemi alıp sonra Allah’a güvenmektir; önlem almamak tevekküle aykırıdır."
+ },
+ {
+  "id": "DKAB8-U1-24",
+  "level": "Zor",
+  "topic": "8.1.3",
+  "outcome": "Kaza ve kader ile ilgili kavramları analiz eder.",
+  "sayfa": "29",
+  "question": "Hz. Ömer’in veba salgını olan Şam’a girmeyip geri dönmesi ve “Allah’ın bir kaderinden diğer bir kaderine kaçıyoruz.” demesi aşağıdakilerden hangisini gösterir?",
+  "options": [
+   "Tedbir almanın kadere aykırı olmadığını, insanın seçimlerinin sonucunu etkilediğini",
+   "Salgından korunmanın imkânsız olduğunu",
+   "İstişarenin gereksiz olduğunu",
+   "Kadere inanan kişinin tedbir almaması gerektiğini"
+  ],
+  "answer": 0,
+  "explanation": "Hz. Ömer istişare edip tedbir almış; Hz. Peygamber’in hadisi de bu kararı doğrulamıştır."
+ },
+ {
+  "id": "DKAB8-U1-25",
+  "level": "Zor",
+  "topic": "8.1.4",
+  "outcome": "Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular.",
+  "sayfa": "26",
+  "question": "Aşağıdaki sözlerden hangisi kaderle ilgili yanlış bir anlayışı yansıtmaz?",
+  "options": [
+   "“Alnımın yazısı karaymış, ne yapsam olmaz.”",
+   "“Kısmetsizim, çalışsam da başaramam.”",
+   "“Tedbir bizden, takdir Allah’tandır.”",
+   "“Bahtım kara, şansım yok.”"
+  ],
+  "answer": 2,
+  "explanation": "“Tedbir bizden, takdir Allah’tandır.” sözü önce çalışıp sonra tevekkül etmeyi anlatır."
+ },
+ {
+  "id": "DKAB8-U1-26",
+  "level": "Zor",
+  "topic": "8.1.4",
+  "outcome": "Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular.",
+  "sayfa": "27",
+  "question": "Başarı ve başarısızlıkla ilgili aşağıdakilerden hangisi yanlıştır?",
+  "options": [
+   "Başarı planlı ve düzenli çalışmayla elde edilir.",
+   "Başarılı kişi kibre kapılmamalıdır.",
+   "Haksızlıkla elde edilen başarı gerçek başarı sayılmaz.",
+   "Tembellik sonucu oluşan başarısızlık kadere bağlanabilir."
+  ],
+  "answer": 3,
+  "explanation": "Tembellik sonucu oluşan başarısızlığı kadere bağlamak yanlıştır."
+ },
+ {
+  "id": "DKAB8-U1-27",
+  "level": "Zor",
+  "topic": "8.1.5",
+  "outcome": "Hz. Musa’nın (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "30",
+  "question": "Hz. Musa’nın hayatındaki olayların sıralaması hangisinde doğru verilmiştir?",
+  "options": [
+   "Nehre bırakılması → Medyen’e gitmesi → Peygamber olarak seçilmesi → Denizin yarılması",
+   "Medyen’e gitmesi → Nehre bırakılması → Denizin yarılması → Peygamber olarak seçilmesi",
+   "Peygamber olarak seçilmesi → Nehre bırakılması → Medyen’e gitmesi → Denizin yarılması",
+   "Denizin yarılması → Medyen’e gitmesi → Nehre bırakılması → Peygamber olarak seçilmesi"
+  ],
+  "answer": 0,
+  "explanation": "Bebekken nehre bırakıldı, gençliğinde Medyen’e gitti, dönüşte peygamber oldu, sonra deniz yarıldı."
+ },
+ {
+  "id": "DKAB8-U1-28",
+  "level": "Zor",
+  "topic": "8.1.5",
+  "outcome": "Hz. Musa’nın (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "33",
+  "question": "Aşağıdakilerden hangisi Hz. Musa kıssasından çıkarılabilecek ilkelerden biri değildir?",
+  "options": [
+   "Zalim karşısında kararlı ve sabırlı olmak",
+   "Zor durumda Allah’ın yardımına güvenmek",
+   "Hak yolunda yardımlaşmak",
+   "Sorumluluktan kaçanların ödüllendirileceği"
+  ],
+  "answer": 3,
+  "explanation": "Sorumluluktan kaçan İsrailoğulları çölde kırk yıl dolaşmakla cezalandırılmıştır."
+ },
+ {
+  "id": "DKAB8-U1-29",
+  "level": "Zor",
+  "topic": "8.1.6",
+  "outcome": "Ayetelkürsi’yi okur, anlamını söyler.",
+  "sayfa": "35",
+  "question": "Aşağıdakilerden hangisi Hz. Peygamber’in Ayetelkürsi ile ilgili tavsiyelerinden biri değildir?",
+  "options": [
+   "Farz namazlardan sonra okumak",
+   "Sabah ve akşam okumak",
+   "Gece yatarken okumak",
+   "Yalnızca Ramazan ayında okumak"
+  ],
+  "answer": 3,
+  "explanation": "Ayetelkürsi her gün; namazlardan sonra, sabah-akşam ve yatarken okunması tavsiye edilen bir ayettir."
+ },
+ {
+  "id": "DKAB8-U1-30",
+  "level": "Zor",
+  "topic": "8.1.6",
+  "outcome": "Ayetelkürsi’yi okur, anlamını söyler.",
+  "sayfa": "34",
+  "question": "Ayetelkürsi’deki “O’nu ne uyuklama tutar ne de uyku. … Onları görüp gözetmek O’na ağır gelmez.” ifadeleri Allah’ın hangi özelliğini vurgular?",
+  "options": [
+   "Yalnızca gökleri yönettiğini",
+   "Evreni her an koruyup gözettiğini ve bundan yorulmadığını",
+   "Kullarının geçmişini bilmediğini",
+   "Şefaatin izin olmadan da geçerli olduğunu"
+  ],
+  "answer": 1,
+  "explanation": "Allah daima diridir; gökleri ve yeri her an gözetir, bu O’na ağır gelmez."
+ }
+]
