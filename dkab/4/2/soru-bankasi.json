@@ -1,0 +1,482 @@
+[
+ {
+  "id": "DKAB4-U2-01",
+  "level": "Kolay",
+  "topic": "4.2.1",
+  "outcome": "İslam’ın inanç esaslarını sıralar.",
+  "sayfa": "34",
+  "question": "“İnanma, tasdik etme, güvende olma” anlamlarına gelen kavram hangisidir?",
+  "options": [
+   "İman",
+   "İbadet",
+   "Farz",
+   "Cüz"
+  ],
+  "answer": 0,
+  "explanation": "İman; inanmak, doğrulamak ve güvende olmak demektir."
+ },
+ {
+  "id": "DKAB4-U2-02",
+  "level": "Kolay",
+  "topic": "4.2.1",
+  "outcome": "İslam’ın inanç esaslarını sıralar.",
+  "sayfa": "34",
+  "question": "İslam’ın inanç esasları kaç tanedir?",
+  "options": [
+   "Dört",
+   "Altı",
+   "Beş",
+   "Yedi"
+  ],
+  "answer": 1,
+  "explanation": "Allah, melekler, kitaplar, peygamberler, ahiret, kader ve kaza: altı esas."
+ },
+ {
+  "id": "DKAB4-U2-03",
+  "level": "Kolay",
+  "topic": "4.2.1",
+  "outcome": "İslam’ın inanç esaslarını sıralar.",
+  "sayfa": "38",
+  "question": "Kıyamete kadar geçerli olan son ilahi kitap hangisidir?",
+  "options": [
+   "Tevrat",
+   "Zebur",
+   "Kur’an-ı Kerim",
+   "İncil"
+  ],
+  "answer": 2,
+  "explanation": "Bütün insanlığa gönderilen son ilahi kitap Kur’an-ı Kerim’dir."
+ },
+ {
+  "id": "DKAB4-U2-04",
+  "level": "Kolay",
+  "topic": "4.2.1",
+  "outcome": "İslam’ın inanç esaslarını sıralar.",
+  "sayfa": "38",
+  "question": "İlk peygamber kimdir?",
+  "options": [
+   "Hz. Musa",
+   "Hz. İbrahim",
+   "Hz. Muhammed",
+   "Hz. Âdem"
+  ],
+  "answer": 3,
+  "explanation": "İlk insan ve ilk peygamber Hz. Âdem, son peygamber Hz. Muhammed’dir."
+ },
+ {
+  "id": "DKAB4-U2-05",
+  "level": "Kolay",
+  "topic": "4.2.2",
+  "outcome": "İslam’ın şartlarını söyler.",
+  "sayfa": "41",
+  "question": "Aşağıdakilerden hangisi İslam’ın şartlarından biridir?",
+  "options": [
+   "Namaz kılmak",
+   "Meleklere iman",
+   "Ahirete iman",
+   "Kitaplara iman"
+  ],
+  "answer": 0,
+  "explanation": "Diğerleri inanç esaslarıdır; namaz İslam’ın şartlarındandır."
+ },
+ {
+  "id": "DKAB4-U2-06",
+  "level": "Kolay",
+  "topic": "4.2.2",
+  "outcome": "İslam’ın şartlarını söyler.",
+  "sayfa": "44",
+  "question": "Müslümanlar hangi ayda oruç tutar?",
+  "options": [
+   "Şaban",
+   "Ramazan",
+   "Recep",
+   "Muharrem"
+  ],
+  "answer": 1,
+  "explanation": "Bakara 185. ayette ramazan ayında oruç tutulması emredilir."
+ },
+ {
+  "id": "DKAB4-U2-07",
+  "level": "Kolay",
+  "topic": "4.2.2",
+  "outcome": "İslam’ın şartlarını söyler.",
+  "sayfa": "42",
+  "question": "Namaz günde kaç vakit kılınır?",
+  "options": [
+   "İki",
+   "Üç",
+   "Beş",
+   "Yedi"
+  ],
+  "answer": 2,
+  "explanation": "Namaz günde beş vakit kılınan farz ibadettir."
+ },
+ {
+  "id": "DKAB4-U2-08",
+  "level": "Kolay",
+  "topic": "4.2.3",
+  "outcome": "Kur’an-ı Kerim’in iç düzeni ile ilgili kavramları tanımlar.",
+  "sayfa": "47",
+  "question": "Kur’an-ı Kerim’deki her bir cümleye ne denir?",
+  "options": [
+   "Sure",
+   "Cüz",
+   "Hatim",
+   "Ayet"
+  ],
+  "answer": 3,
+  "explanation": "Kur’an’daki her cümleye ayet denir."
+ },
+ {
+  "id": "DKAB4-U2-09",
+  "level": "Kolay",
+  "topic": "4.2.3",
+  "outcome": "Kur’an-ı Kerim’in iç düzeni ile ilgili kavramları tanımlar.",
+  "sayfa": "47",
+  "question": "Kur’an-ı Kerim’de kaç sure vardır?",
+  "options": [
+   "114",
+   "30",
+   "23",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "Kur’an-ı Kerim’de 114 sure bulunur."
+ },
+ {
+  "id": "DKAB4-U2-10",
+  "level": "Kolay",
+  "topic": "4.2.4",
+  "outcome": "Âmentü duasını okur, anlamını söyler.",
+  "sayfa": "51",
+  "question": "“Âmentü” kelimesinin anlamı nedir?",
+  "options": [
+   "Şükrettim",
+   "İnandım",
+   "Sığındım",
+   "Başladım"
+  ],
+  "answer": 1,
+  "explanation": "Âmentü “İnandım.” demektir; duada imanın şartları sıralanır."
+ },
+ {
+  "id": "DKAB4-U2-11",
+  "level": "Orta",
+  "topic": "4.2.1",
+  "outcome": "İslam’ın inanç esaslarını sıralar.",
+  "sayfa": "35",
+  "question": "“Allah’tan başka ilah yoktur. Muhammed, Allah’ın Resulü’dür.” anlamına gelen söz hangisidir?",
+  "options": [
+   "Kelimeişehadet",
+   "Euzübesmele",
+   "Kelimeitevhit",
+   "Tekbir"
+  ],
+  "answer": 2,
+  "explanation": "Lâ ilâhe illallah, Muḥammedürrasulüllâh: kelimeitevhit."
+ },
+ {
+  "id": "DKAB4-U2-12",
+  "level": "Orta",
+  "topic": "4.2.1",
+  "outcome": "İslam’ın inanç esaslarını sıralar.",
+  "sayfa": "36",
+  "question": "Allah’ın bir ve tek olduğuna inanmaya ne ad verilir?",
+  "options": [
+   "Şirk",
+   "Kaza",
+   "Vahiy",
+   "Tevhit"
+  ],
+  "answer": 3,
+  "explanation": "Tevhit Allah’ın birliğine inanmaktır; zıddı şirktir."
+ },
+ {
+  "id": "DKAB4-U2-13",
+  "level": "Orta",
+  "topic": "4.2.1",
+  "outcome": "İslam’ın inanç esaslarını sıralar.",
+  "sayfa": "37–38",
+  "question": "Melekler hakkında aşağıdakilerden hangisi doğrudur?",
+  "options": [
+   "Allah’ın verdiği görevleri eksiksiz yerine getirirler.",
+   "İnsanlar gibi yer içerler.",
+   "Gözle kolayca görülebilirler.",
+   "Yalnızca insanları korumakla görevlidirler."
+  ],
+  "answer": 0,
+  "explanation": "Melekler gözle görülmez; vahiy getirmek, tabiat olayları gibi pek çok görevleri vardır."
+ },
+ {
+  "id": "DKAB4-U2-14",
+  "level": "Orta",
+  "topic": "4.2.1",
+  "outcome": "İslam’ın inanç esaslarını sıralar.",
+  "sayfa": "39",
+  "question": "Dünyadaki söz ve davranışların karşılığının alınacağı, ölümden sonraki hayata ne denir?",
+  "options": [
+   "Kader",
+   "Ahiret",
+   "Kaza",
+   "Vahiy"
+  ],
+  "answer": 1,
+  "explanation": "Ölümden sonraki hayata ahiret denir."
+ },
+ {
+  "id": "DKAB4-U2-15",
+  "level": "Orta",
+  "topic": "4.2.2",
+  "outcome": "İslam’ın şartlarını söyler.",
+  "sayfa": "43",
+  "question": "Mal ile yapılan ve ihtiyaç sahiplerine verilen ibadet hangisidir?",
+  "options": [
+   "Oruç",
+   "Namaz",
+   "Zekât",
+   "Kelimeişehadet"
+  ],
+  "answer": 2,
+  "explanation": "Zekât, dinen zengin olan Müslümanın malının bir kısmını ihtiyaç sahiplerine vermesidir."
+ },
+ {
+  "id": "DKAB4-U2-16",
+  "level": "Orta",
+  "topic": "4.2.2",
+  "outcome": "İslam’ın şartlarını söyler.",
+  "sayfa": "44",
+  "question": "Arafat’ta vakfe yapılarak ve Kâbe tavaf edilerek yerine getirilen ibadet hangisidir?",
+  "options": [
+   "Hac",
+   "Zekât",
+   "Oruç",
+   "Namaz"
+  ],
+  "answer": 0,
+  "explanation": "Hac, imkânı olan Müslümanların belli günlerde yaptığı ibadettir."
+ },
+ {
+  "id": "DKAB4-U2-17",
+  "level": "Orta",
+  "topic": "4.2.2",
+  "outcome": "İslam’ın şartlarını söyler.",
+  "sayfa": "40",
+  "question": "Yapılması kesin olarak istenen, terk edilmesi günah olan dinî emirlere ne denir?",
+  "options": [
+   "Helal",
+   "Farz",
+   "Hatim",
+   "Kader"
+  ],
+  "answer": 1,
+  "explanation": "Beş vakit namaz ve ramazan orucu farzdır."
+ },
+ {
+  "id": "DKAB4-U2-18",
+  "level": "Orta",
+  "topic": "4.2.3",
+  "outcome": "Kur’an-ı Kerim’in iç düzeni ile ilgili kavramları tanımlar.",
+  "sayfa": "49",
+  "question": "Kur’an-ı Kerim’in yirmi sayfadan oluşan her bir bölümüne ne denir?",
+  "options": [
+   "Sure",
+   "Ayet",
+   "Durak",
+   "Cüz"
+  ],
+  "answer": 3,
+  "explanation": "Kur’an 30 cüzdür; her cüz yaklaşık yirmi sayfadır."
+ },
+ {
+  "id": "DKAB4-U2-19",
+  "level": "Orta",
+  "topic": "4.2.3",
+  "outcome": "Kur’an-ı Kerim’in iç düzeni ile ilgili kavramları tanımlar.",
+  "sayfa": "48",
+  "question": "Kur’an-ı Kerim’in ilk suresi hangisidir?",
+  "options": [
+   "Bakara",
+   "Nâs",
+   "Fatiha",
+   "Kevser"
+  ],
+  "answer": 2,
+  "explanation": "İlk sure Fatiha, en uzun Bakara, en kısa Kevser, son sure Nâs’tır."
+ },
+ {
+  "id": "DKAB4-U2-20",
+  "level": "Orta",
+  "topic": "4.2.4",
+  "outcome": "Âmentü duasını okur, anlamını söyler.",
+  "sayfa": "51",
+  "question": "Âmentü duasının “Velba‘sü ba‘delmevti haḳḳun” bölümünün anlamı nedir?",
+  "options": [
+   "Öldükten sonra diriliş haktır.",
+   "Allah’a inandım.",
+   "Kitaplarına inandım.",
+   "Allah’tan başka ilah yoktur."
+  ],
+  "answer": 0,
+  "explanation": "Ba‘s, öldükten sonra dirilmek demektir."
+ },
+ {
+  "id": "DKAB4-U2-21",
+  "level": "Zor",
+  "topic": "4.2.1",
+  "outcome": "İslam’ın inanç esaslarını sıralar.",
+  "sayfa": "53",
+  "question": "“…Hiçbir ümmet yoktur ki aralarında bir uyarıcı gelip geçmiş olmasın.” (Fatır, 24) ayeti hangi inanç esasıyla ilgilidir?",
+  "options": [
+   "Meleklere iman",
+   "Peygamberlere iman",
+   "Kitaplara iman",
+   "Ahirete iman"
+  ],
+  "answer": 1,
+  "explanation": "Her topluma bir uyarıcı, yani peygamber gönderildiği bildirilir."
+ },
+ {
+  "id": "DKAB4-U2-22",
+  "level": "Zor",
+  "topic": "4.2.1",
+  "outcome": "İslam’ın inanç esaslarını sıralar.",
+  "sayfa": "39–40",
+  "question": "Kader ve kazaya iman eden biri için aşağıdakilerden hangisi söylenebilir?",
+  "options": [
+   "Yaptıklarından sorumlu olmadığını düşünür.",
+   "Hiçbir şey için çaba göstermez.",
+   "Her şeyin Allah’ın bilgisi dâhilinde olduğuna inanır ve seçimlerinden sorumlu olduğunu bilir.",
+   "Kaderin insanı kötülüğe zorladığına inanır."
+  ],
+  "answer": 2,
+  "explanation": "Kader Allah’ın zorlaması değildir; iyiyi ya da kötüyü seçmek insanın iradesindedir."
+ },
+ {
+  "id": "DKAB4-U2-23",
+  "level": "Zor",
+  "topic": "4.2.1",
+  "outcome": "İslam’ın inanç esaslarını sıralar.",
+  "sayfa": "53",
+  "question": "“Sonbaharda yapraklar dökülür, ilkbaharda ağaçlar yeniden yeşerir. Ölüm de bir son değil, yeni bir hayatın başlangıcıdır.” Bu paragraf hangi inanç esasına örnektir?",
+  "options": [
+   "Kitaplara iman",
+   "Meleklere iman",
+   "Peygamberlere iman",
+   "Ahirete iman"
+  ],
+  "answer": 3,
+  "explanation": "Ölümden sonra dirilip yeni bir hayata başlamak ahiret inancıdır."
+ },
+ {
+  "id": "DKAB4-U2-24",
+  "level": "Zor",
+  "topic": "4.2.2",
+  "outcome": "İslam’ın şartlarını söyler.",
+  "sayfa": "53",
+  "question": "I. Namaz kılmak  II. Hacca gitmek  III. Ahirete inanmak  IV. Oruç tutmak — İslam’ın şartlarına göre hangisi dışarıda kalır?",
+  "options": [
+   "I",
+   "II",
+   "III",
+   "IV"
+  ],
+  "answer": 2,
+  "explanation": "Ahirete inanmak bir inanç esasıdır; diğerleri İslam’ın şartlarıdır."
+ },
+ {
+  "id": "DKAB4-U2-25",
+  "level": "Zor",
+  "topic": "4.2.2",
+  "outcome": "İslam’ın şartlarını söyler.",
+  "sayfa": "44–45",
+  "question": "Farklı ülkelerden Müslümanların aynı yerde, aynı kıyafetle bir araya geldiği ibadet en çok hangi duyguyu güçlendirir?",
+  "options": [
+   "Birlik ve beraberlik",
+   "Rekabet",
+   "Kibir",
+   "Yalnızlık"
+  ],
+  "answer": 0,
+  "explanation": "Hac, Allah katında herkesin eşit olduğunu hatırlatır ve kardeşliği güçlendirir."
+ },
+ {
+  "id": "DKAB4-U2-26",
+  "level": "Zor",
+  "topic": "4.2.2",
+  "outcome": "İslam’ın şartlarını söyler.",
+  "sayfa": "44",
+  "question": "Oruç tutan biri için aşağıdakilerden hangisi doğru değildir?",
+  "options": [
+   "Nimetlerin kıymetini bilir.",
+   "Kötü söz söylemekten sakınır.",
+   "Açların hâlini anlamaya çalışır.",
+   "Yalnızca yemeyi bırakması yeterlidir; sözlerine dikkat etmez."
+  ],
+  "answer": 3,
+  "explanation": "Oruçlu kişi kötü söz ve davranışlardan da uzak durur (Buhari, “Savm”, 9)."
+ },
+ {
+  "id": "DKAB4-U2-27",
+  "level": "Zor",
+  "topic": "4.2.3",
+  "outcome": "Kur’an-ı Kerim’in iç düzeni ile ilgili kavramları tanımlar.",
+  "sayfa": "54",
+  "question": "• Kur’an’daki her cümleye ---- denir.  • Yirmi sayfalık her bölüme ---- denir.  • Besmeleyle ayrılan bölümlere ---- denir. Boşluklara sırasıyla hangileri gelir?",
+  "options": [
+   "cüz – ayet – sure",
+   "ayet – sure – cüz",
+   "sure – cüz – ayet",
+   "ayet – cüz – sure"
+  ],
+  "answer": 3,
+  "explanation": "Cümle ayet, yirmi sayfa cüz, besmeleyle ayrılan bölüm suredir."
+ },
+ {
+  "id": "DKAB4-U2-28",
+  "level": "Zor",
+  "topic": "4.2.3",
+  "outcome": "Kur’an-ı Kerim’in iç düzeni ile ilgili kavramları tanımlar.",
+  "sayfa": "46",
+  "question": "Kur’an-ı Kerim’in yirmi üç yılda olay ve durumlara göre kısım kısım indirilmesinin en önemli faydası hangisidir?",
+  "options": [
+   "Ayetlerin anlaşılması ve uygulanması kolaylaşmıştır.",
+   "Kur’an’ın dili değişmiştir.",
+   "Sure sayısı artmıştır.",
+   "Kur’an yalnızca bir topluma gönderilmiştir."
+  ],
+  "answer": 0,
+  "explanation": "Kısım kısım inen ayetler daha kolay anlaşılmış ve uygulanmıştır."
+ },
+ {
+  "id": "DKAB4-U2-29",
+  "level": "Zor",
+  "topic": "4.2.4",
+  "outcome": "Âmentü duasını okur, anlamını söyler.",
+  "sayfa": "51",
+  "question": "Âmentü duasının son satırı (“Eşhedü ellâ ilâhe illallâh…”) aşağıdakilerden hangisiyle aynıdır?",
+  "options": [
+   "Teşrik tekbiri",
+   "Sübhaneke duası",
+   "Kelimeişehadet",
+   "Euzübesmele"
+  ],
+  "answer": 2,
+  "explanation": "Bu satır kelimeişehadettir: Allah’tan başka ilah olmadığına şahitlik ederim…"
+ },
+ {
+  "id": "DKAB4-U2-30",
+  "level": "Zor",
+  "topic": "4.2.4",
+  "outcome": "Âmentü duasını okur, anlamını söyler.",
+  "sayfa": "51",
+  "question": "Âmentü duasında aşağıdakilerden hangisi geçmez?",
+  "options": [
+   "Meleklere iman",
+   "Kitaplara iman",
+   "Ahiret günü",
+   "Zekât vermek"
+  ],
+  "answer": 3,
+  "explanation": "Âmentü inanç esaslarını sıralar; zekât İslam’ın şartlarındandır."
+ }
+]
