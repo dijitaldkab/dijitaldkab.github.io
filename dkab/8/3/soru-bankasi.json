@@ -1,0 +1,482 @@
+[
+ {
+  "id": "DKAB8-U3-01",
+  "level": "Kolay",
+  "topic": "8.3.1",
+  "outcome": "Din, birey ve toplum arasındaki ilişkiyi yorumlar.",
+  "sayfa": "64",
+  "question": "Akıl sahibi insanları kendi özgür iradeleriyle iyiye ve doğruya yönelten ilahi kurallar bütününe ne ad verilir?",
+  "options": [
+   "Toplum",
+   "Kültür",
+   "Din",
+   "Gelenek"
+  ],
+  "answer": 2,
+  "explanation": "Din, insanların mutluluğunu amaçlayan ilahi kurallar bütünüdür."
+ },
+ {
+  "id": "DKAB8-U3-02",
+  "level": "Kolay",
+  "topic": "8.3.1",
+  "outcome": "Din, birey ve toplum arasındaki ilişkiyi yorumlar.",
+  "sayfa": "65",
+  "question": "Allah’ı zatında, sıfatlarında ve fiillerinde birlemek, O’na hiçbir şeyi ortak koşmamak hangi kavramla ifade edilir?",
+  "options": [
+   "Tevhit",
+   "Şirk",
+   "Hurafe",
+   "Bidat"
+  ],
+  "answer": 0,
+  "explanation": "İslam tevhit inancı üzerine kuruludur; şirk ise Allah’a ortak koşmaktır."
+ },
+ {
+  "id": "DKAB8-U3-03",
+  "level": "Kolay",
+  "topic": "8.3.1",
+  "outcome": "Din, birey ve toplum arasındaki ilişkiyi yorumlar.",
+  "sayfa": "67",
+  "question": "Bireylerden oluşan, aralarında sosyal ilişki ve ortak kültür bulunan insan topluluğuna ne denir?",
+  "options": [
+   "Birey",
+   "Toplum",
+   "Nesil",
+   "Aile"
+  ],
+  "answer": 1,
+  "explanation": "Toplum, ortak kültürü paylaşan bireylerden oluşur."
+ },
+ {
+  "id": "DKAB8-U3-04",
+  "level": "Kolay",
+  "topic": "8.3.2",
+  "outcome": "İslam dininin can, nesil, akıl, mal ve din emniyetine yönelik ilke ve hedeflerini analiz eder.",
+  "sayfa": "69",
+  "question": "İslam’ın korunmasını istediği beş temel esasa ne ad verilir?",
+  "options": [
+   "Erkânıislam",
+   "Amentü",
+   "Zaruratıhamse",
+   "Sadakayıcariye"
+  ],
+  "answer": 2,
+  "explanation": "Can, nesil, akıl, mal ve dinin korunması zaruratıhamse olarak adlandırılır."
+ },
+ {
+  "id": "DKAB8-U3-05",
+  "level": "Kolay",
+  "topic": "8.3.2",
+  "outcome": "İslam dininin can, nesil, akıl, mal ve din emniyetine yönelik ilke ve hedeflerini analiz eder.",
+  "sayfa": "69",
+  "question": "Aşağıdakilerden hangisi zaruratıhamse içinde yer almaz?",
+  "options": [
+   "Canın korunması",
+   "Malın korunması",
+   "Aklın korunması",
+   "Şöhretin korunması"
+  ],
+  "answer": 3,
+  "explanation": "Beş esas can, nesil, akıl, mal ve dinin korunmasıdır."
+ },
+ {
+  "id": "DKAB8-U3-06",
+  "level": "Kolay",
+  "topic": "8.3.2",
+  "outcome": "İslam dininin can, nesil, akıl, mal ve din emniyetine yönelik ilke ve hedeflerini analiz eder.",
+  "sayfa": "75",
+  "question": "Kur’an ve sünnette dayanağı olmadığı hâlde sonradan dine eklenip dinin emri gibi kabul edilen uygulamalara ne denir?",
+  "options": [
+   "Sünnet",
+   "Bidat",
+   "İcma",
+   "İhlas"
+  ],
+  "answer": 1,
+  "explanation": "Bidat ve hurafelerden uzak durmak dinin korunması için gereklidir."
+ },
+ {
+  "id": "DKAB8-U3-07",
+  "level": "Kolay",
+  "topic": "8.3.3",
+  "outcome": "Hz. Yusuf’un (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "76",
+  "question": "Hz. Yusuf’un babası kimdir?",
+  "options": [
+   "Hz. İbrahim",
+   "Hz. İshak",
+   "Hz. Musa",
+   "Hz. Yakub"
+  ],
+  "answer": 3,
+  "explanation": "Hz. Yusuf, Hz. Yakub’un on iki oğlundan biridir."
+ },
+ {
+  "id": "DKAB8-U3-08",
+  "level": "Kolay",
+  "topic": "8.3.3",
+  "outcome": "Hz. Yusuf’un (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "77",
+  "question": "Hz. Yusuf köle olarak hangi ülkeye satılmıştır?",
+  "options": [
+   "Mısır",
+   "Medyen",
+   "Kenan",
+   "Mekke"
+  ],
+  "answer": 0,
+  "explanation": "Bir kervan onu kuyudan çıkarıp Mısır’da birkaç dirheme sattı."
+ },
+ {
+  "id": "DKAB8-U3-09",
+  "level": "Kolay",
+  "topic": "8.3.4",
+  "outcome": "Asr suresini okur, anlamını söyler.",
+  "sayfa": "79",
+  "question": "Asr suresi Kur’an-ı Kerim’in kaçıncı suresidir?",
+  "options": [
+   "107.",
+   "103.",
+   "112.",
+   "105."
+  ],
+  "answer": 1,
+  "explanation": "Asr suresi 103. suredir; Mekke’de inmiştir ve üç ayettir."
+ },
+ {
+  "id": "DKAB8-U3-10",
+  "level": "Kolay",
+  "topic": "8.3.4",
+  "outcome": "Asr suresini okur, anlamını söyler.",
+  "sayfa": "79",
+  "question": "Asr suresinin ilk ayetinde Allah neye yemin eder?",
+  "options": [
+   "Zamana",
+   "Güneşe",
+   "İncire",
+   "Şafak vaktine"
+  ],
+  "answer": 0,
+  "explanation": "“Ant olsun zamana ki” ayetiyle zamanın değerine dikkat çekilir."
+ },
+ {
+  "id": "DKAB8-U3-11",
+  "level": "Orta",
+  "topic": "8.3.1",
+  "outcome": "Din, birey ve toplum arasındaki ilişkiyi yorumlar.",
+  "sayfa": "64",
+  "question": "Aşağıdakilerden hangisi dinin özelliklerinden biri değildir?",
+  "options": [
+   "Yüce Allah tarafından gönderilmiştir.",
+   "Akıllı insanlara hitap eder.",
+   "Hür iradeyi esas alır.",
+   "Zamana ve kişiye göre özü değişir."
+  ],
+  "answer": 3,
+  "explanation": "Din kişiye, zamana ve mekâna göre özünde değişiklik göstermez."
+ },
+ {
+  "id": "DKAB8-U3-12",
+  "level": "Orta",
+  "topic": "8.3.1",
+  "outcome": "Din, birey ve toplum arasındaki ilişkiyi yorumlar.",
+  "sayfa": "66",
+  "question": "“…Kuşkusuz namaz, hayâsızlıktan ve kötülükten meneder…” (Ankebut, 45) ayeti ibadetlerin hangi yönünü vurgular?",
+  "options": [
+   "Ekonomik katkısını",
+   "Belirli vakitlerde yapılmasını",
+   "Yalnızca toplu yapılması gerektiğini",
+   "İnsanı kötü davranışlardan uzaklaştırmasını"
+  ],
+  "answer": 3,
+  "explanation": "İbadet eden kişi Rabbinin kendisini gördüğünü bilir ve kötülükten kaçınır."
+ },
+ {
+  "id": "DKAB8-U3-13",
+  "level": "Orta",
+  "topic": "8.3.1",
+  "outcome": "Din, birey ve toplum arasındaki ilişkiyi yorumlar.",
+  "sayfa": "66",
+  "question": "Aşağıdaki eşleştirmelerden hangisinde dinin ana konusu ile örneği yanlış eşleştirilmiştir?",
+  "options": [
+   "İnanç – Ahirete iman",
+   "İbadet – Oruç tutmak",
+   "Ahlak – Doğru sözlü olmak",
+   "Toplumsal ilişkiler – Namaz kılmak"
+  ],
+  "answer": 3,
+  "explanation": "Namaz bir ibadettir; toplumsal ilişkilere örnek anne babaya saygı, dürüst ticaret gibi davranışlardır."
+ },
+ {
+  "id": "DKAB8-U3-14",
+  "level": "Orta",
+  "topic": "8.3.1",
+  "outcome": "Din, birey ve toplum arasındaki ilişkiyi yorumlar.",
+  "sayfa": "67",
+  "question": "İslam’ın iktisadi hayatla ilgili ilkeleri düşünüldüğünde aşağıdakilerden hangisi yasaklanan bir davranıştır?",
+  "options": [
+   "Çalışanın ücretini zamanında vermek",
+   "Borçluya ödeme kolaylığı tanımak",
+   "Malı stoklayıp fiyatı yükselince satmak (karaborsa)",
+   "Emekle helal kazanç elde etmek"
+  ],
+  "answer": 2,
+  "explanation": "Din hile, karaborsa, rüşvet ve faizi yasaklar; dürüstlük ve adaleti emreder."
+ },
+ {
+  "id": "DKAB8-U3-15",
+  "level": "Orta",
+  "topic": "8.3.2",
+  "outcome": "İslam dininin can, nesil, akıl, mal ve din emniyetine yönelik ilke ve hedeflerini analiz eder.",
+  "sayfa": "70",
+  "question": "İslam’ın intiharı, kan davasını ve işkenceyi yasaklaması öncelikle hangi esası korumaya yöneliktir?",
+  "options": [
+   "Canın korunması",
+   "Malın korunması",
+   "Dinin korunması",
+   "Neslin korunması"
+  ],
+  "answer": 0,
+  "explanation": "Yaşama hakkı en temel haktır; diğer haklar can güvenliğine bağlıdır."
+ },
+ {
+  "id": "DKAB8-U3-16",
+  "level": "Orta",
+  "topic": "8.3.2",
+  "outcome": "İslam dininin can, nesil, akıl, mal ve din emniyetine yönelik ilke ve hedeflerini analiz eder.",
+  "sayfa": "72",
+  "question": "Alkollü içeceklerin ve uyuşturucunun yasaklanmasının temel amacı nedir?",
+  "options": [
+   "Malın korunması",
+   "Neslin korunması",
+   "Dinin korunması",
+   "Aklın korunması"
+  ],
+  "answer": 3,
+  "explanation": "Akıl dinî sorumluluğun ön şartıdır; aklı bozan her şey yasaklanmıştır."
+ },
+ {
+  "id": "DKAB8-U3-17",
+  "level": "Orta",
+  "topic": "8.3.2",
+  "outcome": "İslam dininin can, nesil, akıl, mal ve din emniyetine yönelik ilke ve hedeflerini analiz eder.",
+  "sayfa": "73",
+  "question": "“Bizi aldatan bizden değildir.” hadisi öncelikle hangi esasla ilgilidir?",
+  "options": [
+   "Aklın korunması",
+   "Canın korunması",
+   "Malın korunması",
+   "Neslin korunması"
+  ],
+  "answer": 2,
+  "explanation": "Ticarette hile, eksik ölçme ve aldatma malın korunması ilkesine aykırıdır."
+ },
+ {
+  "id": "DKAB8-U3-18",
+  "level": "Orta",
+  "topic": "8.3.3",
+  "outcome": "Hz. Yusuf’un (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "76",
+  "question": "Hz. Yusuf’un ağabeylerinin onu kuyuya atmasının temel sebebi nedir?",
+  "options": [
+   "Babalarının Yusuf’a gösterdiği sevgiyi kıskanmaları",
+   "Mısır’a gitmek istemeleri",
+   "Kıtlıktan kurtulmak istemeleri",
+   "Yusuf’un onlara kötü davranması"
+  ],
+  "answer": 0,
+  "explanation": "Ağabeyleri babalarının Yusuf’a gösterdiği ilgiyi kıskanıyordu."
+ },
+ {
+  "id": "DKAB8-U3-19",
+  "level": "Orta",
+  "topic": "8.3.3",
+  "outcome": "Hz. Yusuf’un (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "77",
+  "question": "Hz. Yusuf, Mısır hükümdarının yedi zayıf ineğin yedi semiz ineği yediği rüyasını nasıl yorumlamıştır?",
+  "options": [
+   "Yedi yıl savaş olacağı",
+   "Yedi yıl bolluktan sonra yedi yıl kıtlık olacağı",
+   "Yedi kardeşinin geleceği",
+   "Hükümdarın tahtını kaybedeceği"
+  ],
+  "answer": 1,
+  "explanation": "Bolluk yıllarında yiyecek biriktirilmesini öğütledi ve maliyenin başına getirildi."
+ },
+ {
+  "id": "DKAB8-U3-20",
+  "level": "Orta",
+  "topic": "8.3.4",
+  "outcome": "Asr suresini okur, anlamını söyler.",
+  "sayfa": "79",
+  "question": "Asr suresine göre aşağıdakilerden hangisi insanı ziyandan kurtaran özelliklerden biri değildir?",
+  "options": [
+   "İman etmek",
+   "Salih amel işlemek",
+   "Çok mal biriktirmek",
+   "Birbirine sabrı tavsiye etmek"
+  ],
+  "answer": 2,
+  "explanation": "Surede iman, salih amel, hakkı ve sabrı tavsiye etmek sayılır."
+ },
+ {
+  "id": "DKAB8-U3-21",
+  "level": "Zor",
+  "topic": "8.3.1",
+  "outcome": "Din, birey ve toplum arasındaki ilişkiyi yorumlar.",
+  "sayfa": "68",
+  "question": "Dinî değerler etrafında birleşen toplumların zorluklar karşısında daha dirençli olduğu düşünüldüğünde aşağıdaki yargılardan hangisi bu düşünceyle çelişir?",
+  "options": [
+   "Zekât ve kurban insanlar arasında bağ kurar.",
+   "Camide kılınan namazlar birlik duygusunu güçlendirir.",
+   "Dinî duyguların artması insanı toplumdan uzaklaştırır.",
+   "Ortak değerler insanlara güç verir."
+  ],
+  "answer": 2,
+  "explanation": "Din bireyleri birbirini gözetmeye yöneltir; toplumdan uzaklaştırmaz, birlik duygusunu güçlendirir."
+ },
+ {
+  "id": "DKAB8-U3-22",
+  "level": "Zor",
+  "topic": "8.3.1",
+  "outcome": "Din, birey ve toplum arasındaki ilişkiyi yorumlar.",
+  "sayfa": "64",
+  "question": "Hz. İbrahim’in yıldız, ay ve güneş battıkça “Ben batanları sevmem.” diyerek yaratıcıya yönelmesi aşağıdakilerden hangisini örneklendirir?",
+  "options": [
+   "Dinin yalnızca geleneklerden öğrenildiğini",
+   "İnancın akılla ilgisi olmadığını",
+   "Gök cisimlerinin kutsal olduğunu",
+   "Kur’an’ın insanı düşünerek ve sorgulayarak bilinçli iman etmeye teşvik ettiğini"
+  ],
+  "answer": 3,
+  "explanation": "Kur’an insanı hayatı sorgulamaya ve bilinçli bir şekilde iman etmeye teşvik eder."
+ },
+ {
+  "id": "DKAB8-U3-23",
+  "level": "Zor",
+  "topic": "8.3.2",
+  "outcome": "İslam dininin can, nesil, akıl, mal ve din emniyetine yönelik ilke ve hedeflerini analiz eder.",
+  "sayfa": "69",
+  "question": "“Müflis” hadisinde namaz, oruç ve zekâtla gelen kişinin iyiliklerini kaybetmesinin sebebi aşağıdakilerden hangisidir?",
+  "options": [
+   "İbadetlerini eksik yapması",
+   "Yeterince zengin olmaması",
+   "Başkalarının canına, malına ve onuruna zarar vermesi",
+   "Hacca gitmemiş olması"
+  ],
+  "answer": 2,
+  "explanation": "Kul hakkı ibadetlerin sevabını yok edebilir; başkasının hakkına girmenin sonucu ağırdır."
+ },
+ {
+  "id": "DKAB8-U3-24",
+  "level": "Zor",
+  "topic": "8.3.2",
+  "outcome": "İslam dininin can, nesil, akıl, mal ve din emniyetine yönelik ilke ve hedeflerini analiz eder.",
+  "sayfa": "73",
+  "question": "Aşağıdaki ayetlerden hangisi malın korunması ilkesiyle ilgili değildir?",
+  "options": [
+   "“Eksik ölçüp tartanların vay hâline!” (Mutaffifin, 1)",
+   "“…Mallarınızı aranızda haksızlıkla yemeyin…” (Nisa, 29)",
+   "“…Gerçekten iman etmiş iseniz faizden kalanı bırakın.” (Bakara, 278)",
+   "“…Türünüzden eşler yaratması ve aranızda bir sevgi ve merhamet var etmesi de O’nun delillerindendir.” (Rum, 21)"
+  ],
+  "answer": 3,
+  "explanation": "Rum 21. ayet aile ve evlilikle, yani neslin korunmasıyla ilgilidir."
+ },
+ {
+  "id": "DKAB8-U3-25",
+  "level": "Zor",
+  "topic": "8.3.2",
+  "outcome": "İslam dininin can, nesil, akıl, mal ve din emniyetine yönelik ilke ve hedeflerini analiz eder.",
+  "sayfa": "75",
+  "question": "Gemi örneğinin anlatıldığı hadiste (Buhari, “Şirket”, 6) asıl vurgulanan düşünce hangisidir?",
+  "options": [
+   "Yanlışlara karşı sessiz kalmak bireysel bir tercihtir.",
+   "Toplumda yapılan yanlışlar herkesi etkiler; iyiliği emretmek ve kötülüğe engel olmak ortak sorumluluktur.",
+   "Gemi yolculuğu tehlikelidir.",
+   "Su ihtiyacı paylaşılmamalıdır."
+  ],
+  "answer": 1,
+  "explanation": "Alttakileri bırakan yukarıdakiler de helak olur; dinin ve toplumun korunması ortak sorumluluktur."
+ },
+ {
+  "id": "DKAB8-U3-26",
+  "level": "Zor",
+  "topic": "8.3.2",
+  "outcome": "İslam dininin can, nesil, akıl, mal ve din emniyetine yönelik ilke ve hedeflerini analiz eder.",
+  "sayfa": "72",
+  "question": "“Şu üç kimseden sorumluluk kaldırılmıştır: … akli dengesi yerinde olmayandan.” hadisinden hangi sonuca ulaşılır?",
+  "options": [
+   "Dinî sorumluluğun ön şartı akıl sahibi olmaktır.",
+   "Çocuklar ibadet edemez.",
+   "Uyumak ibadettir.",
+   "Akıl dinin korunmasıyla ilgisizdir."
+  ],
+  "answer": 0,
+  "explanation": "Sorumlu olabilmek için akıl şarttır; bu yüzden İslam aklı korumaya önem verir."
+ },
+ {
+  "id": "DKAB8-U3-27",
+  "level": "Zor",
+  "topic": "8.3.3",
+  "outcome": "Hz. Yusuf’un (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "78",
+  "question": "Hz. Yusuf’un, kendisini kuyuya atan kardeşlerine “Bugün yaptıklarınız yüzünüze vurulmayacak, Allah sizi affetsin!” demesi onun hangi özelliğini gösterir?",
+  "options": [
+   "Affedici olmasını",
+   "Cesaretini",
+   "Çalışkanlığını",
+   "Hitabet yeteneğini"
+  ],
+  "answer": 0,
+  "explanation": "Güçlü olduğu hâlde kendisine kötülük edenleri affetmiştir (Yusuf, 92)."
+ },
+ {
+  "id": "DKAB8-U3-28",
+  "level": "Zor",
+  "topic": "8.3.3",
+  "outcome": "Hz. Yusuf’un (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "77",
+  "question": "I. Hz. Yusuf, Hz. Yakub’un oğludur. II. Hz. Yusuf’u Mısır’da kardeşleri satmıştır. III. Mısır hükümdarı Hz. Yusuf’u maliyenin başına getirmiştir. İfadelerinden hangileri doğrudur?",
+  "options": [
+   "I ve II",
+   "I ve III",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "answer": 1,
+  "explanation": "Hz. Yusuf’u kuyudan çıkaran kervan Mısır’da satmıştır; II yanlıştır."
+ },
+ {
+  "id": "DKAB8-U3-29",
+  "level": "Zor",
+  "topic": "8.3.4",
+  "outcome": "Asr suresini okur, anlamını söyler.",
+  "sayfa": "80",
+  "question": "Asr suresinde “hakkı tavsiye etmek” ile kastedilen davranışa en uygun örnek hangisidir?",
+  "options": [
+   "Sadece kendi işiyle ilgilenmek",
+   "Bir haksızlık karşısında susmayıp adaleti savunmak",
+   "Kimseye öğüt vermemek",
+   "Zorluklardan şikâyet etmek"
+  ],
+  "answer": 1,
+  "explanation": "Müslüman doğru ve adaletli olmakla kalmaz; adaleti başkalarına da tavsiye eder, haksızlığa sessiz kalmaz."
+ },
+ {
+  "id": "DKAB8-U3-30",
+  "level": "Zor",
+  "topic": "8.3.4",
+  "outcome": "Asr suresini okur, anlamını söyler.",
+  "sayfa": "79",
+  "question": "“Ant olsun zamana ki insan gerçekten ziyan içindedir. Ancak iman edip de salih ameller işleyenler… başka.” Bu ayetlerde “salih amel” ile anlatılmak istenen aşağıdakilerden hangisidir?",
+  "options": [
+   "Yüce Allah’ın tek olması",
+   "Her türlü güzel ve yararlı davranış",
+   "Ahiretteki adalet terazisi",
+   "Canlıların yaşam süresi"
+  ],
+  "answer": 1,
+  "explanation": "Salih amel; ibadetlerden ağaç dikmeye kadar her türlü iyi, güzel ve yararlı iştir."
+ }
+]
