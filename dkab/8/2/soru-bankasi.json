@@ -1,0 +1,482 @@
+[
+ {
+  "id": "DKAB8-U2-01",
+  "level": "Kolay",
+  "topic": "8.2.2",
+  "outcome": "Zekât ve sadaka ibadetini ayet ve hadislerle açıklar.",
+  "sayfa": "43",
+  "question": "Sözlükte “temizlenmek, artmak, bereket” anlamlarına gelen ve İslam’ın beş şartından biri olan ibadet hangisidir?",
+  "options": [
+   "Sadaka",
+   "Zekât",
+   "Fitre",
+   "Kurban"
+  ],
+  "answer": 1,
+  "explanation": "Zekât İslam’ın beş şartından biridir ve zengin Müslümanlara farzdır."
+ },
+ {
+  "id": "DKAB8-U2-02",
+  "level": "Kolay",
+  "topic": "8.2.2",
+  "outcome": "Zekât ve sadaka ibadetini ayet ve hadislerle açıklar.",
+  "sayfa": "44",
+  "question": "Zekât, hac ve kurban gibi ibadetler için dinin belirlediği zenginlik ölçüsüne ne ad verilir?",
+  "options": [
+   "Öşür",
+   "İnfak",
+   "Nisap",
+   "Fitre"
+  ],
+  "answer": 2,
+  "explanation": "Nisap, Allah ve Resulü tarafından belirlenen mali yeterlilik ve zenginlik ölçüsüdür."
+ },
+ {
+  "id": "DKAB8-U2-03",
+  "level": "Kolay",
+  "topic": "8.2.2",
+  "outcome": "Zekât ve sadaka ibadetini ayet ve hadislerle açıklar.",
+  "sayfa": "44",
+  "question": "Toprak ürünlerinden verilen ve “onda bir” anlamına gelen zekâta ne denir?",
+  "options": [
+   "Öşür",
+   "Fitre",
+   "Fidye",
+   "Vakıf"
+  ],
+  "answer": 0,
+  "explanation": "Toprak ürünlerinin zekâtına öşür denir."
+ },
+ {
+  "id": "DKAB8-U2-04",
+  "level": "Kolay",
+  "topic": "8.2.2",
+  "outcome": "Zekât ve sadaka ibadetini ayet ve hadislerle açıklar.",
+  "sayfa": "44",
+  "question": "Altının zekât nisabı kaç gramdır?",
+  "options": [
+   "20 gram",
+   "40 gram",
+   "200 gram",
+   "80,18 gram"
+  ],
+  "answer": 3,
+  "explanation": "Altının nisabı 80,18 gramdır; nisaba ulaşan altının kırkta biri zekât olarak verilir."
+ },
+ {
+  "id": "DKAB8-U2-05",
+  "level": "Kolay",
+  "topic": "8.2.2",
+  "outcome": "Zekât ve sadaka ibadetini ayet ve hadislerle açıklar.",
+  "sayfa": "48",
+  "question": "Ramazan ayında, Ramazan Bayramı namazına kadar ihtiyaç sahiplerine verilmesi gereken sadakaya ne ad verilir?",
+  "options": [
+   "Öşür",
+   "Fitre",
+   "Zekât",
+   "Adak"
+  ],
+  "answer": 1,
+  "explanation": "Fıtır sadakası (fitre) nisap miktarı mala sahip Müslümanlara vaciptir."
+ },
+ {
+  "id": "DKAB8-U2-06",
+  "level": "Kolay",
+  "topic": "8.2.2",
+  "outcome": "Zekât ve sadaka ibadetini ayet ve hadislerle açıklar.",
+  "sayfa": "47",
+  "question": "Kişi öldükten sonra da sevabı devam eden hayırlara ne ad verilir?",
+  "options": [
+   "Sadakayıcariye",
+   "Fitre",
+   "Öşür",
+   "Nisap"
+  ],
+  "answer": 0,
+  "explanation": "Çeşme, okul, faydalı eser gibi hayırlar sadakayıcariyedir; “kesintisiz sadaka” demektir."
+ },
+ {
+  "id": "DKAB8-U2-07",
+  "level": "Kolay",
+  "topic": "8.2.4",
+  "outcome": "Hz. Şuayb’ın (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "53",
+  "question": "Hz. Şuayb hangi halka peygamber olarak gönderilmiştir?",
+  "options": [
+   "Ad",
+   "Semud",
+   "Medyen",
+   "Lut"
+  ],
+  "answer": 2,
+  "explanation": "Hz. Şuayb, Akabe Körfezi’nin doğu kıyılarında yaşayan Medyen halkına gönderilmiştir."
+ },
+ {
+  "id": "DKAB8-U2-08",
+  "level": "Kolay",
+  "topic": "8.2.4",
+  "outcome": "Hz. Şuayb’ın (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "54",
+  "question": "Güzel ve etkili konuşması nedeniyle “Hatîbu’l-Enbiya (peygamberlerin hatibi)” olarak anılan peygamber kimdir?",
+  "options": [
+   "Hz. Musa",
+   "Hz. Nuh",
+   "Hz. Salih",
+   "Hz. Şuayb"
+  ],
+  "answer": 3,
+  "explanation": "Hz. Şuayb ustaca hitabeti nedeniyle bu adla anılır."
+ },
+ {
+  "id": "DKAB8-U2-09",
+  "level": "Kolay",
+  "topic": "8.2.5",
+  "outcome": "Maun suresini okur, anlamını söyler.",
+  "sayfa": "55",
+  "question": "Maun suresi Kur’an-ı Kerim’in kaçıncı suresidir?",
+  "options": [
+   "107.",
+   "112.",
+   "105.",
+   "110."
+  ],
+  "answer": 0,
+  "explanation": "Maun suresi 107. suredir; Mekke’de inmiş ve yedi ayettir."
+ },
+ {
+  "id": "DKAB8-U2-10",
+  "level": "Kolay",
+  "topic": "8.2.5",
+  "outcome": "Maun suresini okur, anlamını söyler.",
+  "sayfa": "56",
+  "question": "İbadetleri ve iyilikleri insanlara gösteriş için yapmaya ne ad verilir?",
+  "options": [
+   "İhlas",
+   "Riya",
+   "Tevekkül",
+   "İsar"
+  ],
+  "answer": 1,
+  "explanation": "Riya gösteriş demektir; Maun suresinde riyakâr insan kınanır."
+ },
+ {
+  "id": "DKAB8-U2-11",
+  "level": "Orta",
+  "topic": "8.2.1",
+  "outcome": "İslam’ın paylaşma ve yardımlaşmaya verdiği önemi ayet ve hadisler ışığında yorumlar.",
+  "sayfa": "42",
+  "question": "“Onların (zenginlerin) mallarında, muhtaç ve yoksullar için hak vardır.” (Zariyat, 19) ayeti aşağıdakilerden hangisini vurgular?",
+  "options": [
+   "Zenginliğin bir üstünlük olduğunu",
+   "Herkesin eşit gelire sahip olması gerektiğini",
+   "Varlıklı kimselerin imkânlarını ihtiyaç sahipleriyle paylaşmasının gerektiğini",
+   "Yoksulların çalışmasına gerek olmadığını"
+  ],
+  "answer": 2,
+  "explanation": "İslam, varlıklı kimselerin ihtiyaç sahipleriyle maddi imkânlarını paylaşmasını ister."
+ },
+ {
+  "id": "DKAB8-U2-12",
+  "level": "Orta",
+  "topic": "8.2.1",
+  "outcome": "İslam’ın paylaşma ve yardımlaşmaya verdiği önemi ayet ve hadisler ışığında yorumlar.",
+  "sayfa": "43",
+  "question": "“…İyilik ve takva üzere yardımlaşın. Günah ve düşmanlık üzere yardımlaşmayın…” (Maide, 2) ayetine göre yardımlaşma nasıl olmalıdır?",
+  "options": [
+   "Yalnızca akrabalar arasında olmalıdır.",
+   "İyilik üzere olmalıdır.",
+   "Karşılık beklenerek yapılmalıdır.",
+   "Sadece zenginler tarafından yapılmalıdır."
+  ],
+  "answer": 1,
+  "explanation": "Yardımlaşma iyilik ve takva üzere olmalı; kötülükte yardımlaşılmamalıdır."
+ },
+ {
+  "id": "DKAB8-U2-13",
+  "level": "Orta",
+  "topic": "8.2.2",
+  "outcome": "Zekât ve sadaka ibadetini ayet ve hadislerle açıklar.",
+  "sayfa": "45",
+  "question": "Aşağıdakilerden hangisine zekât verilemez?",
+  "options": [
+   "Borçlu olup malı nisabı aşmayan komşuya",
+   "Yolda kalmış bir yolcuya",
+   "Muhtaç olan teyzesine",
+   "Kendi annesine"
+  ],
+  "answer": 3,
+  "explanation": "Kişi anne, baba, dede, nine, çocuk ve torunlarına zekât veremez; onlara bakmak zaten görevidir."
+ },
+ {
+  "id": "DKAB8-U2-14",
+  "level": "Orta",
+  "topic": "8.2.2",
+  "outcome": "Zekât ve sadaka ibadetini ayet ve hadislerle açıklar.",
+  "sayfa": "44",
+  "question": "Sulama ve gübreleme masrafı olmadan yetiştirilen toprak ürünlerinden zekât olarak ne kadar verilir?",
+  "options": [
+   "Kırkta bir",
+   "Yirmide bir",
+   "Onda bir",
+   "Beşte bir"
+  ],
+  "answer": 2,
+  "explanation": "Masraf yoksa onda bir, masraf varsa yirmide bir verilir."
+ },
+ {
+  "id": "DKAB8-U2-15",
+  "level": "Orta",
+  "topic": "8.2.2",
+  "outcome": "Zekât ve sadaka ibadetini ayet ve hadislerle açıklar.",
+  "sayfa": "47",
+  "question": "Sadaka ile ilgili aşağıdakilerden hangisi yanlıştır?",
+  "options": [
+   "Sadaka vermek için zengin olmak gerekir.",
+   "Güler yüz ve güzel söz de sadakadır.",
+   "Hem maddi hem manevi yardımları kapsar.",
+   "Allah’a sadakatin göstergesidir."
+  ],
+  "answer": 0,
+  "explanation": "Herkes durumuna göre sadaka verebilir; zengin olmak şart değildir."
+ },
+ {
+  "id": "DKAB8-U2-16",
+  "level": "Orta",
+  "topic": "8.2.2",
+  "outcome": "Zekât ve sadaka ibadetini ayet ve hadislerle açıklar.",
+  "sayfa": "46",
+  "question": "“Mallarını Allah yolunda harcayanların durumu, yedi başak vermiş bir taneye benzer ki her bir başakta yüz tane vardır…” (Bakara, 261) ayetinde verilen mesaj hangisidir?",
+  "options": [
+   "Allah yolunda harcananın karşılığı kat kat verilir.",
+   "Tarım en değerli uğraştır.",
+   "Mal biriktirmek bereket getirir.",
+   "Yardım yalnızca buğdayla yapılır."
+  ],
+  "answer": 0,
+  "explanation": "Ayet infakın bereketini ve karşılığının kat kat verileceğini anlatır."
+ },
+ {
+  "id": "DKAB8-U2-17",
+  "level": "Orta",
+  "topic": "8.2.3",
+  "outcome": "Zekât, infak ve sadakanın bireysel ve toplumsal önemini fark eder.",
+  "sayfa": "50",
+  "question": "Kişinin kendi ihtiyacı varken başkasını kendine tercih ederek özverili davranmasına ne denir?",
+  "options": [
+   "Cimrilik",
+   "Diğerkâmlık",
+   "Riya",
+   "İsraf"
+  ],
+  "answer": 1,
+  "explanation": "Diğerkâmlık (isar), başkasını kendine tercih etmektir (Haşr, 9)."
+ },
+ {
+  "id": "DKAB8-U2-18",
+  "level": "Orta",
+  "topic": "8.2.3",
+  "outcome": "Zekât, infak ve sadakanın bireysel ve toplumsal önemini fark eder.",
+  "sayfa": "52",
+  "question": "Hayırseverlerin, esnafın veresiye defterindeki borçları kimliklerini söylemeden ödemesi hangi uygulamadır?",
+  "options": [
+   "Sadaka taşı",
+   "Darülaceze",
+   "Zimem defteri",
+   "Vakıf Gureba Hastanesi"
+  ],
+  "answer": 2,
+  "explanation": "Zimem defteri, borcu ödeyenin kimliği gizli tutularak silinen veresiye defteridir."
+ },
+ {
+  "id": "DKAB8-U2-19",
+  "level": "Orta",
+  "topic": "8.2.4",
+  "outcome": "Hz. Şuayb’ın (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "53",
+  "question": "Hz. Şuayb’ın Medyen halkını özellikle uyardığı kötü davranış hangisidir?",
+  "options": [
+   "Ölçü ve tartıda hile yapmak",
+   "Gemi yapmak",
+   "Deveyi öldürmek",
+   "Putları kırmak"
+  ],
+  "answer": 0,
+  "explanation": "Medyenliler ticarette yalan ve hileye başvuruyordu; Hz. Şuayb ölçü ve tartıyı tam yapmalarını istedi (Hud, 85)."
+ },
+ {
+  "id": "DKAB8-U2-20",
+  "level": "Orta",
+  "topic": "8.2.5",
+  "outcome": "Maun suresini okur, anlamını söyler.",
+  "sayfa": "56",
+  "question": "Maun suresinde eleştirilen davranışlardan biri aşağıdakilerden hangisi değildir?",
+  "options": [
+   "Yetimi itip kakmak",
+   "Yoksula yedirmeyi teşvik etmemek",
+   "Namazla gösteriş yapmak",
+   "Komşuya selam vermek"
+  ],
+  "answer": 3,
+  "explanation": "Surede yetimi itmek, yoksulu doyurmamak, namazı ciddiye almamak, gösteriş ve yardımı engellemek kınanır."
+ },
+ {
+  "id": "DKAB8-U2-21",
+  "level": "Zor",
+  "topic": "8.2.1",
+  "outcome": "İslam’ın paylaşma ve yardımlaşmaya verdiği önemi ayet ve hadisler ışığında yorumlar.",
+  "sayfa": "43",
+  "question": "Nisa suresi 36. ayette iyilik yapılması istenenler sayılırken aşağıdakilerden hangisi yer almaz?",
+  "options": [
+   "Anne baba",
+   "Yakın ve uzak komşu",
+   "Yolcu",
+   "Zalimler"
+  ],
+  "answer": 3,
+  "explanation": "Ayette anne baba, akraba, yetimler, yoksullar, komşular, arkadaş, yolcu ve elin altındakiler sayılır."
+ },
+ {
+  "id": "DKAB8-U2-22",
+  "level": "Zor",
+  "topic": "8.2.2",
+  "outcome": "Zekât ve sadaka ibadetini ayet ve hadislerle açıklar.",
+  "sayfa": "45",
+  "question": "Tevbe suresi 60. ayete göre aşağıdakilerden hangisi zekât verilecek yerlerden biri değildir?",
+  "options": [
+   "Borçlular",
+   "Yolda kalanlar",
+   "Zekât toplayan memurlar",
+   "Zengin tüccarlar"
+  ],
+  "answer": 3,
+  "explanation": "Ayette yoksullar, düşkünler, memurlar, gönülleri ısındırılacaklar, köleler, borçlular, Allah yolunda olanlar ve yolda kalanlar sayılır."
+ },
+ {
+  "id": "DKAB8-U2-23",
+  "level": "Zor",
+  "topic": "8.2.2",
+  "outcome": "Zekât ve sadaka ibadetini ayet ve hadislerle açıklar.",
+  "sayfa": "48",
+  "question": "“Eğer sadakaları açıktan verirseniz ne güzel; eğer onları fakirlere gizlice verirseniz bu sizin için daha da güzeldir…” (Bakara, 271) ayetinden çıkarılabilecek en doğru yargı hangisidir?",
+  "options": [
+   "Sadaka yalnızca açıktan verilmelidir.",
+   "Yardımda ihtiyaç sahibinin onurunu korumak ve gösterişten uzak durmak önemlidir.",
+   "Gizli verilen sadaka kabul edilmez.",
+   "Sadaka vermek yalnızca zenginlerin görevidir."
+  ],
+  "answer": 1,
+  "explanation": "Gizli vermek gösterişi önler ve yardım alanı incitmez."
+ },
+ {
+  "id": "DKAB8-U2-24",
+  "level": "Zor",
+  "topic": "8.2.2",
+  "outcome": "Zekât ve sadaka ibadetini ayet ve hadislerle açıklar.",
+  "sayfa": "46",
+  "question": "Zekât, infak ve sadaka ile ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+  "options": [
+   "Zekât – Nisap miktarı mala sahip Müslümana farzdır.",
+   "Fitre – Ramazan ayında verilir.",
+   "Sadaka – Yalnızca maddi yardımları kapsar.",
+   "İnfak – Farz olan zekâtı ve gönüllü hayırları içine alır."
+  ],
+  "answer": 2,
+  "explanation": "Sadaka hem maddi hem manevi yardımları kapsar."
+ },
+ {
+  "id": "DKAB8-U2-25",
+  "level": "Zor",
+  "topic": "8.2.3",
+  "outcome": "Zekât, infak ve sadakanın bireysel ve toplumsal önemini fark eder.",
+  "sayfa": "50",
+  "question": "Aşağıdakilerden hangisi zekât ve sadakanın toplumsal faydalarından biridir?",
+  "options": [
+   "Kişinin şükür duygusunu geliştirmesi",
+   "Cimrilik zaafından kurtulması",
+   "Gelir dağılımındaki dengesizliği azaltarak sosyal adalete katkı sağlaması",
+   "Kulluk bilincinin diri kalması"
+  ],
+  "answer": 2,
+  "explanation": "Sosyal adalet, sevgi bağları, çatışma ve dilenciliğin azalması toplumsal faydalardır; diğerleri bireyseldir."
+ },
+ {
+  "id": "DKAB8-U2-26",
+  "level": "Zor",
+  "topic": "8.2.3",
+  "outcome": "Zekât, infak ve sadakanın bireysel ve toplumsal önemini fark eder.",
+  "sayfa": "52",
+  "question": "Sadaka taşı uygulaması kültürümüzde özellikle hangi değeri ön plana çıkarır?",
+  "options": [
+   "Yardım alan kişinin onurunu korumayı",
+   "Zenginliği göstermeyi",
+   "Yardımı bir karşılıkla yapmayı",
+   "Yardımın yalnızca bayramlarda yapılmasını"
+  ],
+  "answer": 0,
+  "explanation": "Veren ile alan birbirini görmediği için kimse incinmezdi; insan onuruna verilen değeri gösterir."
+ },
+ {
+  "id": "DKAB8-U2-27",
+  "level": "Zor",
+  "topic": "8.2.4",
+  "outcome": "Hz. Şuayb’ın (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "54",
+  "question": "Hz. Şuayb’ın “Size yasakladığımı kendim yapmak niyetinde değilim. Ben sadece gücümün yettiği kadar ıslah etmek istiyorum…” (Hud, 88) sözü aşağıdakilerden hangisini vurgular?",
+  "options": [
+   "Tebliğde söz ile davranışın tutarlı olmasını",
+   "Ticaretin tamamen yasaklanmasını",
+   "Kavmine karşı güç kullanmayı",
+   "Davetten vazgeçmeyi"
+  ],
+  "answer": 0,
+  "explanation": "Hz. Şuayb önce kendisi uyguluyor, gücü yettiğince ıslah etmeye çalışıyordu."
+ },
+ {
+  "id": "DKAB8-U2-28",
+  "level": "Zor",
+  "topic": "8.2.4",
+  "outcome": "Hz. Şuayb’ın (as) hayatını ana hatlarıyla tanır.",
+  "sayfa": "54",
+  "question": "Hz. Şuayb kıssasından aşağıdaki ilkelerden hangisi çıkarılamaz?",
+  "options": [
+   "Ticarette dürüst olmak",
+   "Tehditler karşısında haktan vazgeçmemek",
+   "Çoğunluk ne yapıyorsa ona uymak",
+   "Kul hakkını gözetmek"
+  ],
+  "answer": 2,
+  "explanation": "Medyen halkının çoğunluğu yanlış yoldaydı; Hz. Şuayb hakkı savunmaya devam etti."
+ },
+ {
+  "id": "DKAB8-U2-29",
+  "level": "Zor",
+  "topic": "8.2.5",
+  "outcome": "Maun suresini okur, anlamını söyler.",
+  "sayfa": "57",
+  "question": "Maun suresinin ana mesajı aşağıdakilerden hangisidir?",
+  "options": [
+   "Allah’a samimi ibadet ile yardımlaşma ve dayanışma birbirinden ayrılamaz.",
+   "Namaz kılmak yardım etmekten daha önemsizdir.",
+   "Yetimlerin bakımı yalnızca devletin görevidir.",
+   "Gösteriş ibadetin sevabını artırır."
+  ],
+  "answer": 0,
+  "explanation": "Surede samimi kulluk ile yetimi, yoksulu gözetmenin birlikte olması gerektiği vurgulanır."
+ },
+ {
+  "id": "DKAB8-U2-30",
+  "level": "Zor",
+  "topic": "8.2.5",
+  "outcome": "Maun suresini okur, anlamını söyler.",
+  "sayfa": "56",
+  "question": "Maun suresinde yetimi itip kakmanın ve yoksulu doyurmamanın asıl sebebi olarak ne gösterilir?",
+  "options": [
+   "Yoksulluk",
+   "Hesap ve ceza gününü yalanlamak",
+   "Bilgisizlik",
+   "Namaz kılmamak"
+  ],
+  "answer": 1,
+  "explanation": "Surenin ilk ayeti “Gördün mü, o hesap ve ceza gününü yalanlayanı?” diye başlar; kötü davranışların kökü ahireti inkârdır."
+ }
+]
