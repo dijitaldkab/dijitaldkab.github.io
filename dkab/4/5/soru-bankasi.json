@@ -1,0 +1,482 @@
+[
+ {
+  "id": "DKAB4-U5-01",
+  "level": "Kolay",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "108",
+  "question": "İslam dininde temizlik hangi kavramla ifade edilir?",
+  "options": [
+   "Taharet",
+   "Niyet",
+   "Rahmet",
+   "Fetanet"
+  ],
+  "answer": 0,
+  "explanation": "Taharet “temizlik, temizlenme ve temiz olmak” demektir."
+ },
+ {
+  "id": "DKAB4-U5-02",
+  "level": "Kolay",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "108",
+  "question": "“Temizlik imanın yarısıdır.” hadisi neyi vurgular?",
+  "options": [
+   "Temizliğin zor bir iş olduğunu",
+   "Temizliğin dinimizde çok önemli olduğunu",
+   "Yalnızca evin temizlenmesi gerektiğini",
+   "Temizliğin yalnızca bayramlarda yapılacağını"
+  ],
+  "answer": 1,
+  "explanation": "Hz. Peygamber temizliği imanın yarısı sayarak ona verilen önemi gösterdi."
+ },
+ {
+  "id": "DKAB4-U5-03",
+  "level": "Kolay",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "111",
+  "question": "Namaz gibi bazı ibadetlerden önce yapılan dinî temizliğe ne denir?",
+  "options": [
+   "Mesh",
+   "Sadaka",
+   "Abdest",
+   "Salih amel"
+  ],
+  "answer": 2,
+  "explanation": "Namaz kılmak için abdest almak gerekir."
+ },
+ {
+  "id": "DKAB4-U5-04",
+  "level": "Kolay",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "113",
+  "question": "Abdest almaya nasıl başlanır?",
+  "options": [
+   "Ayaklar yıkanarak",
+   "Boyun mesh edilerek",
+   "Kollar yıkanarak",
+   "Euzübesmele çekilip niyet edilerek"
+  ],
+  "answer": 3,
+  "explanation": "Önce euzübesmele çekilir ve abdest almaya niyet edilir."
+ },
+ {
+  "id": "DKAB4-U5-05",
+  "level": "Kolay",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "108",
+  "question": "Bedenin, elbisenin ve namaz kılınacak yerin kirden arındırılmasına ne denir?",
+  "options": [
+   "Maddi temizlik",
+   "Manevi temizlik",
+   "Çevre kirliliği",
+   "Salih amel"
+  ],
+  "answer": 0,
+  "explanation": "Gözle görülür kirlerden arınmak maddi temizliktir."
+ },
+ {
+  "id": "DKAB4-U5-06",
+  "level": "Kolay",
+  "topic": "4.5.2",
+  "outcome": "Temiz ve düzenli olmaya özen gösterir.",
+  "sayfa": "115",
+  "question": "Aşağıdakilerden hangisi beden temizliğiyle ilgilidir?",
+  "options": [
+   "Çöpleri çöp kutusuna atmak",
+   "Dişleri fırçalamak",
+   "Sınıfı havalandırmak",
+   "Kitapları rafa dizmek"
+  ],
+  "answer": 1,
+  "explanation": "Diş fırçalamak beden temizliğinin önemli bir parçasıdır."
+ },
+ {
+  "id": "DKAB4-U5-07",
+  "level": "Kolay",
+  "topic": "4.5.2",
+  "outcome": "Temiz ve düzenli olmaya özen gösterir.",
+  "sayfa": "115",
+  "question": "Aşağıdakilerden hangisi giysi temizliğine örnektir?",
+  "options": [
+   "Saçları taramak",
+   "Tırnakları kesmek",
+   "Kirlenen kıyafeti değiştirmek",
+   "Yatağı toplamak"
+  ],
+  "answer": 2,
+  "explanation": "Beden temizliği ile giysi temizliği birbirini tamamlar."
+ },
+ {
+  "id": "DKAB4-U5-08",
+  "level": "Kolay",
+  "topic": "4.5.2",
+  "outcome": "Temiz ve düzenli olmaya özen gösterir.",
+  "sayfa": "116",
+  "question": "Evde aileme yardımcı olmak için hangisini yaparım?",
+  "options": [
+   "Oyuncaklarımı ortada bırakırım.",
+   "Yemekten sonra masayı dağınık bırakırım.",
+   "Odamı kardeşime toplatırım.",
+   "Sofranın kurulmasına ve kaldırılmasına yardım ederim."
+  ],
+  "answer": 3,
+  "explanation": "Evde her bireyin, bizim de görev ve sorumluluklarımız vardır."
+ },
+ {
+  "id": "DKAB4-U5-09",
+  "level": "Kolay",
+  "topic": "4.5.2",
+  "outcome": "Temiz ve düzenli olmaya özen gösterir.",
+  "sayfa": "116",
+  "question": "Kâğıt atıkları nereye atmalıyız?",
+  "options": [
+   "Geri dönüşüm kutusuna",
+   "Sınıfın zeminine",
+   "Lavaboya",
+   "Okul bahçesine"
+  ],
+  "answer": 0,
+  "explanation": "Kâğıt atıklar geri dönüşüm kutularına atılır."
+ },
+ {
+  "id": "DKAB4-U5-10",
+  "level": "Kolay",
+  "topic": "4.5.2",
+  "outcome": "Temiz ve düzenli olmaya özen gösterir.",
+  "sayfa": "117",
+  "question": "Bütün canlıların hayatları boyunca ilişkilerini sürdürdüğü dış ortama ne denir?",
+  "options": [
+   "Ev",
+   "Çevre",
+   "Sınıf",
+   "Kıble"
+  ],
+  "answer": 1,
+  "explanation": "Bu dış ortama çevre denir."
+ },
+ {
+  "id": "DKAB4-U5-11",
+  "level": "Orta",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "108",
+  "question": "“Elbiseni tertemiz tut.” (Müddessir, 4) ayeti hangi temizlik türüyle ilgilidir?",
+  "options": [
+   "Manevi temizlik",
+   "Çevre temizliği",
+   "Maddi temizlik",
+   "Okul temizliği"
+  ],
+  "answer": 2,
+  "explanation": "Elbisenin temizliği maddi temizliktir."
+ },
+ {
+  "id": "DKAB4-U5-12",
+  "level": "Orta",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "108",
+  "question": "Aşağıdakilerden hangisi manevi temizliğe örnektir?",
+  "options": [
+   "Ellerimizi yıkamak",
+   "Banyo yapmak",
+   "Dişlerimizi fırçalamak",
+   "Kalbimizi kıskançlıktan arındırmak"
+  ],
+  "answer": 3,
+  "explanation": "Manevi temizlik kalbi kötü düşünce ve davranışlardan arındırmaktır."
+ },
+ {
+  "id": "DKAB4-U5-13",
+  "level": "Orta",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "110",
+  "question": "İyi, güzel ve yararlı iş ve davranışlara ne ad verilir?",
+  "options": [
+   "Salih amel",
+   "Taharet",
+   "Mesh",
+   "Kul hakkı"
+  ],
+  "answer": 0,
+  "explanation": "Salih amel kişiyi manen temiz ve ahlaklı yapar."
+ },
+ {
+  "id": "DKAB4-U5-14",
+  "level": "Orta",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "111",
+  "question": "Aşağıdakilerden hangisi ibadet ile temizlik arasındaki ilişkiyi gösterir?",
+  "options": [
+   "Yemekten sonra yürüyüş yapılır.",
+   "Namaz kılmak için abdest alınır.",
+   "Kitap okumadan önce dinlenilir.",
+   "Oyundan sonra su içilir."
+  ],
+  "answer": 1,
+  "explanation": "İbadetleri yerine getirmek için maddi temizlik gerekir."
+ },
+ {
+  "id": "DKAB4-U5-15",
+  "level": "Orta",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "114",
+  "question": "Abdestte başımızın ne kadarını mesh ederiz?",
+  "options": [
+   "Tamamını",
+   "Yarısını",
+   "Dörtte birini",
+   "Hiçbir yerini"
+  ],
+  "answer": 2,
+  "explanation": "Islak elle başın dörtte biri mesh edilir."
+ },
+ {
+  "id": "DKAB4-U5-16",
+  "level": "Orta",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "109",
+  "question": "“Allah temizdir, temizliği ve temiz olanları sever.” hadisine göre temizliğe dikkat eden kişi ne kazanır?",
+  "options": [
+   "Daha çok oyuncak",
+   "Arkadaşlarına üstünlük",
+   "Bir yarışma ödülü",
+   "Allah’ın sevgisi"
+  ],
+  "answer": 3,
+  "explanation": "Temizliğe dikkat eden insan Allah’ın sevgisini kazanır."
+ },
+ {
+  "id": "DKAB4-U5-17",
+  "level": "Orta",
+  "topic": "4.5.2",
+  "outcome": "Temiz ve düzenli olmaya özen gösterir.",
+  "sayfa": "115",
+  "question": "Beden temizliği ile giysi temizliği için hangisi doğrudur?",
+  "options": [
+   "Birbirini tamamlar; biri olmazsa diğeri eksik kalır.",
+   "Yalnızca biri yeterlidir.",
+   "Giysi temizliği gereksizdir.",
+   "Beden temizliği yalnızca bayramda yapılır."
+  ],
+  "answer": 0,
+  "explanation": "Temiz bir beden temiz giysiyle tamamlanır."
+ },
+ {
+  "id": "DKAB4-U5-18",
+  "level": "Orta",
+  "topic": "4.5.2",
+  "outcome": "Temiz ve düzenli olmaya özen gösterir.",
+  "sayfa": "116",
+  "question": "Hz. Peygamber’in ev işlerinde ailesine yardım etmesi bize ne öğretir?",
+  "options": [
+   "Ev işlerinin yalnızca büyüklerin görevi olduğunu",
+   "Evde herkesin görev ve sorumluluğu olduğunu",
+   "Ev işlerinin önemsiz olduğunu",
+   "Evde düzene gerek olmadığını"
+  ],
+  "answer": 1,
+  "explanation": "Evin temizliği ve düzeni bütün aile bireylerinin ortak görevidir."
+ },
+ {
+  "id": "DKAB4-U5-19",
+  "level": "Orta",
+  "topic": "4.5.2",
+  "outcome": "Temiz ve düzenli olmaya özen gösterir.",
+  "sayfa": "118",
+  "question": "Çevre kirliliği nasıl oluşur?",
+  "options": [
+   "Ağaç dikilmesiyle",
+   "Atıkların ayrıştırılmasıyla",
+   "Zararlı maddelerin hava, su ve toprağa yoğun biçimde karışmasıyla",
+   "Parkların temizlenmesiyle"
+  ],
+  "answer": 2,
+  "explanation": "Zararlı maddeler hava, su ve toprağa karışınca çevre kirlenir."
+ },
+ {
+  "id": "DKAB4-U5-20",
+  "level": "Orta",
+  "topic": "4.5.2",
+  "outcome": "Temiz ve düzenli olmaya özen gösterir.",
+  "sayfa": "119",
+  "question": "“Rahatsız edici bir şeyi yoldan kaldırmak sadakadır.” hadisi hangi davranışı teşvik eder?",
+  "options": [
+   "Yolda hızlı yürümeyi",
+   "Yolda oyun oynamayı",
+   "Yolda yemek yemeyi",
+   "Çevreyi temiz ve güvenli tutmayı"
+  ],
+  "answer": 3,
+  "explanation": "Yoldan zarar verecek bir şeyi kaldırmak sadaka sayılan bir iyiliktir."
+ },
+ {
+  "id": "DKAB4-U5-21",
+  "level": "Zor",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "108–109",
+  "question": "I. Dişlerimi fırçalarım.  II. Arkadaşıma dürüst davranırım.  III. Ellerimi yıkarım.  IV. İhtiyacı olana yardım ederim. — Hangileri manevi temizlikle ilgilidir?",
+  "options": [
+   "II ve IV",
+   "I ve II",
+   "II ve III",
+   "III ve IV"
+  ],
+  "answer": 0,
+  "explanation": "Dürüstlük ve yardımseverlik kalbi güzelleştiren manevi temizlik örnekleridir."
+ },
+ {
+  "id": "DKAB4-U5-22",
+  "level": "Zor",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "109",
+  "question": "Hz. Peygamber, hata işleyen kişinin kalbine siyah bir nokta konulduğunu, tövbe edince kalbinin parladığını bildirmiştir. Bu hadisten hangi sonuç çıkarılabilir?",
+  "options": [
+   "Kalp yalnızca suyla temizlenir.",
+   "Hata yapınca tövbe edip kalbimizi kötülüklerden arındırmalıyız.",
+   "Hataların hiçbir önemi yoktur.",
+   "Tövbe yalnızca büyükler içindir."
+  ],
+  "answer": 1,
+  "explanation": "Tövbe ve güzel davranışlar kalbi manevi kirlerden temizler."
+ },
+ {
+  "id": "DKAB4-U5-23",
+  "level": "Zor",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "111",
+  "question": "Bir Müslüman’ın namaz kılmadan önce aşağıdakilerden hangisini yapmasına gerek yoktur?",
+  "options": [
+   "Namaz kılacağı yeri temiz tutmasına",
+   "Abdest almasına",
+   "Mutlaka yeni bir elbise satın almasına",
+   "Kalbini kötü düşüncelerden arındırmasına"
+  ],
+  "answer": 2,
+  "explanation": "Elbisenin temiz olması yeterlidir; yeni olması gerekmez."
+ },
+ {
+  "id": "DKAB4-U5-24",
+  "level": "Zor",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "113–114",
+  "question": "Abdestte “Yüzü yıkamak → ? → Başı mesh etmek” sıralamasında soru işaretinin yerine hangisi gelmelidir?",
+  "options": [
+   "Ayakları yıkamak",
+   "Ağzı çalkalamak",
+   "Boynu mesh etmek",
+   "Kolları dirseklerle birlikte yıkamak"
+  ],
+  "answer": 3,
+  "explanation": "Yüzden sonra kollar dirseklerle birlikte yıkanır, ardından baş mesh edilir."
+ },
+ {
+  "id": "DKAB4-U5-25",
+  "level": "Zor",
+  "topic": "4.5.1",
+  "outcome": "İslam dininin temizliğe verdiği öneme örnekler verir.",
+  "sayfa": "111",
+  "question": "Abdest almanın hem maddi hem manevi temizlik sağlamasının nedeni hangisidir?",
+  "options": [
+   "Beden temizlenirken niyetle kalp de kötü düşüncelerden arınır.",
+   "Abdestte yalnızca eller yıkanır.",
+   "Abdest suyu soğuktur.",
+   "Abdest çok uzun sürer."
+  ],
+  "answer": 0,
+  "explanation": "Abdest bedeni temizlerken ibadete hazırlanan kalbi de arındırır."
+ },
+ {
+  "id": "DKAB4-U5-26",
+  "level": "Zor",
+  "topic": "4.5.2",
+  "outcome": "Temiz ve düzenli olmaya özen gösterir.",
+  "sayfa": "116",
+  "question": "Aşağıdaki okul sorumluluklarından hangisi hastalıkların yayılmasını önlemeye en doğrudan katkı sağlar?",
+  "options": [
+   "Kütüphanede kitapları yerine koymak",
+   "Teneffüslerde sınıfı havalandırmak",
+   "Defterin kenarını süslemek",
+   "Sınıf panosunu renklendirmek"
+  ],
+  "answer": 1,
+  "explanation": "Havalandırma temiz hava sağlar, mikropların yayılmasını azaltır."
+ },
+ {
+  "id": "DKAB4-U5-27",
+  "level": "Zor",
+  "topic": "4.5.2",
+  "outcome": "Temiz ve düzenli olmaya özen gösterir.",
+  "sayfa": "119",
+  "question": "Bir Müslüman’ın çevre temizliğine dikkat etmesinin en önemli nedenlerinden biri hangisidir?",
+  "options": [
+   "Ödül almak",
+   "Başkalarından üstün görünmek",
+   "Kul hakkından sakınmak ve canlıların hakkını gözetmek",
+   "Yalnızca kendi evini korumak"
+  ],
+  "answer": 2,
+  "explanation": "Çevreyi kirletmek başkalarının hakkını çiğnemektir."
+ },
+ {
+  "id": "DKAB4-U5-28",
+  "level": "Zor",
+  "topic": "4.5.2",
+  "outcome": "Temiz ve düzenli olmaya özen gösterir.",
+  "sayfa": "117",
+  "question": "Allah evrendeki her şeyi bir ölçü ve düzen içinde yaratmıştır. Buna göre insanın görevi nedir?",
+  "options": [
+   "Doğadaki kaynakları sınırsızca kullanmak",
+   "Atıkları doğaya bırakmak",
+   "Hayvanları yuvalarından etmek",
+   "Bu ölçü ve düzeni korumak"
+  ],
+  "answer": 3,
+  "explanation": "Allah insanlardan evrendeki ölçü ve düzeni korumalarını ister (Rahman, 7–10)."
+ },
+ {
+  "id": "DKAB4-U5-29",
+  "level": "Zor",
+  "topic": "4.5.2",
+  "outcome": "Temiz ve düzenli olmaya özen gösterir.",
+  "sayfa": "115–118",
+  "question": "I. Kâğıt ve cam atıkları geri dönüşüm kutusuna atmak  II. Günde iki kez dişleri fırçalamak  III. Yemekten sonra elleri yıkamak  IV. Yerlere çöp atmamak — Hangileri çevre temizliğiyle ilgili değildir?",
+  "options": [
+   "II ve III",
+   "I ve II",
+   "I ve IV",
+   "II ve IV"
+  ],
+  "answer": 0,
+  "explanation": "Diş fırçalamak ve el yıkamak beden temizliğiyle ilgilidir."
+ },
+ {
+  "id": "DKAB4-U5-30",
+  "level": "Zor",
+  "topic": "4.5.2",
+  "outcome": "Temiz ve düzenli olmaya özen gösterir.",
+  "sayfa": "118",
+  "question": "Piknikten sonra çöplerini ağacın dibine bırakıp giden bir aile için hangisi söylenebilir?",
+  "options": [
+   "Çevreyi korumuştur.",
+   "Başkalarının temiz bir çevrede yaşama hakkını engellemiştir.",
+   "Geri dönüşüme katkı sağlamıştır.",
+   "Vatandaşlık görevini yerine getirmiştir."
+  ],
+  "answer": 1,
+  "explanation": "Ortak alanları kirletmek başkalarının hakkına zarar verir."
+ }
+]
