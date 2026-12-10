@@ -1,0 +1,512 @@
+[
+ {
+  "id": "PH5-U4-01",
+  "level": "Kolay",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Eş olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "110",
+  "question": "Peygamberimiz ilk vahyin heyecanını önce kiminle paylaştı?",
+  "options": [
+   "Hz. Hatice",
+   "Hz. Aişe",
+   "Hz. Mariye",
+   "Hz. Ümmü Seleme"
+  ],
+  "answer": 0,
+  "explanation": "Hz. Hatice onu dinledi ve kendisine destek oldu."
+ },
+ {
+  "id": "PH5-U4-02",
+  "level": "Kolay",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Baba olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "114",
+  "question": "Ebülkasım künyesi hangi çocuğun adıyla ilgilidir?",
+  "options": [
+   "Abdullah",
+   "Kasım",
+   "İbrahim",
+   "Zeyneb"
+  ],
+  "answer": 1,
+  "explanation": "Kasım ilk çocuğudur."
+ },
+ {
+  "id": "PH5-U4-03",
+  "level": "Kolay",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Dede olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "120",
+  "question": "Zeyneb ile Ebülas’ın kızı olan ilk kız torun kimdir?",
+  "options": [
+   "Fatıma",
+   "Rukıyye",
+   "Ümame",
+   "Ümmü Gülsüm"
+  ],
+  "answer": 2,
+  "explanation": "Kitaptaki aile şemasında Ümame bu çiftin kızıdır."
+ },
+ {
+  "id": "PH5-U4-04",
+  "level": "Kolay",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Eş olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "108",
+  "question": "Hudeybiye’de görüşü alınan eş kimdir?",
+  "options": [
+   "Hatice",
+   "Aişe",
+   "Mariye",
+   "Ümmü Seleme"
+  ],
+  "answer": 3,
+  "explanation": "Ümmü Seleme’nin önerisini uygulayan Peygamberimiz sahabilere örnek oldu."
+ },
+ {
+  "id": "PH5-U4-05",
+  "level": "Kolay",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Baba olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "114",
+  "question": "Mariye’nin Medine’de doğan oğlunun adı nedir?",
+  "options": [
+   "İbrahim",
+   "Kasım",
+   "Hasan",
+   "Abdullah"
+  ],
+  "answer": 0,
+  "explanation": "İbrahim, Peygamberimizin son çocuğudur."
+ },
+ {
+  "id": "PH5-U4-06",
+  "level": "Kolay",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Dede olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "121",
+  "question": "Hz. Hasan’ın soyundan gelenler için hangi ünvan kullanılır?",
+  "options": [
+   "Seyit",
+   "Şerif",
+   "Ebülkasım",
+   "Tahire"
+  ],
+  "answer": 1,
+  "explanation": "Kitapta şerif Hasan’ın, seyit Hüseyin’in soyu için kullanılır."
+ },
+ {
+  "id": "PH5-U4-07",
+  "level": "Kolay",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Eş olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "109",
+  "question": "Bir yolculukta Peygamberimizle koşu yarışı yaptığını kim anlatır?",
+  "options": [
+   "Hz. Hatice",
+   "Hz. Fatıma",
+   "Hz. Aişe",
+   "Hz. Rukıyye"
+  ],
+  "answer": 2,
+  "explanation": "Hz. Aişe iki yarışı birlikte geçirdikleri zamana örnek verir."
+ },
+ {
+  "id": "PH5-U4-08",
+  "level": "Kolay",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Baba olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "115",
+  "question": "Peygamberimizin Hz. Ali ile evlenen kızı kimdir?",
+  "options": [
+   "Rukıyye",
+   "Zeyneb",
+   "Ümmü Gülsüm",
+   "Fatıma"
+  ],
+  "answer": 3,
+  "explanation": "Fatıma onun en küçük kızıdır."
+ },
+ {
+  "id": "PH5-U4-09",
+  "level": "Kolay",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Dede olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "122",
+  "question": "Peygamberimiz iki reyhanına benzetirken kimlerden söz eder?",
+  "options": [
+   "Kasım ve Abdullah",
+   "Ali ve Ümame",
+   "Hasan ve Hüseyin",
+   "İbrahim ve Muhassin"
+  ],
+  "answer": 2,
+  "explanation": "Bu benzetmeyle Hasan ve Hüseyin’e sevgisini dile getirir."
+ },
+ {
+  "id": "PH5-U4-10",
+  "level": "Kolay",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Eş olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "111",
+  "question": "Hz. Hatice’nin vefatından sonra dostlarına ikramda bulunmak hangi değere örnektir?",
+  "options": [
+   "Sabır",
+   "Cesaret",
+   "Adalet",
+   "Vefa"
+  ],
+  "answer": 3,
+  "explanation": "Eşine duyduğu bağlılığı onun dostlarını hatırlayarak sürdürmüştür."
+ },
+ {
+  "id": "PH5-U4-11",
+  "level": "Orta",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Baba olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "113",
+  "question": "Hz. Osman’ın Bedir’e gitmek yerine Rukıyye’nin yanında kalması hangi ihtiyaca cevap verdi?",
+  "options": [
+   "Hastayken bakım ve destek görmesine",
+   "Yolculuk arkadaşını seçmesine",
+   "Bir haberci bulmasına",
+   "Ailesine düğün hediyesi göndermesine"
+  ],
+  "answer": 0,
+  "explanation": "Rukıyye hastaydı ve Peygamberimiz yanında kalınmasını istedi."
+ },
+ {
+  "id": "PH5-U4-12",
+  "level": "Orta",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Dede olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "121",
+  "question": "Torunlarının secdede sırtından inmelerini beklemesinden hangi sonuç çıkar?",
+  "options": [
+   "Oyun için yalnız belli bir yer seçmiştir.",
+   "Küçüklerin ihtiyacını sabırla gözetmiştir.",
+   "Her oyuna yetişkinlerin başlamasını istemiştir.",
+   "Torunlarını başka birine emanet etmiştir."
+  ],
+  "answer": 1,
+  "explanation": "Onları acele ettirmeden kendiliklerinden inmelerine zaman tanımıştır."
+ },
+ {
+  "id": "PH5-U4-13",
+  "level": "Orta",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Eş olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "112",
+  "question": "Hz. Aişe gösteriyi izlemek istediğinde Peygamberimizin onunla kalması neyi gösterir?",
+  "options": [
+   "Etkinliği bizzat kendisinin düzenlediğini",
+   "Eşine izleyebileceği oyunları öğrettiğini",
+   "Eşinin ilgi duyduğu şeye zaman ayırdığını",
+   "Seyircilerin gösteri hakkındaki görüşünü aldığını"
+  ],
+  "answer": 2,
+  "explanation": "Birlikte geçirdikleri sürede Hz. Aişe’nin isteğini gözetmiştir."
+ },
+ {
+  "id": "PH5-U4-14",
+  "level": "Orta",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Baba olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "116",
+  "question": "İbrahim’i sütannesinin evinde ziyaret etmesi hangi yargıyı destekler?",
+  "options": [
+   "Sevgi yalnız hediye ile gösterilir.",
+   "Uzaklık aile ziyaretini gereksiz kılar.",
+   "Çocuğun ilgilenilmeye başlaması için büyümesi gerekir.",
+   "Bakımı başkası üstlense de baba ilgisini sürdürür."
+  ],
+  "answer": 3,
+  "explanation": "Yol uzak olsa da oğlunu kucağına almak için gitmiştir."
+ },
+ {
+  "id": "PH5-U4-15",
+  "level": "Orta",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Dede olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "122",
+  "question": "Hasan ve Hüseyin adlarının seçilmesinde hangi özellik dikkate alınmıştır?",
+  "options": [
+   "İyilik ve güzellik anlamı taşımaları",
+   "İki adın aynı harfle bitmesi",
+   "En uzun isimler olmaları",
+   "Doğdukları şehri anlatmaları"
+  ],
+  "answer": 0,
+  "explanation": "Kitap bu isimlerin anlamını Harb isminin anlamıyla karşılaştırır."
+ },
+ {
+  "id": "PH5-U4-16",
+  "level": "Orta",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Eş olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "112",
+  "question": "Evde kendi elbisesini temizlemesini örnek alan biri ne yapar?",
+  "options": [
+   "İşleri kimin daha iyi yaptığına göre herkesi sıralar.",
+   "Kendi işini üstlenerek ortak yükü azaltır.",
+   "Yalnız misafir geleceği zaman görev alır.",
+   "Bütün işleri en hızlı bitirene bırakır."
+  ],
+  "answer": 1,
+  "explanation": "Kendi ihtiyacını karşılamak evde sorumluluk paylaşımına katkıda bulunur."
+ },
+ {
+  "id": "PH5-U4-17",
+  "level": "Orta",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Baba olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "108",
+  "question": "Hz. Fatıma’nın babasını onun kendisini karşıladığı gibi karşılaması neyi gösterir?",
+  "options": [
+   "Görülen sevgi davranışının örnek alınabildiğini",
+   "Ziyaretlerde yalnızca ev sahibinin konuştuğunu",
+   "Ailede herkesin aynı görevi üstlendiğini",
+   "Ziyaretlerin belirli günlerde yapıldığını"
+  ],
+  "answer": 0,
+  "explanation": "Fatıma gördüğü inceliği babasına aynı şekilde göstermiştir."
+ },
+ {
+  "id": "PH5-U4-18",
+  "level": "Orta",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Dede olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "124",
+  "question": "Hasan’a vitir namazında okunacak dua öğretilmesi dedenin hangi rolünü gösterir?",
+  "options": [
+   "Çocuğun yerine karar verme",
+   "Öğrendiklerini yeni kuşağa aktarma",
+   "Oyunda hakemlik yapma",
+   "Aile bütçesini düzenleme"
+  ],
+  "answer": 1,
+  "explanation": "Dedesinden öğrendiği duayı Hasan kendisi okuyabilir."
+ },
+ {
+  "id": "PH5-U4-19",
+  "level": "Orta",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Baba olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "116",
+  "question": "Aile toplantısında küçük kardeşe de söz verilmesi hangi örnekle en doğrudan ilişkilidir?",
+  "options": [
+   "İlk çocuğun adıyla künye alınması",
+   "Çocuğa bir atasının adının verilmesi",
+   "Çocuklar arasında yaşa göre ayrım yapılmaması",
+   "Bir doğum haberinin hediye ile karşılanması"
+  ],
+  "answer": 2,
+  "explanation": "Söz hakkının yaşa göre esirgenmemesi adaleti somutlaştırır."
+ },
+ {
+  "id": "PH5-U4-20",
+  "level": "Orta",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Dede olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "122",
+  "question": "Hz. Hasan dedesinin kucağını ıslattığında Peygamberimiz onun canının acıtılmasına karşı çıktı. Bu olay ne öğretir?",
+  "options": [
+   "Bir hata olduğunda çocuğu oyundan çıkarmayı",
+   "Küçük çocukları yalnızca uzaktan sevmeyi",
+   "Çocuğun ihtiyacını başkasına bırakmayı",
+   "Küçük bir kazada çocuğu incitmekten kaçınmayı"
+  ],
+  "answer": 3,
+  "explanation": "Peygamberimiz bu olayda torununu korumuştur."
+ },
+ {
+  "id": "PH5-U4-21",
+  "level": "Zor",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Eş olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "108, 132",
+  "question": "Bir öğrenci “Danışmada en önemli adım soru sormaktır.” diyor. Hudeybiye örneği bu görüşü nasıl tamamlar?",
+  "options": [
+   "Gelen öneriyi değerlendirmek ve uygulamak da önemlidir.",
+   "Görüşün değeri onu kaç kişinin söylediğine bağlıdır.",
+   "Danışma ancak sorun çözüldükten sonra yapılır.",
+   "Öneriyi isteyen kişi kararı mutlaka tek başına vermelidir."
+  ],
+  "answer": 0,
+  "explanation": "Ümmü Seleme’nin önerisinin etkisi uygulandığında görülmüştür."
+ },
+ {
+  "id": "PH5-U4-22",
+  "level": "Zor",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Baba olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "117",
+  "question": "İki kardeş tartışıyor. Hz. Ali ile Hz. Fatıma arasındaki anlaşmazlık örneğine göre hangi yaklaşım uygundur?",
+  "options": [
+   "Önce konuşanın tarafını haklı saymak",
+   "İkisini de incitmeden dinleyip barışmalarına yardım etmek",
+   "En küçük olanı her durumda haklı bulmak",
+   "Konuyu kalabalığa taşıyıp oylama yapmak"
+  ],
+  "answer": 1,
+  "explanation": "Peygamberimiz taraf tutmadan aile bağını onarmaya çalışmıştır."
+ },
+ {
+  "id": "PH5-U4-23",
+  "level": "Zor",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Dede olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "121–122",
+  "question": "Torunları omzundayken şakaya katılması ve incinen Hasan’ı koruması birlikte ne gösterir?",
+  "options": [
+   "Oyun oynanan her yerde mutlaka bir anlaşmazlık çıkar.",
+   "Koruyucu olmak çocuğun oyununu baştan sınırlamaktır.",
+   "Sevgi hem oyuna eşlik etmeyi hem ihtiyaca göre korumayı içerir.",
+   "Sevgi göstermek için her çocuğa aynı söz yeterlidir."
+  ],
+  "answer": 2,
+  "explanation": "İki olayda ihtiyaca göre farklılaşan bir şefkat görülür."
+ },
+ {
+  "id": "PH5-U4-24",
+  "level": "Zor",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Eş olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "110–111",
+  "question": "İlk vahiyden sonra Hz. Hatice’nin desteği ile Peygamberimizin yıllar sonra onun dostlarını hatırlaması birlikte nasıl yorumlanır?",
+  "options": [
+   "İlk olay da ikinci olay da yalnız hediyeleşme üzerinedir.",
+   "İki örnekte de bir anlaşmazlık için aracı aranmıştır.",
+   "Her iki olayda karar bir grup oylamasıyla alınmıştır.",
+   "Eşler arasındaki güven ve bağlılık farklı zamanlarda davranışa dönüşür."
+  ],
+  "answer": 3,
+  "explanation": "İlkinde cesaret veren sözler, ikincisinde vefayı sürdüren ikram vardır."
+ },
+ {
+  "id": "PH5-U4-25",
+  "level": "Zor",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Baba olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "116–117",
+  "question": "Peygamberimizin İbrahim’i ziyaret etmesiyle onun vefatında gözyaşı dökmesi arasında hangi bağ vardır?",
+  "options": [
+   "Keder duymak daha önceki sevinci değersiz kılar.",
+   "Sabırlı olan birinin duyguları dışarıdan görülmez.",
+   "Baba sevgisi hem birlikteyken hem ayrılıkta ifade bulur.",
+   "Çocuğun bakımıyla yalnız hastalık sırasında ilgilenilir."
+  ],
+  "answer": 2,
+  "explanation": "Ziyaretler sevgisini, gözyaşları kayıp karşısındaki hüznünü gösterir."
+ },
+ {
+  "id": "PH5-U4-26",
+  "level": "Zor",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Dede olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "120",
+  "question": "Bir şemada Ümame ile Hasan aynı anneye bağlanmış. Hangisi şemayı kitaba göre düzeltir?",
+  "options": [
+   "Ümame’yi Rukıyye’ye, Hasan’ı Zeyneb’e bağlamak",
+   "İkisini de Rukıyye’ye bağlamak",
+   "İkisini de Fatıma’ya bağlamak",
+   "Ümame’yi Zeyneb’e, Hasan’ı Fatıma’ya bağlamak"
+  ],
+  "answer": 3,
+  "explanation": "Ümame, Zeyneb ile Ebülas’ın, Hasan ise Fatıma ile Ali’nin çocuğudur."
+ },
+ {
+  "id": "PH5-U4-27",
+  "level": "Zor",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Eş olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "109, 112",
+  "question": "Hz. Aişe ile yarışma ve ev işlerine katılma örneklerini birlikte açıklayan başlık hangisidir?",
+  "options": [
+   "Eşler arasında zamanı ve sorumluluğu paylaşmak",
+   "Ailede yalnızca özel günleri hatırlamak",
+   "Çocuklara isim seçmek",
+   "Akrabalar arasında arabuluculuk yapmak"
+  ],
+  "answer": 0,
+  "explanation": "İlk olay birlikte zaman geçirmeyi, ikincisi günlük sorumluluğu gösterir."
+ },
+ {
+  "id": "PH5-U4-28",
+  "level": "Zor",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Baba olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "118",
+  "question": "Fatıma’nın Uhud’da babasının yaralarını sarması ile babasının yolculuk dönüşü önce onu ziyaret etmesi hangi çıkarımı destekler?",
+  "options": [
+   "Ailede destek yalnızca hastalıkla sınırlıdır.",
+   "Ailede ilgi ve destek iki yönde de gösterilebilir.",
+   "Çocuğun görevi aile kararlarını tek başına vermektir.",
+   "Her ziyaret aynı sebeple yapılır."
+  ],
+  "answer": 1,
+  "explanation": "Baba ziyaretle, kızı bakım vererek bağlarını davranışla göstermiştir."
+ },
+ {
+  "id": "PH5-U4-29",
+  "level": "Zor",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Dede olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "121, 124",
+  "question": "Bir öğrenci dede ile torun ilişkisini yalnız oyunla açıklıyor. Hangi kanıt bu açıklamayı genişletir?",
+  "options": [
+   "İki torunun omuzda taşınması",
+   "Sahabilerin binici şakasına katılınması",
+   "Hasan’a dua öğretilmesi",
+   "Torunların oyununa zaman tanınması"
+  ],
+  "answer": 2,
+  "explanation": "Dua öğretme aile büyüklerinin eğitimdeki rolünü gösterir."
+ },
+ {
+  "id": "PH5-U4-30",
+  "level": "Zor",
+  "topic": "PH.5.4.1",
+  "alt_baslik": "Eş olarak Peygamberimiz",
+  "outcome": "Peygamberimizin aile hayatını örnek almanın önemine dair analitik düşünebilme",
+  "sayfa": "110, 112",
+  "question": "Hz. Hatice’nin ilk vahiyden sonraki sözleri ve Hz. Aişe’nin ev işlerine dair anlatımı hangi iki destek biçimini gösterir?",
+  "options": [
+   "Hediye verme ve yolculuk",
+   "Fikir sorma ve anlaşmazlık çözme",
+   "Arkadaşları ziyaret ve yarışma",
+   "Güven veren söz ve günlük işlere katılım"
+  ],
+  "answer": 3,
+  "explanation": "İlk örnekte eşine cesaret veren Hatice, ikincisinde ailesinin işlerini üstlenen Peygamberimiz anlatılır."
+ }
+]
