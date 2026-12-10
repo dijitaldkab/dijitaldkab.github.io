@@ -1,0 +1,482 @@
+[
+ {
+  "id": "KK7-T4-01",
+  "level": "Kolay",
+  "topic": "KK.7.4.1",
+  "outcome": "Kalkaleyi telaffuz edebilme",
+  "sayfa": "134–141",
+  "question": "Hangi harf kalkale harfidir?",
+  "options": [
+   "Cim",
+   "Sin",
+   "Lam",
+   "Ra"
+  ],
+  "answer": 0,
+  "explanation": "Cim, be ve dal ile birlikte ince sesli kalkale harflerindendir."
+ },
+ {
+  "id": "KK7-T4-02",
+  "level": "Kolay",
+  "topic": "KK.7.4.2",
+  "outcome": "Duha–Hümeze dâhil sureleri yüzünden okuyabilme",
+  "sayfa": "142–150",
+  "question": "Bu temanın yüzünden okuma bölümü hangi sureyle başlar?",
+  "options": [
+   "Tin",
+   "Duha",
+   "Kadir",
+   "Asr"
+  ],
+  "answer": 1,
+  "explanation": "Mushafın 595. sayfasında Duha’nın ilk üç ayeti okunur."
+ },
+ {
+  "id": "KK7-T4-03",
+  "level": "Kolay",
+  "topic": "KK.7.4.3",
+  "outcome": "Taha suresinin 25–35. ayetlerinde Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "151–156",
+  "question": "Taha 25–35’te kimin duası aktarılır?",
+  "options": [
+   "Hz. Yusuf’un",
+   "Hz. Yunus’un",
+   "Hz. Musa’nın",
+   "Hz. İbrahim’in"
+  ],
+  "answer": 2,
+  "explanation": "Hz. Musa görevine başlamadan önce Allah’a yönelir."
+ },
+ {
+  "id": "KK7-T4-04",
+  "level": "Kolay",
+  "topic": "KK.7.4.4",
+  "outcome": "Tebbet suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "157–160",
+  "question": "Tebbet suresi hangi dönemde inmiştir?",
+  "options": [
+   "Hicretten sonra Medine’de",
+   "Hudeybiye sonrasında",
+   "Veda Haccı sırasında",
+   "Mekke Dönemi’nde"
+  ],
+  "answer": 3,
+  "explanation": "Kitabın sure tanıtımı Mekke Dönemi’ni belirtir."
+ },
+ {
+  "id": "KK7-T4-05",
+  "level": "Kolay",
+  "topic": "KK.7.4.5",
+  "outcome": "Tebbet suresini tilavet edebilme",
+  "sayfa": "161–163",
+  "question": "Tebbet’in birinci ayeti hangi sözle başlar?",
+  "options": [
+   "Tebbet",
+   "Seyaslâ",
+   "Fî cîdihâ",
+   "Mâ ağnâ"
+  ],
+  "answer": 0,
+  "explanation": "Sure adını ilk ayetin ilk kelimesinden alır."
+ },
+ {
+  "id": "KK7-T4-06",
+  "level": "Kolay",
+  "topic": "KK.7.4.1",
+  "outcome": "Kalkaleyi telaffuz edebilme",
+  "sayfa": "134–141",
+  "question": "Kalkale harfinin kelime ortasında hangi işareti taşıması beklenir?",
+  "options": [
+   "Ötre",
+   "Cezim",
+   "Esre",
+   "Üstün"
+  ],
+  "answer": 1,
+  "explanation": "Cezim, harfin sakin okunacağını gösterir."
+ },
+ {
+  "id": "KK7-T4-07",
+  "level": "Kolay",
+  "topic": "KK.7.4.2",
+  "outcome": "Duha–Hümeze dâhil sureleri yüzünden okuyabilme",
+  "sayfa": "142–150",
+  "question": "Okuma bölümünde Asr’dan sonra hangi sure okunur?",
+  "options": [
+   "Karia",
+   "Tin",
+   "Hümeze",
+   "Tekâsür"
+  ],
+  "answer": 2,
+  "explanation": "Kitabın 144. sayfasında Asr’ı Hümeze izler."
+ },
+ {
+  "id": "KK7-T4-08",
+  "level": "Kolay",
+  "topic": "KK.7.4.3",
+  "outcome": "Taha suresinin 25–35. ayetlerinde Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "151–156",
+  "question": "Hz. Musa ailesinden kimi yardımcı ister?",
+  "options": [
+   "Babasını",
+   "Bir yeğenini",
+   "Amcasını",
+   "Kardeşi Harun’u"
+  ],
+  "answer": 3,
+  "explanation": "Duada aileden istenen yardımcı adıyla anılır."
+ },
+ {
+  "id": "KK7-T4-09",
+  "level": "Kolay",
+  "topic": "KK.7.4.4",
+  "outcome": "Tebbet suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "157–160",
+  "question": "Tebbet’in ikinci ayetinde neyin fayda vermediği belirtilir?",
+  "options": [
+   "Dua ve zikrin",
+   "Sabır ve çabanın",
+   "Mal ve kazancın",
+   "İyilik ve yardımın"
+  ],
+  "answer": 2,
+  "explanation": "Mealde Ebu Leheb’in malının ve kazandığının kendisini kurtarmadığı bildirilir."
+ },
+ {
+  "id": "KK7-T4-10",
+  "level": "Kolay",
+  "topic": "KK.7.4.5",
+  "outcome": "Tebbet suresini tilavet edebilme",
+  "sayfa": "161–163",
+  "question": "Tebbet suresi besmeleden sonra kaç ayet olarak okunur?",
+  "options": [
+   "Dört",
+   "Altı",
+   "Yedi",
+   "Beş"
+  ],
+  "answer": 3,
+  "explanation": "Kitapta beş ayet gösterilir."
+ },
+ {
+  "id": "KK7-T4-11",
+  "level": "Orta",
+  "topic": "KK.7.4.1",
+  "outcome": "Kalkaleyi telaffuz edebilme",
+  "sayfa": "134–141",
+  "question": "Kelime sonunda kalkale harfi üzerinde duran okuyucu hangi dereceyi uygular?",
+  "options": [
+   "Kalkale-i kübra",
+   "Kalkale-i suğra",
+   "İhfa",
+   "İzhar"
+  ],
+  "answer": 0,
+  "explanation": "Vakıf sırasında son kalkale harfi belirgin biçimde duyurulur."
+ },
+ {
+  "id": "KK7-T4-12",
+  "level": "Orta",
+  "topic": "KK.7.4.2",
+  "outcome": "Duha–Hümeze dâhil sureleri yüzünden okuyabilme",
+  "sayfa": "142–150",
+  "question": "Tin suresinin ilk beş ayetini okudun. Altıncı ayet için hangi kitap sayfasını açarsın?",
+  "options": [
+   "149",
+   "148",
+   "150",
+   "147"
+  ],
+  "answer": 1,
+  "explanation": "Tin’in son üç ayeti 148. sayfanın başındadır."
+ },
+ {
+  "id": "KK7-T4-13",
+  "level": "Orta",
+  "topic": "KK.7.4.3",
+  "outcome": "Taha suresinin 25–35. ayetlerinde Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "151–156",
+  "question": "“Sözümü anlasınlar” isteği hangi konuyla ilgilidir?",
+  "options": [
+   "Mal biriktirmekle",
+   "Yolculuğu ertelemekle",
+   "Tebliğde anlaşılır konuşmakla",
+   "Görevden ayrılmakla"
+  ],
+  "answer": 2,
+  "explanation": "Hz. Musa dinleyicilerin sözünü anlayabilmesi için dua eder."
+ },
+ {
+  "id": "KK7-T4-14",
+  "level": "Orta",
+  "topic": "KK.7.4.4",
+  "outcome": "Tebbet suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "157–160",
+  "question": "Tebbet adını hangi anlamı taşıyan ifadeden alır?",
+  "options": [
+   "Dinlesin",
+   "Artsın",
+   "Hatırlasın",
+   "Kurusun"
+  ],
+  "answer": 3,
+  "explanation": "İlk ayetteki “tebbet” sözü bu anlamda açıklanır."
+ },
+ {
+  "id": "KK7-T4-15",
+  "level": "Orta",
+  "topic": "KK.7.4.5",
+  "outcome": "Tebbet suresini tilavet edebilme",
+  "sayfa": "161–163",
+  "question": "“Mâ ağnâ” ile başlayan ayetin ardından hangi söz gelir?",
+  "options": [
+   "Seyaslâ nâran",
+   "Fî cîdihâ",
+   "Tebbet yedâ",
+   "Vemraetühû"
+  ],
+  "answer": 0,
+  "explanation": "Mal ve kazançla ilgili ikinci ayeti ateşten söz eden üçüncü ayet izler."
+ },
+ {
+  "id": "KK7-T4-16",
+  "level": "Orta",
+  "topic": "KK.7.4.1",
+  "outcome": "Kalkaleyi telaffuz edebilme",
+  "sayfa": "134–141",
+  "question": "Kalkale sesine fazladan bir ünlü ekleyen öğrenci neyi düzeltmelidir?",
+  "options": [
+   "Harfi uzatmayı",
+   "Harfi sakin ve kısa duyurmayı",
+   "İkinci bir hemze çıkarmayı",
+   "Her harfi şeddeli okumayı"
+  ],
+  "answer": 1,
+  "explanation": "Harfin sesi belirginleşirken yeni bir hareke oluşmamalıdır."
+ },
+ {
+  "id": "KK7-T4-17",
+  "level": "Orta",
+  "topic": "KK.7.4.2",
+  "outcome": "Duha–Hümeze dâhil sureleri yüzünden okuyabilme",
+  "sayfa": "142–150",
+  "question": "Kadir başlığını 597. mushaf sayfasının altında gördün. Ayetleri nerede okursun?",
+  "options": [
+   "598. sayfada",
+   "596. sayfada",
+   "599. sayfada",
+   "600. sayfada"
+  ],
+  "answer": 0,
+  "explanation": "Kitabın 147. sayfası Kadir’in besmele ve ayetleriyle başlar."
+ },
+ {
+  "id": "KK7-T4-18",
+  "level": "Orta",
+  "topic": "KK.7.4.3",
+  "outcome": "Taha suresinin 25–35. ayetlerinde Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "151–156",
+  "question": "“Onu işime ortak et” sözü hangi isteği tamamlar?",
+  "options": [
+   "Servetin artması isteğini",
+   "Harun’un yardımcı olması isteğini",
+   "Görevin sona ermesi isteğini",
+   "İnsanlardan uzaklaşma isteğini"
+  ],
+  "answer": 1,
+  "explanation": "Hz. Musa kardeşinin desteğiyle güç kazanmak ister."
+ },
+ {
+  "id": "KK7-T4-19",
+  "level": "Orta",
+  "topic": "KK.7.4.4",
+  "outcome": "Tebbet suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "157–160",
+  "question": "Kitaba göre hangi olay Tebbet’in inişiyle bağlantılıdır?",
+  "options": [
+   "Harun’un kardeşine destek olması",
+   "İsrailoğullarının yola çıkması",
+   "Ebu Leheb’in davet sırasında Hz. Peygamber’e hakaret etmesi",
+   "Müslümanların Medine’ye hicret etmesi"
+  ],
+  "answer": 2,
+  "explanation": "Olay, Hz. Peygamber’in Kureyşlileri İslam’a çağırdığı sırada geçer."
+ },
+ {
+  "id": "KK7-T4-20",
+  "level": "Orta",
+  "topic": "KK.7.4.5",
+  "outcome": "Tebbet suresini tilavet edebilme",
+  "sayfa": "161–163",
+  "question": "Dördüncü ayetin son sözünü bulmak için hangi ifadeyi ararsın?",
+  "options": [
+   "Ve mâ keseb",
+   "Zâte leheb",
+   "Min mesed",
+   "Hammâletel-hatab"
+  ],
+  "answer": 3,
+  "explanation": "Dördüncü ayet odun taşıma ifadesiyle biter."
+ },
+ {
+  "id": "KK7-T4-21",
+  "level": "Zor",
+  "topic": "KK.7.4.1",
+  "outcome": "Kalkaleyi telaffuz edebilme",
+  "sayfa": "134–141",
+  "question": "Bir öğrenci “halaknâ”daki kaf ile “yuhlak”taki son kafı aynı derecede okudu. İkinci örnekte duruyorsa ne değişir?",
+  "options": [
+   "Son kafta kübra daha belirgin duyulur",
+   "İlk kafta kübra uygulanır",
+   "İki kaf harekeli okunur",
+   "Her iki kaf uzatılır"
+  ],
+  "answer": 0,
+  "explanation": "İlk kelimede kaf ortada cezimlidir. İkincide kaf üzerinde vakıf yapılır."
+ },
+ {
+  "id": "KK7-T4-22",
+  "level": "Zor",
+  "topic": "KK.7.4.2",
+  "outcome": "Duha–Hümeze dâhil sureleri yüzünden okuyabilme",
+  "sayfa": "142–150",
+  "question": "Arkadaşın Duha’nın üçüncü ayetinde sayfayı bitirdi. Okumayı nasıl sürdürürsün?",
+  "options": [
+   "Kitap 148’de Tin 6’dan başlarım",
+   "Kitap 149’da Duha 4’ten başlarım",
+   "Kitap 150’de İnşirah’a geçerim",
+   "Kitap 147’de Kadir’e geçerim"
+  ],
+  "answer": 1,
+  "explanation": "Duha iki sayfaya yayılır. Dördüncü ayet mushafın 596. sayfasındadır."
+ },
+ {
+  "id": "KK7-T4-23",
+  "level": "Zor",
+  "topic": "KK.7.4.3",
+  "outcome": "Taha suresinin 25–35. ayetlerinde Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "151–156",
+  "question": "Sunum yapmaya hazırlanan bir öğrenci Hz. Musa’nın duasındaki tevekkülü nasıl örnek alabilir?",
+  "options": [
+   "Hazırlığı bırakıp sonucu bekleyerek",
+   "Bütün konuşmayı arkadaşına devrederek",
+   "Prova yapıp anlaşılır konuşmak için dua ederek",
+   "Zorlanınca görevinden vazgeçerek"
+  ],
+  "answer": 2,
+  "explanation": "Tevekkül çabayı, uygun desteği ve Allah’a güvenmeyi bir araya getirir."
+ },
+ {
+  "id": "KK7-T4-24",
+  "level": "Zor",
+  "topic": "KK.7.4.4",
+  "outcome": "Tebbet suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "157–160",
+  "question": "“Servetim beni her durumda korur” diyen birine Tebbet’ten hangi karşılığı gösterirsin?",
+  "options": [
+   "Kardeşten yardım istendiğini",
+   "Gönül ferahlığı dilendiğini",
+   "Bir yolculuğa hazırlanıldığını",
+   "Ebu Leheb’in malının fayda vermediğini"
+  ],
+  "answer": 3,
+  "explanation": "İkinci ayet mal ve kazancın kişiyi yaptıklarının sonucundan kurtarmadığını gösterir."
+ },
+ {
+  "id": "KK7-T4-25",
+  "level": "Zor",
+  "topic": "KK.7.4.5",
+  "outcome": "Tebbet suresini tilavet edebilme",
+  "sayfa": "161–163",
+  "question": "Bir öğrenci “Seyaslâ”dan hemen sonra “Fî cîdihâ” diye başlıyor. Hangi ayeti araya almalı?",
+  "options": [
+   "Tebbet yedâ ile başlayan ayeti",
+   "Mâ ağnâ ile başlayan ayeti",
+   "Vemraetühû ile başlayan ayeti",
+   "Seyaslâ ile başlayan ayeti"
+  ],
+  "answer": 2,
+  "explanation": "Öğrenci üçüncü ayetten beşinciye geçmiş ve dördüncü ayeti atlamıştır."
+ },
+ {
+  "id": "KK7-T4-26",
+  "level": "Zor",
+  "topic": "KK.7.4.1",
+  "outcome": "Kalkaleyi telaffuz edebilme",
+  "sayfa": "134–141",
+  "question": "Bir kartta “ceale” kelimesindeki cim kalkale diye işaretlenmiş. Nasıl kontrol edersin?",
+  "options": [
+   "Her cimde kalkale yaparım",
+   "Cimin kalın harf olduğunu söylerim",
+   "Cimi iki kez okurum",
+   "Cimin harekeli olduğunu gösteririm"
+  ],
+  "answer": 3,
+  "explanation": "Cim kalkale harfidir ancak bu örnekte sakin değildir."
+ },
+ {
+  "id": "KK7-T4-27",
+  "level": "Zor",
+  "topic": "KK.7.4.2",
+  "outcome": "Duha–Hümeze dâhil sureleri yüzünden okuyabilme",
+  "sayfa": "142–150",
+  "question": "Eşli okumada Karia ve Tekâsür bitti. Temanın sınırında kalmak için ne yaparsın?",
+  "options": [
+   "Asr ve Hümeze’yi okuyup dururum",
+   "Doğrudan Hümeze’ye geçerim",
+   "Fil’in sonuna kadar okurum",
+   "Yeniden Adiyat’tan başlarım"
+  ],
+  "answer": 0,
+  "explanation": "Son sayfada iki hedef sure okunur. Hümeze temanın bitişidir."
+ },
+ {
+  "id": "KK7-T4-28",
+  "level": "Zor",
+  "topic": "KK.7.4.3",
+  "outcome": "Taha suresinin 25–35. ayetlerinde Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "151–156",
+  "question": "Posterde “Allah’ı anma” bulutuna hangi ifade doğrudan dayanak olur?",
+  "options": [
+   "Onunla gücümü artır",
+   "Seni çok zikredelim diye",
+   "Onu işime ortak et",
+   "İşimi bana kolaylaştır"
+  ],
+  "answer": 1,
+  "explanation": "Zikir Allah’ı anmayı ifade eder. Bu amaç duanın son bölümünde belirtilir."
+ },
+ {
+  "id": "KK7-T4-29",
+  "level": "Zor",
+  "topic": "KK.7.4.4",
+  "outcome": "Tebbet suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "157–160",
+  "question": "Dördüncü ve beşinci ayetlerin mealini birlikte okuyunca kimin hangi tutumu görünür?",
+  "options": [
+   "Hz. Harun’un yardımı reddetmesi",
+   "Kureyşlilerin tümünün iman etmesi",
+   "Ebu Leheb’in eşinin düşmanlığa katılması",
+   "Ebu Leheb’in özür dilemesi"
+  ],
+  "answer": 2,
+  "explanation": "Odun ve ip anlatımı Ebu Leheb’in eşiyle ilgilidir. Kitap onun eziyete katıldığını açıklar."
+ },
+ {
+  "id": "KK7-T4-30",
+  "level": "Zor",
+  "topic": "KK.7.4.5",
+  "outcome": "Tebbet suresini tilavet edebilme",
+  "sayfa": "161–163",
+  "question": "Bir öğrenci beş ayeti tek tek biliyor ama geçişleri karıştırıyor. Hangi çalışma uygundur?",
+  "options": [
+   "Yalnız son kelimeleri ezberlemek",
+   "Ayetleri her seferinde farklı sıraya koymak",
+   "Zor gelen ayeti atlayıp bitirmek",
+   "Her yeni ayeti öncekilere ekleyip sırayla okumak"
+  ],
+  "answer": 3,
+  "explanation": "Birikimli tekrar ayetlerin birbirini izleyişini pekiştirir."
+ }
+]
