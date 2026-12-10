@@ -1,0 +1,512 @@
+[
+ {
+  "id": "PH6-U3-01",
+  "level": "Kolay",
+  "topic": "PH.6.3.1",
+  "alt_baslik": "Peygamberimizin Allah’a Bağlılığı",
+  "outcome": "Peygamberimizin Allah’a (cc) bağlılığını anlayabilme",
+  "sayfa": "84",
+  "question": "Ümmü Mihcen hangi işi düzenli yapardı?",
+  "options": [
+   "Mescidi temizlerdi",
+   "Ezan okurdu",
+   "Hediyeleri dağıtırdı",
+   "Yolculara rehberlik ederdi"
+  ],
+  "answer": 0,
+  "explanation": "Yatsıdan sonra Mescid-i Nebevi’nin temizliğiyle ilgilenirdi."
+ },
+ {
+  "id": "PH6-U3-02",
+  "level": "Kolay",
+  "topic": "PH.6.3.1",
+  "alt_baslik": "Peygamberimizin Allah’a Bağlılığı",
+  "outcome": "Peygamberimizin Allah’a (cc) bağlılığını anlayabilme",
+  "sayfa": "84",
+  "question": "Bir davranışta yalnız Allah’ın rızasını gözetmek hangi kavramdır?",
+  "options": [
+   "Salat",
+   "İhlas",
+   "Hamt",
+   "Riya"
+  ],
+  "answer": 1,
+  "explanation": "İhlas kişinin niyetindeki samimiyeti anlatır."
+ },
+ {
+  "id": "PH6-U3-03",
+  "level": "Kolay",
+  "topic": "PH.6.3.1",
+  "alt_baslik": "Peygamberimizin Allah’a Bağlılığı",
+  "outcome": "Peygamberimizin Allah’a (cc) bağlılığını anlayabilme",
+  "sayfa": "85",
+  "question": "Gösteriş için ibadet etmek hangi kavramla karşılanır?",
+  "options": [
+   "İhsan",
+   "Sabır",
+   "Riya",
+   "İhlas"
+  ],
+  "answer": 2,
+  "explanation": "Burada kişi başkalarından övgü kazanmayı amaçlar."
+ },
+ {
+  "id": "PH6-U3-04",
+  "level": "Kolay",
+  "topic": "PH.6.3.2",
+  "alt_baslik": "Peygamberimizin Hayatında Namaz",
+  "outcome": "Peygamberimizin namaz ibadetiyle ilgili tutumunu yansıtabilme",
+  "sayfa": "89",
+  "question": "Kur’an’da namaz anlamında kullanılan kelime hangisidir?",
+  "options": [
+   "Hamt",
+   "Amel",
+   "İhsan",
+   "Salat"
+  ],
+  "answer": 3,
+  "explanation": "Ünitede salat namazın terim karşılığı olarak verilir."
+ },
+ {
+  "id": "PH6-U3-05",
+  "level": "Kolay",
+  "topic": "PH.6.3.2",
+  "alt_baslik": "Peygamberimizin Hayatında Namaz",
+  "outcome": "Peygamberimizin namaz ibadetiyle ilgili tutumunu yansıtabilme",
+  "sayfa": "89",
+  "question": "Hz. Peygamber namaz vakti geldiğinde ezan için kime seslenirdi?",
+  "options": [
+   "Hz. Bilal’e",
+   "Hz. Huzeyfe’ye",
+   "Muaz’a",
+   "Abdullah bin Mesud’a"
+  ],
+  "answer": 0,
+  "explanation": "Bilal onun müezziniydi."
+ },
+ {
+  "id": "PH6-U3-06",
+  "level": "Kolay",
+  "topic": "PH.6.3.2",
+  "alt_baslik": "Peygamberimizin Hayatında Namaz",
+  "outcome": "Peygamberimizin namaz ibadetiyle ilgili tutumunu yansıtabilme",
+  "sayfa": "90",
+  "question": "Savaş zamanında Hz. Peygamber ile namaz kıldığını kim anlatır?",
+  "options": [
+   "Abdullah bin Mesud",
+   "Hz. Huzeyfe",
+   "Hz. Bilal",
+   "Muaz"
+  ],
+  "answer": 1,
+  "explanation": "Huzeyfe o sırada birlikte kıldıkları namaza tanıklık eder."
+ },
+ {
+  "id": "PH6-U3-07",
+  "level": "Kolay",
+  "topic": "PH.6.3.3",
+  "alt_baslik": "Peygamberimizin Hayatında Şükür",
+  "outcome": "Allah’a (cc) şükretmenin Peygamberimizin hayatındaki yerini yorumlayabilme",
+  "sayfa": "96",
+  "question": "Allah’a sevgi ve saygıyla yöneltilen övgünün adı nedir?",
+  "options": [
+   "Riya",
+   "Salat",
+   "Hamt",
+   "Sabır"
+  ],
+  "answer": 2,
+  "explanation": "Hamt yalnızca Allah’a yöneltilen övgüdür."
+ },
+ {
+  "id": "PH6-U3-08",
+  "level": "Kolay",
+  "topic": "PH.6.3.3",
+  "alt_baslik": "Peygamberimizin Hayatında Şükür",
+  "outcome": "Allah’a (cc) şükretmenin Peygamberimizin hayatındaki yerini yorumlayabilme",
+  "sayfa": "98",
+  "question": "Hz. Peygamber çok sevindiğinde şükrünü hangi davranışla gösterirdi?",
+  "options": [
+   "Yolculuğa çıkarak",
+   "Mescidi temizleyerek",
+   "Hediyeyi geri göndererek",
+   "Şükür secdesiyle"
+  ],
+  "answer": 3,
+  "explanation": "Sevincini Allah’a yönelerek ifade ederdi."
+ },
+ {
+  "id": "PH6-U3-09",
+  "level": "Kolay",
+  "topic": "PH.6.3.3",
+  "alt_baslik": "Peygamberimizin Hayatında Şükür",
+  "outcome": "Allah’a (cc) şükretmenin Peygamberimizin hayatındaki yerini yorumlayabilme",
+  "sayfa": "100",
+  "question": "Hediyeye karşılık hediye verdiğini kim aktardı?",
+  "options": [
+   "Ümmü Mihcen",
+   "Hz. Huzeyfe",
+   "Hz. Aişe",
+   "Muaz"
+  ],
+  "answer": 2,
+  "explanation": "Hz. Aişe onun hediyeleşme alışkanlığını anlatır."
+ },
+ {
+  "id": "PH6-U3-10",
+  "level": "Kolay",
+  "topic": "PH.6.3.3",
+  "alt_baslik": "Peygamberimizin Hayatında Şükür",
+  "outcome": "Allah’a (cc) şükretmenin Peygamberimizin hayatındaki yerini yorumlayabilme",
+  "sayfa": "101",
+  "question": "Muhacirler kendileriyle paylaşan hangi topluluğu övgüyle andılar?",
+  "options": [
+   "Yolcuları",
+   "Müezzinleri",
+   "Yazmanları",
+   "Ensarı"
+  ],
+  "answer": 3,
+  "explanation": "Ensar Medine’de onlara destek oldu."
+ },
+ {
+  "id": "PH6-U3-11",
+  "level": "Orta",
+  "topic": "PH.6.3.1",
+  "alt_baslik": "Peygamberimizin Allah’a Bağlılığı",
+  "outcome": "Peygamberimizin Allah’a (cc) bağlılığını anlayabilme",
+  "sayfa": "83",
+  "question": "Taif’te dayanma gücü istemesi Hz. Peygamber’in hangi tutumunu gösterir?",
+  "options": [
+   "Zorlukta Allah’a güvenmesini",
+   "Duayı ferah günlere ayırmasını",
+   "Duygularını saklamasını",
+   "İnsanların övgüsünü aramasını"
+  ],
+  "answer": 0,
+  "explanation": "Yaşadığı sıkıntıda Rabbine yöneldi."
+ },
+ {
+  "id": "PH6-U3-12",
+  "level": "Orta",
+  "topic": "PH.6.3.1",
+  "alt_baslik": "Peygamberimizin Allah’a Bağlılığı",
+  "outcome": "Peygamberimizin Allah’a (cc) bağlılığını anlayabilme",
+  "sayfa": "85",
+  "question": "Bir öğrenci sınıf boşken de emanet aldığı kitabı özenle onarıyor. Allah’ın her an kendisini gördüğünü düşünmesi hangi kavramla ilişkilidir?",
+  "options": [
+   "Riya",
+   "İhsan",
+   "Hamt",
+   "Salat"
+  ],
+  "answer": 1,
+  "explanation": "İhsan bilinci yapılan işe gösterilen özeni de etkiler."
+ },
+ {
+  "id": "PH6-U3-13",
+  "level": "Orta",
+  "topic": "PH.6.3.1",
+  "alt_baslik": "Peygamberimizin Allah’a Bağlılığı",
+  "outcome": "Peygamberimizin Allah’a (cc) bağlılığını anlayabilme",
+  "sayfa": "86",
+  "question": "Yolculuktan dönünce önce mescide uğraması neyi gösterir?",
+  "options": [
+   "Namaz için yolculuğu şart saymasını",
+   "Duayı yolculukla sınırlamasını",
+   "Allah’a bağlılığını ibadetiyle göstermesini",
+   "Mescide sadece dönüşte gitmesini"
+  ],
+  "answer": 2,
+  "explanation": "Dönüşte ilk iş olarak Rabbine yönelirdi."
+ },
+ {
+  "id": "PH6-U3-14",
+  "level": "Orta",
+  "topic": "PH.6.3.1",
+  "alt_baslik": "Peygamberimizin Allah’a Bağlılığı",
+  "outcome": "Peygamberimizin Allah’a (cc) bağlılığını anlayabilme",
+  "sayfa": "84",
+  "question": "Ümmü Mihcen’in yokluğunu fark edince onu sorması bize ne öğretir?",
+  "options": [
+   "Görevin değerini ünle ölçmeyi",
+   "Yardım için çağrı beklemeyi",
+   "İnsanlara makamına göre yaklaşmayı",
+   "Sessizce emek verenleri gözetmeyi"
+  ],
+  "answer": 3,
+  "explanation": "Onun hizmetini önemseyip kendisini aramıştır."
+ },
+ {
+  "id": "PH6-U3-15",
+  "level": "Orta",
+  "topic": "PH.6.3.2",
+  "alt_baslik": "Peygamberimizin Hayatında Namaz",
+  "outcome": "Peygamberimizin namaz ibadetiyle ilgili tutumunu yansıtabilme",
+  "sayfa": "89",
+  "question": "Hz. Peygamber’in ezanı beklerken rahatlamaktan söz etmesi namazın hangi yönünü anlatır?",
+  "options": [
+   "Manevi huzur vermesini",
+   "Yalnız toplulukta kılınmasını",
+   "Sadece zorlukta gerekmesini",
+   "Bedenin besin ihtiyacını karşılamasını"
+  ],
+  "answer": 0,
+  "explanation": "Namazda huzur bulduğunu ifade eder."
+ },
+ {
+  "id": "PH6-U3-16",
+  "level": "Orta",
+  "topic": "PH.6.3.2",
+  "alt_baslik": "Peygamberimizin Hayatında Namaz",
+  "outcome": "Peygamberimizin namaz ibadetiyle ilgili tutumunu yansıtabilme",
+  "sayfa": "91",
+  "question": "Abdullah bin Mesud’un en güzel amel sorusuna verilen cevap günlük planı nasıl etkiler?",
+  "options": [
+   "Namazı boş zamana bırakmayı gerektirir",
+   "Namaza vaktinde yer ayırmayı sağlar",
+   "Bütün günlük işleri bırakmayı gerektirir",
+   "İbadeti haftanın sonuna taşır"
+  ],
+  "answer": 1,
+  "explanation": "Cevap namazın vaktini gözetmeyi vurgular."
+ },
+ {
+  "id": "PH6-U3-17",
+  "level": "Orta",
+  "topic": "PH.6.3.2",
+  "alt_baslik": "Peygamberimizin Hayatında Namaz",
+  "outcome": "Peygamberimizin namaz ibadetiyle ilgili tutumunu yansıtabilme",
+  "sayfa": "93",
+  "question": "Nehirde günde beş kez yıkanma benzetmesinde üzerinde durulan nedir?",
+  "options": [
+   "Namazın günahlardan arındırması",
+   "Namaz için nehir gerekmesi",
+   "Su içmenin namazın yerini tutması",
+   "Yıkanmanın vakitleri belirlemesi"
+  ],
+  "answer": 0,
+  "explanation": "Bedenin kirden temizlenmesi manevi arınmayı anlamaya yardım eder."
+ },
+ {
+  "id": "PH6-U3-18",
+  "level": "Orta",
+  "topic": "PH.6.3.3",
+  "alt_baslik": "Peygamberimizin Hayatında Şükür",
+  "outcome": "Allah’a (cc) şükretmenin Peygamberimizin hayatındaki yerini yorumlayabilme",
+  "sayfa": "95",
+  "question": "Elif’in kutudaki notları okuması bakışını nasıl değiştirdi?",
+  "options": [
+   "Arkadaşlarının imkânlarını sıralattı",
+   "Kendi imkânlarını görmesini sağladı",
+   "Kendisinden üstün olanları arattı",
+   "Sahip olduklarını önemsiz gösterdi"
+  ],
+  "answer": 1,
+  "explanation": "Notlar Elif’in gözden kaçırdığı güzellikleri hatırlattı."
+ },
+ {
+  "id": "PH6-U3-19",
+  "level": "Orta",
+  "topic": "PH.6.3.3",
+  "alt_baslik": "Peygamberimizin Hayatında Şükür",
+  "outcome": "Allah’a (cc) şükretmenin Peygamberimizin hayatındaki yerini yorumlayabilme",
+  "sayfa": "100",
+  "question": "Bir ikrama maddi karşılık veremeyen öğrenci hangi öğüdü uygulayabilir?",
+  "options": [
+   "Teşekkürü hediye alıncaya kadar erteleyebilir",
+   "İkramı başkasından gizlemek zorundadır",
+   "İyilik yapanı hayırla anabilir",
+   "İyiliği hatırlamaktan kaçınabilir"
+  ],
+  "answer": 2,
+  "explanation": "İmkânı olmayan da iyiliği anarak minnetini gösterebilir."
+ },
+ {
+  "id": "PH6-U3-20",
+  "level": "Orta",
+  "topic": "PH.6.3.3",
+  "alt_baslik": "Peygamberimizin Hayatında Şükür",
+  "outcome": "Allah’a (cc) şükretmenin Peygamberimizin hayatındaki yerini yorumlayabilme",
+  "sayfa": "102",
+  "question": "Beden nimetine davranışla şükretmeye hangi örnek uygundur?",
+  "options": [
+   "Yeteneklerini başkalarıyla yarıştırmak",
+   "Sadece sahip olduklarını saymak",
+   "Kendini sürekli başkalarıyla kıyaslamak",
+   "Sağlığına özen göstermek"
+  ],
+  "answer": 3,
+  "explanation": "Nimeti korumak davranışla şükretmenin bir yoludur."
+ },
+ {
+  "id": "PH6-U3-21",
+  "level": "Zor",
+  "topic": "PH.6.3.1",
+  "alt_baslik": "Peygamberimizin Allah’a Bağlılığı",
+  "outcome": "Peygamberimizin Allah’a (cc) bağlılığını anlayabilme",
+  "sayfa": "84–85",
+  "question": "İki öğrenci aynı yardımı yapıyor. Biri alkış bekliyor, diğeri Allah’ın rızasını gözetiyor. Yalnız davranışı gören biri hangi bilgiye ihtiyaç duyar?",
+  "options": [
+   "Her birinin bu işi niçin yaptığına",
+   "Yardımın kaç dakika sürdüğüne",
+   "Sınıfın kaç kişi olduğuna",
+   "İşin hangi saatte bittiğine"
+  ],
+  "answer": 0,
+  "explanation": "Dışarıdan aynı görünen işlerin niyetleri farklı olabilir."
+ },
+ {
+  "id": "PH6-U3-22",
+  "level": "Zor",
+  "topic": "PH.6.3.1",
+  "alt_baslik": "Peygamberimizin Allah’a Bağlılığı",
+  "outcome": "Peygamberimizin Allah’a (cc) bağlılığını anlayabilme",
+  "sayfa": "83–86",
+  "question": "Taif’teki dua ve eve girerken Allah’ı anma birlikte hangi yorumu destekler?",
+  "options": [
+   "Dua için mutlaka bir sıkıntı gerekir",
+   "Bağlılık hem güçlükte hem günlük hayatta görülür",
+   "Bağlılık ancak uzun yolculukta görülür",
+   "Günlük işler duaya engeldir"
+  ],
+  "answer": 1,
+  "explanation": "İki örnek farklı şartlarda Allah’a yönelmeyi anlatır."
+ },
+ {
+  "id": "PH6-U3-23",
+  "level": "Zor",
+  "topic": "PH.6.3.1",
+  "alt_baslik": "Peygamberimizin Allah’a Bağlılığı",
+  "outcome": "Peygamberimizin Allah’a (cc) bağlılığını anlayabilme",
+  "sayfa": "84–85",
+  "question": "Bir öğrenci yardımını duyurmadığı için her durumda ihlaslı sayılacağını söylüyor. Hangi soru bu yargıyı sınar?",
+  "options": [
+   "Yardımı hangi elle verdi?",
+   "O sırada hava nasıldı?",
+   "Yardım ederken hangi amacı gözetti?",
+   "Yardım ne kadar sürdü?"
+  ],
+  "answer": 2,
+  "explanation": "Gizlilik tek başına niyeti göstermez."
+ },
+ {
+  "id": "PH6-U3-24",
+  "level": "Zor",
+  "topic": "PH.6.3.2",
+  "alt_baslik": "Peygamberimizin Hayatında Namaz",
+  "outcome": "Peygamberimizin namaz ibadetiyle ilgili tutumunu yansıtabilme",
+  "sayfa": "90–91",
+  "question": "Huzeyfe’nin tanıklığı ve gücü yetmeyenin oturarak kılması öğüdü birlikte neyi gösterir?",
+  "options": [
+   "Herkesin aynı duruşu korumasını",
+   "Zorlukta namaz vaktini önemsememeyi",
+   "Namazı sağlıklı günlere ayırmayı",
+   "Şartları gözeterek namaza devam etmeyi"
+  ],
+  "answer": 3,
+  "explanation": "Koşullar değişirken ibadete verilen değer sürer."
+ },
+ {
+  "id": "PH6-U3-25",
+  "level": "Zor",
+  "topic": "PH.6.3.2",
+  "alt_baslik": "Peygamberimizin Hayatında Namaz",
+  "outcome": "Peygamberimizin namaz ibadetiyle ilgili tutumunu yansıtabilme",
+  "sayfa": "89–91",
+  "question": "Bilal’e sesleniş ile Abdullah bin Mesud’a verilen cevabı birlikte yansıtan günlük cümlesi hangisidir?",
+  "options": [
+   "Vakitleri öğrendim ama namazı hep erteledim",
+   "Huzur bulmak için vaktin geçmesini bekledim",
+   "Namaza vaktinde yer ayırdım ve onda huzur buldum",
+   "Günümü planlarken namazı boş saatlere bıraktım"
+  ],
+  "answer": 2,
+  "explanation": "İlk olay manevi huzuru, ikincisi vakte özeni vurgular."
+ },
+ {
+  "id": "PH6-U3-26",
+  "level": "Zor",
+  "topic": "PH.6.3.2",
+  "alt_baslik": "Peygamberimizin Hayatında Namaz",
+  "outcome": "Peygamberimizin namaz ibadetiyle ilgili tutumunu yansıtabilme",
+  "sayfa": "91–93",
+  "question": "Bir öğrenci nehir benzetmesini yalnız beden temizliği diye yorumluyor. Hangi soru onu metnin amacına yöneltir?",
+  "options": [
+   "Nehir kaç metre derindir?",
+   "Nehir hangi şehirden geçer?",
+   "Suyun sıcaklığı kaç derecedir?",
+   "Kirden arınma ile namaz arasında nasıl bir benzerlik kuruluyor?"
+  ],
+  "answer": 3,
+  "explanation": "Benzetmenin amacı namazın manevi etkisini açıklamaktır."
+ },
+ {
+  "id": "PH6-U3-27",
+  "level": "Zor",
+  "topic": "PH.6.3.2",
+  "alt_baslik": "Peygamberimizin Hayatında Namaz",
+  "outcome": "Peygamberimizin namaz ibadetiyle ilgili tutumunu yansıtabilme",
+  "sayfa": "92",
+  "question": "Bir günlük planda ders ve oyun saatleri var. Öğrenci namazı sürekli unuttuğunu fark ediyor. Hangi değişiklik vaktinde namaz tutumunu yansıtır?",
+  "options": [
+   "Vakitleri kontrol edip işlerini buna göre düzenlemek",
+   "Planın sonuna saatsiz bir hatırlatma eklemekle yetinmek",
+   "Uygun zamanın kendiliğinden gelmesini beklemek",
+   "Her gün bütün etkinlikleri aynı saate toplamak"
+  ],
+  "answer": 0,
+  "explanation": "Plan namaz vaktini hesaba kattığında davranışa yol gösterir."
+ },
+ {
+  "id": "PH6-U3-28",
+  "level": "Zor",
+  "topic": "PH.6.3.3",
+  "alt_baslik": "Peygamberimizin Hayatında Şükür",
+  "outcome": "Allah’a (cc) şükretmenin Peygamberimizin hayatındaki yerini yorumlayabilme",
+  "sayfa": "96–98",
+  "question": "Hz. Peygamber’in hem sıkıntıda hamdetmesi hem sevinçte secde etmesi hangi genellemeyi destekler?",
+  "options": [
+   "Şükür yalnız sevinç anına aittir",
+   "Allah’a yönelişi hayatın farklı hâllerinde sürer",
+   "Sabır hamdetmeye engeldir",
+   "Şükür için önce sıkıntının bitmesi gerekir"
+  ],
+  "answer": 1,
+  "explanation": "Sabır ve sevinç farklı biçimlerde bağlılıkla birleşir."
+ },
+ {
+  "id": "PH6-U3-29",
+  "level": "Zor",
+  "topic": "PH.6.3.3",
+  "alt_baslik": "Peygamberimizin Hayatında Şükür",
+  "outcome": "Allah’a (cc) şükretmenin Peygamberimizin hayatındaki yerini yorumlayabilme",
+  "sayfa": "100–101",
+  "question": "Ensara dua edilmesi ile ikram sahibini hayırla anmanın ortak yönü nedir?",
+  "options": [
+   "İyiliği aynı maddi bedelle ödemek",
+   "Teşekkürü yalnız törene bırakmak",
+   "İyiliği tanımak ve yapana minnet göstermek",
+   "Her yardıma bir eşya vermek"
+  ],
+  "answer": 2,
+  "explanation": "Her iki davranışta da iyilik yapanın emeği hatırlanır."
+ },
+ {
+  "id": "PH6-U3-30",
+  "level": "Zor",
+  "topic": "PH.6.3.3",
+  "alt_baslik": "Peygamberimizin Hayatında Şükür",
+  "outcome": "Allah’a (cc) şükretmenin Peygamberimizin hayatındaki yerini yorumlayabilme",
+  "sayfa": "98–102",
+  "question": "Bir günlükte yalnız alınan hediyeler listelenmiş. Şükrün davranış boyutunu göstermek için hangi satır eklenebilir?",
+  "options": [
+   "Hediyelerin fiyatlarını yüksekten düşüğe sıraladım",
+   "Arkadaşımın hediyeleriyle benimkileri karşılaştırdım",
+   "En büyük paketin resmini çizdim",
+   "Payıma düşen yemeği israf etmedim ve hazırlayana teşekkür ettim"
+  ],
+  "answer": 3,
+  "explanation": "Nimete özen ve emeği takdir birlikte görülür."
+ }
+]
