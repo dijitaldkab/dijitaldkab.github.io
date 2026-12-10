@@ -1,0 +1,482 @@
+[
+ {
+  "id": "KK6-T4-01",
+  "level": "Kolay",
+  "topic": "KK.6.4.1",
+  "outcome": "Tenvin ve sakin nunun hâllerini sınıflandırabilme",
+  "sayfa": "125–142",
+  "question": "Hangi kuralda n sesi açık okunur?",
+  "options": [
+   "İzhar",
+   "İhfa",
+   "İklap",
+   "Vakıf"
+  ],
+  "answer": 0,
+  "explanation": "İzharda n sesi kendi mahrecinden açıkça çıkarılır."
+ },
+ {
+  "id": "KK6-T4-02",
+  "level": "Kolay",
+  "topic": "KK.6.4.1",
+  "outcome": "Tenvin ve sakin nunun hâllerini sınıflandırabilme",
+  "sayfa": "125–142",
+  "question": "İklap hangi harfle oluşur?",
+  "options": [
+   "Te",
+   "Be",
+   "Cim",
+   "Ayn"
+  ],
+  "answer": 1,
+  "explanation": "Be harfi tenvin veya sakin nundan sonra gelince iklap yapılır."
+ },
+ {
+  "id": "KK6-T4-03",
+  "level": "Kolay",
+  "topic": "KK.6.4.2",
+  "outcome": "Yasin suresini yüzünden okuyabilme",
+  "sayfa": "143–150",
+  "question": "Yasin suresine adını veren harfler hangileridir?",
+  "options": [
+   "Tı ve he",
+   "Elif ve lâm",
+   "Yâ ve sîn",
+   "Hâ ve mim"
+  ],
+  "answer": 2,
+  "explanation": "Surenin adı ilk ayetindeki iki harften gelir."
+ },
+ {
+  "id": "KK6-T4-04",
+  "level": "Kolay",
+  "topic": "KK.6.4.2",
+  "outcome": "Yasin suresini yüzünden okuyabilme",
+  "sayfa": "143–150",
+  "question": "Yasin suresi kaç ayettir?",
+  "options": [
+   "36",
+   "70",
+   "114",
+   "83"
+  ],
+  "answer": 3,
+  "explanation": "Yasin 83 ayetten oluşur."
+ },
+ {
+  "id": "KK6-T4-05",
+  "level": "Kolay",
+  "topic": "KK.6.4.3",
+  "outcome": "Enbiya suresinin 87. ayetinde Kur’an-ı Kerim meallerine başvurabilme",
+  "sayfa": "151–153",
+  "question": "Enbiya 87’de kimin duası yer alır?",
+  "options": [
+   "Hz. Yunus’un",
+   "Hz. Âdem’in",
+   "Hz. Musa’nın",
+   "Hz. Eyyüb’ün"
+  ],
+  "answer": 0,
+  "explanation": "Ayette Zünnun adıyla anılan peygamber Hz. Yunus’tur."
+ },
+ {
+  "id": "KK6-T4-06",
+  "level": "Kolay",
+  "topic": "KK.6.4.3",
+  "outcome": "Enbiya suresinin 87. ayetinde Kur’an-ı Kerim meallerine başvurabilme",
+  "sayfa": "151–153",
+  "question": "Hz. Yunus duasında kime yönelir?",
+  "options": [
+   "Kavmine",
+   "Allah’a",
+   "Yolculara",
+   "Kendisine"
+  ],
+  "answer": 1,
+  "explanation": "Hz. Yunus sıkıntı içindeyken Allah’a sığınır."
+ },
+ {
+  "id": "KK6-T4-07",
+  "level": "Kolay",
+  "topic": "KK.6.4.4",
+  "outcome": "Nâs suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "154–157",
+  "question": "Nâs kelimesinin anlamı nedir?",
+  "options": [
+   "Kalpler",
+   "Nimetler",
+   "İnsanlar",
+   "Harfler"
+  ],
+  "answer": 2,
+  "explanation": "Sure adını insanlar anlamındaki nâs kelimesinden alır."
+ },
+ {
+  "id": "KK6-T4-08",
+  "level": "Kolay",
+  "topic": "KK.6.4.4",
+  "outcome": "Nâs suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "154–157",
+  "question": "Nâs’ta her şeyin sahibini anlatan isim hangisidir?",
+  "options": [
+   "Rab",
+   "Rahîm",
+   "Rezzak",
+   "Melik"
+  ],
+  "answer": 3,
+  "explanation": "Melik her şeyin sahibi anlamına gelir."
+ },
+ {
+  "id": "KK6-T4-09",
+  "level": "Kolay",
+  "topic": "KK.6.4.5",
+  "outcome": "Nâs suresini tilavet edebilme",
+  "sayfa": "158–161",
+  "question": "Nâs kaç ayettir?",
+  "options": [
+   "Dört",
+   "Beş",
+   "Altı",
+   "Yedi"
+  ],
+  "answer": 2,
+  "explanation": "Sure altıncı ayetle tamamlanır."
+ },
+ {
+  "id": "KK6-T4-10",
+  "level": "Kolay",
+  "topic": "KK.6.4.5",
+  "outcome": "Nâs suresini tilavet edebilme",
+  "sayfa": "158–161",
+  "question": "Nâs hangi sözlerle başlar?",
+  "options": [
+   "Min şerri",
+   "Meliki’n-nâs",
+   "Mine’l-cinneti",
+   "Kul eûzü"
+  ],
+  "answer": 3,
+  "explanation": "İlk ayet Kul eûzü sözleriyle başlar."
+ },
+ {
+  "id": "KK6-T4-11",
+  "level": "Orta",
+  "topic": "KK.6.4.1",
+  "outcome": "Tenvin ve sakin nunun hâllerini sınıflandırabilme",
+  "sayfa": "125–142",
+  "question": "Sakin nundan sonra cim geldi. Okuyucu nasıl geçiş yapar?",
+  "options": [
+   "N sesini gizler",
+   "N sesini açık okur",
+   "N sesini mime çevirir",
+   "Cim harfini atlar"
+  ],
+  "answer": 0,
+  "explanation": "Cim ihfa harflerinden biridir."
+ },
+ {
+  "id": "KK6-T4-12",
+  "level": "Orta",
+  "topic": "KK.6.4.1",
+  "outcome": "Tenvin ve sakin nunun hâllerini sınıflandırabilme",
+  "sayfa": "125–142",
+  "question": "İklapta hangi ses bir buçuk elif tutulur?",
+  "options": [
+   "Uzatılan be sesi",
+   "Gunneyle okunan mim sesi",
+   "Açık nun sesi",
+   "Boğazdan çıkan hâ sesi"
+  ],
+  "answer": 1,
+  "explanation": "N sesi sakin mim sesine çevrilerek gunneli okunur."
+ },
+ {
+  "id": "KK6-T4-13",
+  "level": "Orta",
+  "topic": "KK.6.4.2",
+  "outcome": "Yasin suresini yüzünden okuyabilme",
+  "sayfa": "143–150",
+  "question": "Yasin 12’yi bitiren öğrenci kitapta hangi sayfayı açar?",
+  "options": [
+   "150",
+   "148",
+   "149",
+   "145"
+  ],
+  "answer": 2,
+  "explanation": "Bir sonraki bölüm 149. sayfada 13. ayetle başlar."
+ },
+ {
+  "id": "KK6-T4-14",
+  "level": "Orta",
+  "topic": "KK.6.4.2",
+  "outcome": "Yasin suresini yüzünden okuyabilme",
+  "sayfa": "143–150",
+  "question": "Arkadaşın Yasin okurken nasıl yardımcı olursun?",
+  "options": [
+   "Her durakta konuyu değiştiririm",
+   "Kitabı kapatıp beklerim",
+   "Okuma sırasını kaldırırım",
+   "Metni izleyip aksayan yeri gösteririm"
+  ],
+  "answer": 3,
+  "explanation": "Satır takibi yapıcı ve yerinde dönüt vermeyi sağlar."
+ },
+ {
+  "id": "KK6-T4-15",
+  "level": "Orta",
+  "topic": "KK.6.4.3",
+  "outcome": "Enbiya suresinin 87. ayetinde Kur’an-ı Kerim meallerine başvurabilme",
+  "sayfa": "151–153",
+  "question": "Hz. Yunus’un pişmanlığını hangi söz yansıtır?",
+  "options": [
+   "Ben gerçekten (nefsine) zulmedenlerden oldum.",
+   "İnsanların Melikine sığınırım.",
+   "Bize nimet ver.",
+   "Bana şifa ver."
+  ],
+  "answer": 0,
+  "explanation": "Hz. Yunus duasında kendi hatasını kabul eder."
+ },
+ {
+  "id": "KK6-T4-16",
+  "level": "Orta",
+  "topic": "KK.6.4.3",
+  "outcome": "Enbiya suresinin 87. ayetinde Kur’an-ı Kerim meallerine başvurabilme",
+  "sayfa": "151–153",
+  "question": "Enbiya 87’de tevhidi hangi ifade bildirir?",
+  "options": [
+   "Halkından ayrılıp gitmişti.",
+   "Senden başka hiçbir ilah yoktur.",
+   "Derken karanlıklar içinde",
+   "Hani öfkelenerek"
+  ],
+  "answer": 1,
+  "explanation": "Bu ifade Allah’ın tek ilah olduğunu bildirir."
+ },
+ {
+  "id": "KK6-T4-17",
+  "level": "Orta",
+  "topic": "KK.6.4.4",
+  "outcome": "Nâs suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "154–157",
+  "question": "Rab ismini hangi açıklama karşılar?",
+  "options": [
+   "Besleyip büyüten ve gözeten",
+   "Vesvese veren",
+   "İnsanların topluluğu",
+   "Yardım isteyen"
+  ],
+  "answer": 0,
+  "explanation": "Rab ismi Allah’ın yaratıp gözetmesini anlatır."
+ },
+ {
+  "id": "KK6-T4-18",
+  "level": "Orta",
+  "topic": "KK.6.4.4",
+  "outcome": "Nâs suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "154–157",
+  "question": "Nâs mealinde hangi kötülükten Allah’a sığınılır?",
+  "options": [
+   "Yol yorgunluğundan",
+   "Sinsi vesvesecinin kötülüğünden",
+   "Maddi kayıptan",
+   "Kuraklıktan"
+  ],
+  "answer": 1,
+  "explanation": "Mealde insanların kalplerine vesvese verilmesi anılır."
+ },
+ {
+  "id": "KK6-T4-19",
+  "level": "Orta",
+  "topic": "KK.6.4.5",
+  "outcome": "Nâs suresini tilavet edebilme",
+  "sayfa": "158–161",
+  "question": "Meliki’n-nâs ayetini hangi ayet izler?",
+  "options": [
+   "Kul eûzü bi-rabbi’n-nâs",
+   "Mine’l-cinneti ve’n-nâs",
+   "İlâhi’n-nâs",
+   "Min şerri’l-vesvâsi’l-hannâs"
+  ],
+  "answer": 2,
+  "explanation": "İkinci ayetten sonra insanların İlahını anan üçüncü ayet gelir."
+ },
+ {
+  "id": "KK6-T4-20",
+  "level": "Orta",
+  "topic": "KK.6.4.5",
+  "outcome": "Nâs suresini tilavet edebilme",
+  "sayfa": "158–161",
+  "question": "Birikimli ezberde üçüncü ayet öğrenilince ne yapılır?",
+  "options": [
+   "İlk iki ayet bırakılır",
+   "Son ayet öne alınır",
+   "Yalnız meal yazılır",
+   "İlk üç ayet sırayla okunur"
+  ],
+  "answer": 3,
+  "explanation": "Yeni ayet öncekilerle birleştirilerek geçişler pekiştirilir."
+ },
+ {
+  "id": "KK6-T4-21",
+  "level": "Zor",
+  "topic": "KK.6.4.1",
+  "outcome": "Tenvin ve sakin nunun hâllerini sınıflandırabilme",
+  "sayfa": "125–142",
+  "question": "Bir kartta nunu ayn, diğerinde dal izliyor. Geçişler nasıl ayrılır?",
+  "options": [
+   "Aynda açık, dalda gunneli okunur",
+   "İkisinde de mim sesi duyulur",
+   "Aynda gizlenir, dalda açık okunur",
+   "İkisinde de açık okunur"
+  ],
+  "answer": 0,
+  "explanation": "Ayn izhar, dal ise ihfa harfidir."
+ },
+ {
+  "id": "KK6-T4-22",
+  "level": "Zor",
+  "topic": "KK.6.4.1",
+  "outcome": "Tenvin ve sakin nunun hâllerini sınıflandırabilme",
+  "sayfa": "125–142",
+  "question": "Bir öğrenci tenvinin ardından gelen beyi görüp ihfa dedi. Hangi düzeltme gerekir?",
+  "options": [
+   "N sesini tamamen düşürmeli",
+   "N sesini mim sesine çevirmeli",
+   "Be harfini uzatmalı",
+   "Tenvini açık okumalı"
+  ],
+  "answer": 1,
+  "explanation": "Be ile oluşan iklapta n sesi gunneli bir mim sesine dönüşür."
+ },
+ {
+  "id": "KK6-T4-23",
+  "level": "Zor",
+  "topic": "KK.6.4.2",
+  "outcome": "Yasin suresini yüzünden okuyabilme",
+  "sayfa": "143–150",
+  "question": "Bir grup 40. ayetten 55’e geçti. Hangi mushaf sayfasını atladı?",
+  "options": [
+   "440",
+   "441",
+   "442",
+   "443"
+  ],
+  "answer": 2,
+  "explanation": "Mushafın 442. sayfasında 41–54. ayetler yer alır."
+ },
+ {
+  "id": "KK6-T4-24",
+  "level": "Zor",
+  "topic": "KK.6.4.2",
+  "outcome": "Yasin suresini yüzünden okuyabilme",
+  "sayfa": "143–150",
+  "question": "Öğrenci 443. mushaf sayfasını bitirdi. Kitapta nereden sürdürür?",
+  "options": [
+   "146. sayfadan, 55. ayetten",
+   "147. sayfadan, 41. ayetten",
+   "148. sayfadan, 28. ayetten",
+   "145. sayfadan, 71. ayetten"
+  ],
+  "answer": 3,
+  "explanation": "Son okuma bölümü 145. sayfada 71. ayetle başlar."
+ },
+ {
+  "id": "KK6-T4-25",
+  "level": "Zor",
+  "topic": "KK.6.4.3",
+  "outcome": "Enbiya suresinin 87. ayetinde Kur’an-ı Kerim meallerine başvurabilme",
+  "sayfa": "151–153",
+  "question": "Bir öğrenci duada yalnız yardım istemeyi gördü. Mealdeki hangi ayrıntı yorumunu genişletir?",
+  "options": [
+   "Kavminin sayısını vermesi",
+   "Yolun uzunluğunu anlatması",
+   "Hz. Yunus’un hatasını kabul etmesi",
+   "Yolcuların adını sayması"
+  ],
+  "answer": 2,
+  "explanation": "Dua hem tevhidi hem de kişinin kendi hatasını kabul etmesini içerir."
+ },
+ {
+  "id": "KK6-T4-26",
+  "level": "Zor",
+  "topic": "KK.6.4.3",
+  "outcome": "Enbiya suresinin 87. ayetinde Kur’an-ı Kerim meallerine başvurabilme",
+  "sayfa": "151–153",
+  "question": "Öfkeyle kırıcı konuşan biri Enbiya 87’den hangi ilkeyi çıkarabilir?",
+  "options": [
+   "Hatasını başkasına yüklemek",
+   "Öfkeyle karar vermeyi sürdürmek",
+   "Yaptığını gizlemek",
+   "Hatasını fark edip bağışlanma dilemek"
+  ],
+  "answer": 3,
+  "explanation": "Hz. Yunus pişmanlığını dile getirerek Allah’a yönelmiştir."
+ },
+ {
+  "id": "KK6-T4-27",
+  "level": "Zor",
+  "topic": "KK.6.4.4",
+  "outcome": "Nâs suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "154–157",
+  "question": "Nimetlerini üstünlük sebebi sayan öğrenci Melik isminden hangi sonucu çıkarabilir?",
+  "options": [
+   "Nimetleri emanet bilip tevazu göstermek",
+   "Elindekileri saklayıp övünmek",
+   "İnsanları malına göre sıralamak",
+   "Sahip olduklarını küçümsemek"
+  ],
+  "answer": 0,
+  "explanation": "Her şeyin Allah’a ait olduğunu bilmek tevazuyu destekler."
+ },
+ {
+  "id": "KK6-T4-28",
+  "level": "Zor",
+  "topic": "KK.6.4.4",
+  "outcome": "Nâs suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "154–157",
+  "question": "Bir öğrenci vesvesenin yalnız cinlerden geldiğini yazdı. Meal bu düşünceyi nasıl tamamlar?",
+  "options": [
+   "Vesvese yalnız geceleri gelir",
+   "İnsanlardan da gelebilir",
+   "Vesvese her zaman faydalıdır",
+   "İnsanların kalbi anılmaz"
+  ],
+  "answer": 1,
+  "explanation": "Toplu meal cinlerden ve insanlardan gelen vesveseyi birlikte anar."
+ },
+ {
+  "id": "KK6-T4-29",
+  "level": "Zor",
+  "topic": "KK.6.4.5",
+  "outcome": "Nâs suresini tilavet edebilme",
+  "sayfa": "158–161",
+  "question": "Üçüncü ayetten doğrudan Ellezî yüvesvisü sözüne geçildi. Hangi ayet tekrar edilmeli?",
+  "options": [
+   "Meliki’n-nâs",
+   "İlâhi’n-nâs",
+   "Min şerri’l-vesvâsi’l-hannâs",
+   "Mine’l-cinneti ve’n-nâs"
+  ],
+  "answer": 2,
+  "explanation": "Beşinci ayetten önce dördüncü ayet okunur."
+ },
+ {
+  "id": "KK6-T4-30",
+  "level": "Zor",
+  "topic": "KK.6.4.5",
+  "outcome": "Nâs suresini tilavet edebilme",
+  "sayfa": "158–161",
+  "question": "Latin harfli okunuşu bilen öğrenci bir harfin mahrecinde zorlanıyor. Nasıl çalışmalı?",
+  "options": [
+   "Yalnız meali yazmalı",
+   "Ayeti atlamalı",
+   "Benzer bir ses seçmeli",
+   "Örnek okuyuşu dinleyip öğretmenine okumalı"
+  ],
+  "answer": 3,
+  "explanation": "Dinleme ve öğretmen dönütü telaffuzu uygulamalı olarak düzeltmeye yardım eder."
+ }
+]
