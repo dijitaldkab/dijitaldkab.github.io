@@ -1,0 +1,482 @@
+[
+ {
+  "id": "KK7-T1-01",
+  "level": "Kolay",
+  "topic": "KK.7.1.1",
+  "outcome": "Kur’an-ı Kerim’i okuma ile ilgili kavramları çözümleyebilme",
+  "sayfa": "16–21",
+  "question": "Kur’an’ın tamamını ezbere bilen kişiye ne denir?",
+  "options": [
+   "Hafız",
+   "Hatim",
+   "Mukabele",
+   "Tertil"
+  ],
+  "answer": 0,
+  "explanation": "Hafızlık bütün Kur’an’ın ezberlenmesini gerektirir."
+ },
+ {
+  "id": "KK7-T1-02",
+  "level": "Kolay",
+  "topic": "KK.7.1.2",
+  "outcome": "Durakları Kur’an-ı Kerim’den bulabilme",
+  "sayfa": "22–27",
+  "question": "Ayetin sonundaki desenin içinde hangi bilgi bulunur?",
+  "options": [
+   "Cüzün uzunluğu",
+   "Ayetin suredeki sırası",
+   "Suredeki kelime sayısı",
+   "Okuyucunun adı"
+  ],
+  "answer": 1,
+  "explanation": "Desenin içindeki sayı ayetin numarasıdır."
+ },
+ {
+  "id": "KK7-T1-03",
+  "level": "Kolay",
+  "topic": "KK.7.1.3",
+  "outcome": "Boğaz harflerini telaffuz edebilme",
+  "sayfa": "28–35",
+  "question": "Hangi iki harf üst boğazdan çıkar?",
+  "options": [
+   "Ayn ve hâ",
+   "Hemze ve he",
+   "Gayn ve hı",
+   "Ayn ve he"
+  ],
+  "answer": 2,
+  "explanation": "Gayn ve hı ağza en yakın boğaz bölgesinden çıkar."
+ },
+ {
+  "id": "KK7-T1-04",
+  "level": "Kolay",
+  "topic": "KK.7.1.4",
+  "outcome": "Bakara suresinin 164–186. ayetlerini yüzünden okuyabilme",
+  "sayfa": "36–41",
+  "question": "Bu temanın yüzünden okuma bölümü hangi sureye aittir?",
+  "options": [
+   "Talak",
+   "Tahrim",
+   "Tegabün",
+   "Bakara"
+  ],
+  "answer": 3,
+  "explanation": "Temada Bakara suresinin 164–186. ayetleri okunur."
+ },
+ {
+  "id": "KK7-T1-05",
+  "level": "Kolay",
+  "topic": "KK.7.1.5",
+  "outcome": "Kunut dualarının anlamlarını yorumlayabilme",
+  "sayfa": "42–44",
+  "question": "Kunut dualarındaki “Allâhümme” seslenişinin anlamı nedir?",
+  "options": [
+   "Allah’ım",
+   "Bizi bağışla",
+   "Sana inandık",
+   "Sana şükrederiz"
+  ],
+  "answer": 0,
+  "explanation": "Her iki dua da Allah’a bu sözle seslenerek başlar."
+ },
+ {
+  "id": "KK7-T1-06",
+  "level": "Kolay",
+  "topic": "KK.7.1.6",
+  "outcome": "Kunut dualarını ezbere okuyabilme",
+  "sayfa": "45–47",
+  "question": "İlk Kunut duası hangi sözlerle başlar?",
+  "options": [
+   "Ve ileyke nes’â",
+   "Allâhümme innâ nestaînüke",
+   "Ve nü’minü bike",
+   "Nercû rahmeteke"
+  ],
+  "answer": 1,
+  "explanation": "İlk duanın başlangıcında Allah’tan yardım istenir."
+ },
+ {
+  "id": "KK7-T1-07",
+  "level": "Kolay",
+  "topic": "KK.7.1.1",
+  "outcome": "Kur’an-ı Kerim’i okuma ile ilgili kavramları çözümleyebilme",
+  "sayfa": "16–21",
+  "question": "Kur’an’ı anlamını düşünerek tecvide uygun okuma hangi kavramdır?",
+  "options": [
+   "Hatim",
+   "Şükür",
+   "Tilavet",
+   "Mahreç"
+  ],
+  "answer": 2,
+  "explanation": "Tilavet hem okuyuşu hem de anlam üzerinde düşünmeyi kapsar."
+ },
+ {
+  "id": "KK7-T1-08",
+  "level": "Kolay",
+  "topic": "KK.7.1.2",
+  "outcome": "Durakları Kur’an-ı Kerim’den bulabilme",
+  "sayfa": "22–27",
+  "question": "Mim secaventinde nasıl davranılır?",
+  "options": [
+   "Geçmek gerekir",
+   "Yalnız nefes yetmezse durulur",
+   "İki noktadan biri seçilir",
+   "Durmak gerekir"
+  ],
+  "answer": 3,
+  "explanation": "Mim işaretinde geçmek anlamı bozar."
+ },
+ {
+  "id": "KK7-T1-09",
+  "level": "Kolay",
+  "topic": "KK.7.1.3",
+  "outcome": "Boğaz harflerini telaffuz edebilme",
+  "sayfa": "28–35",
+  "question": "Ayn harfinin çıkış yeri neresidir?",
+  "options": [
+   "Alt boğaz",
+   "Üst boğaz",
+   "Orta boğaz",
+   "Dudak"
+  ],
+  "answer": 2,
+  "explanation": "Ayn boğazın ortası hafifçe sıkılarak söylenir."
+ },
+ {
+  "id": "KK7-T1-10",
+  "level": "Kolay",
+  "topic": "KK.7.1.4",
+  "outcome": "Bakara suresinin 164–186. ayetlerini yüzünden okuyabilme",
+  "sayfa": "36–41",
+  "question": "Okumaya hangi mushaf sayfasından başlanır?",
+  "options": [
+   "25",
+   "26",
+   "27",
+   "24"
+  ],
+  "answer": 3,
+  "explanation": "Bakara 164 kitabın 41. sayfasında yer alan mushafın 24. sayfasındadır."
+ },
+ {
+  "id": "KK7-T1-11",
+  "level": "Orta",
+  "topic": "KK.7.1.5",
+  "outcome": "Kunut dualarının anlamlarını yorumlayabilme",
+  "sayfa": "42–44",
+  "question": "“Neşküruke” sözü hangi davranışı anlatır?",
+  "options": [
+   "Nimet için teşekkür etmeyi",
+   "Bir sureyi bitirmeyi",
+   "Bir ayeti takip etmeyi",
+   "Okumaya ara vermeyi"
+  ],
+  "answer": 0,
+  "explanation": "Birinci duada nimetlerin Allah’tan geldiği bilinerek şükredilir."
+ },
+ {
+  "id": "KK7-T1-12",
+  "level": "Orta",
+  "topic": "KK.7.1.6",
+  "outcome": "Kunut dualarını ezbere okuyabilme",
+  "sayfa": "45–47",
+  "question": "Birinci duada “ve nü’minü bike” sözünden sonra ne gelir?",
+  "options": [
+   "Ve ileyke nes’â",
+   "Ve netûbü ileyk",
+   "Ve leke nüsallî",
+   "Ve nahfid"
+  ],
+  "answer": 1,
+  "explanation": "İmanı dile getiren sözün ardından Allah’a tövbe edildiği söylenir."
+ },
+ {
+  "id": "KK7-T1-13",
+  "level": "Orta",
+  "topic": "KK.7.1.1",
+  "outcome": "Kur’an-ı Kerim’i okuma ile ilgili kavramları çözümleyebilme",
+  "sayfa": "16–21",
+  "question": "Bir öğrenci yüzünden okuyarak Kur’an’ı bitirdi. Hangi kavram bu sonucu karşılar?",
+  "options": [
+   "Hafızlık",
+   "Secavent",
+   "Hatim",
+   "Mahreç"
+  ],
+  "answer": 2,
+  "explanation": "Hatim için Kur’an’ın tamamını yüzünden okumak da yeterlidir."
+ },
+ {
+  "id": "KK7-T1-14",
+  "level": "Orta",
+  "topic": "KK.7.1.2",
+  "outcome": "Durakları Kur’an-ı Kerim’den bulabilme",
+  "sayfa": "22–27",
+  "question": "Cim ile ze işaretleri arasındaki fark nedir?",
+  "options": [
+   "İkisinde de durmak gereklidir",
+   "Zede durmak, cimde geçmek daha uygundur",
+   "Cimde durulursa geriden alınır",
+   "Cimde durmak, zede geçmek daha uygundur"
+  ],
+  "answer": 3,
+  "explanation": "Her ikisinde de durmak ve geçmek mümkündür fakat tercih edilen uygulama farklıdır."
+ },
+ {
+  "id": "KK7-T1-15",
+  "level": "Orta",
+  "topic": "KK.7.1.3",
+  "outcome": "Boğaz harflerini telaffuz edebilme",
+  "sayfa": "28–35",
+  "question": "Hemze ile he nasıl bir ses özelliği paylaşır?",
+  "options": [
+   "İkisi de incedir",
+   "İkisi de kalındır",
+   "İkisi de genizden çıkar",
+   "İkisi de dil ucundan çıkar"
+  ],
+  "answer": 0,
+  "explanation": "Alt boğaz harflerinin ikisi de ince seslidir."
+ },
+ {
+  "id": "KK7-T1-16",
+  "level": "Orta",
+  "topic": "KK.7.1.4",
+  "outcome": "Bakara suresinin 164–186. ayetlerini yüzünden okuyabilme",
+  "sayfa": "36–41",
+  "question": "Bakara 170’i dinlemek isteyen öğrenci hangi kitap sayfasını açmalı?",
+  "options": [
+   "38",
+   "40",
+   "39",
+   "41"
+  ],
+  "answer": 1,
+  "explanation": "170. ayet mushafın 25. sayfasında başlar ve bu sayfa kitapta 40. sayfadır."
+ },
+ {
+  "id": "KK7-T1-17",
+  "level": "Orta",
+  "topic": "KK.7.1.5",
+  "outcome": "Kunut dualarının anlamlarını yorumlayabilme",
+  "sayfa": "42–44",
+  "question": "“İyyâke na’büdü” ifadesi hangi tutumu anlatır?",
+  "options": [
+   "İbadeti yalnız Allah’a yöneltmeyi",
+   "İnsanların beğenisini aramayı",
+   "İyiliği başa kakmayı",
+   "Her nimeti kendi gücünden bilmeyi"
+  ],
+  "answer": 0,
+  "explanation": "İkinci duada yalnız Allah’a ibadet edildiği ifade edilir."
+ },
+ {
+  "id": "KK7-T1-18",
+  "level": "Orta",
+  "topic": "KK.7.1.6",
+  "outcome": "Kunut dualarını ezbere okuyabilme",
+  "sayfa": "45–47",
+  "question": "İkinci duada “ve leke nüsallî” ifadesini hangi söz izler?",
+  "options": [
+   "Ve netûbü ileyk",
+   "Ve nescüd",
+   "Ve lâ nekfüruk",
+   "Ve nestehdîk"
+  ],
+  "answer": 1,
+  "explanation": "Namazı dile getiren ifadeyi secdeyi anlatan söz izler."
+ },
+ {
+  "id": "KK7-T1-19",
+  "level": "Orta",
+  "topic": "KK.7.1.1",
+  "outcome": "Kur’an-ı Kerim’i okuma ile ilgili kavramları çözümleyebilme",
+  "sayfa": "16–21",
+  "question": "Camiye gelenler bir okuyucuyu mushaflarından takip ediyor. Bu uygulamanın adı nedir?",
+  "options": [
+   "Hafızlık",
+   "Secavent",
+   "Mukabele",
+   "Mahreç"
+  ],
+  "answer": 2,
+  "explanation": "Mukabelede bir kişi sesli okur ve cemaat aynı metni mushaflardan takip eder."
+ },
+ {
+  "id": "KK7-T1-20",
+  "level": "Orta",
+  "topic": "KK.7.1.2",
+  "outcome": "Durakları Kur’an-ı Kerim’den bulabilme",
+  "sayfa": "22–27",
+  "question": "Nefesi yetmediği için lâ işaretinde duran öğrenci nasıl devam etmeli?",
+  "options": [
+   "Her durumda sonraki kelimeden başlamalı",
+   "Surenin sonuna geçmeli",
+   "Numaralı durağı atlamalı",
+   "Geriden alarak okumalı"
+  ],
+  "answer": 3,
+  "explanation": "Geriden almak duruşun yol açabileceği anlam bozukluğunu giderir."
+ },
+ {
+  "id": "KK7-T1-21",
+  "level": "Zor",
+  "topic": "KK.7.1.3",
+  "outcome": "Boğaz harflerini telaffuz edebilme",
+  "sayfa": "28–35",
+  "question": "Bir öğrenci hâ ile hı sesini aynı söylüyor. Hangi ayrım yardımcı olur?",
+  "options": [
+   "Hâ ortadan ince, hı üstten kalın çıkar",
+   "İkisi de alttan ince çıkar",
+   "Hâ üstten kalın, hı ortadan ince çıkar",
+   "İkisi de dudakta oluşur"
+  ],
+  "answer": 0,
+  "explanation": "Bu harfler hem mahreç hem de incelik ve kalınlık bakımından ayrılır."
+ },
+ {
+  "id": "KK7-T1-22",
+  "level": "Zor",
+  "topic": "KK.7.1.4",
+  "outcome": "Bakara suresinin 164–186. ayetlerini yüzünden okuyabilme",
+  "sayfa": "36–41",
+  "question": "Eşli okumada arkadaşının telaffuzunu düzeltmesine nasıl yardım edersin?",
+  "options": [
+   "Okuma sırasını elinden alırım",
+   "Satırda harfi gösterip örnek okuyuşu birlikte dinlerim",
+   "Yalnız hızını ölçerim",
+   "Hatasını belirtmeden sayfayı kapatırım"
+  ],
+  "answer": 1,
+  "explanation": "Kitaptaki grup çalışması yapıcı geri bildirim ve metinden takip gerektirir."
+ },
+ {
+  "id": "KK7-T1-23",
+  "level": "Zor",
+  "topic": "KK.7.1.5",
+  "outcome": "Kunut dualarının anlamlarını yorumlayabilme",
+  "sayfa": "42–44",
+  "question": "Bir öğrenci başarısından sonra “Bütün hayırları senden biliriz” sözünü hatırlıyor. Buna uygun davranış hangisidir?",
+  "options": [
+   "Başarısıyla üstünlük taslamak",
+   "Başkalarının katkısını küçümsemek",
+   "Nimetin değerini bilip şükretmek",
+   "Nimetleri değersiz görmek"
+  ],
+  "answer": 2,
+  "explanation": "Duadaki şükür insanı nankörlükten ve övünmekten uzaklaştırır."
+ },
+ {
+  "id": "KK7-T1-24",
+  "level": "Zor",
+  "topic": "KK.7.1.6",
+  "outcome": "Kunut dualarını ezbere okuyabilme",
+  "sayfa": "45–47",
+  "question": "İlk duayı okurken tövbe sözünden doğrudan son bölüme geçen öğrenci neyi atlamıştır?",
+  "options": [
+   "Namaz ve secde ifadelerini",
+   "Rahmeti umma ifadesini",
+   "İkinci duanın başlangıcını",
+   "Güvenme, övme ve şükür ifadelerini"
+  ],
+  "answer": 3,
+  "explanation": "İlk duanın üçüncü bölümünde tevekkül, övgü ve şükür dile getirilir."
+ },
+ {
+  "id": "KK7-T1-25",
+  "level": "Zor",
+  "topic": "KK.7.1.1",
+  "outcome": "Kur’an-ı Kerim’i okuma ile ilgili kavramları çözümleyebilme",
+  "sayfa": "16–21",
+  "question": "Bir grup her gün camide bir cüzü dinleyip mushafından izliyor. Son cüz bitince hangi iki kavram birlikte açıklanabilir?",
+  "options": [
+   "Mahreç ve secavent",
+   "Hafız ve mahreç",
+   "Mukabele ve hatim",
+   "Şükür ve secavent"
+  ],
+  "answer": 2,
+  "explanation": "Birlikte takip mukabeledir. Kur’an’ın tamamlanması da hatimdir."
+ },
+ {
+  "id": "KK7-T1-26",
+  "level": "Zor",
+  "topic": "KK.7.1.2",
+  "outcome": "Durakları Kur’an-ı Kerim’den bulabilme",
+  "sayfa": "22–27",
+  "question": "Bakara 2’deki muaneka çiftinin ilkinde duran okuyucu ikincisinde ne yapar?",
+  "options": [
+   "Yeniden durur",
+   "Sureyi başa alır",
+   "Ayeti atlar",
+   "Geçer"
+  ],
+  "answer": 3,
+  "explanation": "Birbiriyle ilişkili iki işaretten yalnızca birinde durulur."
+ },
+ {
+  "id": "KK7-T1-27",
+  "level": "Zor",
+  "topic": "KK.7.1.3",
+  "outcome": "Boğaz harflerini telaffuz edebilme",
+  "sayfa": "28–35",
+  "question": "Bir kelimede hı harfini ince ve boğazın ortasından söyleyen öğrenci neyi değiştirmeli?",
+  "options": [
+   "Sesi ağza yakın bölgeden kalın çıkarmalı",
+   "Sesi göğse yakın bölgeye taşımalı",
+   "İnceliği koruyup durmalı",
+   "Harf yerine he söylemeli"
+  ],
+  "answer": 0,
+  "explanation": "Hı üst boğaz harfidir ve kalın söylenir."
+ },
+ {
+  "id": "KK7-T1-28",
+  "level": "Zor",
+  "topic": "KK.7.1.4",
+  "outcome": "Bakara suresinin 164–186. ayetlerini yüzünden okuyabilme",
+  "sayfa": "36–41",
+  "question": "181. ayeti tamamlayan öğrenci okuma planını nasıl sürdürmeli?",
+  "options": [
+   "Kitap s. 41’de 164’e dönmeli",
+   "Kitap s. 38’de 182. ayetten devam etmeli",
+   "Kitap s. 40’ta 170’e geçmeli",
+   "Kitap s. 39’da 177’ye dönmeli"
+  ],
+  "answer": 1,
+  "explanation": "Son okuma bölümü mushafın 27. sayfasında 182. ayetle başlar."
+ },
+ {
+  "id": "KK7-T1-29",
+  "level": "Zor",
+  "topic": "KK.7.1.5",
+  "outcome": "Kunut dualarının anlamlarını yorumlayabilme",
+  "sayfa": "42–44",
+  "question": "İkinci duanın sonunda öğrenci hangi iki duyguyu birlikte bulur?",
+  "options": [
+   "Övünme ve kıskançlık",
+   "Nankörlük ve sevinç",
+   "Rahmeti umma ve azaptan korkma",
+   "Umutsuzluk ve öfke"
+  ],
+  "answer": 2,
+  "explanation": "Duanın sonunda Allah’ın rahmeti umulur ve azabından korkulur."
+ },
+ {
+  "id": "KK7-T1-30",
+  "level": "Zor",
+  "topic": "KK.7.1.6",
+  "outcome": "Kunut dualarını ezbere okuyabilme",
+  "sayfa": "45–47",
+  "question": "Bölümleri tek tek bilen bir öğrenci birleşme yerinde duraksıyor. Hangi çalışma uygundur?",
+  "options": [
+   "Yalnız bölüm adlarını saymak",
+   "Her tekrarda bir kelime atlamak",
+   "Metni sadece sessizce izlemek",
+   "Önceki bölümün sonuyla yenisinin başını birlikte tekrar etmek"
+  ],
+  "answer": 3,
+  "explanation": "Birikimli tekrar bölümler arasındaki geçişi pekiştirir."
+ }
+]
