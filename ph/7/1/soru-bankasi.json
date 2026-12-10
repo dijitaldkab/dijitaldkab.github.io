@@ -1,0 +1,512 @@
+[
+ {
+  "id": "PH7-U1-01",
+  "level": "Kolay",
+  "topic": "PH.7.1.1",
+  "alt_baslik": "İslam’a davet ve Taif",
+  "outcome": "Gizli ve açık daveti anlayabilme",
+  "sayfa": "16",
+  "question": "İlk vahyin geldiği sırada Hz. Peygamber nerede bulunuyordu?",
+  "options": [
+   "Hira Mağarası",
+   "Sevr Mağarası",
+   "Safa Tepesi",
+   "Ranuna Vadisi"
+  ],
+  "answer": 0,
+  "explanation": "Tefekkür için gittiği Hira’da Alak suresinin ilk ayetlerini aldı."
+ },
+ {
+  "id": "PH7-U1-02",
+  "level": "Kolay",
+  "topic": "PH.7.1.2",
+  "alt_baslik": "İsra ve Miraç",
+  "outcome": "İsra ve miraç olaylarını yorumlayabilme",
+  "sayfa": "28",
+  "question": "İsra hangi şehirdeki mescitte son bulur?",
+  "options": [
+   "Mekke",
+   "Kudüs",
+   "Medine",
+   "Taif"
+  ],
+  "answer": 1,
+  "explanation": "Mescid-i Aksa Kudüs’tedir."
+ },
+ {
+  "id": "PH7-U1-03",
+  "level": "Kolay",
+  "topic": "PH.7.1.3",
+  "alt_baslik": "Yeni yurt arayışı ve Hicret",
+  "outcome": "Hicret’in sebeplerini özetleyebilme",
+  "sayfa": "34",
+  "question": "Medine’nin Hicret öncesindeki adı hangisidir?",
+  "options": [
+   "Ninova",
+   "Kuba",
+   "Yesrib",
+   "Taif"
+  ],
+  "answer": 2,
+  "explanation": "Yesrib, Hicret’ten sonra Medine adıyla anıldı."
+ },
+ {
+  "id": "PH7-U1-04",
+  "level": "Kolay",
+  "topic": "PH.7.1.1",
+  "alt_baslik": "İslam’a davet ve Taif",
+  "outcome": "Gizli ve açık daveti anlayabilme",
+  "sayfa": "17",
+  "question": "İlk iman eden kişi kimdir?",
+  "options": [
+   "Hz. Ebu Bekir",
+   "Hz. Ali",
+   "Zeyd bin Harise",
+   "Hz. Hatice"
+  ],
+  "answer": 3,
+  "explanation": "Hz. Peygamber’in çağrısını ilk kabul eden eşi oldu."
+ },
+ {
+  "id": "PH7-U1-05",
+  "level": "Kolay",
+  "topic": "PH.7.1.2",
+  "alt_baslik": "İsra ve Miraç",
+  "outcome": "İsra ve miraç olaylarını yorumlayabilme",
+  "sayfa": "28",
+  "question": "Miraç sözcüğünün anlamı hangisidir?",
+  "options": [
+   "Yükselme",
+   "Göç etme",
+   "Söz verme",
+   "Gece yürüyüşü"
+  ],
+  "answer": 0,
+  "explanation": "Kitap miracı göğe çıkma anlamıyla açıklar."
+ },
+ {
+  "id": "PH7-U1-06",
+  "level": "Kolay",
+  "topic": "PH.7.1.3",
+  "alt_baslik": "Yeni yurt arayışı ve Hicret",
+  "outcome": "Hicret’in sebeplerini özetleyebilme",
+  "sayfa": "40",
+  "question": "Hicret yolculuğunda ilk mescit nerede inşa edildi?",
+  "options": [
+   "Safa",
+   "Kuba",
+   "Akabe",
+   "Taif"
+  ],
+  "answer": 1,
+  "explanation": "Hz. Peygamber Medine yakınındaki Kuba’da konaklarken mescit yaptırdı."
+ },
+ {
+  "id": "PH7-U1-07",
+  "level": "Kolay",
+  "topic": "PH.7.1.1",
+  "alt_baslik": "İslam’a davet ve Taif",
+  "outcome": "Gizli ve açık daveti anlayabilme",
+  "sayfa": "18",
+  "question": "Gizli davet kaç yıl sürdü?",
+  "options": [
+   "Bir",
+   "Dört",
+   "Üç",
+   "On"
+  ],
+  "answer": 2,
+  "explanation": "Açık davet peygamberliğin dördüncü yılında başladı."
+ },
+ {
+  "id": "PH7-U1-08",
+  "level": "Kolay",
+  "topic": "PH.7.1.2",
+  "alt_baslik": "İsra ve Miraç",
+  "outcome": "İsra ve miraç olaylarını yorumlayabilme",
+  "sayfa": "29",
+  "question": "Miraç’la ilgili hadiste hangi ibadetin adı geçer?",
+  "options": [
+   "Oruç",
+   "Hac",
+   "Zekât",
+   "Beş vakit namaz"
+  ],
+  "answer": 3,
+  "explanation": "Kitapta aktarılan hadis beş vakit namazı anar."
+ },
+ {
+  "id": "PH7-U1-09",
+  "level": "Kolay",
+  "topic": "PH.7.1.3",
+  "alt_baslik": "Yeni yurt arayışı ve Hicret",
+  "outcome": "Hicret’in sebeplerini özetleyebilme",
+  "sayfa": "41",
+  "question": "Muhacirlere destek olan Medineli Müslümanlara ne denir?",
+  "options": [
+   "Muhacir",
+   "Yolcu",
+   "Ensar",
+   "Rehber"
+  ],
+  "answer": 2,
+  "explanation": "Ensar Medine’de göç edenlere kucak açtı."
+ },
+ {
+  "id": "PH7-U1-10",
+  "level": "Kolay",
+  "topic": "PH.7.1.1",
+  "alt_baslik": "İslam’a davet ve Taif",
+  "outcome": "Gizli ve açık daveti anlayabilme",
+  "sayfa": "24",
+  "question": "Taif yolculuğunda Hz. Peygamber’e kim eşlik etti?",
+  "options": [
+   "Musab bin Umeyr",
+   "Hz. Ebu Bekir",
+   "Hz. Ali",
+   "Zeyd bin Harise"
+  ],
+  "answer": 3,
+  "explanation": "Zeyd, Taif’ten ayrılırken onu korumaya çalıştı."
+ },
+ {
+  "id": "PH7-U1-11",
+  "level": "Orta",
+  "topic": "PH.7.1.2",
+  "alt_baslik": "İsra ve Miraç",
+  "outcome": "İsra ve miraç olaylarını yorumlayabilme",
+  "sayfa": "28",
+  "question": "Bir öğrenci İsra ve Miraç’ı iki cümlede anlatıyor. İkinci cümle hangi yerden başlamalı?",
+  "options": [
+   "Mescid-i Aksa",
+   "Safa Tepesi",
+   "Mescid-i Haram",
+   "Kuba Mescidi"
+  ],
+  "answer": 0,
+  "explanation": "Mescid-i Aksa İsra’nın varışı ve Miraç’ın başlangıcıdır."
+ },
+ {
+  "id": "PH7-U1-12",
+  "level": "Orta",
+  "topic": "PH.7.1.3",
+  "alt_baslik": "Yeni yurt arayışı ve Hicret",
+  "outcome": "Hicret’in sebeplerini özetleyebilme",
+  "sayfa": "34",
+  "question": "Musab bin Umeyr’in görevi hangi ihtiyacı karşıladı?",
+  "options": [
+   "Emanetleri sahiplerine verme",
+   "Medine halkına İslam’ı anlatma",
+   "Kuba’da mescit kurma",
+   "Taiflilere üzüm götürme"
+  ],
+  "answer": 1,
+  "explanation": "Birinci Akabe Biati’nden sonra Medine’ye gönderildi."
+ },
+ {
+  "id": "PH7-U1-13",
+  "level": "Orta",
+  "topic": "PH.7.1.1",
+  "alt_baslik": "İslam’a davet ve Taif",
+  "outcome": "Gizli ve açık daveti anlayabilme",
+  "sayfa": "19",
+  "question": "Boykotun ekonomik yönünü hangi karar gösterir?",
+  "options": [
+   "Akrabalarla evliliği engellemek",
+   "Konuşmaya engel olmak",
+   "Müslümanlarla ticareti kesmek",
+   "Yakınlarıyla görüşmeyi kesmek"
+  ],
+  "answer": 2,
+  "explanation": "Alışveriş yasağı ihtiyaçların karşılanmasını güçleştirdi."
+ },
+ {
+  "id": "PH7-U1-14",
+  "level": "Orta",
+  "topic": "PH.7.1.2",
+  "alt_baslik": "İsra ve Miraç",
+  "outcome": "İsra ve miraç olaylarını yorumlayabilme",
+  "sayfa": "28",
+  "question": "Ertesi sabah Mekkeliler arasında hangi iki tepki görüldü?",
+  "options": [
+   "Biat ve hicret",
+   "Boykot ve göç",
+   "Davet ve yolculuk",
+   "Tasdik ve inkâr"
+  ],
+  "answer": 3,
+  "explanation": "Müslümanlar Hz. Peygamber’i tasdik etti, müşrikler anlatılanı inkâr etti."
+ },
+ {
+  "id": "PH7-U1-15",
+  "level": "Orta",
+  "topic": "PH.7.1.3",
+  "alt_baslik": "Yeni yurt arayışı ve Hicret",
+  "outcome": "Hicret’in sebeplerini özetleyebilme",
+  "sayfa": "38",
+  "question": "Hz. Ali’nin Mekke’de üstlendiği görev hangi değere örnektir?",
+  "options": [
+   "Emanete bağlılık",
+   "Misafirperverlik",
+   "Cömertlik",
+   "İkram"
+  ],
+  "answer": 0,
+  "explanation": "Sahiplerine verilmek üzere bırakılan eşyaları teslim etti."
+ },
+ {
+  "id": "PH7-U1-16",
+  "level": "Orta",
+  "topic": "PH.7.1.1",
+  "alt_baslik": "İslam’a davet ve Taif",
+  "outcome": "Gizli ve açık daveti anlayabilme",
+  "sayfa": "18",
+  "question": "Safa Tepesi’ndeki konuşmada Mekkelilerin hangi tanıklığı öne çıkar?",
+  "options": [
+   "Boykotun bitiş tarihi",
+   "Hz. Peygamber’in doğru sözlülüğü",
+   "Taif’te kaldığı süre",
+   "Akabe’deki buluşmalar"
+  ],
+  "answer": 1,
+  "explanation": "Mekkeliler onun yalan söylediğini duymadıklarını belirttiler."
+ },
+ {
+  "id": "PH7-U1-17",
+  "level": "Orta",
+  "topic": "PH.7.1.2",
+  "alt_baslik": "İsra ve Miraç",
+  "outcome": "İsra ve miraç olaylarını yorumlayabilme",
+  "sayfa": "29",
+  "question": "Müslümanlar İsra ve Miraç’ın gerçekleştiği geceyi hangi adla anar?",
+  "options": [
+   "Miraç Kandili",
+   "Hüzün Yılı",
+   "Veda Haccı",
+   "Akabe Görüşmesi"
+  ],
+  "answer": 0,
+  "explanation": "Kitap bu gecenin Miraç Kandili olarak kutlandığını belirtir."
+ },
+ {
+  "id": "PH7-U1-18",
+  "level": "Orta",
+  "topic": "PH.7.1.3",
+  "alt_baslik": "Yeni yurt arayışı ve Hicret",
+  "outcome": "Hicret’in sebeplerini özetleyebilme",
+  "sayfa": "34",
+  "question": "Küçük grupların Medine’ye göçüne izin verilmesini hangi gelişme izah eder?",
+  "options": [
+   "Taif’teki bağda yapılan ikram",
+   "İkinci Akabe Biati’nde verilen destek sözü",
+   "İlk vahyin gelişi",
+   "Boykotun başlaması"
+  ],
+  "answer": 1,
+  "explanation": "Medineliler Hz. Peygamber’i ve Müslümanları çağırdı."
+ },
+ {
+  "id": "PH7-U1-19",
+  "level": "Orta",
+  "topic": "PH.7.1.1",
+  "alt_baslik": "İslam’a davet ve Taif",
+  "outcome": "Gizli ve açık daveti anlayabilme",
+  "sayfa": "25",
+  "question": "Taif’teki olumsuz tutum karşısında Hz. Peygamber’in ümidi neydi?",
+  "options": [
+   "Boykotun yeniden başlaması",
+   "Taif’te ticaretin kesilmesi",
+   "Gelecek nesillerin Allah’a ibadet etmesi",
+   "Mekkelilerin ziyaretini öğrenmesi"
+  ],
+  "answer": 2,
+  "explanation": "Kitapta gelecek neslin Allah’a ortak koşmadan ibadet etmesini umduğu aktarılır."
+ },
+ {
+  "id": "PH7-U1-20",
+  "level": "Orta",
+  "topic": "PH.7.1.2",
+  "alt_baslik": "İsra ve Miraç",
+  "outcome": "İsra ve miraç olaylarını yorumlayabilme",
+  "sayfa": "29",
+  "question": "Kitapta Miraç’la birlikte anılan ayetler hangileridir?",
+  "options": [
+   "Alak suresinin ilk beş ayeti",
+   "Müddessir suresinin ilk beş ayeti",
+   "İsra suresinin ilk ayeti",
+   "Bakara suresinin son iki ayeti"
+  ],
+  "answer": 3,
+  "explanation": "S. 29’daki hadiste bu ayetler Amenerresulü adıyla da anılır."
+ },
+ {
+  "id": "PH7-U1-21",
+  "level": "Zor",
+  "topic": "PH.7.1.3",
+  "alt_baslik": "Yeni yurt arayışı ve Hicret",
+  "outcome": "Hicret’in sebeplerini özetleyebilme",
+  "sayfa": "38",
+  "question": "Bir panoda Hicret’in nedeni ile sonucu karışmış. Hangisi nedenler sütununa taşınmalı?",
+  "options": [
+   "İnancı güven içinde yaşama ihtiyacı",
+   "Kuba’da mescidin yapılması",
+   "Ranuna’da cuma namazı kılınması",
+   "Ensarın muhacirleri karşılaması"
+  ],
+  "answer": 0,
+  "explanation": "Baskıdan kurtulmak göç kararını doğurdu. Diğerleri yolculuk sırasında veya sonrasında gerçekleşti."
+ },
+ {
+  "id": "PH7-U1-22",
+  "level": "Zor",
+  "topic": "PH.7.1.1",
+  "alt_baslik": "İslam’a davet ve Taif",
+  "outcome": "Gizli ve açık daveti anlayabilme",
+  "sayfa": "18",
+  "question": "Gizli ve açık daveti karşılaştıran hangi cümle iki dönemi doğru ilişkilendirir?",
+  "options": [
+   "Açık davetle ilk kez yakın çevreye ulaşıldı.",
+   "Çağrının içeriği sürerken ulaşılan çevre genişledi.",
+   "Gizli davette herkese Safa’dan seslenildi.",
+   "Açık davet yalnız aileyle sınırlı kaldı."
+  ],
+  "answer": 1,
+  "explanation": "Davet önce güvenilen kişilere, ardından açıkça daha geniş bir çevreye yapıldı."
+ },
+ {
+  "id": "PH7-U1-23",
+  "level": "Zor",
+  "topic": "PH.7.1.2",
+  "alt_baslik": "İsra ve Miraç",
+  "outcome": "İsra ve miraç olaylarını yorumlayabilme",
+  "sayfa": "29",
+  "question": "İsra’nın iki mescitle ilişkisini açıklayan öğrenci hangi çıkarımı yapabilir?",
+  "options": [
+   "İsra Medine’ye göçün adıdır.",
+   "İki mescit de aynı şehirde yer alır.",
+   "Önceki peygamberlerin ümmetleriyle ortak bir bağ vardır.",
+   "Kudüs ilk vahyin geldiği şehirdir."
+  ],
+  "answer": 2,
+  "explanation": "Kitap, önceki ümmetlerle bağı ilahi mesajın ortak kaynağıyla açıklar."
+ },
+ {
+  "id": "PH7-U1-24",
+  "level": "Zor",
+  "topic": "PH.7.1.3",
+  "alt_baslik": "Yeni yurt arayışı ve Hicret",
+  "outcome": "Hicret’in sebeplerini özetleyebilme",
+  "sayfa": "34",
+  "question": "Bir çizelgede 620, 621 ve 622 için hangi sıra kullanılmalı?",
+  "options": [
+   "Birinci biat, ikinci biat, Akabe Görüşmesi",
+   "İkinci biat, Akabe Görüşmesi, birinci biat",
+   "Akabe Görüşmesi, ikinci biat, birinci biat",
+   "Akabe Görüşmesi, birinci biat, ikinci biat"
+  ],
+  "answer": 3,
+  "explanation": "Altı kişiyle görüşmeyi on iki ve yetmiş beş kişilik buluşmalar izledi."
+ },
+ {
+  "id": "PH7-U1-25",
+  "level": "Zor",
+  "topic": "PH.7.1.1",
+  "alt_baslik": "İslam’a davet ve Taif",
+  "outcome": "Gizli ve açık daveti anlayabilme",
+  "sayfa": "19",
+  "question": "Bir öğrenci boykot ile Hüzün Yılı’nı aynı olay sayıyor. Hangi belge ayrımı açıklar?",
+  "options": [
+   "Yalnız ilk Müslümanları gösteren liste",
+   "Kuba ile Medine’yi gösteren harita",
+   "Ticaret yasağı ile iki yakının vefatını ayrı tarihlerde gösteren çizelge",
+   "Sadece Taif’in konumunu gösteren harita"
+  ],
+  "answer": 2,
+  "explanation": "Boykot 616’da başladı. Hz. Hatice ve Ebu Talib 620’de vefat etti."
+ },
+ {
+  "id": "PH7-U1-26",
+  "level": "Zor",
+  "topic": "PH.7.1.2",
+  "alt_baslik": "İsra ve Miraç",
+  "outcome": "İsra ve miraç olaylarını yorumlayabilme",
+  "sayfa": "29",
+  "question": "Hüzün Yılı ve Taif yolculuğunu bilmek İsra ve Miraç’ı yorumlarken hangi soruya ışık tutar?",
+  "options": [
+   "Akabe’ye kaç kişi geldi?",
+   "Ensar hangi şehirde yaşadı?",
+   "İlk vahiy hangi ayda geldi?",
+   "Hz. Peygamber’e nasıl manevi destek oldu?"
+  ],
+  "answer": 3,
+  "explanation": "Kitap bu zorlukların ardından yaşanan mucizelerin moral verdiğini vurgular."
+ },
+ {
+  "id": "PH7-U1-27",
+  "level": "Zor",
+  "topic": "PH.7.1.3",
+  "alt_baslik": "Yeni yurt arayışı ve Hicret",
+  "outcome": "Hicret’in sebeplerini özetleyebilme",
+  "sayfa": "40",
+  "question": "Ümmü Seleme’nin oğluyla bir yıl sonra göç edebilmesi hangi yargıyı destekler?",
+  "options": [
+   "Aileler Hicret sırasında ayrılık yaşayabildi.",
+   "Herkes aynı gün Mekke’den ayrıldı.",
+   "Muhacirlerin hepsi Medine’de doğdu.",
+   "Hicret yalnız ticaret amacı taşıdı."
+  ],
+  "answer": 0,
+  "explanation": "Kabilesinin engeli ailenin birlikte yola çıkmasını önledi."
+ },
+ {
+  "id": "PH7-U1-28",
+  "level": "Zor",
+  "topic": "PH.7.1.1",
+  "alt_baslik": "İslam’a davet ve Taif",
+  "outcome": "Gizli ve açık daveti anlayabilme",
+  "sayfa": "18",
+  "question": "Akrabalara yapılan çağrıda Ebu Talib ile Ebu Leheb’in tutumlarını hangi ifade ayırır?",
+  "options": [
+   "İkisi de önce iman etti.",
+   "Ebu Talib destek sözü verdi, Ebu Leheb karşı çıktı.",
+   "İkisi de Medine’ye çağırdı.",
+   "Ebu Leheb destek verdi, Ebu Talib ilk iman eden oldu."
+  ],
+  "answer": 1,
+  "explanation": "Ebu Talib daveti kabul etmese de yeğenini destekledi."
+ },
+ {
+  "id": "PH7-U1-29",
+  "level": "Zor",
+  "topic": "PH.7.1.2",
+  "alt_baslik": "İsra ve Miraç",
+  "outcome": "İsra ve miraç olaylarını yorumlayabilme",
+  "sayfa": "29",
+  "question": "Miraç hakkındaki hadisi özetlerken bağışlanma müjdesinin hangi ayrıntısı korunmalı?",
+  "options": [
+   "Yalnız Medine’ye yerleşenlerin anılması",
+   "Yalnız ilk Müslümanların anılması",
+   "Bu ümmetten Allah’a şirk koşmadan ölenlerin anılması",
+   "Belirli bir şehirde bulunma şartı"
+  ],
+  "answer": 2,
+  "explanation": "Kitaptaki hadis müjdeyi Allah’a şirk koşmadan ölme ifadesiyle aktarır."
+ },
+ {
+  "id": "PH7-U1-30",
+  "level": "Zor",
+  "topic": "PH.7.1.3",
+  "alt_baslik": "Yeni yurt arayışı ve Hicret",
+  "outcome": "Hicret’in sebeplerini özetleyebilme",
+  "sayfa": "34",
+  "question": "İki biati karşılaştıran tabloda hangi eşleştirme doğrudur?",
+  "options": [
+   "Birinci biat: Kuba / İkinci biat: Ranuna",
+   "Birinci biat: Hicret / İkinci biat: ilk vahiy",
+   "Birinci biat: boykot / İkinci biat: Safa çağrısı",
+   "Birinci biat: bireysel sözler / İkinci biat: toplumsal koruma"
+  ],
+  "answer": 3,
+  "explanation": "Kitap ilk biatte dinî konulardaki bireysel sözleri, ikinci biatte toplumsal desteği öne çıkarır."
+ }
+]
