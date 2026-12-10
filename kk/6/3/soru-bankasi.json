@@ -1,0 +1,482 @@
+[
+ {
+  "id": "KK6-T3-01",
+  "level": "Kolay",
+  "topic": "KK.6.3.1",
+  "outcome": "Tenvin ve sakin nunun hâllerini sınıflandırabilme",
+  "sayfa": "87–99",
+  "question": "Hangi işaret kelime sonunda n sesi verir?",
+  "options": [
+   "Tenvin",
+   "Şedde",
+   "Cezim",
+   "Durak"
+  ],
+  "answer": 0,
+  "explanation": "Tenvin, harekenin sesine n sesi ekler."
+ },
+ {
+  "id": "KK6-T3-02",
+  "level": "Kolay",
+  "topic": "KK.6.3.1",
+  "outcome": "Tenvin ve sakin nunun hâllerini sınıflandırabilme",
+  "sayfa": "87–99",
+  "question": "Gunne sırasında ses nereden gelir?",
+  "options": [
+   "Dudak ucundan",
+   "Genizden",
+   "Dişlerin arasından",
+   "Dilin yanından"
+  ],
+  "answer": 1,
+  "explanation": "Gunne genizden gelen sestir."
+ },
+ {
+  "id": "KK6-T3-03",
+  "level": "Kolay",
+  "topic": "KK.6.3.2",
+  "outcome": "Bakara 135–163. ayetleri yüzünden okuyabilme",
+  "sayfa": "100–105",
+  "question": "Bu temada Bakara’nın hangi ayetiyle okumaya başlanır?",
+  "options": [
+   "141",
+   "146",
+   "135",
+   "163"
+  ],
+  "answer": 2,
+  "explanation": "Okuma bölümü 135. ayetle başlar."
+ },
+ {
+  "id": "KK6-T3-04",
+  "level": "Kolay",
+  "topic": "KK.6.3.2",
+  "outcome": "Bakara 135–163. ayetleri yüzünden okuyabilme",
+  "sayfa": "100–105",
+  "question": "Bakara 163 hangi bölümün sonudur?",
+  "options": [
+   "Ezberlenecek surenin",
+   "Ankebut mealinin",
+   "İlk okuma sayfasının",
+   "Yüzünden okumanın"
+  ],
+  "answer": 3,
+  "explanation": "Bu temanın yüzünden okuma aralığı 135–163’tür."
+ },
+ {
+  "id": "KK6-T3-05",
+  "level": "Kolay",
+  "topic": "KK.6.3.3",
+  "outcome": "Ankebut suresinin 41. ayetiyle ilgili bilgi toplayabilme",
+  "sayfa": "106–110",
+  "question": "Ankebut kelimesi ne anlama gelir?",
+  "options": [
+   "Örümcek",
+   "Arı",
+   "Karınca",
+   "Kuş"
+  ],
+  "answer": 0,
+  "explanation": "Sureye adını veren kelime örümcek anlamına gelir."
+ },
+ {
+  "id": "KK6-T3-06",
+  "level": "Kolay",
+  "topic": "KK.6.3.3",
+  "outcome": "Ankebut suresinin 41. ayetiyle ilgili bilgi toplayabilme",
+  "sayfa": "106–110",
+  "question": "Ankebut 41’de hangi yuva örnek verilir?",
+  "options": [
+   "Arı kovanı",
+   "Örümceğin yuvası",
+   "Kuş yuvası",
+   "Karınca yuvası"
+  ],
+  "answer": 1,
+  "explanation": "Ayet, örümceğin kendine edindiği yuvayı örnek verir."
+ },
+ {
+  "id": "KK6-T3-07",
+  "level": "Kolay",
+  "topic": "KK.6.3.4",
+  "outcome": "Felak suresinin anlamında meale başvurabilme",
+  "sayfa": "111–113",
+  "question": "Felak kelimesi hangi vakti anlatır?",
+  "options": [
+   "Öğle sıcağını",
+   "Akşam vaktini",
+   "Sabah aydınlığını",
+   "Gece yarısını"
+  ],
+  "answer": 2,
+  "explanation": "Felak, gece karanlığını yaran sabahı ifade eder."
+ },
+ {
+  "id": "KK6-T3-08",
+  "level": "Kolay",
+  "topic": "KK.6.3.4",
+  "outcome": "Felak suresinin anlamında meale başvurabilme",
+  "sayfa": "111–113",
+  "question": "Felak’ın son ayetinde hangi tutum anılır?",
+  "options": [
+   "Sabır",
+   "Şükür",
+   "Merhamet",
+   "Haset"
+  ],
+  "answer": 3,
+  "explanation": "Son ayette kıskanç kişinin şerrinden Allah’a sığınılır."
+ },
+ {
+  "id": "KK6-T3-09",
+  "level": "Kolay",
+  "topic": "KK.6.3.5",
+  "outcome": "Felak suresini tilavet edebilme",
+  "sayfa": "114–116",
+  "question": "Felak suresi kaç ayettir?",
+  "options": [
+   "Üç",
+   "Dört",
+   "Beş",
+   "Altı"
+  ],
+  "answer": 2,
+  "explanation": "Beşinci ayetle sure tamamlanır."
+ },
+ {
+  "id": "KK6-T3-10",
+  "level": "Kolay",
+  "topic": "KK.6.3.5",
+  "outcome": "Felak suresini tilavet edebilme",
+  "sayfa": "114–116",
+  "question": "Felak’ın ilk ayeti hangi sözle başlar?",
+  "options": [
+   "Min şerri",
+   "Ve min şerri",
+   "İzâ hased",
+   "Kul eûzü"
+  ],
+  "answer": 3,
+  "explanation": "İlk ayet Kul eûzü sözleriyle başlar."
+ },
+ {
+  "id": "KK6-T3-11",
+  "level": "Orta",
+  "topic": "KK.6.3.1",
+  "outcome": "Tenvin ve sakin nunun hâllerini sınıflandırabilme",
+  "sayfa": "87–99",
+  "question": "Tenvinden sonraki kelime râ ile başlıyor. Bağlayarak nasıl okunur?",
+  "options": [
+   "Gunnesiz idgamla",
+   "Gunneli idgamla",
+   "N sesini ayrı tutarak",
+   "İlk kelimede zorunlu durarak"
+  ],
+  "answer": 0,
+  "explanation": "Râ harfi idgam bilagunne harflerindendir."
+ },
+ {
+  "id": "KK6-T3-12",
+  "level": "Orta",
+  "topic": "KK.6.3.1",
+  "outcome": "Tenvin ve sakin nunun hâllerini sınıflandırabilme",
+  "sayfa": "87–99",
+  "question": "Sakin nundan sonra yeni kelime mim ile başlarsa hangi ses özelliği duyulur?",
+  "options": [
+   "Kesinti",
+   "Gunne",
+   "Ayrı bir üstün",
+   "Yeni bir tenvin"
+  ],
+  "answer": 1,
+  "explanation": "Mim ile oluşan idgamda geniz sesi bir buçuk elif tutulur."
+ },
+ {
+  "id": "KK6-T3-13",
+  "level": "Orta",
+  "topic": "KK.6.3.2",
+  "outcome": "Bakara 135–163. ayetleri yüzünden okuyabilme",
+  "sayfa": "100–105",
+  "question": "Bakara 141’i tamamlayan öğrenci kitaptaki hangi sayfadan sürdürür?",
+  "options": [
+   "105",
+   "103",
+   "104",
+   "102"
+  ],
+  "answer": 2,
+  "explanation": "142. ayet kitabın 104. sayfasında başlar."
+ },
+ {
+  "id": "KK6-T3-14",
+  "level": "Orta",
+  "topic": "KK.6.3.2",
+  "outcome": "Bakara 135–163. ayetleri yüzünden okuyabilme",
+  "sayfa": "100–105",
+  "question": "Arkadaşı okurken hangi davranış okumayı destekler?",
+  "options": [
+   "Sürekli onun yerine okumak",
+   "Kitabı kapatıp beklemek",
+   "Okuma sırasını değiştirmek",
+   "Satırı izleyip aksayan kelimeyi göstermek"
+  ],
+  "answer": 3,
+  "explanation": "Metni izlemek yerinde ve saygılı dönüt vermeyi kolaylaştırır."
+ },
+ {
+  "id": "KK6-T3-15",
+  "level": "Orta",
+  "topic": "KK.6.3.3",
+  "outcome": "Ankebut suresinin 41. ayetiyle ilgili bilgi toplayabilme",
+  "sayfa": "106–110",
+  "question": "41. ayeti araştıran öğrenci sunumun sonuna ne ekler?",
+  "options": [
+   "Kullandığı kaynakları",
+   "Sadece adını",
+   "Sınıf listesini",
+   "Bir sonraki temayı"
+  ],
+  "answer": 0,
+  "explanation": "Kaynakları belirtmek bilginin kontrol edilmesini sağlar."
+ },
+ {
+  "id": "KK6-T3-16",
+  "level": "Orta",
+  "topic": "KK.6.3.3",
+  "outcome": "Ankebut suresinin 41. ayetiyle ilgili bilgi toplayabilme",
+  "sayfa": "106–110",
+  "question": "Yuva örneğiyle hangi düşünce açıklanır?",
+  "options": [
+   "Avlanma teknikleri",
+   "İlah edinilen varlıkların güçsüzlüğü",
+   "Yuvaların yapım süresi",
+   "Mevsimlerin sırası"
+  ],
+  "answer": 1,
+  "explanation": "Benzetme, Allah’tan başkasını ilah edinip koruma beklemenin yanlışlığını gösterir."
+ },
+ {
+  "id": "KK6-T3-17",
+  "level": "Orta",
+  "topic": "KK.6.3.4",
+  "outcome": "Felak suresinin anlamında meale başvurabilme",
+  "sayfa": "111–113",
+  "question": "Gecenin şerrini anlatan sözler hangi ayetin mealindedir?",
+  "options": [
+   "Üçüncü",
+   "Birinci",
+   "İkinci",
+   "Beşinci"
+  ],
+  "answer": 0,
+  "explanation": "Üçüncü ayette karanlığın çökmesi anılır."
+ },
+ {
+  "id": "KK6-T3-18",
+  "level": "Orta",
+  "topic": "KK.6.3.4",
+  "outcome": "Felak suresinin anlamında meale başvurabilme",
+  "sayfa": "111–113",
+  "question": "Felak’ın ilk ayeti sonraki ayetlere hangi sorunun cevabını verir?",
+  "options": [
+   "Kim kıskanır?",
+   "Kime sığınılır?",
+   "Karanlık ne zaman çöker?",
+   "Düğümleri kim çözer?"
+  ],
+  "answer": 1,
+  "explanation": "İlk ayette sığınılanın sabahın Rabbi olduğu bildirilir."
+ },
+ {
+  "id": "KK6-T3-19",
+  "level": "Orta",
+  "topic": "KK.6.3.5",
+  "outcome": "Felak suresini tilavet edebilme",
+  "sayfa": "114–116",
+  "question": "İki ayeti ayrı ayrı öğrenen öğrenci nasıl devam eder?",
+  "options": [
+   "İlk ayeti bırakır",
+   "Son ayeti öne alır",
+   "İkisini sırasıyla birleştirir",
+   "Yalnız meali tekrarlar"
+  ],
+  "answer": 2,
+  "explanation": "Birikimli ezberde önceki ayet yeni ayete bağlanır."
+ },
+ {
+  "id": "KK6-T3-20",
+  "level": "Orta",
+  "topic": "KK.6.3.5",
+  "outcome": "Felak suresini tilavet edebilme",
+  "sayfa": "114–116",
+  "question": "Felak’ta vekab sözüyle biten ayetten sonra hangi ifade okunur?",
+  "options": [
+   "Kul eûzü",
+   "Min şerri mâ halak",
+   "Ve min şerri hâsidin",
+   "Ve min şerri’n-neffâsâti"
+  ],
+  "answer": 3,
+  "explanation": "Üçüncü ayeti düğümlere üfürenleri anan dördüncü ayet izler."
+ },
+ {
+  "id": "KK6-T3-21",
+  "level": "Zor",
+  "topic": "KK.6.3.1",
+  "outcome": "Tenvin ve sakin nunun hâllerini sınıflandırabilme",
+  "sayfa": "87–99",
+  "question": "Bünyân kelimesinde sakin nunu yâ izliyor. Öğrenci niçin nunu açık okumalı?",
+  "options": [
+   "İki harf aynı kelimededir",
+   "Yâ gunnesiz idgam harfidir",
+   "Nun tenvinlidir",
+   "Kelime râ ile başlar"
+  ],
+  "answer": 0,
+  "explanation": "Bu örnekte iki kelime arasında bir geçiş bulunmaz."
+ },
+ {
+  "id": "KK6-T3-22",
+  "level": "Zor",
+  "topic": "KK.6.3.1",
+  "outcome": "Tenvin ve sakin nunun hâllerini sınıflandırabilme",
+  "sayfa": "87–99",
+  "question": "Bir kartta tenvini lâm, diğerinde tenvini vav izliyor. İki geçişi nasıl ayırırsın?",
+  "options": [
+   "İkisinde de gunne yaparım",
+   "Lâmda gunne yapmam, vavda yaparım",
+   "Yalnız lâmda gunne yaparım",
+   "İkisinde de nunu ayrı okurum"
+  ],
+  "answer": 1,
+  "explanation": "Lâm bilagunne, vav mealgunne grubundadır."
+ },
+ {
+  "id": "KK6-T3-23",
+  "level": "Zor",
+  "topic": "KK.6.3.2",
+  "outcome": "Bakara 135–163. ayetleri yüzünden okuyabilme",
+  "sayfa": "100–105",
+  "question": "Bir okuyucu mushafın 22. sayfasını bitirdi. Kitapta hangi ayetle devam eder?",
+  "options": [
+   "146",
+   "153",
+   "154",
+   "142"
+  ],
+  "answer": 2,
+  "explanation": "Mushafın 22. sayfası 153. ayetle biter. Sonraki bölüm 154. ayetle başlar."
+ },
+ {
+  "id": "KK6-T3-24",
+  "level": "Zor",
+  "topic": "KK.6.3.2",
+  "outcome": "Bakara 135–163. ayetleri yüzünden okuyabilme",
+  "sayfa": "100–105",
+  "question": "Grup 145’ten doğrudan 154’e geçti. Hangi bölüm atlandı?",
+  "options": [
+   "Kitap s. 104",
+   "Kitap s. 105",
+   "Kitap s. 102",
+   "Kitap s. 103"
+  ],
+  "answer": 3,
+  "explanation": "Kitabın 103. sayfasında 146–153. ayetler yer alır."
+ },
+ {
+  "id": "KK6-T3-25",
+  "level": "Zor",
+  "topic": "KK.6.3.3",
+  "outcome": "Ankebut suresinin 41. ayetiyle ilgili bilgi toplayabilme",
+  "sayfa": "106–110",
+  "question": "Bir sunumda yalnız ağın şekli anlatıldı. Ayetin mesajını hangi ekleme tamamlar?",
+  "options": [
+   "Ağın rengini çizmek",
+   "Örümceğin hızını ölçmek",
+   "Yuva ile yanlış dayanak arasındaki bağı açıklamak",
+   "Yeni bir ağ resmi eklemek"
+  ],
+  "answer": 2,
+  "explanation": "Ayetin benzetmesi, Allah’tan başka ilah edinilen varlıkların güçsüzlüğüne dikkat çeker."
+ },
+ {
+  "id": "KK6-T3-26",
+  "level": "Zor",
+  "topic": "KK.6.3.3",
+  "outcome": "Ankebut suresinin 41. ayetiyle ilgili bilgi toplayabilme",
+  "sayfa": "106–110",
+  "question": "Bir öğrenci tevekkülü çabayı bırakmak diye yorumladı. Hangi örnek yorumu düzeltir?",
+  "options": [
+   "İşini sürekli ertelemek",
+   "Başkasından her şeyi beklemek",
+   "Hazırlanmadan sonuç istemek",
+   "Hazırlanıp sonucu Allah’a bırakmak"
+  ],
+  "answer": 3,
+  "explanation": "Allah’a güvenen kişi elinden gelen çabayı gösterir."
+ },
+ {
+  "id": "KK6-T3-27",
+  "level": "Zor",
+  "topic": "KK.6.3.4",
+  "outcome": "Felak suresinin anlamında meale başvurabilme",
+  "sayfa": "111–113",
+  "question": "Bir öğrenci arkadaşının ödülünü kaybetmesini istiyor. Hangi ayetin mealiyle davranışını değerlendirir?",
+  "options": [
+   "Felak 5",
+   "Felak 2",
+   "Felak 3",
+   "Felak 4"
+  ],
+  "answer": 0,
+  "explanation": "Son ayette haset eden kişinin verebileceği zarar anılır."
+ },
+ {
+  "id": "KK6-T3-28",
+  "level": "Zor",
+  "topic": "KK.6.3.4",
+  "outcome": "Felak suresinin anlamında meale başvurabilme",
+  "sayfa": "111–113",
+  "question": "Bir öğrenci Felak mealindeki kötülükleri dört başlığa ayırdı. Hangisi bütün başlıkları kapsar?",
+  "options": [
+   "Gece, yolculuk, açlık, korku",
+   "Yaratılmışların zararı, gece, düğümlere üfürenler, haset",
+   "Sabah, öğle, ikindi, akşam",
+   "Şükür, güven, sabır, cesaret"
+  ],
+  "answer": 1,
+  "explanation": "İkinci ayetten beşinciye kadar sığınılan kötülükler bu sırayla anılır."
+ },
+ {
+  "id": "KK6-T3-29",
+  "level": "Zor",
+  "topic": "KK.6.3.5",
+  "outcome": "Felak suresini tilavet edebilme",
+  "sayfa": "114–116",
+  "question": "Ezberden okurken vekab sözünden doğrudan hâsidin sözüne geçen öğrenci ne yapmalı?",
+  "options": [
+   "İkinci ayeti atlamalı",
+   "Son iki ayeti ters okumalı",
+   "Dördüncü ayeti araya alıp geçişi tekrarlamalı",
+   "İlk ayeti sona koymalı"
+  ],
+  "answer": 2,
+  "explanation": "Üçüncü ile beşinci ayet arasında düğümlere üfürenleri anan ayet vardır."
+ },
+ {
+  "id": "KK6-T3-30",
+  "level": "Zor",
+  "topic": "KK.6.3.5",
+  "outcome": "Felak suresini tilavet edebilme",
+  "sayfa": "114–116",
+  "question": "Öğrenci Latin harfli okunuşu biliyor ancak bir harfin mahrecinden emin değil. Nasıl çalışmalı?",
+  "options": [
+   "Sadece meali yazmalı",
+   "Harf yerine benzer bir ses seçmeli",
+   "Ayeti atlamalı",
+   "Örnek okuyuşu dinleyip öğretmenine okumalı"
+  ],
+  "answer": 3,
+  "explanation": "Dinleme ve öğretmen dönütü harfin çıkış yerini uygulamalı öğrenmeye yardım eder."
+ }
+]
