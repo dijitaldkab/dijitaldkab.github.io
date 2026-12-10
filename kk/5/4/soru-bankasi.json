@@ -1,0 +1,482 @@
+[
+ {
+  "id": "KK5-T4-01",
+  "level": "Kolay",
+  "topic": "KK.5.4.1",
+  "outcome": "Med çeşitlerini sınıflandırabilme",
+  "sayfa": "124–138",
+  "question": "Doğal uzatmanın süresi nedir?",
+  "options": [
+   "Bir elif",
+   "İki elif",
+   "Üç elif",
+   "Dört elif"
+  ],
+  "answer": 0,
+  "explanation": "Med sebebi bulunmadığında bir elif uzatılır."
+ },
+ {
+  "id": "KK5-T4-02",
+  "level": "Kolay",
+  "topic": "KK.5.4.1",
+  "outcome": "Med çeşitlerini sınıflandırabilme",
+  "sayfa": "124–138",
+  "question": "Muttasıl kelimesi hangi özelliği hatırlatır?",
+  "options": [
+   "Ayrı olmayı",
+   "Bitişik olmayı",
+   "Sessiz kalmayı",
+   "Kısa okumayı"
+  ],
+  "answer": 1,
+  "explanation": "Med harfi ile hemze aynı kelimededir."
+ },
+ {
+  "id": "KK5-T4-03",
+  "level": "Kolay",
+  "topic": "KK.5.4.2",
+  "outcome": "Bakara suresi 25–83. ayetlerini yüzünden okuyabilme",
+  "sayfa": "139–147",
+  "question": "Bu temadaki Bakara okuyuşuna hangi ayetle başlanır?",
+  "options": [
+   "24",
+   "26",
+   "25",
+   "83"
+  ],
+  "answer": 2,
+  "explanation": "İlk okuma bölümü 25–29. ayetlerdir."
+ },
+ {
+  "id": "KK5-T4-04",
+  "level": "Kolay",
+  "topic": "KK.5.4.2",
+  "outcome": "Bakara suresi 25–83. ayetlerini yüzünden okuyabilme",
+  "sayfa": "139–147",
+  "question": "Yüzünden okumada gözün neyi izler?",
+  "options": [
+   "Meal başlığını",
+   "Kavram listesini",
+   "Yalnız sayfa numarasını",
+   "Arapça ayet metnini"
+  ],
+  "answer": 3,
+  "explanation": "Okuyucu harf ve harekeleri yazıdan takip eder."
+ },
+ {
+  "id": "KK5-T4-05",
+  "level": "Kolay",
+  "topic": "KK.5.4.3",
+  "outcome": "Şuara suresinin 83–85. ayetlerinde Kur’an-ı Kerim meallerine başvurabilme",
+  "sayfa": "148–151",
+  "question": "Şuara 83–85’te kimin duası yer alır?",
+  "options": [
+   "Hz. İbrahim",
+   "Hz. Musa",
+   "Hz. İsa",
+   "Hz. Yusuf"
+  ],
+  "answer": 0,
+  "explanation": "Kitap bu bölümü Hz. İbrahim’in duası olarak tanıtır."
+ },
+ {
+  "id": "KK5-T4-06",
+  "level": "Kolay",
+  "topic": "KK.5.4.3",
+  "outcome": "Şuara suresinin 83–85. ayetlerinde Kur’an-ı Kerim meallerine başvurabilme",
+  "sayfa": "148–151",
+  "question": "83. ayette kimlerle birlikte olma dileği vardır?",
+  "options": [
+   "Yolcularla",
+   "Salih kimselerle",
+   "Tüccarlarla",
+   "Yöneticilerle"
+  ],
+  "answer": 1,
+  "explanation": "Hikmet dileğine salihlere katılma isteği eşlik eder."
+ },
+ {
+  "id": "KK5-T4-07",
+  "level": "Kolay",
+  "topic": "KK.5.4.4",
+  "outcome": "İhlas ve Kevser surelerinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "152–153, 156–157",
+  "question": "İhlas’ın ilk ayetinin ana mesajı nedir?",
+  "options": [
+   "Namaz vakti",
+   "Kurban ibadeti",
+   "Allah’ın birliği",
+   "Oruç süresi"
+  ],
+  "answer": 2,
+  "explanation": "Ayet Allah’ın bir tek olduğunu bildirir."
+ },
+ {
+  "id": "KK5-T4-08",
+  "level": "Kolay",
+  "topic": "KK.5.4.4",
+  "outcome": "İhlas ve Kevser surelerinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "152–153, 156–157",
+  "question": "Kevser’in ikinci ayetinde hangi iki ibadet anılır?",
+  "options": [
+   "Oruç ve zekât",
+   "Hac ve zekât",
+   "Oruç ve hac",
+   "Namaz ve kurban"
+  ],
+  "answer": 3,
+  "explanation": "Meal namaz kılmayı ve kurban kesmeyi birlikte anıyor."
+ },
+ {
+  "id": "KK5-T4-09",
+  "level": "Kolay",
+  "topic": "KK.5.4.5",
+  "outcome": "İhlas ve Kevser surelerini tilavet edebilme",
+  "sayfa": "154–155, 158–160",
+  "question": "Kul hüvallâhü ehad hangi surenin başlangıcıdır?",
+  "options": [
+   "Kevser",
+   "Tarık",
+   "İhlas",
+   "Şuara"
+  ],
+  "answer": 2,
+  "explanation": "Bu ifade İhlas’ın ilk ayetinin okunuşudur."
+ },
+ {
+  "id": "KK5-T4-10",
+  "level": "Kolay",
+  "topic": "KK.5.4.5",
+  "outcome": "İhlas ve Kevser surelerini tilavet edebilme",
+  "sayfa": "154–155, 158–160",
+  "question": "Kevser’i baştan sona okuyan öğrenci kaç ayet okur?",
+  "options": [
+   "Dört",
+   "Beş",
+   "İki",
+   "Üç"
+  ],
+  "answer": 3,
+  "explanation": "Kitap besmeleden sonra üç numaralı ayet gösterir."
+ },
+ {
+  "id": "KK5-T4-11",
+  "level": "Orta",
+  "topic": "KK.5.4.1",
+  "outcome": "Med çeşitlerini sınıflandırabilme",
+  "sayfa": "124–138",
+  "question": "Med harfi kelimenin sonunda, hemze sonraki kelimenin başında. Geçişte hangi med oluşur?",
+  "options": [
+   "Medd-i munfasıl",
+   "Medd-i muttasıl",
+   "Medd-i tabii",
+   "Sükûn"
+  ],
+  "answer": 0,
+  "explanation": "İki harf ayrı kelimelerde yer alır."
+ },
+ {
+  "id": "KK5-T4-12",
+  "level": "Orta",
+  "topic": "KK.5.4.1",
+  "outcome": "Med çeşitlerini sınıflandırabilme",
+  "sayfa": "124–138",
+  "question": "Doğal uzatmayı belirlemek için med harfinden sonra ne ararsın?",
+  "options": [
+   "Herhangi bir nokta olup olmadığını",
+   "Hemze veya sükûn bulunup bulunmadığını",
+   "Satırın kaç kelime olduğunu",
+   "Ayetin kaçıncı sayfada olduğunu"
+  ],
+  "answer": 1,
+  "explanation": "Med sebebi yoksa medd-i tabii oluşur."
+ },
+ {
+  "id": "KK5-T4-13",
+  "level": "Orta",
+  "topic": "KK.5.4.2",
+  "outcome": "Bakara suresi 25–83. ayetlerini yüzünden okuyabilme",
+  "sayfa": "139–147",
+  "question": "Bakara 29’u bitirdin. Kitapta 30. ayeti nerede bulursun?",
+  "options": [
+   "s. 147",
+   "s. 148",
+   "s. 146",
+   "s. 140"
+  ],
+  "answer": 2,
+  "explanation": "Okuma sayfa 147’den 146’ya sürer."
+ },
+ {
+  "id": "KK5-T4-14",
+  "level": "Orta",
+  "topic": "KK.5.4.2",
+  "outcome": "Bakara suresi 25–83. ayetlerini yüzünden okuyabilme",
+  "sayfa": "139–147",
+  "question": "Arkadaşın Bakara’yı okurken bir heceyi atladı. Ona nasıl yardım edersin?",
+  "options": [
+   "Sayfayı hemen çeviririm.",
+   "Sadece mealini söylerim.",
+   "Okuyuşu hızlandırırım.",
+   "Metinde ilgili kelimeyi gösterip yeniden dinletirim."
+  ],
+  "answer": 3,
+  "explanation": "Yazı ile sesi eşlemek eksik heceyi buldurur."
+ },
+ {
+  "id": "KK5-T4-15",
+  "level": "Orta",
+  "topic": "KK.5.4.3",
+  "outcome": "Şuara suresinin 83–85. ayetlerinde Kur’an-ı Kerim meallerine başvurabilme",
+  "sayfa": "148–151",
+  "question": "Doğrulukla anılma isteği hangi ayettedir?",
+  "options": [
+   "Şuara 84",
+   "Şuara 83",
+   "Şuara 85",
+   "Kevser 2"
+  ],
+  "answer": 0,
+  "explanation": "84. ayette sonraki nesiller arasında güzel anılma dileği vardır."
+ },
+ {
+  "id": "KK5-T4-16",
+  "level": "Orta",
+  "topic": "KK.5.4.3",
+  "outcome": "Şuara suresinin 83–85. ayetlerinde Kur’an-ı Kerim meallerine başvurabilme",
+  "sayfa": "148–151",
+  "question": "Şuara 85’te dile getirilen istek hangisidir?",
+  "options": [
+   "Yolculuğu bitirmek",
+   "Naim cennetine erişmek",
+   "Bir şehir kurmak",
+   "Çok mal edinmek"
+  ],
+  "answer": 1,
+  "explanation": "Ayetin mealinde cennete varis olma dileği geçer."
+ },
+ {
+  "id": "KK5-T4-17",
+  "level": "Orta",
+  "topic": "KK.5.4.4",
+  "outcome": "İhlas ve Kevser surelerinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "152–153, 156–157",
+  "question": "Samed ismi hangi açıklamayla eşleşir?",
+  "options": [
+   "Her şey O’na muhtaçtır.",
+   "Her şey birbirine denktir.",
+   "Allah’ın bir benzeri vardır.",
+   "İnsan hiçbir şeye ihtiyaç duymaz."
+  ],
+  "answer": 0,
+  "explanation": "İhlas’ın ikinci ayeti Allah’ın hiçbir şeye muhtaç olmadığını açıklar."
+ },
+ {
+  "id": "KK5-T4-18",
+  "level": "Orta",
+  "topic": "KK.5.4.4",
+  "outcome": "İhlas ve Kevser surelerinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "152–153, 156–157",
+  "question": "Kevser’de ibadetin kimin için yapılacağı hangi ifadeyle açıklanır?",
+  "options": [
+   "Sana Kevser’i verdik",
+   "Rabb’in için",
+   "Sana buğzeden",
+   "Soyu kesik olan"
+  ],
+  "answer": 1,
+  "explanation": "İkinci ayette ibadetin yöneldiği varlık belirtilir."
+ },
+ {
+  "id": "KK5-T4-19",
+  "level": "Orta",
+  "topic": "KK.5.4.5",
+  "outcome": "İhlas ve Kevser surelerini tilavet edebilme",
+  "sayfa": "154–155, 158–160",
+  "question": "İhlas’ta Allâhüs-samed’den sonra hangi bölüm okunur?",
+  "options": [
+   "Kul hüvallâhü ehad",
+   "Fesalli lirabbike venhar",
+   "Lem yelid ve lem yûled",
+   "İnnâ a‘taynâkel-kevser"
+  ],
+  "answer": 2,
+  "explanation": "Üçüncü ayet ikinciyi izler."
+ },
+ {
+  "id": "KK5-T4-20",
+  "level": "Orta",
+  "topic": "KK.5.4.5",
+  "outcome": "İhlas ve Kevser surelerini tilavet edebilme",
+  "sayfa": "154–155, 158–160",
+  "question": "Kevser’de venhar kelimesinden sonra hangi ayet başlar?",
+  "options": [
+   "İnnâ a‘taynâkel-kevser",
+   "Lem yelid ve lem yûled",
+   "Allâhüs-samed",
+   "İnne şânieke hüvel-ebter"
+  ],
+  "answer": 3,
+  "explanation": "Venhar ikinci ayetin sonudur."
+ },
+ {
+  "id": "KK5-T4-21",
+  "level": "Zor",
+  "topic": "KK.5.4.1",
+  "outcome": "Med çeşitlerini sınıflandırabilme",
+  "sayfa": "124–138",
+  "question": "İki örneği dört elif uzattın. Bunları farklı başlıklara ayırmak için neye bakarsın?",
+  "options": [
+   "Med harfi ile hemze arasındaki kelime sınırına",
+   "Ses tonuna",
+   "Ayet numarasına",
+   "Satır uzunluğuna"
+  ],
+  "answer": 0,
+  "explanation": "Kitaptaki muttasıl ve munfasıl süreleri aynıdır; harflerin konumu ayrımı sağlar."
+ },
+ {
+  "id": "KK5-T4-22",
+  "level": "Zor",
+  "topic": "KK.5.4.1",
+  "outcome": "Med çeşitlerini sınıflandırabilme",
+  "sayfa": "124–138",
+  "question": "Tarık çalışmasında bütün örnekler aynı renkte daire içine alınmış. Hangi düzeltme sınıflandırmayı görünür kılar?",
+  "options": [
+   "Daireleri büyütmek",
+   "Her med türüne ayrı renk ve açıklama vermek",
+   "Yalnız başlığı değiştirmek",
+   "Ayetleri ters sıraya koymak"
+  ],
+  "answer": 1,
+  "explanation": "Renk anahtarı her örneğin hangi kurala ait olduğunu gösterir."
+ },
+ {
+  "id": "KK5-T4-23",
+  "level": "Zor",
+  "topic": "KK.5.4.2",
+  "outcome": "Bakara suresi 25–83. ayetlerini yüzünden okuyabilme",
+  "sayfa": "139–147",
+  "question": "Bakara 69’dan 70’e geçerken hangi sayfa çiftini izlersin?",
+  "options": [
+   "141 ardından 142",
+   "143 ardından 144",
+   "142 ardından 141",
+   "140 ardından 139"
+  ],
+  "answer": 2,
+  "explanation": "62–69 s. 142’de, 70–76 s. 141’dedir."
+ },
+ {
+  "id": "KK5-T4-24",
+  "level": "Zor",
+  "topic": "KK.5.4.2",
+  "outcome": "Bakara suresi 25–83. ayetlerini yüzünden okuyabilme",
+  "sayfa": "139–147",
+  "question": "Okuma eşin satırı kaybetti. Çalışmayı doğru yerden sürdürmek için ne yaparsın?",
+  "options": [
+   "Aynı sayfanın sonuna geçerim.",
+   "Bir sonraki sureyi açarım.",
+   "Yalnız Türkçe okunuşu izletirim.",
+   "Son tamamlanan ayetin numarasını bulup sonraki ayeti gösteririm."
+  ],
+  "answer": 3,
+  "explanation": "Ayet sonu işareti ile numara metindeki yeri doğrular."
+ },
+ {
+  "id": "KK5-T4-25",
+  "level": "Zor",
+  "topic": "KK.5.4.3",
+  "outcome": "Şuara suresinin 83–85. ayetlerinde Kur’an-ı Kerim meallerine başvurabilme",
+  "sayfa": "148–151",
+  "question": "Bir öğrenci duanın yalnız ahiretle ilgili olduğunu söylüyor. Hangi istek yorumunu genişletir?",
+  "options": [
+   "Naim cennetine varis olmak",
+   "Kurban kesmek",
+   "Sonraki nesillerce doğrulukla anılmak",
+   "Namaz kılmak"
+  ],
+  "answer": 2,
+  "explanation": "84. ayet dünyada bırakılan güzel hatırayı da dile getirir."
+ },
+ {
+  "id": "KK5-T4-26",
+  "level": "Zor",
+  "topic": "KK.5.4.3",
+  "outcome": "Şuara suresinin 83–85. ayetlerinde Kur’an-ı Kerim meallerine başvurabilme",
+  "sayfa": "148–151",
+  "question": "83 ve 84. ayetleri birlikte düşünen bir öğrenci hangi bağı kurabilir?",
+  "options": [
+   "Mal edinme ve ticaret yapma",
+   "Yolculuk ve konaklama",
+   "Yarışma ve ödül alma",
+   "Salihlerle yaşama ve doğrulukla hatırlanma"
+  ],
+  "answer": 3,
+  "explanation": "İlk istek iyi kimselerle olmayı, ikincisi güzel bir hatıra bırakmayı içerir."
+ },
+ {
+  "id": "KK5-T4-27",
+  "level": "Zor",
+  "topic": "KK.5.4.4",
+  "outcome": "İhlas ve Kevser surelerinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "152–153, 156–157",
+  "question": "İhlas’ın ilk ve son ayetleri birlikte hangi fikri pekiştirir?",
+  "options": [
+   "Allah birdir ve hiçbir şey O’na denk değildir.",
+   "Her nimet için bir sayı verilir.",
+   "Kurbanın zamanı bildirilir.",
+   "Duanın kaç kez okunacağı belirtilir."
+  ],
+  "answer": 0,
+  "explanation": "Son ayet, ilk ayetteki birliği O’nun eşsizliğini bildirerek açıklar."
+ },
+ {
+  "id": "KK5-T4-28",
+  "level": "Zor",
+  "topic": "KK.5.4.4",
+  "outcome": "İhlas ve Kevser surelerinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "152–153, 156–157",
+  "question": "Kevser’in ilk iki ayetinde nimet ile ibadet arasında nasıl bir bağ görülür?",
+  "options": [
+   "İbadet yalnız yolculukta yapılır.",
+   "Verilen nimetin ardından Rab için ibadet emredilir.",
+   "Nimet insandan istenir.",
+   "İbadet sadece sözle yapılır."
+  ],
+  "answer": 1,
+  "explanation": "Birinci ayette Kevser’in verilmesi, ikinci ayette namaz ve kurban yer alır."
+ },
+ {
+  "id": "KK5-T4-29",
+  "level": "Zor",
+  "topic": "KK.5.4.5",
+  "outcome": "İhlas ve Kevser surelerini tilavet edebilme",
+  "sayfa": "154–155, 158–160",
+  "question": "İhlas’ın her ayetini tek başına okuyabiliyor ama ikinciden dördüncüye atlıyorsun. Hangi çalışma uygundur?",
+  "options": [
+   "Sadece son ayeti yazmak",
+   "Sureyi daha hızlı okumak",
+   "İkinci, üçüncü ve dördüncü ayetlerin geçişini sırayla tekrarlamak",
+   "İlk ayetin mealini ezberlemek"
+  ],
+  "answer": 2,
+  "explanation": "Geçişleri sırayla tekrar etmek atlanan üçüncü ayetin yerini pekiştirir."
+ },
+ {
+  "id": "KK5-T4-30",
+  "level": "Zor",
+  "topic": "KK.5.4.5",
+  "outcome": "İhlas ve Kevser surelerini tilavet edebilme",
+  "sayfa": "154–155, 158–160",
+  "question": "Kevser’i ezberden okurken bir sesi karıştırıyorsun. İlerlemeyi nasıl kontrol edersin?",
+  "options": [
+   "Yalnızca ayet sayısını söylerim.",
+   "Meali kapatırım.",
+   "Yanlış sesi daha yüksek okurum.",
+   "Örnek okuyuşu dinleyip aynı ayeti yeniden öğretmenime okurum."
+  ],
+  "answer": 3,
+  "explanation": "Dinleme, tekrar ve geri bildirim telaffuzdaki değişimi gösterir."
+ }
+]
