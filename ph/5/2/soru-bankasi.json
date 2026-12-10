@@ -1,0 +1,482 @@
+[
+ {
+  "id": "PH5-U2-01",
+  "level": "Kolay",
+  "topic": "PH.5.2.1",
+  "outcome": "Peygamberimizin çocuklarla iletişimini sentezleyebilme",
+  "sayfa": "44–50",
+  "question": "Rafi hurma ağacına neden taş atıyordu?",
+  "options": [
+   "Hurma yemek için",
+   "Kuşuna yuva yapmak için",
+   "Bir oyunu göstermek için",
+   "Dalları budamak için"
+  ],
+  "answer": 0,
+  "explanation": "Rafi’nin verdiği cevap, karnını doyurmak istediğini gösterir."
+ },
+ {
+  "id": "PH5-U2-02",
+  "level": "Kolay",
+  "topic": "PH.5.2.2",
+  "outcome": "Asrısaadet’teki çocukların Peygamberimize olan sevgisini çözümleyebilme",
+  "sayfa": "51–55",
+  "question": "Asrısaadet hangi dönemin adıdır?",
+  "options": [
+   "Ali’nin halifelik dönemi",
+   "Hz. Muhammed’in peygamberlik görevini yürüttüğü dönem",
+   "Yalnız Medine’ye yolculuk günleri",
+   "Enes’in Basra’daki son yılları"
+  ],
+  "answer": 1,
+  "explanation": "Kitap bu dönemi Mutluluk Asrı adıyla da anar."
+ },
+ {
+  "id": "PH5-U2-03",
+  "level": "Kolay",
+  "topic": "PH.5.2.3",
+  "outcome": "Peygamberimizin rehberliğinin yanında yetişen çocuklar üzerindeki etkisini idrak edebilme",
+  "sayfa": "56–65",
+  "question": "Beş yaşından itibaren Peygamberimizin evinde yaşayan amca oğlu kimdi?",
+  "options": [
+   "Zeyd bin Harise",
+   "Enes bin Malik",
+   "Ali",
+   "Abdullah bin Cafer"
+  ],
+  "answer": 2,
+  "explanation": "Ebu Talib’in oğlu Ali’nin bakımını Peygamberimiz üstlendi."
+ },
+ {
+  "id": "PH5-U2-04",
+  "level": "Kolay",
+  "topic": "PH.5.2.1",
+  "outcome": "Peygamberimizin çocuklarla iletişimini sentezleyebilme",
+  "sayfa": "44–50",
+  "question": "Ebu Umeyr’in ziyaret edilmesine hangi olay vesile oldu?",
+  "options": [
+   "Mekke’ye taşınması",
+   "Sofraya çağrılması",
+   "Ezan okumayı istemesi",
+   "Kuşunun ölmesi"
+  ],
+  "answer": 3,
+  "explanation": "Üzüntüsü fark edilen çocuk evinde teselli edildi."
+ },
+ {
+  "id": "PH5-U2-05",
+  "level": "Kolay",
+  "topic": "PH.5.2.2",
+  "outcome": "Asrısaadet’teki çocukların Peygamberimize olan sevgisini çözümleyebilme",
+  "sayfa": "51–55",
+  "question": "Üsame bin Zeyd, hangi çocukla birlikte kucaklandığını anlatır?",
+  "options": [
+   "Hasan",
+   "Hüseyin",
+   "Numan",
+   "Rafi"
+  ],
+  "answer": 0,
+  "explanation": "Üsame, Hasan’la birlikte gördüğü şefkati hatırasında anlatır."
+ },
+ {
+  "id": "PH5-U2-06",
+  "level": "Kolay",
+  "topic": "PH.5.2.3",
+  "outcome": "Peygamberimizin rehberliğinin yanında yetişen çocuklar üzerindeki etkisini idrak edebilme",
+  "sayfa": "56–65",
+  "question": "Enes’i Medine’de Peygamberimizin yanına kim götürdü?",
+  "options": [
+   "Babası Malik bin Nadr",
+   "Annesi Ümmü Süleym",
+   "Amcası Abbas",
+   "Arkadaşı Numan"
+  ],
+  "answer": 1,
+  "explanation": "Ümmü Süleym oğlunun Peygamberimizin yanında yetişmesini istedi."
+ },
+ {
+  "id": "PH5-U2-07",
+  "level": "Kolay",
+  "topic": "PH.5.2.1",
+  "outcome": "Peygamberimizin çocuklarla iletişimini sentezleyebilme",
+  "sayfa": "44–50",
+  "question": "Ömer bin Seleme’ye hangi konuda öğüt verildi?",
+  "options": [
+   "Yolculuk hazırlığı",
+   "Mektup yazma",
+   "Sofra adabı",
+   "Ezan okuma"
+  ],
+  "answer": 2,
+  "explanation": "Besmele çekmesi ve sağ eliyle önünden yemesi öğütlendi."
+ },
+ {
+  "id": "PH5-U2-08",
+  "level": "Kolay",
+  "topic": "PH.5.2.2",
+  "outcome": "Asrısaadet’teki çocukların Peygamberimize olan sevgisini çözümleyebilme",
+  "sayfa": "51–55",
+  "question": "Kitapta babası vefat etmiş çocuk için hangi kavram kullanılır?",
+  "options": [
+   "Sırdaş",
+   "Müezzin",
+   "Veli",
+   "Yetim"
+  ],
+  "answer": 3,
+  "explanation": "Yetimleri koruma örneklerinin başında bu kavram açıklanır."
+ },
+ {
+  "id": "PH5-U2-09",
+  "level": "Kolay",
+  "topic": "PH.5.2.3",
+  "outcome": "Peygamberimizin rehberliğinin yanında yetişen çocuklar üzerindeki etkisini idrak edebilme",
+  "sayfa": "56–65",
+  "question": "Taif yolculuğunda Peygamberimize kim eşlik etti?",
+  "options": [
+   "Üsame bin Zeyd",
+   "Ebu Umeyr",
+   "Zeyd bin Harise",
+   "Enes bin Malik"
+  ],
+  "answer": 2,
+  "explanation": "Zeyd yolculuğun güç anında da yanında kaldı."
+ },
+ {
+  "id": "PH5-U2-10",
+  "level": "Kolay",
+  "topic": "PH.5.2.1",
+  "outcome": "Peygamberimizin çocuklarla iletişimini sentezleyebilme",
+  "sayfa": "44–50",
+  "question": "Ebu Mahzure’nin Mekke’de üstlenmek istediği görev neydi?",
+  "options": [
+   "İkram dağıtmak",
+   "Misafir karşılamak",
+   "Sofra kurmak",
+   "Ezan okumak"
+  ],
+  "answer": 3,
+  "explanation": "Ezanı öğrendikten sonra okumak için izin istedi."
+ },
+ {
+  "id": "PH5-U2-11",
+  "level": "Orta",
+  "topic": "PH.5.2.2",
+  "outcome": "Asrısaadet’teki çocukların Peygamberimize olan sevgisini çözümleyebilme",
+  "sayfa": "51–55",
+  "question": "Beşir’in babasını kaybettikten sonra gördüğü ilgiye hangi davranış örnektir?",
+  "options": [
+   "Saçının okşanıp kucaklanması",
+   "Mekke’de ezan okumaya davet edilmesi",
+   "Yemek yerken sağ elinin hatırlatılması",
+   "Kuşu için evinde ziyaret edilmesi"
+  ],
+  "answer": 0,
+  "explanation": "Peygamberimiz Beşir’in üzüntüsünü fark edip onu teselli etti."
+ },
+ {
+  "id": "PH5-U2-12",
+  "level": "Orta",
+  "topic": "PH.5.2.3",
+  "outcome": "Peygamberimizin rehberliğinin yanında yetişen çocuklar üzerindeki etkisini idrak edebilme",
+  "sayfa": "56–65",
+  "question": "Zeyd’in babası geldiğinde kararına saygı duyulduğunu hangi ayrıntı gösterir?",
+  "options": [
+   "Yolculuğun tarihinin baştan belirlenmesi",
+   "Görüşmelerinin sağlanması ve Zeyd’in seçiminin dinlenmesi",
+   "Nerede doğduğunun sorulması",
+   "Birlikte yola çıkmaları için hazırlık yapılması"
+  ],
+  "answer": 1,
+  "explanation": "Kalma isteğini Zeyd dile getirdi, babası da onayladı."
+ },
+ {
+  "id": "PH5-U2-13",
+  "level": "Orta",
+  "topic": "PH.5.2.1",
+  "outcome": "Peygamberimizin çocuklarla iletişimini sentezleyebilme",
+  "sayfa": "44–50",
+  "question": "İçecek ikramında küçük çocuğa izin sorulmasının sebebi nedir?",
+  "options": [
+   "İçeceği kimin hazırladığını öğrenmek",
+   "Çocuktan bardak getirmesini istemek",
+   "Sağda oturan çocuğun sırasını gözetmek",
+   "Büyüklerin yerini değiştirmek"
+  ],
+  "answer": 2,
+  "explanation": "Çocuk sırasını kullanmak isteyince önce ona ikram edildi."
+ },
+ {
+  "id": "PH5-U2-14",
+  "level": "Orta",
+  "topic": "PH.5.2.2",
+  "outcome": "Asrısaadet’teki çocukların Peygamberimize olan sevgisini çözümleyebilme",
+  "sayfa": "51–55",
+  "question": "Ali, Hüseyin’e Peygamberimizin dostlarına karşı tavrını nasıl anlattı?",
+  "options": [
+   "Sessiz ve uzak",
+   "Hataları sık sık hatırlatan",
+   "İstekleri dinlemeyi erteleyen",
+   "Güler yüzlü ve nazik"
+  ],
+  "answer": 3,
+  "explanation": "Hüseyin’in sorusu, babasının hatırasını sonraki kuşağa taşıdı."
+ },
+ {
+  "id": "PH5-U2-15",
+  "level": "Orta",
+  "topic": "PH.5.2.3",
+  "outcome": "Peygamberimizin rehberliğinin yanında yetişen çocuklar üzerindeki etkisini idrak edebilme",
+  "sayfa": "56–65",
+  "question": "Enes’in küçük sırdaş diye anılmasına hangi olay açıklık getirir?",
+  "options": [
+   "Özel bir görevi annesine anlatmaması",
+   "Sofrada bir öğüt dinlemesi",
+   "Yolculukta bineğe alınması",
+   "İlk meyveyi arkadaşına vermesi"
+  ],
+  "answer": 0,
+  "explanation": "Annesi de Enes’in kendisine duyulan güveni korumasını destekledi."
+ },
+ {
+  "id": "PH5-U2-16",
+  "level": "Orta",
+  "topic": "PH.5.2.1",
+  "outcome": "Peygamberimizin çocuklarla iletişimini sentezleyebilme",
+  "sayfa": "44–50",
+  "question": "Beşir’in oğlu Numan’a bağışı hangi açıdan ele alındı?",
+  "options": [
+   "Bağışın yapıldığı şehir açısından",
+   "Kızının da hakkını gözetmesi açısından",
+   "Oğlunun yaşını söylemesi açısından",
+   "Hediyeyi sakladığı yer açısından"
+  ],
+  "answer": 1,
+  "explanation": "Peygamberimiz çocuklar arasında adalet istedi."
+ },
+ {
+  "id": "PH5-U2-17",
+  "level": "Orta",
+  "topic": "PH.5.2.2",
+  "outcome": "Asrısaadet’teki çocukların Peygamberimize olan sevgisini çözümleyebilme",
+  "sayfa": "51–55",
+  "question": "Hamza’nın kızı Ümame’nin bakımını Cafer’in üstlenmesinde hangi bağ etkili oldu?",
+  "options": [
+   "Teyzesinin Cafer’in eşi olması",
+   "Cafer’in onu Mekke’den tek başına getirmesi",
+   "Cafer’in çocuğun ağabeyi olması",
+   "Çocuğun Cafer’e üzüm götürmesi"
+  ],
+  "answer": 0,
+  "explanation": "Ümame’nin teyzesiyle birlikte yaşayabilmesi gözetildi."
+ },
+ {
+  "id": "PH5-U2-18",
+  "level": "Orta",
+  "topic": "PH.5.2.3",
+  "outcome": "Peygamberimizin rehberliğinin yanında yetişen çocuklar üzerindeki etkisini idrak edebilme",
+  "sayfa": "56–65",
+  "question": "Ali’nin çocuk yaşta iman etme sürecinde hangi davranışı kendi kararını verdiğini gösterir?",
+  "options": [
+   "Bir görevi unuttuğunu söylemesi",
+   "Düşündükten sonra yeniden açıklama istemesi",
+   "Babasının kendisi adına cevap vermesi",
+   "Amcasına bir davet iletmesi"
+  ],
+  "answer": 1,
+  "explanation": "Ali önce sordu, ardından kendi tercihiyle iman etti."
+ },
+ {
+  "id": "PH5-U2-19",
+  "level": "Orta",
+  "topic": "PH.5.2.1",
+  "outcome": "Peygamberimizin çocuklarla iletişimini sentezleyebilme",
+  "sayfa": "44–50",
+  "question": "Rafi’ye önerilen çözüm hangi iki ihtiyacı birlikte karşılar?",
+  "options": [
+   "Üzümün taşınması ve hediyenin paylaşılması",
+   "Oyunun sürmesi ve görevin ertelenmesi",
+   "Çocuğun beslenmesi ve ağacın korunması",
+   "İçeceğin dağıtılması ve sofranın kurulması"
+  ],
+  "answer": 2,
+  "explanation": "Yere düşmüş hurmayı toplamak için ağacı taşlamak gerekmez."
+ },
+ {
+  "id": "PH5-U2-20",
+  "level": "Orta",
+  "topic": "PH.5.2.2",
+  "outcome": "Asrısaadet’teki çocukların Peygamberimize olan sevgisini çözümleyebilme",
+  "sayfa": "51–55",
+  "question": "Çocukların sevgilerini ibadette gösterdiklerini hangi gözlem destekler?",
+  "options": [
+   "Mescidin yakınında evlerin bulunması",
+   "Yolcuların şehirden geçmesi",
+   "Meyvenin mevsiminde yetişmesi",
+   "Namazı Peygamberimizden öğrendikleri biçimde kılmaları"
+  ],
+  "answer": 3,
+  "explanation": "Bir davranışı örnek almak sevginin yaşayışa yansımasıdır."
+ },
+ {
+  "id": "PH5-U2-21",
+  "level": "Zor",
+  "topic": "PH.5.2.3",
+  "outcome": "Peygamberimizin rehberliğinin yanında yetişen çocuklar üzerindeki etkisini idrak edebilme",
+  "sayfa": "56–65",
+  "question": "Ali’nin davette yardım sözü vermesiyle hicrette yatağa yatması birlikte neyi gösterir?",
+  "options": [
+   "Sorumluluk almaya hazır olduğunu",
+   "Görevlerini hep aynı yerde yaptığını",
+   "Bütün görevlerin çocuk yaşta verildiğini",
+   "Yalnız yolculuklarda yardım ettiğini"
+  ],
+  "answer": 0,
+  "explanation": "Farklı zamanlardaki davranışlar güvene ve bağlılığa işaret eder."
+ },
+ {
+  "id": "PH5-U2-22",
+  "level": "Zor",
+  "topic": "PH.5.2.1",
+  "outcome": "Peygamberimizin çocuklarla iletişimini sentezleyebilme",
+  "sayfa": "44–50",
+  "question": "Rafi ile Ebu Mahzure’nin olaylarından ortak bir iletişim ilkesi çıkaran öğrenci hangisini yazmalı?",
+  "options": [
+   "Aynı hatayı yapan herkese aynı görevi vermek",
+   "Davranışın nedenini veya yeteneği fark edip uygulanabilir bir yol göstermek",
+   "Çocuk doğruyu kendiliğinden bulana kadar beklemek",
+   "Önce başkalarından çocuğun cezasını belirlemelerini istemek"
+  ],
+  "answer": 1,
+  "explanation": "Birine hurmayı zarar vermeden toplama, diğerine ezanı öğrenme yolu açıldı."
+ },
+ {
+  "id": "PH5-U2-23",
+  "level": "Zor",
+  "topic": "PH.5.2.2",
+  "outcome": "Asrısaadet’teki çocukların Peygamberimize olan sevgisini çözümleyebilme",
+  "sayfa": "51–55",
+  "question": "Bir öğrenci “Çocukların sevgisini yalnız söyledikleri sözlerden anlayabiliriz” diyor. Hangi örnek bu görüşü genişletir?",
+  "options": [
+   "Dönemin Mutluluk Asrı adıyla bilinmesi",
+   "Bir şehrin Medine diye adlandırılması",
+   "İhtiyaç sahiplerine yardım ederek onun davranışını sürdürmeleri",
+   "Mescidin bir toplanma yeri olarak inşa edilmesi"
+  ],
+  "answer": 2,
+  "explanation": "Örnek alınan davranışa günlük yaşamda yer vermek de sevgiyi ifade eder."
+ },
+ {
+  "id": "PH5-U2-24",
+  "level": "Zor",
+  "topic": "PH.5.2.3",
+  "outcome": "Peygamberimizin rehberliğinin yanında yetişen çocuklar üzerindeki etkisini idrak edebilme",
+  "sayfa": "56–65",
+  "question": "Enes’in oyuna dalması ve daha sonra bu anıyı anlatması hangi yorumu destekler?",
+  "options": [
+   "Verilen bir görevi bitirmenin önemi yoktur.",
+   "Bir yanlış yapılınca çocuğa yeni görev verilmez.",
+   "Enes her görevinde oyuna dalmıştır.",
+   "Nazik bir hatırlatma hem sorumluluğu hem güveni koruyabilir."
+  ],
+  "answer": 3,
+  "explanation": "Gülümseyerek yapılan hatırlatma işi ve çocuğun duygusunu birlikte gözetir."
+ },
+ {
+  "id": "PH5-U2-25",
+  "level": "Zor",
+  "topic": "PH.5.2.1",
+  "outcome": "Peygamberimizin çocuklarla iletişimini sentezleyebilme",
+  "sayfa": "44–50",
+  "question": "İkramdaki çocuk izin vermese de yetişkinlerden başlansaydı hangi ilke eksik kalırdı?",
+  "options": [
+   "Misafirlere içecek hazırlamak",
+   "Konuşmadan önce dinleyicilere bakmak",
+   "Çocuğun verdiği cevabı dikkate almak",
+   "İkramı herkesin görebileceği yerde yapmak"
+  ],
+  "answer": 2,
+  "explanation": "Çocuğa söz hakkı vermek kararının da bir sonucu olmasını gerektirir."
+ },
+ {
+  "id": "PH5-U2-26",
+  "level": "Zor",
+  "topic": "PH.5.2.2",
+  "outcome": "Asrısaadet’teki çocukların Peygamberimize olan sevgisini çözümleyebilme",
+  "sayfa": "51–55",
+  "question": "Cafer’in ailesine yemek gönderilmesiyle annenin ziyaret edilmesi nasıl ilişkilendirilebilir?",
+  "options": [
+   "Her iki davranış da yalnız ekonomik desteğe yönelikti.",
+   "Önce aileden misafir ağırlaması istendi.",
+   "İki davranışın da amacı çocuklara görev vermekti.",
+   "Günlük bir ihtiyaç ile gelecek kaygısı birlikte gözetildi."
+  ],
+  "answer": 3,
+  "explanation": "Yemek hazırlık yükünü hafifletir, ziyaret kaygıyı dinlemeye fırsat verir."
+ },
+ {
+  "id": "PH5-U2-27",
+  "level": "Zor",
+  "topic": "PH.5.2.3",
+  "outcome": "Peygamberimizin rehberliğinin yanında yetişen çocuklar üzerindeki etkisini idrak edebilme",
+  "sayfa": "56–65",
+  "question": "Zeyd’in kalma tercihi ve Taif’teki davranışı birlikte okunduğunda hangi çıkarım daha güçlüdür?",
+  "options": [
+   "Gördüğü sevgiye gönüllü bağlılıkla karşılık verdi.",
+   "Yalnız babası istediği için Medine’de kaldı.",
+   "Taif’ten sonra ilk kez Peygamberimizle tanıştı.",
+   "Görevi yalnız yol tarif etmekti."
+  ],
+  "answer": 0,
+  "explanation": "Seçiminde ve güçlük karşısındaki tutumunda bağlılığı görülür."
+ },
+ {
+  "id": "PH5-U2-28",
+  "level": "Zor",
+  "topic": "PH.5.2.1",
+  "outcome": "Peygamberimizin çocuklarla iletişimini sentezleyebilme",
+  "sayfa": "44–50",
+  "question": "Bir öğrenci hem Numan’ın üzümünü hem ikram sırasındaki çocuğu anlatıyor. İki olaya hangi başlık uygun düşer?",
+  "options": [
+   "Sofrada aynı sırayı izlemek",
+   "Çocuğun cevabına kulak vermek",
+   "Her çocuğa aynı hediyeyi vermek",
+   "Görevi başarıyla bitireni ödüllendirmek"
+  ],
+  "answer": 1,
+  "explanation": "Birinde çocuğun açıklaması, diğerinde sırasını kullanma isteği dinlenir."
+ },
+ {
+  "id": "PH5-U2-29",
+  "level": "Zor",
+  "topic": "PH.5.2.2",
+  "outcome": "Asrısaadet’teki çocukların Peygamberimize olan sevgisini çözümleyebilme",
+  "sayfa": "51–55",
+  "question": "Bir mektupta “Üsame’nin hatırasını okuyunca küçük kardeşimi de oyuna çağırdım” yazıyor. Yazar nasıl bir ilişki kurmuştur?",
+  "options": [
+   "Tarihî olayın aynısını yaşadığını bildirmiştir.",
+   "Üsame’nin kardeşini tanıttığını söylemiştir.",
+   "Gördüğü şefkat örneğini kendi davranışına taşımıştır.",
+   "Oyunu bir ibadet kuralı olarak aktarmıştır."
+  ],
+  "answer": 2,
+  "explanation": "Mektup, geçmişteki bir örnekle bugünkü davranış arasında bağ kurar."
+ },
+ {
+  "id": "PH5-U2-30",
+  "level": "Zor",
+  "topic": "PH.5.2.3",
+  "outcome": "Peygamberimizin rehberliğinin yanında yetişen çocuklar üzerindeki etkisini idrak edebilme",
+  "sayfa": "56–65",
+  "question": "Ali’nin sorusuna açıklama yapılması, Zeyd’in tercihinin dinlenmesi ve Enes’e sır verilmesi hangi ortak sonucu destekler?",
+  "options": [
+   "Üç çocuğun da aynı görevi yaptığı anlaşılır.",
+   "Öğrenmek için aileden tamamen uzaklaşmak gerekir.",
+   "Verilen her görev yolculukla ilgilidir.",
+   "Çocuğa güvenmek karar ve sorumluluk almasını destekler."
+  ],
+  "answer": 3,
+  "explanation": "Üç örnekte de çocuk kendi tutumuyla ilişkiye katılır."
+ }
+]
