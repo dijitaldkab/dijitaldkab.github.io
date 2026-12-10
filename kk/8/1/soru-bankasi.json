@@ -1,0 +1,482 @@
+[
+ {
+  "id": "KK8-U1-01",
+  "level": "Kolay",
+  "topic": "KK.8.1.1",
+  "outcome": "Kur’an-ı Kerim’in temel konularını açıklar.",
+  "sayfa": "12–20",
+  "question": "Yalnız Allah’a kulluk etmeyi hangi kavram anlatır?",
+  "options": [
+   "Tevhit",
+   "Risalet",
+   "Haşr",
+   "Mizan"
+  ],
+  "answer": 0,
+  "explanation": "Tevhit, Allah’ın birliğine inanmayı ve yalnız O’na kulluk etmeyi içerir."
+ },
+ {
+  "id": "KK8-U1-02",
+  "level": "Kolay",
+  "topic": "KK.8.1.2",
+  "outcome": "Hz. Yakub ve Hz. Yusuf kıssasının temel özelliklerini anlatır.",
+  "sayfa": "21–31",
+  "question": "Hz. Yusuf rüyasını ilk olarak kime anlattı?",
+  "options": [
+   "Mısır kralına",
+   "Hz. Yakub’a",
+   "Bünyamin’e",
+   "Mısır Azizi’ne"
+  ],
+  "answer": 1,
+  "explanation": "Rüyasını dinleyen babası ona kardeşlerine karşı dikkatli olmasını öğütledi."
+ },
+ {
+  "id": "KK8-U1-03",
+  "level": "Kolay",
+  "topic": "KK.8.1.3",
+  "outcome": "Hucurat suresinin genel özelliklerini tanır.",
+  "sayfa": "31–37",
+  "question": "Hucurat suresine adını veren kelimenin anlamı nedir?",
+  "options": [
+   "Kapılar",
+   "Yıldızlar",
+   "Odalar",
+   "Başaklar"
+  ],
+  "answer": 2,
+  "explanation": "Dördüncü ayette Peygamber’in ailesiyle yaşadığı odalardan söz edilir."
+ },
+ {
+  "id": "KK8-U1-04",
+  "level": "Kolay",
+  "topic": "KK.8.1.4",
+  "outcome": "Neml suresinin 19. ayetindeki duanın anlamını açıklar.",
+  "sayfa": "37–40",
+  "question": "Neml 19’da hangi peygamber dua eder?",
+  "options": [
+   "Hz. Yakub",
+   "Hz. Yusuf",
+   "Hz. İshak",
+   "Hz. Süleyman"
+  ],
+  "answer": 3,
+  "explanation": "Hz. Süleyman karıncanın uyarısını işitince Allah’a yönelir."
+ },
+ {
+  "id": "KK8-U1-05",
+  "level": "Kolay",
+  "topic": "KK.8.1.5",
+  "outcome": "İslam, takva, sabır ve sulh kavramlarının anlamlarını açıklar.",
+  "sayfa": "41–45",
+  "question": "Çekişmeyi anlaşmayla sona erdirme hangi kavramdır?",
+  "options": [
+   "Sulh",
+   "Sabır",
+   "Şükür",
+   "Tebliğ"
+  ],
+  "answer": 0,
+  "explanation": "Sulh, insanlar veya topluluklar arasındaki anlaşmazlığın barışla çözülmesidir."
+ },
+ {
+  "id": "KK8-U1-06",
+  "level": "Kolay",
+  "topic": "KK.8.1.1",
+  "outcome": "Kur’an-ı Kerim’in temel konularını açıklar.",
+  "sayfa": "12–20",
+  "question": "İnsanların yeniden diriltilmesine ne denir?",
+  "options": [
+   "Berzah",
+   "Ba’s",
+   "Mizan",
+   "Sırat"
+  ],
+  "answer": 1,
+  "explanation": "Ba’s ölümden sonra yeniden dirilmeyi anlatır."
+ },
+ {
+  "id": "KK8-U1-07",
+  "level": "Kolay",
+  "topic": "KK.8.1.2",
+  "outcome": "Hz. Yakub ve Hz. Yusuf kıssasının temel özelliklerini anlatır.",
+  "sayfa": "21–31",
+  "question": "Hz. Yusuf’u kuyudan çıkarıp Mısır’a kim götürdü?",
+  "options": [
+   "Kralın danışmanları",
+   "Kardeşleri",
+   "Kervandakiler",
+   "Zindan arkadaşları"
+  ],
+  "answer": 2,
+  "explanation": "Kervandan su almaya gelenler onu kuyuda buldu."
+ },
+ {
+  "id": "KK8-U1-08",
+  "level": "Kolay",
+  "topic": "KK.8.1.3",
+  "outcome": "Hucurat suresinin genel özelliklerini tanır.",
+  "sayfa": "31–37",
+  "question": "Hucurat’ın dönemi ve ayet sayısı hangisidir?",
+  "options": [
+   "Mekke, 18",
+   "Medine, 19",
+   "Mekke, 93",
+   "Medine, 18"
+  ],
+  "answer": 3,
+  "explanation": "Hucurat, Medine Dönemi’nde inen on sekiz ayetlik suredir."
+ },
+ {
+  "id": "KK8-U1-09",
+  "level": "Kolay",
+  "topic": "KK.8.1.4",
+  "outcome": "Neml suresinin 19. ayetindeki duanın anlamını açıklar.",
+  "sayfa": "37–40",
+  "question": "Hz. Süleyman kendisiyle birlikte kimlere verilen nimetleri anar?",
+  "options": [
+   "Yalnız ordusuna",
+   "Mısır kralına",
+   "Ana babasına",
+   "Yalnız kardeşlerine"
+  ],
+  "answer": 2,
+  "explanation": "Duada ana babaya verilen nimetler de şükrün kapsamına girer."
+ },
+ {
+  "id": "KK8-U1-10",
+  "level": "Kolay",
+  "topic": "KK.8.1.5",
+  "outcome": "İslam, takva, sabır ve sulh kavramlarının anlamlarını açıklar.",
+  "sayfa": "41–45",
+  "question": "Güçlük karşısında sakinliğini koruyan kişi hangi tutumu gösterir?",
+  "options": [
+   "Gıybet",
+   "Zan",
+   "Alay",
+   "Sabır"
+  ],
+  "answer": 3,
+  "explanation": "Sabır, zorlayıcı durumlarda sakin kalıp direnç göstermeyi içerir."
+ },
+ {
+  "id": "KK8-U1-11",
+  "level": "Orta",
+  "topic": "KK.8.1.1",
+  "outcome": "Kur’an-ı Kerim’in temel konularını açıklar.",
+  "sayfa": "12–20",
+  "question": "Peygamberlerin kendi toplumlarının diliyle konuşması neyi kolaylaştırır?",
+  "options": [
+   "Vahyin anlaşılmasını",
+   "Elçilik görevinin miras kalmasını",
+   "Herkesin peygamber olmasını",
+   "Hesabın dünyada tamamlanmasını"
+  ],
+  "answer": 0,
+  "explanation": "Risaletin amacı mesajı insanlara anlaşılır biçimde ulaştırmaktır."
+ },
+ {
+  "id": "KK8-U1-12",
+  "level": "Orta",
+  "topic": "KK.8.1.2",
+  "outcome": "Hz. Yakub ve Hz. Yusuf kıssasının temel özelliklerini anlatır.",
+  "sayfa": "21–31",
+  "question": "Hz. Yusuf neden bolluk yıllarında ürünün bir bölümünü saklamayı önerdi?",
+  "options": [
+   "Kardeşlerini Mısır’dan uzak tutmak için",
+   "Kurak yılların ihtiyacını karşılamak için",
+   "Zindandaki kişileri sınamak için",
+   "Rüyasını babasından gizlemek için"
+  ],
+  "answer": 1,
+  "explanation": "Kralın rüyasını yorumlarken bolluğu izleyecek kıtlığa hazırlık önerdi."
+ },
+ {
+  "id": "KK8-U1-13",
+  "level": "Orta",
+  "topic": "KK.8.1.3",
+  "outcome": "Hucurat suresinin genel özelliklerini tanır.",
+  "sayfa": "31–37",
+  "question": "Sınıf grubunda güven vermeyen bir kaynaktan gelen haberi alan öğrenci önce ne yapmalı?",
+  "options": [
+   "Hemen herkese iletmeli",
+   "Haberde adı geçen kişiye lakap takmalı",
+   "Doğruluğunu araştırmalı",
+   "İlk yorumu kanıt saymalı"
+  ],
+  "answer": 2,
+  "explanation": "Hucurat 6, yanlış bilgiyle insanlara zarar vermeyi önlemek için araştırmayı öğütler."
+ },
+ {
+  "id": "KK8-U1-14",
+  "level": "Orta",
+  "topic": "KK.8.1.4",
+  "outcome": "Neml suresinin 19. ayetindeki duanın anlamını açıklar.",
+  "sayfa": "37–40",
+  "question": "Bir öğrenci Neml 19’daki salih amel isteğine hangi davranışı örnek verebilir?",
+  "options": [
+   "Birinin kusurlarını yaymak",
+   "Arkadaşını küçük görmek",
+   "Yardımı gösteriş için yapmak",
+   "İhtiyaç sahibine yardım etmek"
+  ],
+  "answer": 3,
+  "explanation": "Salih amel, Allah’ın hoşnut olacağı iyi ve faydalı iştir."
+ },
+ {
+  "id": "KK8-U1-15",
+  "level": "Orta",
+  "topic": "KK.8.1.5",
+  "outcome": "İslam, takva, sabır ve sulh kavramlarının anlamlarını açıklar.",
+  "sayfa": "41–45",
+  "question": "Kitaptaki takva tanımına hangi davranış örnektir?",
+  "options": [
+   "Farzları özenle yerine getirmek",
+   "Soyuyla övünmek",
+   "İbadeti yalnız övgü için yapmak",
+   "Başkalarının gizlisini araştırmak"
+  ],
+  "answer": 0,
+  "explanation": "Takva sahibi kişi Allah’ın hoşnutluğunu gözetir."
+ },
+ {
+  "id": "KK8-U1-16",
+  "level": "Orta",
+  "topic": "KK.8.1.1",
+  "outcome": "Kur’an-ı Kerim’in temel konularını açıklar.",
+  "sayfa": "12–20",
+  "question": "Amellerin tartılmasını anlatan kavram hangisidir?",
+  "options": [
+   "Haşr",
+   "Mizan",
+   "Mahşer",
+   "Berzah"
+  ],
+  "answer": 1,
+  "explanation": "Kitap mizana adalet terazisi anlamını verir."
+ },
+ {
+  "id": "KK8-U1-17",
+  "level": "Orta",
+  "topic": "KK.8.1.2",
+  "outcome": "Hz. Yakub ve Hz. Yusuf kıssasının temel özelliklerini anlatır.",
+  "sayfa": "21–31",
+  "question": "Hz. Yakub’un çocuklarına farklı kapılardan girmelerini söylemesi neyi gösterir?",
+  "options": [
+   "Tedbir alıp Allah’a güvenmeyi",
+   "Erzak almayı yasaklamayı",
+   "Kardeşlik bağını koparmayı",
+   "Mısır’a girmekten vazgeçmeyi"
+  ],
+  "answer": 0,
+  "explanation": "Hz. Yakub gerekli önlemi alırken sonucu Allah’a bırakır."
+ },
+ {
+  "id": "KK8-U1-18",
+  "level": "Orta",
+  "topic": "KK.8.1.3",
+  "outcome": "Hucurat suresinin genel özelliklerini tanır.",
+  "sayfa": "31–37",
+  "question": "Bir öğrenci arkadaşına incitici bir lakap takıyor. Hangi ilke ihlal ediliyor?",
+  "options": [
+   "Haberin kaynağını araştırma",
+   "İnsan onurunu koruma",
+   "Erzakı ölçülü kullanma",
+   "Şükre aileyi katma"
+  ],
+  "answer": 1,
+  "explanation": "Hucurat 11, başkalarını alaya almayı ve kötü lakapla çağırmayı yasaklar."
+ },
+ {
+  "id": "KK8-U1-19",
+  "level": "Orta",
+  "topic": "KK.8.1.4",
+  "outcome": "Neml suresinin 19. ayetindeki duanın anlamını açıklar.",
+  "sayfa": "37–40",
+  "question": "Duanın son isteği hangisidir?",
+  "options": [
+   "Yeni bir hükümdarlık kazanmak",
+   "Başka bir ülkeye yerleşmek",
+   "Rahmetle salih kullar arasına katılmak",
+   "Yalnız başına yaşamak"
+  ],
+  "answer": 2,
+  "explanation": "Hz. Süleyman Allah’ın rahmetini dileyerek salihlerle birlikte olmayı ister."
+ },
+ {
+  "id": "KK8-U1-20",
+  "level": "Orta",
+  "topic": "KK.8.1.5",
+  "outcome": "İslam, takva, sabır ve sulh kavramlarının anlamlarını açıklar.",
+  "sayfa": "41–45",
+  "question": "İslam’ın terim anlamını hangi ifade karşılar?",
+  "options": [
+   "Ölümden sonra toplanmak",
+   "Amelleri tartmak",
+   "Bir haberi kaynağından doğrulamak",
+   "Kendini Allah’a teslim edip yalnız O’na kulluk etmek"
+  ],
+  "answer": 3,
+  "explanation": "İslam kavramında teslimiyet ve kulluk birlikte yer alır."
+ },
+ {
+  "id": "KK8-U1-21",
+  "level": "Zor",
+  "topic": "KK.8.1.1",
+  "outcome": "Kur’an-ı Kerim’in temel konularını açıklar.",
+  "sayfa": "12–20",
+  "question": "“Elçi mesajı bildirir, insan da yaptığından hesap verir.” Bu cümlede sırasıyla hangi iki konu vardır?",
+  "options": [
+   "Risalet ve ahiret",
+   "Tevhit ve risalet",
+   "Ahiret ve tevhit",
+   "Tevhit ve ahiret"
+  ],
+  "answer": 0,
+  "explanation": "İlk bölüm elçinin görevini, ikinci bölüm amellerin karşılığını anlatır."
+ },
+ {
+  "id": "KK8-U1-22",
+  "level": "Zor",
+  "topic": "KK.8.1.2",
+  "outcome": "Hz. Yakub ve Hz. Yusuf kıssasının temel özelliklerini anlatır.",
+  "sayfa": "21–31",
+  "question": "Hz. Yusuf’un önce suçlamanın araştırılmasını istemesi, ardından hazine görevine talip olması hangi iki noktayı gösterir?",
+  "options": [
+   "Kardeşlerden uzaklaşma ve yalnız yaşama",
+   "Hakkın açığa çıkması ve işi bilgiyle üstlenme",
+   "Kralın rüyasını gizleme ve kıtlığı bekleme",
+   "Geçmişi inkâr etme ve sorumluluktan kaçma"
+  ],
+  "answer": 1,
+  "explanation": "Suçsuzluğunun anlaşılmasını ister ve bilgisi olan alanda toplum için görev alır."
+ },
+ {
+  "id": "KK8-U1-23",
+  "level": "Zor",
+  "topic": "KK.8.1.3",
+  "outcome": "Hucurat suresinin genel özelliklerini tanır.",
+  "sayfa": "31–37",
+  "question": "İki grup doğrulanmamış bir haber yüzünden tartışıyor. Hucurat’a göre hangi iki adım birlikte uygundur?",
+  "options": [
+   "Haberi yayarak güçlü tarafı seçmek",
+   "Kusur araştırıp tarafları yarıştırmak",
+   "Haberi araştırıp adil biçimde uzlaştırmak",
+   "Bir tarafı dinleyip diğerini küçümsemek"
+  ],
+  "answer": 2,
+  "explanation": "Haberi araştırma ilkesi yanlış hükmü önler, adalet ise barışa yön verir."
+ },
+ {
+  "id": "KK8-U1-24",
+  "level": "Zor",
+  "topic": "KK.8.1.4",
+  "outcome": "Neml suresinin 19. ayetindeki duanın anlamını açıklar.",
+  "sayfa": "37–40",
+  "question": "Neml 19’daki şükür ve salih amel isteklerini birlikte yansıtan davranış hangisidir?",
+  "options": [
+   "Nimeti yalnız kendi başarısı saymak",
+   "Güzel işi sadece övgü almak için yapmak",
+   "Yardım imkânı varken sorumluluğu ertelemek",
+   "Nimeti anıp onu birinin yararına kullanmak"
+  ],
+  "answer": 3,
+  "explanation": "Nimeti tanımak ve faydalı bir iş yapmak duanın iki mesajını bir araya getirir."
+ },
+ {
+  "id": "KK8-U1-25",
+  "level": "Zor",
+  "topic": "KK.8.1.5",
+  "outcome": "İslam, takva, sabır ve sulh kavramlarının anlamlarını açıklar.",
+  "sayfa": "41–45",
+  "question": "Bir öğrenci tartışmada sakin kalıyor, sonra iki arkadaşını uzlaştırıyor. Sıra hangi kavramlara uyar?",
+  "options": [
+   "Sulh ve sabır",
+   "Şükür ve risalet",
+   "Sabır ve sulh",
+   "Takva ve haşr"
+  ],
+  "answer": 2,
+  "explanation": "İlk davranış zorlukta sakin kalmak, ikincisi çekişmeyi anlaşmayla bitirmektir."
+ },
+ {
+  "id": "KK8-U1-26",
+  "level": "Zor",
+  "topic": "KK.8.1.1",
+  "outcome": "Kur’an-ı Kerim’in temel konularını açıklar.",
+  "sayfa": "12–20",
+  "question": "Ahiret inancını dünya hayatına uygulayan kişi hangi sonuca ulaşır?",
+  "options": [
+   "Yalnız büyük işlerimin karşılığı vardır.",
+   "Dünyadaki sorumluluklarımı bırakmalıyım.",
+   "Yaptıklarımın sonucunu yalnız insanlar belirler.",
+   "Bugünkü küçük iyiliklerimi de önemsemeliyim."
+  ],
+  "answer": 3,
+  "explanation": "Zilzal 7–8, küçük görülen iyilik ve kötülüklerin de karşılığı olduğunu anlatır."
+ },
+ {
+  "id": "KK8-U1-27",
+  "level": "Zor",
+  "topic": "KK.8.1.2",
+  "outcome": "Hz. Yakub ve Hz. Yusuf kıssasının temel özelliklerini anlatır.",
+  "sayfa": "21–31",
+  "question": "Kardeşleri suçlarını kabul ettiğinde Hz. Yusuf’un tutumu kıssadan hangi ilkeyi çıkarmaya imkân verir?",
+  "options": [
+   "Güç sahibi olunca da bağışlayıcı davranmak",
+   "İnsanları eski hatalarıyla sürekli anmak",
+   "Birinin hatasını başkasına yüklemek",
+   "Yakınlarıyla bütün bağları koparmak"
+  ],
+  "answer": 0,
+  "explanation": "Hz. Yusuf pişmanlıklarını bildiren kardeşlerini bağışlar."
+ },
+ {
+  "id": "KK8-U1-28",
+  "level": "Zor",
+  "topic": "KK.8.1.3",
+  "outcome": "Hucurat suresinin genel özelliklerini tanır.",
+  "sayfa": "31–37",
+  "question": "Soyuyla övünen ve sözlerinin tek başına yeterli olduğunu söyleyen kişiye Hucurat’ın hangi iki mesajı cevap verir?",
+  "options": [
+   "Ölçü servettir ve söz yeterlidir.",
+   "Ölçü takvadır ve inanç davranışa yansır.",
+   "Ölçü soydur ve görünüş yeterlidir.",
+   "Ölçü çoğunluktur ve ses yükseltilmelidir."
+  ],
+  "answer": 1,
+  "explanation": "On üçüncü ayet takvayı öne çıkarır, son beş ayet inanç ve davranış bütünlüğünü vurgular."
+ },
+ {
+  "id": "KK8-U1-29",
+  "level": "Zor",
+  "topic": "KK.8.1.4",
+  "outcome": "Neml suresinin 19. ayetindeki duanın anlamını açıklar.",
+  "sayfa": "37–40",
+  "question": "Bir öğrenci duayı “Yalnız kendim için iyi şeyler isterim.” diye özetliyor. Hangi iki ayrıntıyı gözden kaçırmıştır?",
+  "options": [
+   "Kıtlıkta depolamayı ve rüya yorumunu",
+   "Kardeşlerin yolculuğunu ve hazine görevini",
+   "Ana babaya verilen nimetleri ve salihlerle beraberliği",
+   "Odalardan seslenmeyi ve haber araştırmayı"
+  ],
+  "answer": 2,
+  "explanation": "Dua hem aileye verilen nimetleri hem salih kullarla birlikte olma isteğini içerir."
+ },
+ {
+  "id": "KK8-U1-30",
+  "level": "Zor",
+  "topic": "KK.8.1.5",
+  "outcome": "İslam, takva, sabır ve sulh kavramlarının anlamlarını açıklar.",
+  "sayfa": "41–45",
+  "question": "İki kişi bir anlaşmayı kabul etmiş ancak biri ötekini aşağılamaya devam ediyor. Barışı güçlendirmek için hangi öneri uygundur?",
+  "options": [
+   "Alayı barışın gereği saymak",
+   "Karşı tarafın gizlisini araştırmak",
+   "Eski çekişmeyi yaymak",
+   "Anlaşmayı saygılı söz ve davranışla desteklemek"
+  ],
+  "answer": 3,
+  "explanation": "Sulh çekişmeyi sona erdirir, kardeşliği koruyan davranışlar da bu barışı destekler."
+ }
+]
