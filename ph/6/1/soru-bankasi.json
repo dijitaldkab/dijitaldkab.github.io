@@ -1,0 +1,512 @@
+[
+ {
+  "id": "PH6-U1-01",
+  "level": "Kolay",
+  "topic": "PH.6.1.1",
+  "alt_baslik": "Ahlaki özellikleri",
+  "outcome": "Peygamberimizin gençlik yıllarındaki ahlaki olgunluğunu idrak edebilme",
+  "sayfa": "12",
+  "question": "Mekkeliler genç Muhammed’e hangi davranışı nedeniyle emin dediler?",
+  "options": [
+   "Emanetleri eksiksiz geri vermesi",
+   "Her kervanı yönetmesi",
+   "Bütün toplantıları düzenlemesi",
+   "En uzun yolculuklara çıkması"
+  ],
+  "answer": 0,
+  "explanation": "Değerli eşyalarını ona bırakmaları duydukları güveni gösterir."
+ },
+ {
+  "id": "PH6-U1-02",
+  "level": "Kolay",
+  "topic": "PH.6.1.1",
+  "alt_baslik": "Ahlaki özellikleri",
+  "outcome": "Peygamberimizin gençlik yıllarındaki ahlaki olgunluğunu idrak edebilme",
+  "sayfa": "14",
+  "question": "Hilfülfudul’da gönüllüler neye söz verdi?",
+  "options": [
+   "Kervanların güzergâhını belirlemeye",
+   "Haksızlığa uğrayanların hakkını korumaya",
+   "Bir kabilenin gelirini artırmaya",
+   "Kâbe’nin onarımını üstlenmeye"
+  ],
+  "answer": 1,
+  "explanation": "Antlaşma güçsüzleri korumak ve zulmü önlemek içindi."
+ },
+ {
+  "id": "PH6-U1-03",
+  "level": "Kolay",
+  "topic": "PH.6.1.1",
+  "alt_baslik": "Ahlaki özellikleri",
+  "outcome": "Peygamberimizin gençlik yıllarındaki ahlaki olgunluğunu idrak edebilme",
+  "sayfa": "16",
+  "question": "Kervan yolculuğunda Hz. Muhammed’e kim eşlik etti?",
+  "options": [
+   "Varaka",
+   "Erkam",
+   "Meysere",
+   "Kasım"
+  ],
+  "answer": 2,
+  "explanation": "Hz. Hatice yolculuk için yardımcısı Meysere’yi görevlendirdi."
+ },
+ {
+  "id": "PH6-U1-04",
+  "level": "Kolay",
+  "topic": "PH.6.1.1",
+  "alt_baslik": "Ahlaki özellikleri",
+  "outcome": "Peygamberimizin gençlik yıllarındaki ahlaki olgunluğunu idrak edebilme",
+  "sayfa": "18",
+  "question": "Aile temsilcileri hırkada hangi taşı kaldırdı?",
+  "options": [
+   "Nur Dağı’ndan bir taş",
+   "Sevr’den bir kaya",
+   "Hendekten bir taş",
+   "Hacerülesved"
+  ],
+  "answer": 3,
+  "explanation": "Anlaşmazlık Hacerülesved’in yerine konmasıyla ilgiliydi."
+ },
+ {
+  "id": "PH6-U1-05",
+  "level": "Kolay",
+  "topic": "PH.6.1.1",
+  "alt_baslik": "Ahlaki özellikleri",
+  "outcome": "Peygamberimizin gençlik yıllarındaki ahlaki olgunluğunu idrak edebilme",
+  "sayfa": "16",
+  "question": "Hz. Hatice’nin tahire adı hangi anlama gelir?",
+  "options": [
+   "Tertemiz kadın",
+   "Hicret eden kadın",
+   "Hakem olan kadın",
+   "Yol gösteren kadın"
+  ],
+  "answer": 0,
+  "explanation": "Kitap bu adı onun güzel ahlakıyla ilişkilendirir."
+ },
+ {
+  "id": "PH6-U1-06",
+  "level": "Kolay",
+  "topic": "PH.6.1.2",
+  "alt_baslik": "Vahyin gelişi",
+  "outcome": "Peygamberimizin Hira’daki tefekkür sürecini çözümleyebilme",
+  "sayfa": "21",
+  "question": "Hira Mağarası hangi dağdadır?",
+  "options": [
+   "Uhud Dağı",
+   "Nur Dağı",
+   "Sevr Dağı",
+   "Başka bir şehirdeki dağ"
+  ],
+  "answer": 1,
+  "explanation": "Hz. Muhammed tefekkür için Nur Dağı’na giderdi."
+ },
+ {
+  "id": "PH6-U1-07",
+  "level": "Kolay",
+  "topic": "PH.6.1.2",
+  "alt_baslik": "Vahyin gelişi",
+  "outcome": "Peygamberimizin Hira’daki tefekkür sürecini çözümleyebilme",
+  "sayfa": "21",
+  "question": "Bir konunun anlamı üzerinde derin düşünmeyi hangi kelime karşılar?",
+  "options": [
+   "Hicret",
+   "Tebliğ",
+   "Tefekkür",
+   "Boykot"
+  ],
+  "answer": 2,
+  "explanation": "Tefekkür, bir şeyi kavramaya çalışmayı içerir."
+ },
+ {
+  "id": "PH6-U1-08",
+  "level": "Kolay",
+  "topic": "PH.6.1.2",
+  "alt_baslik": "Vahyin gelişi",
+  "outcome": "Peygamberimizin Hira’daki tefekkür sürecini çözümleyebilme",
+  "sayfa": "23",
+  "question": "İlk vahiy hangi gecede geldi?",
+  "options": [
+   "Hicret gecesi",
+   "Veda Haccı’nın son gecesi",
+   "Akabe görüşmesinin gecesi",
+   "Kadir Gecesi"
+  ],
+  "answer": 3,
+  "explanation": "İlk vahiy 610 yılının Ramazan ayında geldi."
+ },
+ {
+  "id": "PH6-U1-09",
+  "level": "Kolay",
+  "topic": "PH.6.1.2",
+  "alt_baslik": "Vahyin gelişi",
+  "outcome": "Peygamberimizin Hira’daki tefekkür sürecini çözümleyebilme",
+  "sayfa": "23",
+  "question": "İlk inen beş ayet hangi surededir?",
+  "options": [
+   "Müddessir",
+   "Bakara",
+   "Alak",
+   "Kalem"
+  ],
+  "answer": 2,
+  "explanation": "Cebrail Hira’da Alak suresinin başındaki ayetleri bildirdi."
+ },
+ {
+  "id": "PH6-U1-10",
+  "level": "Kolay",
+  "topic": "PH.6.1.2",
+  "alt_baslik": "Vahyin gelişi",
+  "outcome": "Peygamberimizin Hira’daki tefekkür sürecini çözümleyebilme",
+  "sayfa": "23",
+  "question": "İlk vahiyden sonra Hz. Muhammed’i kim teselli etti?",
+  "options": [
+   "Meysere",
+   "Ebu Talib",
+   "Zübeyr",
+   "Hz. Hatice"
+  ],
+  "answer": 3,
+  "explanation": "Yaşadıklarını önce eşiyle paylaştı."
+ },
+ {
+  "id": "PH6-U1-11",
+  "level": "Orta",
+  "topic": "PH.6.1.1",
+  "alt_baslik": "Ahlaki özellikleri",
+  "outcome": "Peygamberimizin gençlik yıllarındaki ahlaki olgunluğunu idrak edebilme",
+  "sayfa": "15",
+  "question": "Abdullah bin Ebu Hamsa döndüğünde Hz. Muhammed’i aynı yerde buldu. Bu olay hangi özelliği gösterir?",
+  "options": [
+   "Söze bağlılık",
+   "Yolculuğa istek",
+   "Ticaretten kaçınma",
+   "Yalnızlığı tercih"
+  ],
+  "answer": 0,
+  "explanation": "Buluşma unutulduğu hâlde sözleşilen yerde bekledi."
+ },
+ {
+  "id": "PH6-U1-12",
+  "level": "Orta",
+  "topic": "PH.6.1.1",
+  "alt_baslik": "Ahlaki özellikleri",
+  "outcome": "Peygamberimizin gençlik yıllarındaki ahlaki olgunluğunu idrak edebilme",
+  "sayfa": "16",
+  "question": "Meysere’nin anlattıkları Hz. Hatice’nin neyi öğrenmesini sağladı?",
+  "options": [
+   "Hira’da gelen ilk emri",
+   "Yolculukta sergilenen ahlakı",
+   "Akabe’deki görüşmeyi",
+   "Hicretin güzergâhını"
+  ],
+  "answer": 1,
+  "explanation": "Meysere kervanda gördüklerini Hz. Hatice’ye aktardı."
+ },
+ {
+  "id": "PH6-U1-13",
+  "level": "Orta",
+  "topic": "PH.6.1.1",
+  "alt_baslik": "Ahlaki özellikleri",
+  "outcome": "Peygamberimizin gençlik yıllarındaki ahlaki olgunluğunu idrak edebilme",
+  "sayfa": "17",
+  "question": "Fatıma’yı ziyaret edip sıkıntılarını dinlemek hangi davranışa örnektir?",
+  "options": [
+   "Çocuklar adına her kararı almaya",
+   "Yalnız başarılarıyla ilgilenmeye",
+   "Çocuğun duygularına değer vermeye",
+   "Sorumlulukları ertelemeye"
+  ],
+  "answer": 2,
+  "explanation": "Ziyaret ve dinleme ilgi ve şefkati gösterir."
+ },
+ {
+  "id": "PH6-U1-14",
+  "level": "Orta",
+  "topic": "PH.6.1.1",
+  "alt_baslik": "Ahlaki özellikleri",
+  "outcome": "Peygamberimizin gençlik yıllarındaki ahlaki olgunluğunu idrak edebilme",
+  "sayfa": "14",
+  "question": "Bir yolcunun malı haksız yere alındı. Hilfülfudul’un amacına hangi tutum uyar?",
+  "options": [
+   "Kendi kabilesinin gelmesini beklemek",
+   "Yalnız tanıkların kazancını gözetmek",
+   "Yolcuyu şehirden uzaklaştırmak",
+   "Kökenini sormadan hakkını savunmak"
+  ],
+  "answer": 3,
+  "explanation": "Antlaşma dil, din veya ırk ayrımı gözetmez."
+ },
+ {
+  "id": "PH6-U1-15",
+  "level": "Orta",
+  "topic": "PH.6.1.1",
+  "alt_baslik": "Ahlaki özellikleri",
+  "outcome": "Peygamberimizin gençlik yıllarındaki ahlaki olgunluğunu idrak edebilme",
+  "sayfa": "18",
+  "question": "Taşın kaldırılmasına her aileden bir kişi katılınca ne değişti?",
+  "options": [
+   "Görevin şerefi paylaşıldı.",
+   "Taşın yeri değişti.",
+   "Her aile yeni bir taş getirdi.",
+   "Kâbe’nin onarımı ertelendi."
+  ],
+  "answer": 0,
+  "explanation": "Temsilcilerin katılımı dışlanma duygusunu önledi."
+ },
+ {
+  "id": "PH6-U1-16",
+  "level": "Orta",
+  "topic": "PH.6.1.2",
+  "alt_baslik": "Vahyin gelişi",
+  "outcome": "Peygamberimizin Hira’daki tefekkür sürecini çözümleyebilme",
+  "sayfa": "21",
+  "question": "Haniflerin Mekke’deki yaygın uygulamadan ayrılan yönü hangisidir?",
+  "options": [
+   "Kabile savaşlarına öncülük",
+   "Hz. İbrahim’in tevhit inancına bağlılık",
+   "Putları çoğaltma",
+   "Soy üstünlüğünü savunma"
+  ],
+  "answer": 1,
+  "explanation": "Hanifler putlara tapmıyordu."
+ },
+ {
+  "id": "PH6-U1-17",
+  "level": "Orta",
+  "topic": "PH.6.1.2",
+  "alt_baslik": "Vahyin gelişi",
+  "outcome": "Peygamberimizin Hira’daki tefekkür sürecini çözümleyebilme",
+  "sayfa": "21",
+  "question": "Hz. Muhammed’in Hira’ya yönelişini hangi gözlem açıklar?",
+  "options": [
+   "Güçsüzlerin haklarının çiğnenmesi",
+   "Kervan ticaretinin bitmesi",
+   "Mekke’de hiç kimsenin ticaret yapmaması",
+   "Ailelerin tamamının göç etmesi"
+  ],
+  "answer": 0,
+  "explanation": "Zulme çare bulma isteği onu düşünmeye yöneltti."
+ },
+ {
+  "id": "PH6-U1-18",
+  "level": "Orta",
+  "topic": "PH.6.1.2",
+  "alt_baslik": "Vahyin gelişi",
+  "outcome": "Peygamberimizin Hira’daki tefekkür sürecini çözümleyebilme",
+  "sayfa": "23",
+  "question": "Hz. Hatice neden Varaka’ya başvurdu?",
+  "options": [
+   "Kervan yolunu bildiği için",
+   "Kutsal kitaplara ilişkin bilgisine güvendiği için",
+   "Kâbe’yi onardığı için",
+   "Habeşistan’dan döndüğü için"
+  ],
+  "answer": 1,
+  "explanation": "Varaka yaşananları vahiy bilgisiyle yorumlayabildi."
+ },
+ {
+  "id": "PH6-U1-19",
+  "level": "Orta",
+  "topic": "PH.6.1.2",
+  "alt_baslik": "Vahyin gelişi",
+  "outcome": "Peygamberimizin Hira’daki tefekkür sürecini çözümleyebilme",
+  "sayfa": "24",
+  "question": "Müddessir’in başındaki çağrı hangi adımla ilişkilidir?",
+  "options": [
+   "Kervanı Mekke’ye döndürmek",
+   "Hırkayı yere sermek",
+   "İnsanları uyarmak ve tevhide davet etmek",
+   "Kâbe’yi onarmak"
+  ],
+  "answer": 2,
+  "explanation": "Uyarma çağrısıyla davet yakın çevreden başladı."
+ },
+ {
+  "id": "PH6-U1-20",
+  "level": "Orta",
+  "topic": "PH.6.1.2",
+  "alt_baslik": "Vahyin gelişi",
+  "outcome": "Peygamberimizin Hira’daki tefekkür sürecini çözümleyebilme",
+  "sayfa": "26",
+  "question": "Erkam’ın evinin konumu ilk davete nasıl katkı sağladı?",
+  "options": [
+   "Habeşistan yolculuğunu bitirdi.",
+   "Kervan sorumluluğunu değiştirdi.",
+   "Hicreti gereksiz kıldı.",
+   "Gelenlerle dikkat çekmeden görüşmeyi kolaylaştırdı."
+  ],
+  "answer": 3,
+  "explanation": "Kâbe’ye yakın ev Mekke’ye gelenlere ulaşmaya elverişliydi."
+ },
+ {
+  "id": "PH6-U1-21",
+  "level": "Zor",
+  "topic": "PH.6.1.1",
+  "alt_baslik": "Ahlaki özellikleri",
+  "outcome": "Peygamberimizin gençlik yıllarındaki ahlaki olgunluğunu idrak edebilme",
+  "sayfa": "14",
+  "question": "Bir sınıf yalnız kendi arkadaş grubuna yapılan haksızlıkları ele alıyor. Hilfülfudul’a yaklaşmak için hangi kural değişmelidir?",
+  "options": [
+   "Her öğrencinin başvurusu dinlenmelidir.",
+   "Gruplar sırayla ödül almalıdır.",
+   "Karar en kalabalık gruba bırakılmalıdır.",
+   "Yalnız eski üyeler oy vermelidir."
+  ],
+  "answer": 0,
+  "explanation": "Hakkın korunmasını kişinin hangi gruba ait olduğu belirlemez."
+ },
+ {
+  "id": "PH6-U1-22",
+  "level": "Zor",
+  "topic": "PH.6.1.1",
+  "alt_baslik": "Ahlaki özellikleri",
+  "outcome": "Peygamberimizin gençlik yıllarındaki ahlaki olgunluğunu idrak edebilme",
+  "sayfa": "18",
+  "question": "İki grup bir sergiyi açma onurunu paylaşamıyor. Hakemlik örneğine en yakın çözüm hangisi?",
+  "options": [
+   "En kalabalık grubun açmasını sağlamak",
+   "Her iki gruba açılışta anlamlı bir görev vermek",
+   "İki grubun da katılımını yasaklamak",
+   "İlk gelen grubun tek başına açmasını istemek"
+  ],
+  "answer": 1,
+  "explanation": "Hırka çözümü her tarafı ortak işe kattı."
+ },
+ {
+  "id": "PH6-U1-23",
+  "level": "Zor",
+  "topic": "PH.6.1.1",
+  "alt_baslik": "Ahlaki özellikleri",
+  "outcome": "Peygamberimizin gençlik yıllarındaki ahlaki olgunluğunu idrak edebilme",
+  "sayfa": "12",
+  "question": "Bir öğrenci arkadaşının defterini koruyor fakat sahibine sormadan başkasına veriyor. Emanet açısından hangi adım eksik?",
+  "options": [
+   "Defterin sayfalarını saymak",
+   "Arkadaşına yeni bir defter seçmek",
+   "Defteri sahibine usulünce teslim etmek",
+   "Defteri sınıfta sergilemek"
+  ],
+  "answer": 2,
+  "explanation": "Güven hem korumayı hem sahibine geri vermeyi gerektirir."
+ },
+ {
+  "id": "PH6-U1-24",
+  "level": "Zor",
+  "topic": "PH.6.1.1",
+  "alt_baslik": "Ahlaki özellikleri",
+  "outcome": "Peygamberimizin gençlik yıllarındaki ahlaki olgunluğunu idrak edebilme",
+  "sayfa": "15",
+  "question": "Zorbalığı azaltmak için proje hazırlayan grubun amacına ulaştığını en iyi hangi gözlem gösterir?",
+  "options": [
+   "Afiş sayısının artması",
+   "Projenin adının uzaması",
+   "Toplantıların daha geç bitmesi",
+   "Dışlanan öğrencilerin güvenle etkinliklere katılması"
+  ],
+  "answer": 3,
+  "explanation": "Sonuç, çözülmesi amaçlanan sorunun durumuyla değerlendirilir."
+ },
+ {
+  "id": "PH6-U1-25",
+  "level": "Zor",
+  "topic": "PH.6.1.1",
+  "alt_baslik": "Ahlaki özellikleri",
+  "outcome": "Peygamberimizin gençlik yıllarındaki ahlaki olgunluğunu idrak edebilme",
+  "sayfa": "16–18",
+  "question": "Kervan sorumluluğu ile Kâbe hakemliği birlikte hangi çıkarımı destekler?",
+  "options": [
+   "Her iki görev aynı yolculukta verildi.",
+   "Aileler kervanı birlikte yönetti.",
+   "Güven farklı sorumlulukların verilmesinde etkili oldu.",
+   "İki olayın amacı ticari kazançtı."
+  ],
+  "answer": 2,
+  "explanation": "Birinde malın yönetimi, diğerinde anlaşmazlığın çözümü ona emanet edildi."
+ },
+ {
+  "id": "PH6-U1-26",
+  "level": "Zor",
+  "topic": "PH.6.1.2",
+  "alt_baslik": "Vahyin gelişi",
+  "outcome": "Peygamberimizin Hira’daki tefekkür sürecini çözümleyebilme",
+  "sayfa": "21",
+  "question": "Hira günlerini anlatan bir öğrenci yalnızca mağaranın yerini yazdı. Süreci açıklamak için ne eklemeli?",
+  "options": [
+   "Mağara yolunun uzunluğunu",
+   "Dağın taşlarının sayısını",
+   "Kervanların taşıdığı yükleri",
+   "Toplumdaki sorunlarla düşünme amacı arasındaki bağı"
+  ],
+  "answer": 3,
+  "explanation": "Tefekkürün nedenini anlamak için Hz. Muhammed’i kaygılandıran koşullar bilinmelidir."
+ },
+ {
+  "id": "PH6-U1-27",
+  "level": "Zor",
+  "topic": "PH.6.1.2",
+  "alt_baslik": "Vahyin gelişi",
+  "outcome": "Peygamberimizin Hira’daki tefekkür sürecini çözümleyebilme",
+  "sayfa": "21–23",
+  "question": "Bir zaman şeridinde ilk vahiy, Hira’ya ilk yönelişten önce çizilmiş. Hangi düzeltme gerekir?",
+  "options": [
+   "Haksızlıklar üzerine düşünme dönemini ilk vahiyden önceye almak",
+   "Varaka ile görüşmeyi kervana katılmadan önceye almak",
+   "İlk vahyi Medine’ye taşımak",
+   "Hira günlerini hicretten sonraya almak"
+  ],
+  "answer": 0,
+  "explanation": "İlk vahiy geldiğinde Hz. Muhammed zaten Hira’da tefekkür ediyordu."
+ },
+ {
+  "id": "PH6-U1-28",
+  "level": "Zor",
+  "topic": "PH.6.1.2",
+  "alt_baslik": "Vahyin gelişi",
+  "outcome": "Peygamberimizin Hira’daki tefekkür sürecini çözümleyebilme",
+  "sayfa": "23",
+  "question": "Bir öğrenci Varaka’nın ilk vahyi getirdiğini yazdı. Kişilerin rolleri nasıl düzeltilir?",
+  "options": [
+   "Varaka vahyi iletti, Cebrail kervanı yönetti.",
+   "Cebrail vahyi iletti, Varaka olayı yorumladı.",
+   "Hz. Hatice vahyi iletti, Varaka dinledi.",
+   "Meysere vahyi iletti, Cebrail yorumladı."
+  ],
+  "answer": 1,
+  "explanation": "Varaka ile görüşme Hira’dan döndükten sonra gerçekleşti."
+ },
+ {
+  "id": "PH6-U1-29",
+  "level": "Zor",
+  "topic": "PH.6.1.2",
+  "alt_baslik": "Vahyin gelişi",
+  "outcome": "Peygamberimizin Hira’daki tefekkür sürecini çözümleyebilme",
+  "sayfa": "21–24",
+  "question": "Hira’daki arayış ile uyarma çağrısı arasında nasıl bir gelişim vardır?",
+  "options": [
+   "Davet başladıktan sonra ilk kez haksızlık görüldü.",
+   "Tefekkür bütün insan ilişkilerini bitirdi.",
+   "Sorunlar üzerine düşünmeyi insanlara rehberlik etme görevi izledi.",
+   "Risalet ticaret anlaşması olarak başladı."
+  ],
+  "answer": 2,
+  "explanation": "Kitapta düşünme süreci göreve hazırlık, uyarma ise insanlara yöneliş olarak anlatılır."
+ },
+ {
+  "id": "PH6-U1-30",
+  "level": "Zor",
+  "topic": "PH.6.1.2",
+  "alt_baslik": "Vahyin gelişi",
+  "outcome": "Peygamberimizin Hira’daki tefekkür sürecini çözümleyebilme",
+  "sayfa": "23",
+  "question": "Alak’ın ilk ayetleri için hazırlanan afişte kalem resmi var. Hangi açıklama görseli ayetlerle ilişkilendirir?",
+  "options": [
+   "İlk vahiy kervan hesabını düzenler.",
+   "Ayetler hırkayı kaldırmayı anlatır.",
+   "Ayetler hicret yolunu çizer.",
+   "Allah insana bilmediklerini öğrettiğini bildirir."
+  ],
+  "answer": 3,
+  "explanation": "İlk ayetlerde okuma, kalemle öğretme ve öğrenme bir arada anılır."
+ }
+]
