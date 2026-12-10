@@ -1,0 +1,512 @@
+[
+ {
+  "id": "PH7-U4-01",
+  "level": "Kolay",
+  "topic": "PH.7.4.1",
+  "alt_baslik": "Peygamberimizin ilme verdiği önem",
+  "outcome": "Peygamberimizin ilme yönelik yaklaşımını sentezleyebilme",
+  "sayfa": "116",
+  "question": "Bir şeyi gerçek yönüyle kavramayı hangi sözcük karşılar?",
+  "options": [
+   "İlim",
+   "İnzar",
+   "Tebşir",
+   "Temsil"
+  ],
+  "answer": 0,
+  "explanation": "İlim, doğru ve tam anlamayı ifade eder."
+ },
+ {
+  "id": "PH7-U4-02",
+  "level": "Kolay",
+  "topic": "PH.7.4.2",
+  "alt_baslik": "Peygamberimizin ilme teşvik ettiği sahabiler",
+  "outcome": "Sahabilerin ilme verdikleri önemi çözümleyebilme",
+  "sayfa": "127",
+  "question": "Evi ilim meclisine dönüşen ve başka şehirlerden gelen mektupları yanıtlayan sahabi kimdir?",
+  "options": [
+   "Abdullah bin Mesud",
+   "Hz. Aişe",
+   "Zeyd bin Sabit",
+   "Abdullah bin Zübeyr"
+  ],
+  "answer": 1,
+  "explanation": "Hz. Aişe, bilgisini ziyaretçilerle ve mektupla soru soranlarla paylaştı."
+ },
+ {
+  "id": "PH7-U4-03",
+  "level": "Kolay",
+  "topic": "PH.7.4.1",
+  "alt_baslik": "Peygamberimizin ilme verdiği önem",
+  "outcome": "Peygamberimizin ilme yönelik yaklaşımını sentezleyebilme",
+  "sayfa": "122",
+  "question": "Mekke’de ilk Müslümanların eğitim gördüğü ev hangisidir?",
+  "options": [
+   "Suffe",
+   "Hz. Aişe’nin Medine’deki evi",
+   "Darülerkâm",
+   "Mescid-i Nebevî"
+  ],
+  "answer": 2,
+  "explanation": "Darülerkâm, ilk yıllarda hem öğrenme hem de davet için kullanıldı."
+ },
+ {
+  "id": "PH7-U4-04",
+  "level": "Kolay",
+  "topic": "PH.7.4.2",
+  "alt_baslik": "Peygamberimizin ilme teşvik ettiği sahabiler",
+  "outcome": "Sahabilerin ilme verdikleri önemi çözümleyebilme",
+  "sayfa": "128",
+  "question": "Kufe’de çok sayıda öğrenci yetiştiren sahabi kimdir?",
+  "options": [
+   "Zeyd bin Sabit",
+   "Abdullah bin Amr bin As",
+   "Abdullah bin Zübeyr",
+   "Abdullah bin Mesud"
+  ],
+  "answer": 3,
+  "explanation": "Hz. Ali, Abdullah bin Mesud’un Kufe’deki öğrencilerini takdir etti."
+ },
+ {
+  "id": "PH7-U4-05",
+  "level": "Kolay",
+  "topic": "PH.7.4.1",
+  "alt_baslik": "Peygamberimizin ilme verdiği önem",
+  "outcome": "Peygamberimizin ilme yönelik yaklaşımını sentezleyebilme",
+  "sayfa": "119",
+  "question": "Bir ibadetin yapılışını uygulayarak öğretmek hangi metoda örnektir?",
+  "options": [
+   "Fiilî sünnet",
+   "Temsil",
+   "Tebşir",
+   "İnzar"
+  ],
+  "answer": 0,
+  "explanation": "Sahabiler namazın kılınışını görerek öğrenebildiler."
+ },
+ {
+  "id": "PH7-U4-06",
+  "level": "Kolay",
+  "topic": "PH.7.4.2",
+  "alt_baslik": "Peygamberimizin ilme teşvik ettiği sahabiler",
+  "outcome": "Sahabilerin ilme verdikleri önemi çözümleyebilme",
+  "sayfa": "129",
+  "question": "Hz. Peygamber’in tercümanlığını ve vahiy kâtipliğini yapan kimdir?",
+  "options": [
+   "Abdullah bin Mesud",
+   "Zeyd bin Sabit",
+   "Abdullah bin Zübeyr",
+   "Hz. Ali"
+  ],
+  "answer": 1,
+  "explanation": "Zeyd dil ve yazı bilgisini iki görevde de kullandı."
+ },
+ {
+  "id": "PH7-U4-07",
+  "level": "Kolay",
+  "topic": "PH.7.4.1",
+  "alt_baslik": "Peygamberimizin ilme verdiği önem",
+  "outcome": "Peygamberimizin ilme yönelik yaklaşımını sentezleyebilme",
+  "sayfa": "119",
+  "question": "Güzel davranışta bulunanları cennetle müjdelemenin adı nedir?",
+  "options": [
+   "İnzar",
+   "Temsil",
+   "Tebşir",
+   "Soru-cevap"
+  ],
+  "answer": 2,
+  "explanation": "Tebşir, iyi davranışın güzel sonucunu haber verir."
+ },
+ {
+  "id": "PH7-U4-08",
+  "level": "Kolay",
+  "topic": "PH.7.4.2",
+  "alt_baslik": "Peygamberimizin ilme teşvik ettiği sahabiler",
+  "outcome": "Sahabilerin ilme verdikleri önemi çözümleyebilme",
+  "sayfa": "131",
+  "question": "Abdullah bin Amr bin As’ın izin alarak yazdığı kitapçığın içeriği nedir?",
+  "options": [
+   "Kufe’de okunan şiirler",
+   "Miras payı hesapları",
+   "Mektupla gelen sorular",
+   "Hz. Peygamber’den duyduğu hadisler"
+  ],
+  "answer": 3,
+  "explanation": "Sahabi hadis kayıtlarını es-Sahifetü’s-Sadıka’da topladı."
+ },
+ {
+  "id": "PH7-U4-09",
+  "level": "Kolay",
+  "topic": "PH.7.4.1",
+  "alt_baslik": "Peygamberimizin ilme verdiği önem",
+  "outcome": "Peygamberimizin ilme yönelik yaklaşımını sentezleyebilme",
+  "sayfa": "122",
+  "question": "Medine’de yoksul sahabilere barınma ve eğitim imkânı sunan yer hangisidir?",
+  "options": [
+   "Darülerkâm",
+   "Kufe",
+   "Suffe",
+   "Kudüs"
+  ],
+  "answer": 2,
+  "explanation": "Suffe, Mescid-i Nebevî’nin bitişiğinde yer alıyordu."
+ },
+ {
+  "id": "PH7-U4-10",
+  "level": "Kolay",
+  "topic": "PH.7.4.2",
+  "alt_baslik": "Peygamberimizin ilme teşvik ettiği sahabiler",
+  "outcome": "Sahabilerin ilme verdikleri önemi çözümleyebilme",
+  "sayfa": "131",
+  "question": "Mushaf’ı çoğaltan komisyonda çalışan ve tâbiin nesline ders veren sahabi kimdir?",
+  "options": [
+   "Abdullah bin Amr bin As",
+   "Abdullah bin Mesud",
+   "Hz. Ebu Bekir",
+   "Abdullah bin Zübeyr"
+  ],
+  "answer": 3,
+  "explanation": "Abdullah bin Zübeyr’in çalışmaları arasında öğretmenlik ve çoğaltma görevi bulunur."
+ },
+ {
+  "id": "PH7-U4-11",
+  "level": "Orta",
+  "topic": "PH.7.4.1",
+  "alt_baslik": "Peygamberimizin ilme verdiği önem",
+  "outcome": "Peygamberimizin ilme yönelik yaklaşımını sentezleyebilme",
+  "sayfa": "117–118",
+  "question": "Kadın sahabilere ders günü ayrılması ve iki kişinin sadaka sorusuna farklı cevap verilmesi hangi ilkeleri sırasıyla gösterir?",
+  "options": [
+   "Eşitlik ve bireysel farklılıkları gözetme",
+   "Temsil ve inzar",
+   "Bireysel farklılıkları gözetme ve eşitlik",
+   "Tebşir ve fiilî sünnet"
+  ],
+  "answer": 0,
+  "explanation": "Gün ayrılması katılımı mümkün kılar. İki yanıt ise kişilerin imkânlarını gözetir."
+ },
+ {
+  "id": "PH7-U4-12",
+  "level": "Orta",
+  "topic": "PH.7.4.2",
+  "alt_baslik": "Peygamberimizin ilme teşvik ettiği sahabiler",
+  "outcome": "Sahabilerin ilme verdikleri önemi çözümleyebilme",
+  "sayfa": "129",
+  "question": "Zeyd’in İbranice öğrenmesi hangi ihtiyacı karşıladı?",
+  "options": [
+   "Kufe’de tefsir öğretimi",
+   "Yahudilerle görüşmelerde tercümanlık",
+   "Tâbiine şiir öğretimi",
+   "Hadis kitapçığının çoğaltılması"
+  ],
+  "answer": 1,
+  "explanation": "Hz. Peygamber görüşmelerde dil desteği için Zeyd’i görevlendirdi."
+ },
+ {
+  "id": "PH7-U4-13",
+  "level": "Orta",
+  "topic": "PH.7.4.1",
+  "alt_baslik": "Peygamberimizin ilme verdiği önem",
+  "outcome": "Peygamberimizin ilme yönelik yaklaşımını sentezleyebilme",
+  "sayfa": "119",
+  "question": "Birlikte acı çeken müminler bir bedene benzetiliyor. Dinleyen burada nasıl öğrenir?",
+  "options": [
+   "Bir ibadeti adım adım izleyerek",
+   "Uyarının sonucunu yaşayarak",
+   "Tanıdığı bir durumla yeni fikir arasında bağ kurarak",
+   "Bir soruya sırayla cevap vererek"
+  ],
+  "answer": 2,
+  "explanation": "Beden benzetmesi şefkat ve dayanışmayı somutlaştırır."
+ },
+ {
+  "id": "PH7-U4-14",
+  "level": "Orta",
+  "topic": "PH.7.4.2",
+  "alt_baslik": "Peygamberimizin ilme teşvik ettiği sahabiler",
+  "outcome": "Sahabilerin ilme verdikleri önemi çözümleyebilme",
+  "sayfa": "127",
+  "question": "Hz. Aişe’nin başka şehirlerden gelen mektupları cevaplamasının sonucu nedir?",
+  "options": [
+   "Öğrenmek için evinde bulunmak zorunlu oldu.",
+   "Sadece şiir soruları yanıtlandı.",
+   "Sözlü dersler bütünüyle sona erdi.",
+   "Uzakta yaşayanlar da bilgisine ulaşabildi."
+  ],
+  "answer": 3,
+  "explanation": "Mektuplar şehirler arasında soru ve cevap taşımaya yaradı."
+ },
+ {
+  "id": "PH7-U4-15",
+  "level": "Orta",
+  "topic": "PH.7.4.1",
+  "alt_baslik": "Peygamberimizin ilme verdiği önem",
+  "outcome": "Peygamberimizin ilme yönelik yaklaşımını sentezleyebilme",
+  "sayfa": "122",
+  "question": "Darülerkâm ile Suffe’nin ortak işlevi nedir?",
+  "options": [
+   "Sahabilerin Hz. Peygamber’den öğrenmesi",
+   "Yalnızca uzak yerden gelenlerin konaklaması",
+   "İkisinin de Medine’de bulunması",
+   "İkisinde de Mushaf çoğaltılması"
+  ],
+  "answer": 0,
+  "explanation": "İki mekânda da Hz. Peygamber eğitimle bizzat ilgilendi."
+ },
+ {
+  "id": "PH7-U4-16",
+  "level": "Orta",
+  "topic": "PH.7.4.2",
+  "alt_baslik": "Peygamberimizin ilme teşvik ettiği sahabiler",
+  "outcome": "Sahabilerin ilme verdikleri önemi çözümleyebilme",
+  "sayfa": "128",
+  "question": "Ayetin hangi olay üzerine indiğini bilmek Abdullah bin Mesud’a hangi alanda katkı sağladı?",
+  "options": [
+   "Tercümanlık",
+   "Tefsir",
+   "Şiir okuma",
+   "Yazışma"
+  ],
+  "answer": 1,
+  "explanation": "İniş bağlamı ayetleri anlama ve yorumlamaya yardımcı olur."
+ },
+ {
+  "id": "PH7-U4-17",
+  "level": "Orta",
+  "topic": "PH.7.4.1",
+  "alt_baslik": "Peygamberimizin ilme verdiği önem",
+  "outcome": "Peygamberimizin ilme yönelik yaklaşımını sentezleyebilme",
+  "sayfa": "118",
+  "question": "Hurma ağaçlarını taşlayan çocuk örneğinde öğrenme fırsatını hangi adım oluşturdu?",
+  "options": [
+   "Yanlışın nedenini fark ettirecek biçimde çocuğu uyarmak",
+   "Çocuğu dersten uzaklaştırmak",
+   "Çocuğun sözünü dinlemeden ceza vermek",
+   "Davranışı fark etmemiş gibi yapmak"
+  ],
+  "answer": 0,
+  "explanation": "Hz. Peygamber yapılan yanlışa dikkat çekip çocuğu kötülükten sakındırdı."
+ },
+ {
+  "id": "PH7-U4-18",
+  "level": "Orta",
+  "topic": "PH.7.4.2",
+  "alt_baslik": "Peygamberimizin ilme teşvik ettiği sahabiler",
+  "outcome": "Sahabilerin ilme verdikleri önemi çözümleyebilme",
+  "sayfa": "129",
+  "question": "Zeyd’in iki şahitle aldığı yazılı ayetleri ezberindekilerle karşılaştırması hangi niteliği gösterir?",
+  "options": [
+   "Dil öğreniminde hız",
+   "Bilgiyi doğrulamada titizlik",
+   "Şiirde güçlü hitabet",
+   "Konaklama sağlamada cömertlik"
+  ],
+  "answer": 1,
+  "explanation": "Yazılı kayıt ile ezber bilgisini karşılaştırmak metni denetlemeye yaradı."
+ },
+ {
+  "id": "PH7-U4-19",
+  "level": "Orta",
+  "topic": "PH.7.4.1",
+  "alt_baslik": "Peygamberimizin ilme verdiği önem",
+  "outcome": "Peygamberimizin ilme yönelik yaklaşımını sentezleyebilme",
+  "sayfa": "123",
+  "question": "Arkadaşı sorununu anlatırken Ela’nın hangi davranışı Hz. Peygamber’in dinleme örneğiyle uyuşur?",
+  "options": [
+   "İlk cümlesinden sonra çözümü söylemek",
+   "Başka bir iş yaparken yanıtlamak",
+   "Sözünü tamamlamasına zaman vermek",
+   "Konuyu hemen kendi deneyimine çevirmek"
+  ],
+  "answer": 2,
+  "explanation": "Zaman ayırmak ve sözü kesmemek anlatanın kendini ifade etmesini kolaylaştırır."
+ },
+ {
+  "id": "PH7-U4-20",
+  "level": "Orta",
+  "topic": "PH.7.4.2",
+  "alt_baslik": "Peygamberimizin ilme teşvik ettiği sahabiler",
+  "outcome": "Sahabilerin ilme verdikleri önemi çözümleyebilme",
+  "sayfa": "131",
+  "question": "Abdullah bin Zübeyr’in ilmî ilgilerinin çeşitliliğine hangi ikili örnektir?",
+  "options": [
+   "Miras hukuku ve tercümanlık",
+   "Kufe’de tefsir ve fetva",
+   "Mektupla öğretim ve hadis kitapçığı",
+   "Mushaf’ın çoğaltılması ve şiir"
+  ],
+  "answer": 3,
+  "explanation": "Kitap bu sahabinin komisyon görevini ve edebiyat ilgisini birlikte anlatır."
+ },
+ {
+  "id": "PH7-U4-21",
+  "level": "Zor",
+  "topic": "PH.7.4.1",
+  "alt_baslik": "Peygamberimizin ilme verdiği önem",
+  "outcome": "Peygamberimizin ilme yönelik yaklaşımını sentezleyebilme",
+  "sayfa": "116–119",
+  "question": "Bir öğrenci eşitliği açıklıyor fakat söz hakkını hep aynı iki kişiye veriyor. Öğrendiklerini uygulaması için hangi değişiklik en uygundur?",
+  "options": [
+   "Söz isteyenlere katılabilecekleri bir düzen kurması",
+   "Eşitlik tanımını daha çok tekrarlaması",
+   "Aynı iki kişiye daha zor sorular yöneltmesi",
+   "Konuyu bir sonraki derse bırakması"
+  ],
+  "answer": 0,
+  "explanation": "Bilgiyle amel etmek, ilkeyi sınıfın katılım düzenine taşımayı gerektirir."
+ },
+ {
+  "id": "PH7-U4-22",
+  "level": "Zor",
+  "topic": "PH.7.4.2",
+  "alt_baslik": "Peygamberimizin ilme teşvik ettiği sahabiler",
+  "outcome": "Sahabilerin ilme verdikleri önemi çözümleyebilme",
+  "sayfa": "129–131",
+  "question": "Bir çizelgede “Zeyd başkan, Abdullah bin Zübeyr üye” yazıyor. İkisinin bu rollerini birlikte gösteren başlık hangisidir?",
+  "options": [
+   "Hz. Ebu Bekir döneminde ilk toplama",
+   "Hz. Osman döneminde Mushaf’ın çoğaltılması",
+   "Kufe’de tefsir öğretimi",
+   "Hadislerin bir kitapçıkta toplanması"
+  ],
+  "answer": 1,
+  "explanation": "Zeyd her iki komisyona başkanlık etti. Abdullah bin Zübeyr çoğaltma komisyonunda yer aldı."
+ },
+ {
+  "id": "PH7-U4-23",
+  "level": "Zor",
+  "topic": "PH.7.4.1",
+  "alt_baslik": "Peygamberimizin ilme verdiği önem",
+  "outcome": "Peygamberimizin ilme yönelik yaklaşımını sentezleyebilme",
+  "sayfa": "118–119",
+  "question": "Bir eğitmen suyun paylaşılmasını bir örnekle anlatıyor, ardından öğrencilere bunun kendi hayatlarındaki karşılığını soruyor. Hangi iki metodu birleştiriyor?",
+  "options": [
+   "Tebşir ve inzar",
+   "Fiilî sünnet ve inzar",
+   "Temsil ve soru-cevap",
+   "Tebşir ve fiilî sünnet"
+  ],
+  "answer": 2,
+  "explanation": "İlk adım örnekten anlam çıkarmaya, ikinci adım cevap üzerinde düşünmeye dayanır."
+ },
+ {
+  "id": "PH7-U4-24",
+  "level": "Zor",
+  "topic": "PH.7.4.2",
+  "alt_baslik": "Peygamberimizin ilme teşvik ettiği sahabiler",
+  "outcome": "Sahabilerin ilme verdikleri önemi çözümleyebilme",
+  "sayfa": "127–128",
+  "question": "Hz. Aişe’nin mektuplarıyla Abdullah bin Mesud’un Kufe’de yetiştirdiği öğrenciler hangi ortak sonuca kanıt oluşturur?",
+  "options": [
+   "İkisi de aynı şehirde aynı dersleri verdi.",
+   "Bilgi aktarımı yalnız yazılı metinle gerçekleşti.",
+   "Her iki sahabi çoğaltma komisyonuna başkanlık etti.",
+   "Bilgi, onu ilk öğrenen kişinin çevresini aştı."
+  ],
+  "answer": 3,
+  "explanation": "Mektuplar uzaktaki kişilere, yetişen öğrenciler yeni öğrenenlere ulaşır."
+ },
+ {
+  "id": "PH7-U4-25",
+  "level": "Zor",
+  "topic": "PH.7.4.1",
+  "alt_baslik": "Peygamberimizin ilme verdiği önem",
+  "outcome": "Peygamberimizin ilme yönelik yaklaşımını sentezleyebilme",
+  "sayfa": "122",
+  "question": "Uzakta yaşayan bir öğrenci Medine’ye gelip birkaç gün ders görmek istiyor. Hangi bilgi ihtiyacını en doğrudan açıklar?",
+  "options": [
+   "Darülerkâm’da ilk davetin yürütülmesi",
+   "Hz. Aişe’nin mektupları cevaplaması",
+   "Suffe’nin yatılı eğitim imkânı sağlaması",
+   "Kufe’de çok sayıda âlim yetişmesi"
+  ],
+  "answer": 2,
+  "explanation": "Suffe’de konaklama ile öğrenme aynı yerde buluşuyordu."
+ },
+ {
+  "id": "PH7-U4-26",
+  "level": "Zor",
+  "topic": "PH.7.4.2",
+  "alt_baslik": "Peygamberimizin ilme teşvik ettiği sahabiler",
+  "outcome": "Sahabilerin ilme verdikleri önemi çözümleyebilme",
+  "sayfa": "129–131",
+  "question": "İki sahabinin İbranice bilmesi, ikisinin de tercümanlık yaptığını gösterir mi?",
+  "options": [
+   "Evet. Bir dili öğrenen herkes tercümandır.",
+   "Evet. İkisi de aynı komisyonun başkanıdır.",
+   "Hayır. Kitapta İbranice bilen tek sahabi vardır.",
+   "Hayır. Metin bu görevi Zeyd için bildirir."
+  ],
+  "answer": 3,
+  "explanation": "Abdullah bin Amr bin As için Tevrat’ı anlayabilmesi, Zeyd için görüşmelerde tercümanlık belirtilir."
+ },
+ {
+  "id": "PH7-U4-27",
+  "level": "Zor",
+  "topic": "PH.7.4.1",
+  "alt_baslik": "Peygamberimizin ilme verdiği önem",
+  "outcome": "Peygamberimizin ilme yönelik yaklaşımını sentezleyebilme",
+  "sayfa": "118–119",
+  "question": "Bir öğrenci “Eşitlik herkese aynı cevabı vermektir” diyor. Hangi değerlendirme iki ilkeyi birlikte açıklar?",
+  "options": [
+   "Herkes öğrenebilir, önerilen uygulama kişinin imkânına göre değişebilir.",
+   "Farklı cevap verildiğinde biri dersten çıkarılmalıdır.",
+   "Öğrencilerin aynı imkânlara sahip olduğu varsayılmalıdır.",
+   "Eşitlik yalnız soru-cevap sırasında gözetilir."
+  ],
+  "answer": 0,
+  "explanation": "Kadınlara zaman ayrılması erişimi, sadaka sorusuna verilen cevaplar bireysel farkları gösterir."
+ },
+ {
+  "id": "PH7-U4-28",
+  "level": "Zor",
+  "topic": "PH.7.4.2",
+  "alt_baslik": "Peygamberimizin ilme teşvik ettiği sahabiler",
+  "outcome": "Sahabilerin ilme verdikleri önemi çözümleyebilme",
+  "sayfa": "128–129",
+  "question": "Bir sergiye “İniş bağlamını bilmek” ve “Yazılı sayfaları ezberle karşılaştırmak” kartları asılıyor. Hangi açıklama yerinde olur?",
+  "options": [
+   "Her iki kart da dil öğrenimine örnektir.",
+   "Birincisi anlamayı, ikincisi derlemede doğrulamayı destekler.",
+   "İlk kart çoğaltma, ikinci kart şiirle ilgilidir.",
+   "İki kartta da aynı sahabinin aynı görevi anlatılır."
+  ],
+  "answer": 1,
+  "explanation": "İlkinde Abdullah bin Mesud’un tefsir birikimi, ikincisinde Zeyd’in komisyon çalışması öne çıkar."
+ },
+ {
+  "id": "PH7-U4-29",
+  "level": "Zor",
+  "topic": "PH.7.4.1",
+  "alt_baslik": "Peygamberimizin ilme verdiği önem",
+  "outcome": "Peygamberimizin ilme yönelik yaklaşımını sentezleyebilme",
+  "sayfa": "116–119",
+  "question": "El kitapçığında “ilke, metot, uygulama” sütunlarına yazılan hangi satır kendi içinde tutarlıdır?",
+  "options": [
+   "Hoşgörü / temsil / hata yapanı sınıftan çıkarma",
+   "Eşitlik / fiilî sünnet / yalnız sonucu söyleme",
+   "Eşitlik / soru-cevap / her öğrenciye sorusunu iletme imkânı",
+   "Bireysel farklılık / inzar / herkese aynı müjdeyi verme"
+  ],
+  "answer": 2,
+  "explanation": "İlke katılım fırsatını, metot sorularla öğrenmeyi, uygulama ikisinin sınıftaki karşılığını gösterir."
+ },
+ {
+  "id": "PH7-U4-30",
+  "level": "Zor",
+  "topic": "PH.7.4.2",
+  "alt_baslik": "Peygamberimizin ilme teşvik ettiği sahabiler",
+  "outcome": "Sahabilerin ilme verdikleri önemi çözümleyebilme",
+  "sayfa": "127–131",
+  "question": "Bir öğrenci sahabilerin ilme verdiği önemi yalnız bildikleri dil sayısıyla ölçüyor. Hangi kanıt ölçütün eksikliğini gösterir?",
+  "options": [
+   "Şiir okuyanlar ilim meclislerine katılmadı.",
+   "Yalnız tercümanlık yapanlar yeni bilgi üretti.",
+   "Komisyonda görev almak için sadece dil bilmek yetti.",
+   "Öğrenci yetiştirme ve hadisleri kaydetme de bilginin aktarılmasını sağladı."
+  ],
+  "answer": 3,
+  "explanation": "Kufe’de öğretim ve hadis kitapçığı, dil sayısının açıklayamadığı iki ilmî katkıdır."
+ }
+]
