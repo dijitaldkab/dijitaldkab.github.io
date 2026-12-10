@@ -1,0 +1,482 @@
+[
+ {
+  "id": "KK7-T2-01",
+  "level": "Kolay",
+  "topic": "KK.7.2.1",
+  "outcome": "İdgam misleyni sınıflandırabilme",
+  "sayfa": "56–64",
+  "question": "İdgam misleynde iki harfin hangi özelliği ortaktır?",
+  "options": [
+   "Mahreç ve sıfatları",
+   "Yalnız harekeleri",
+   "Kelimedeki sıraları",
+   "Kelimenin sonundaki yerleri"
+  ],
+  "answer": 0,
+  "explanation": "Birbirinin aynı olan harfler aynı mahreç ve sıfatları taşır."
+ },
+ {
+  "id": "KK7-T2-02",
+  "level": "Kolay",
+  "topic": "KK.7.2.2",
+  "outcome": "Sakin mimi sınıflandırabilme",
+  "sayfa": "65–73",
+  "question": "Kelime içinde veya sonunda cezimli bulunan mime ne denir?",
+  "options": [
+   "Med harfi",
+   "Sakin mim",
+   "Harekeli mim",
+   "Tenvin"
+  ],
+  "answer": 1,
+  "explanation": "Cezim, mimin sakin olduğunu gösterir."
+ },
+ {
+  "id": "KK7-T2-03",
+  "level": "Kolay",
+  "topic": "KK.7.2.3",
+  "outcome": "Bakara suresinin 187–210. ayetlerini yüzünden okuyabilme",
+  "sayfa": "74–79",
+  "question": "Bu temada Bakara suresinin hangi ayetleri yüzünden okunur?",
+  "options": [
+   "187–196",
+   "197–210",
+   "187–210",
+   "203–210"
+  ],
+  "answer": 2,
+  "explanation": "Dört sayfalık çalışma 187. ayetten 210. ayete uzanır."
+ },
+ {
+  "id": "KK7-T2-04",
+  "level": "Kolay",
+  "topic": "KK.7.2.4",
+  "outcome": "Yeniden dirilme kıssasını çözümleyebilme",
+  "sayfa": "80–84",
+  "question": "Kıyametten sonra insanların yeniden diriltilmesi hangi kavramdır?",
+  "options": [
+   "Meal",
+   "Gunne",
+   "Mahreç",
+   "Baas"
+  ],
+  "answer": 3,
+  "explanation": "Baas ahiret hayatının aşamalarından biridir."
+ },
+ {
+  "id": "KK7-T2-05",
+  "level": "Kolay",
+  "topic": "KK.7.2.5",
+  "outcome": "Fil suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "85–87",
+  "question": "Fil suresinin mealinde fil sahiplerinin hangi girişiminden söz edilir?",
+  "options": [
+   "Boşa çıkarılan tuzaklarından",
+   "Kazandıkları ticaretten",
+   "Kurdukları şehirden",
+   "Çıktıkları deniz yolculuğundan"
+  ],
+  "answer": 0,
+  "explanation": "İkinci ayet fil sahiplerinin planının sonuçsuz kaldığına dikkat çeker."
+ },
+ {
+  "id": "KK7-T2-06",
+  "level": "Kolay",
+  "topic": "KK.7.2.6",
+  "outcome": "Fil suresini tilavet edebilme",
+  "sayfa": "88–90",
+  "question": "Fil suresinin ilk ayeti hangi sözlerle başlar?",
+  "options": [
+   "Elem yec‘al",
+   "Elem tera",
+   "Ve ersele",
+   "Fecealehüm"
+  ],
+  "answer": 1,
+  "explanation": "İlk ayette Rabbinin fil sahiplerine ne yaptığı sorulur."
+ },
+ {
+  "id": "KK7-T2-07",
+  "level": "Kolay",
+  "topic": "KK.7.2.1",
+  "outcome": "İdgam misleyni sınıflandırabilme",
+  "sayfa": "56–64",
+  "question": "Mim ve nun ile gerçekleşen gunneli türün adı nedir?",
+  "options": [
+   "İdgam misleyn bilagunne",
+   "Sakin mimin ihfası",
+   "İdgam misleyn mealgunne",
+   "Sakin mimin izharı"
+  ],
+  "answer": 2,
+  "explanation": "Mealgunne türünde şeddeli mim veya nun geniz sesiyle okunur."
+ },
+ {
+  "id": "KK7-T2-08",
+  "level": "Kolay",
+  "topic": "KK.7.2.2",
+  "outcome": "Sakin mimi sınıflandırabilme",
+  "sayfa": "65–73",
+  "question": "Sakin mimden sonra harekeli be gelirse hangi kural uygulanır?",
+  "options": [
+   "Sakin mimin izharı",
+   "İdgam misleyn mealgunne",
+   "İdgam misleyn bilagunne",
+   "Sakin mimin ihfası"
+  ],
+  "answer": 3,
+  "explanation": "Be ile karşılaşan sakin mim dudak ihfasıyla okunur."
+ },
+ {
+  "id": "KK7-T2-09",
+  "level": "Kolay",
+  "topic": "KK.7.2.3",
+  "outcome": "Bakara suresinin 187–210. ayetlerini yüzünden okuyabilme",
+  "sayfa": "74–79",
+  "question": "Okuma planına hangi mushaf sayfasından başlanır?",
+  "options": [
+   "29",
+   "30",
+   "28",
+   "31"
+  ],
+  "answer": 2,
+  "explanation": "187. ayet mushafın 28. sayfasındadır."
+ },
+ {
+  "id": "KK7-T2-10",
+  "level": "Kolay",
+  "topic": "KK.7.2.4",
+  "outcome": "Yeniden dirilme kıssasını çözümleyebilme",
+  "sayfa": "80–84",
+  "question": "Kitabın tefsir anlatımında harap şehri gören kişi kimdir?",
+  "options": [
+   "Buhtunnasr",
+   "Ebrehe",
+   "Abdülmuttalib",
+   "Hz. Üzeyir"
+  ],
+  "answer": 3,
+  "explanation": "Kitap Bakara 259’daki kişiyi Hz. Üzeyir olarak tanıtır."
+ },
+ {
+  "id": "KK7-T2-11",
+  "level": "Orta",
+  "topic": "KK.7.2.5",
+  "outcome": "Fil suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "85–87",
+  "question": "Fil suresinin mealinde kuşların taşıdığı şey nedir?",
+  "options": [
+   "Balçıktan pişirilmiş taşlar",
+   "Yenilmiş yapraklar",
+   "Kuru dallar",
+   "Yağmur damlaları"
+  ],
+  "answer": 0,
+  "explanation": "Kuşların attığı taşlar surede siccîl sözüyle anlatılır."
+ },
+ {
+  "id": "KK7-T2-12",
+  "level": "Orta",
+  "topic": "KK.7.2.6",
+  "outcome": "Fil suresini tilavet edebilme",
+  "sayfa": "88–90",
+  "question": "“Ve ersele aleyhim” ifadesinden sonra hangisi okunur?",
+  "options": [
+   "Fî tadlîl",
+   "Tayran ebâbîl",
+   "Biashâbil fîl",
+   "Keasfin me’kûl"
+  ],
+  "answer": 1,
+  "explanation": "Üçüncü ayet sürü sürü kuşları anlatan sözlerle tamamlanır."
+ },
+ {
+  "id": "KK7-T2-13",
+  "level": "Orta",
+  "topic": "KK.7.2.1",
+  "outcome": "İdgam misleyni sınıflandırabilme",
+  "sayfa": "56–64",
+  "question": "Bir kelimede şeddeli ze nasıl seslendirilir?",
+  "options": [
+   "Gunneli ve şeddeli",
+   "İki ayrı harekeli sesle",
+   "Gunnesiz ve şeddeli",
+   "Bir buçuk elif gunneyle"
+  ],
+  "answer": 2,
+  "explanation": "Ze, mim ve nun dışındaki harflerden olduğu için bilagunne uygulanır."
+ },
+ {
+  "id": "KK7-T2-14",
+  "level": "Orta",
+  "topic": "KK.7.2.2",
+  "outcome": "Sakin mimi sınıflandırabilme",
+  "sayfa": "65–73",
+  "question": "Sakin mimden sonra dal geldiğinde okuyuş nasıldır?",
+  "options": [
+   "Mim dala katılır",
+   "Mim bir buçuk elif tutulur",
+   "Dal şeddeli okunur",
+   "Mim açık ve gunnesiz okunur"
+  ],
+  "answer": 3,
+  "explanation": "Dal, mim ve be dışında olduğu için izhar uygulanır."
+ },
+ {
+  "id": "KK7-T2-15",
+  "level": "Orta",
+  "topic": "KK.7.2.3",
+  "outcome": "Bakara suresinin 187–210. ayetlerini yüzünden okuyabilme",
+  "sayfa": "74–79",
+  "question": "Bakara 191’i dinlemek için hangi kitap sayfası açılır?",
+  "options": [
+   "78",
+   "76",
+   "77",
+   "79"
+  ],
+  "answer": 0,
+  "explanation": "191. ayet mushafın 29. sayfasında başlar. Bu sayfa kitapta 78. sayfadır."
+ },
+ {
+  "id": "KK7-T2-16",
+  "level": "Orta",
+  "topic": "KK.7.2.4",
+  "outcome": "Yeniden dirilme kıssasını çözümleyebilme",
+  "sayfa": "80–84",
+  "question": "Yolcunun süre tahmini ile geçen süre nasıldır?",
+  "options": [
+   "Yüz yıl sanır, bir gün geçmiştir",
+   "Bir gün veya daha az sanır, yüz yıl geçmiştir",
+   "Bir ay sanır, bir yıl geçmiştir",
+   "On yıl sanır, yüz gün geçmiştir"
+  ],
+  "answer": 1,
+  "explanation": "Bakara 259’da yolcuya yüz yıl kaldığı bildirilir."
+ },
+ {
+  "id": "KK7-T2-17",
+  "level": "Orta",
+  "topic": "KK.7.2.5",
+  "outcome": "Fil suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "85–87",
+  "question": "Mealde ordunun sonu neye benzetilir?",
+  "options": [
+   "Yenilmiş ekin yapraklarına",
+   "Kuru bir nehir yatağına",
+   "Dağılmış bulutlara",
+   "Harap bir şehre"
+  ],
+  "answer": 0,
+  "explanation": "Surenin son ayeti ordunun durumunu ekin yapraklarıyla anlatır."
+ },
+ {
+  "id": "KK7-T2-18",
+  "level": "Orta",
+  "topic": "KK.7.2.6",
+  "outcome": "Fil suresini tilavet edebilme",
+  "sayfa": "88–90",
+  "question": "Dördüncü ayetin başlangıcı hangisidir?",
+  "options": [
+   "Ve ersele aleyhim",
+   "Termîhim bihicâratin",
+   "Elem tera keyfe",
+   "Fecealehüm keasfin"
+  ],
+  "answer": 1,
+  "explanation": "Termîhim sözü kuşların taş atmasını anlatan ayetin başındadır."
+ },
+ {
+  "id": "KK7-T2-19",
+  "level": "Orta",
+  "topic": "KK.7.2.1",
+  "outcome": "İdgam misleyni sınıflandırabilme",
+  "sayfa": "56–64",
+  "question": "Sakin nun ve ardından harekeli nun iki ayrı kelimede karşılaşıyor. Nasıl okunur?",
+  "options": [
+   "İki ayrı nun gibi gunnesiz",
+   "Tek şeddeli mim gibi",
+   "Tek şeddeli nun gibi gunneli",
+   "İkinci nun atlanarak"
+  ],
+  "answer": 2,
+  "explanation": "Kural kelime sınırında da geçerlidir. Aynı iki nun mealgunne ile birleşir."
+ },
+ {
+  "id": "KK7-T2-20",
+  "level": "Orta",
+  "topic": "KK.7.2.2",
+  "outcome": "Sakin mimi sınıflandırabilme",
+  "sayfa": "65–73",
+  "question": "İhfa ile gunneli mim idgamının ortak özelliği hangisidir?",
+  "options": [
+   "İkinci harfin be olması",
+   "İkinci harfin mim olması",
+   "Mimi açık ve tutmadan okuma",
+   "Bir buçuk elif tutma"
+  ],
+  "answer": 3,
+  "explanation": "Her iki durumda da gunne bir buçuk elif miktarı sürer."
+ },
+ {
+  "id": "KK7-T2-21",
+  "level": "Zor",
+  "topic": "KK.7.2.3",
+  "outcome": "Bakara suresinin 187–210. ayetlerini yüzünden okuyabilme",
+  "sayfa": "74–79",
+  "question": "196. ayeti bitiren öğrenci hangi sayfadan devam eder?",
+  "options": [
+   "Kitap 77, mushaf 30",
+   "Kitap 78, mushaf 29",
+   "Kitap 76, mushaf 31",
+   "Kitap 79, mushaf 28"
+  ],
+  "answer": 0,
+  "explanation": "Yeni bölüm 197. ayetle başlar ve kitapta 77. sayfadadır."
+ },
+ {
+  "id": "KK7-T2-22",
+  "level": "Zor",
+  "topic": "KK.7.2.4",
+  "outcome": "Yeniden dirilme kıssasını çözümleyebilme",
+  "sayfa": "80–84",
+  "question": "Hz. Üzeyir hangi iki gözlemi birlikte yapar?",
+  "options": [
+   "Yiyeceği bozulmuştur ve eşeği kaybolur",
+   "Yiyeceği bozulmamıştır ve eşeği diriltilir",
+   "Şehir aniden yenilenir ve halk kaybolur",
+   "Eşeği değişmeden kalır ve suyu kurur"
+  ],
+  "answer": 1,
+  "explanation": "Yiyecek ve içeceğin korunması ile kemiklerin yeniden birleşmesi Allah’ın kudretini gösterir."
+ },
+ {
+  "id": "KK7-T2-23",
+  "level": "Zor",
+  "topic": "KK.7.2.5",
+  "outcome": "Fil suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "85–87",
+  "question": "Fil suresinin 3 ve 4. ayetlerini birlikte anlatan meal cümlesi hangi ilişkiyi kurar?",
+  "options": [
+   "Fil sahipleri ekinleri toplar",
+   "Taşlar kuşları uzaklaştırır",
+   "Gönderilen kuşlar taşları atar",
+   "Kuşlar Kâbe’yi yıkmaya gelir"
+  ],
+  "answer": 2,
+  "explanation": "Kitap iki ayeti tek cümlede çevirerek kuşların ne yaptığını açıklar."
+ },
+ {
+  "id": "KK7-T2-24",
+  "level": "Zor",
+  "topic": "KK.7.2.6",
+  "outcome": "Fil suresini tilavet edebilme",
+  "sayfa": "88–90",
+  "question": "İlk üç ayeti bilen öğrenci dördüncüyü öğrendiğinde ne yapmalıdır?",
+  "options": [
+   "İlk ayeti tamamen bırakmalı",
+   "Son ayetten geriye okumalı",
+   "Yalnızca meali tekrar etmeli",
+   "İlk dört ayeti sırayla birleştirmeli"
+  ],
+  "answer": 3,
+  "explanation": "Kitabın birikimli ezber yönteminde her yeni ayet öncekilere eklenir."
+ },
+ {
+  "id": "KK7-T2-25",
+  "level": "Zor",
+  "topic": "KK.7.2.1",
+  "outcome": "İdgam misleyni sınıflandırabilme",
+  "sayfa": "56–64",
+  "question": "Aynı iki dal ile aynı iki mim birleştiğinde okuyuşlar nasıl ayrılır?",
+  "options": [
+   "İkisi de gunnesiz okunur",
+   "Dal gunneli, mim gunnesiz okunur",
+   "Dal gunnesiz, mim gunneli okunur",
+   "İkisi de dudak ihfasıyla okunur"
+  ],
+  "answer": 2,
+  "explanation": "İki örnekte de idgam vardır. Gunne yalnız mim ve nun ile yapılan türdedir."
+ },
+ {
+  "id": "KK7-T2-26",
+  "level": "Zor",
+  "topic": "KK.7.2.2",
+  "outcome": "Sakin mimi sınıflandırabilme",
+  "sayfa": "65–73",
+  "question": "Sakin mimden sonra sırasıyla be, mim ve kaf görüldü. Kurallar hangi sıradadır?",
+  "options": [
+   "İzhar, ihfa, idgam",
+   "İdgam, izhar, ihfa",
+   "İhfa, izhar, idgam",
+   "İhfa, idgam, izhar"
+  ],
+  "answer": 3,
+  "explanation": "Be ihfayı, mim gunneli idgamı, kaf ise izharı gerektirir."
+ },
+ {
+  "id": "KK7-T2-27",
+  "level": "Zor",
+  "topic": "KK.7.2.3",
+  "outcome": "Bakara suresinin 187–210. ayetlerini yüzünden okuyabilme",
+  "sayfa": "74–79",
+  "question": "Bir arkadaşın 202. ayetten sonra kitapta sayfayı ileri çeviriyor. Ona ne gösterirsin?",
+  "options": [
+   "203. ayetin kitapta 76. sayfada başladığını",
+   "Aynı bölümün 79. sayfada başladığını",
+   "Okumanın 202’de bittiğini",
+   "203. ayetin mushaf 29’da yer aldığını"
+  ],
+  "answer": 0,
+  "explanation": "Kitap numaraları azalırken mushaf sırası ilerler. Son bölüm mushafın 31. sayfasıdır."
+ },
+ {
+  "id": "KK7-T2-28",
+  "level": "Zor",
+  "topic": "KK.7.2.4",
+  "outcome": "Yeniden dirilme kıssasını çözümleyebilme",
+  "sayfa": "80–84",
+  "question": "Kıssayı anlatırken ayet ile tefsir bilgisi nasıl ayırt edilir?",
+  "options": [
+   "Ayet kralı adlandırır, kitap şehri belirtmez",
+   "Ayet kişiyi adıyla anmaz, kitap onu Hz. Üzeyir olarak tanıtır",
+   "Ayet yalnız şehrin adını verir",
+   "Ayet yüz yıllık süreyi belirtmez"
+  ],
+  "answer": 1,
+  "explanation": "Bakara 259’un mealinde olay açıklanır. Kişi ve şehir bilgileri kitabın sonraki sayfasındaki anlatımdadır."
+ },
+ {
+  "id": "KK7-T2-29",
+  "level": "Zor",
+  "topic": "KK.7.2.5",
+  "outcome": "Fil suresinin anlamında Kur’an-ı Kerim mealine başvurabilme",
+  "sayfa": "85–87",
+  "question": "Ebrehe ordusuna güvenerek Kâbe’yi yıkmak ister. Meale dayanan hangi değerlendirme uygundur?",
+  "options": [
+   "Kalabalık ordusu mutlaka kazanır",
+   "Ordunun başarısı kuşlara bağlıdır",
+   "Gücüne güvenmesi amacına ulaşmasını sağlamaz",
+   "Mekkeliler Kâbe’yi terk etmiştir"
+  ],
+  "answer": 2,
+  "explanation": "Fil sahiplerinin tuzağının boşa çıkarılması gücüne güvenerek kibirlenmenin sonucunu düşündürür."
+ },
+ {
+  "id": "KK7-T2-30",
+  "level": "Zor",
+  "topic": "KK.7.2.6",
+  "outcome": "Fil suresini tilavet edebilme",
+  "sayfa": "88–90",
+  "question": "Fil suresinde “termîhim bihicâratin” okurken mim ile be karşılaşır. Uygulama hangisidir?",
+  "options": [
+   "Mimi beye dönüştürmek",
+   "Beyi şeddeli okumak",
+   "Mimi tutmadan açık okumak",
+   "Mimi bir buçuk elif gunneli tutmak"
+  ],
+  "answer": 3,
+  "explanation": "Sakin mimden sonra harekeli be geldiği için dudak ihfası uygulanır."
+ }
+]
