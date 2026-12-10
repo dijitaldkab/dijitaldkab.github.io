@@ -1,0 +1,482 @@
+[
+ {
+  "id": "KK8-U2-01",
+  "level": "Kolay",
+  "topic": "KK.8.2.1",
+  "outcome": "Okunuşla ilgili harf ve işaretlere dikkat ederek okur.",
+  "sayfa": "53–54, 86–93",
+  "question": "Harf üzerinde görülen şedde okuyucuya hangi bilgiyi verir?",
+  "options": [
+   "Harfin çift okunacağını",
+   "Kelimenin bittiğini",
+   "Secde yapılacağını",
+   "Sesin inceltileceğini"
+  ],
+  "answer": 0,
+  "explanation": "Şeddeli harf önce sakin, sonra harekeli olarak okunur."
+ },
+ {
+  "id": "KK8-U2-02",
+  "level": "Kolay",
+  "topic": "KK.8.2.2",
+  "outcome": "Furkan, Hucurat, Rahman, Cuma ve Nebe surelerini kurallarına uyarak okur.",
+  "sayfa": "53–78",
+  "question": "Nebe suresini başından izlemek için hangi mushaf sayfası açılır?",
+  "options": [
+   "358",
+   "581",
+   "514",
+   "552"
+  ],
+  "answer": 1,
+  "explanation": "Surenin başlığı ve ilk ayeti 581. sayfadadır."
+ },
+ {
+  "id": "KK8-U2-03",
+  "level": "Kolay",
+  "topic": "KK.8.2.3",
+  "outcome": "İdgamları, sakin mim ve ra hükümlerini uygular.",
+  "sayfa": "79–89",
+  "question": "Gunne sesi nereden gelir?",
+  "options": [
+   "Diş ucundan",
+   "Alt dudaktan",
+   "Genizden",
+   "Boğazın dibinden"
+  ],
+  "answer": 2,
+  "explanation": "Kitap gunneyi genizden gelen ses olarak tanımlar."
+ },
+ {
+  "id": "KK8-U2-04",
+  "level": "Kolay",
+  "topic": "KK.8.2.4",
+  "outcome": "Vakıf, ibtida, vasıl ve işaretlerini uygular.",
+  "sayfa": "90–95",
+  "question": "Durduktan sonra okumaya yeniden başlamaya ne denir?",
+  "options": [
+   "Vakıf",
+   "İdgam",
+   "Gunne",
+   "İbtida"
+  ],
+  "answer": 3,
+  "explanation": "İbtidada anlama uygun bir başlangıç yeri seçilir."
+ },
+ {
+  "id": "KK8-U2-05",
+  "level": "Kolay",
+  "topic": "KK.8.2.5",
+  "outcome": "Secde ayetlerini ve işaretlerini tanır.",
+  "sayfa": "96–99",
+  "question": "Kitabın verdiği listede kaç secde ayeti vardır?",
+  "options": [
+   "On dört",
+   "On iki",
+   "On altı",
+   "On"
+  ],
+  "answer": 0,
+  "explanation": "Liste Araf 206 ile başlar ve Alak 19 ile biter."
+ },
+ {
+  "id": "KK8-U2-06",
+  "level": "Kolay",
+  "topic": "KK.8.2.6",
+  "outcome": "Ezberlenecek sureleri usulüne uygun ezberler.",
+  "sayfa": "99–102",
+  "question": "Asr suresini ezberlemeye başlayan öğrenci besmeleden sonra hangi ifadeyi okur?",
+  "options": [
+   "İnnâ enzelnâhü",
+   "Vel asr",
+   "Allâhü lâ ilâhe",
+   "Selâmün hiye"
+  ],
+  "answer": 1,
+  "explanation": "Sure zamana yeminle başlar."
+ },
+ {
+  "id": "KK8-U2-07",
+  "level": "Kolay",
+  "topic": "KK.8.2.7",
+  "outcome": "Ezberlediği surelerin anlamını ana hatlarıyla açıklar.",
+  "sayfa": "99–102",
+  "question": "Kadir suresinde esenliğin hangi zamana kadar sürdüğü bildirilir?",
+  "options": [
+   "İkindiye kadar",
+   "Öğleye kadar",
+   "Tan yeri ağarıncaya kadar",
+   "Güneş batıncaya kadar"
+  ],
+  "answer": 2,
+  "explanation": "Son ayette fecrin doğuşuna işaret edilir."
+ },
+ {
+  "id": "KK8-U2-08",
+  "level": "Kolay",
+  "topic": "KK.8.2.8",
+  "outcome": "Anlamını öğrendiği surelerden mesaj ve ilkeler çıkarır.",
+  "sayfa": "99–102",
+  "question": "Asr suresine göre zorluk yaşayan arkadaşına nasıl destek olabilirsin?",
+  "options": [
+   "Onunla yarışarak",
+   "Yardımı erteleyerek",
+   "Onu yalnız bırakarak",
+   "Ona sabrı tavsiye ederek"
+  ],
+  "answer": 3,
+  "explanation": "Sure birbirine hakkı ve sabrı tavsiye etmeyi birlikte anar."
+ },
+ {
+  "id": "KK8-U2-09",
+  "level": "Kolay",
+  "topic": "KK.8.2.1",
+  "outcome": "Okunuşla ilgili harf ve işaretlere dikkat ederek okur.",
+  "sayfa": "53–54, 86–93",
+  "question": "Cezimli mim için hangi ifade kullanılır?",
+  "options": [
+   "Ötreli mim",
+   "Şeddeli mim",
+   "Sakin mim",
+   "Esreli mim"
+  ],
+  "answer": 2,
+  "explanation": "Cezim harfin harekesiz olduğunu gösterir."
+ },
+ {
+  "id": "KK8-U2-10",
+  "level": "Kolay",
+  "topic": "KK.8.2.2",
+  "outcome": "Furkan, Hucurat, Rahman, Cuma ve Nebe surelerini kurallarına uyarak okur.",
+  "sayfa": "53–78",
+  "question": "Cuma suresini eşli okuyacak iki öğrenci kitapta hangi sayfadan başlamalıdır?",
+  "options": [
+   "56",
+   "58",
+   "55",
+   "57"
+  ],
+  "answer": 3,
+  "explanation": "Etkinlik 58’de, ilk ayet ise 57’dedir."
+ },
+ {
+  "id": "KK8-U2-11",
+  "level": "Orta",
+  "topic": "KK.8.2.3",
+  "outcome": "İdgamları, sakin mim ve ra hükümlerini uygular.",
+  "sayfa": "79–89",
+  "question": "Sakin mim’den hemen sonra be gelirse hangi kural uygulanır?",
+  "options": [
+   "İhfa-i şefevî",
+   "İzhar-ı şefevî",
+   "İdgam-ı bila-gunne",
+   "Vakf-ı lâzım"
+  ],
+  "answer": 0,
+  "explanation": "Mim dudaklar fazla bastırılmadan gunneli okunur."
+ },
+ {
+  "id": "KK8-U2-12",
+  "level": "Orta",
+  "topic": "KK.8.2.4",
+  "outcome": "Vakıf, ibtida, vasıl ve işaretlerini uygular.",
+  "sayfa": "90–95",
+  "question": "Nefesi daralan öğrenciye uzun ayette durma kolaylığı veren işaret hangisidir?",
+  "options": [
+   "Mim",
+   "Sad",
+   "Ayn",
+   "Kef"
+  ],
+  "answer": 1,
+  "explanation": "Sad işareti vakf-ı murahhası gösterir."
+ },
+ {
+  "id": "KK8-U2-13",
+  "level": "Orta",
+  "topic": "KK.8.2.5",
+  "outcome": "Secde ayetlerini ve işaretlerini tanır.",
+  "sayfa": "96–99",
+  "question": "Bir mushaf sayfasında secde ayetini bulmak için nereye bakılır?",
+  "options": [
+   "Yalnız sure adına",
+   "Yalnız sayfa numarasına",
+   "Ayet hizasındaki kenar tezhibine",
+   "Cüz başlığına"
+  ],
+  "answer": 2,
+  "explanation": "Kenar süslemesinde secde kelimesi yazılıdır."
+ },
+ {
+  "id": "KK8-U2-14",
+  "level": "Orta",
+  "topic": "KK.8.2.6",
+  "outcome": "Ezberlenecek sureleri usulüne uygun ezberler.",
+  "sayfa": "99–102",
+  "question": "Kadir suresinde “Ve mâ edrâke mâ leyletül kadr”den sonra hangi ayet başlar?",
+  "options": [
+   "Selâmün hiye",
+   "Vel asr",
+   "Tenezzelül melâiketü",
+   "Leyletül kadri hayrun"
+  ],
+  "answer": 3,
+  "explanation": "Üçüncü ayet gecenin bin aydan hayırlı olduğunu bildirir."
+ },
+ {
+  "id": "KK8-U2-15",
+  "level": "Orta",
+  "topic": "KK.8.2.7",
+  "outcome": "Ezberlediği surelerin anlamını ana hatlarıyla açıklar.",
+  "sayfa": "99–102",
+  "question": "Ayetelkürsi’de “hay” ismi hangi anlamda açıklanır?",
+  "options": [
+   "Daima diri",
+   "Bağışlayan",
+   "Rızık veren",
+   "Yaratan"
+  ],
+  "answer": 0,
+  "explanation": "Kitap Allah’ın daima diri oluşunu hay ismiyle açıklar."
+ },
+ {
+  "id": "KK8-U2-16",
+  "level": "Orta",
+  "topic": "KK.8.2.8",
+  "outcome": "Anlamını öğrendiği surelerden mesaj ve ilkeler çıkarır.",
+  "sayfa": "99–102",
+  "question": "Bir öğrenci bilgisi dışında kalan konularda kesin hüküm vermekten kaçınıyor. Ayetelkürsi’de hangi anlam bu tutumu destekler?",
+  "options": [
+   "Gecenin esenlik dolu olması",
+   "İnsan bilgisinin sınırlı olması",
+   "Hakkın tavsiye edilmesi",
+   "Zamana yemin edilmesi"
+  ],
+  "answer": 1,
+  "explanation": "İnsanlar Allah’ın ilminden ancak O’nun dilediği kadarını kavrar."
+ },
+ {
+  "id": "KK8-U2-17",
+  "level": "Orta",
+  "topic": "KK.8.2.1",
+  "outcome": "Okunuşla ilgili harf ve işaretlere dikkat ederek okur.",
+  "sayfa": "53–54, 86–93",
+  "question": "Üzerinde üstün bulunan şeddeli ra nasıl okunur?",
+  "options": [
+   "Kalın",
+   "İnce",
+   "Sessiz",
+   "Her zaman iki türlü"
+  ],
+  "answer": 0,
+  "explanation": "Şeddeli ra kendi harekesine göre okunur."
+ },
+ {
+  "id": "KK8-U2-18",
+  "level": "Orta",
+  "topic": "KK.8.2.2",
+  "outcome": "Furkan, Hucurat, Rahman, Cuma ve Nebe surelerini kurallarına uyarak okur.",
+  "sayfa": "53–78",
+  "question": "Bir öğrenci Hucurat’ın 514. mushaf sayfasını bitirdi. Sonraki bölüm için kitapta hangi sayfayı açar?",
+  "options": [
+   "68",
+   "66",
+   "64",
+   "65"
+  ],
+  "answer": 1,
+  "explanation": "İlk bölüm kitapta 67, sonraki mushaf sayfası 66’dadır."
+ },
+ {
+  "id": "KK8-U2-19",
+  "level": "Orta",
+  "topic": "KK.8.2.3",
+  "outcome": "İdgamları, sakin mim ve ra hükümlerini uygular.",
+  "sayfa": "79–89",
+  "question": "Sakin nun ile ya aynı kelimedeyse neden hemen gunneli idgam yapılmaz?",
+  "options": [
+   "Ya daima kalındır",
+   "Nun daima harekelidir",
+   "Kural ayrı kelimelerde uygulanır",
+   "Ya gunnesiz idgam harfidir"
+  ],
+  "answer": 2,
+  "explanation": "S. 81’de aynı kelimedeki dört örnek açık okumayla gösterilir."
+ },
+ {
+  "id": "KK8-U2-20",
+  "level": "Orta",
+  "topic": "KK.8.2.4",
+  "outcome": "Vakıf, ibtida, vasıl ve işaretlerini uygular.",
+  "sayfa": "90–95",
+  "question": "Öğrenci lâ işaretinde nefesi bittiği için durdu. Devam ederken hangi yolu izler?",
+  "options": [
+   "Sonraki sureye geçer",
+   "Sadece son harfi tekrarlar",
+   "Ayetin kalanını atlar",
+   "Anlama uygun yerden geriye alır"
+  ],
+  "answer": 3,
+  "explanation": "Vakf-ı lâda durulmuşsa geriden alınarak okunur."
+ },
+ {
+  "id": "KK8-U2-21",
+  "level": "Zor",
+  "topic": "KK.8.2.5",
+  "outcome": "Secde ayetlerini ve işaretlerini tanır.",
+  "sayfa": "96–99",
+  "question": "Tilavet secdesine giden öğrencinin hangi uygulaması kitapla uyumludur?",
+  "options": [
+   "Ellerini kaldırmadan tekbir alması",
+   "İki kez secdeye gitmesi",
+   "Niyeti secde sonuna bırakması",
+   "Kıbleye yalnız kalkarken yönelmesi"
+  ],
+  "answer": 0,
+  "explanation": "Kişi abdestli olarak kıbleye yönelir, niyet eder ve tekbirle secdeye gider."
+ },
+ {
+  "id": "KK8-U2-22",
+  "level": "Zor",
+  "topic": "KK.8.2.6",
+  "outcome": "Ezberlenecek sureleri usulüne uygun ezberler.",
+  "sayfa": "99–102",
+  "question": "Ayetelkürsi’yi ezberden okurken “lâ te’huzühû sinetün”den sonra hangi söz gelir?",
+  "options": [
+   "Ve mâ halfehüm",
+   "Ve lâ nevm",
+   "İllâ biiznih",
+   "Ve hüvel aliyy"
+  ],
+  "answer": 1,
+  "explanation": "Uyuklama ve uyku aynı cümlede birlikte anılır."
+ },
+ {
+  "id": "KK8-U2-23",
+  "level": "Zor",
+  "topic": "KK.8.2.7",
+  "outcome": "Ezberlediği surelerin anlamını ana hatlarıyla açıklar.",
+  "sayfa": "99–102",
+  "question": "Asr’daki istisnanın kapsamını hangi ifade eksiksiz verir?",
+  "options": [
+   "İman ve yalnızca sabır",
+   "Yalnız iyilik tavsiyesi",
+   "İman, salih amel, hakkı ve sabrı tavsiye",
+   "Yalnız zamana dikkat"
+  ],
+  "answer": 2,
+  "explanation": "Son ayet bu dört özelliği birlikte verir."
+ },
+ {
+  "id": "KK8-U2-24",
+  "level": "Zor",
+  "topic": "KK.8.2.8",
+  "outcome": "Anlamını öğrendiği surelerden mesaj ve ilkeler çıkarır.",
+  "sayfa": "99–102",
+  "question": "Kadir Gecesi hakkında bir sınıf panosunda hangi mesaj sureye dayanır?",
+  "options": [
+   "Esenliği yalnız gündüz arayalım.",
+   "Gecenin değerini sadece süresine bağlayalım.",
+   "Vahyin inişini geceyle ilişkilendirmeyelim.",
+   "Kur’an’ın indirilişini hatırlayıp gecenin değerini düşünelim."
+  ],
+  "answer": 3,
+  "explanation": "Sure Kur’an’ın indirilişi ile gecenin değerini birlikte anlatır."
+ },
+ {
+  "id": "KK8-U2-25",
+  "level": "Zor",
+  "topic": "KK.8.2.1",
+  "outcome": "Okunuşla ilgili harf ve işaretlere dikkat ederek okur.",
+  "sayfa": "53–54, 86–93",
+  "question": "Kelime sonunda kapalı te ile açık te üzerinde durulduğunda hangi fark duyulur?",
+  "options": [
+   "İkisi de he olur",
+   "Açık te düşer",
+   "Kapalı te he, açık te cezimli te sesi verir",
+   "İkisi de uzatılır"
+  ],
+  "answer": 2,
+  "explanation": "S. 92’de iki harfin vakıf sırasındaki farklı okunuşları gösterilir."
+ },
+ {
+  "id": "KK8-U2-26",
+  "level": "Zor",
+  "topic": "KK.8.2.2",
+  "outcome": "Furkan, Hucurat, Rahman, Cuma ve Nebe surelerini kurallarına uyarak okur.",
+  "sayfa": "53–78",
+  "question": "Furkan’ı kitapta 70’ten 77’ye doğru okuyan öğrenci ayet sırasını nasıl düzeltir?",
+  "options": [
+   "78’den sonra 79’a geçer",
+   "Yalnız çift sayfaları okur",
+   "70’ten sonra 69’a geçer",
+   "77’den başlar, 70’e doğru ilerler"
+  ],
+  "answer": 3,
+  "explanation": "Kitapta 77. sayfa mushaf 358’e, 70. sayfa mushaf 365’e karşılık gelir."
+ },
+ {
+  "id": "KK8-U2-27",
+  "level": "Zor",
+  "topic": "KK.8.2.3",
+  "outcome": "İdgamları, sakin mim ve ra hükümlerini uygular.",
+  "sayfa": "79–89",
+  "question": "İki örneğin ilkinde sakin mim’i mim, ikincisinde lam izliyor. Hükümler sırasıyla hangileridir?",
+  "options": [
+   "Misleyn mea’l-gunne ve izhar-ı şefevî",
+   "İhfa ve misleyn",
+   "İzhar ve ihfa",
+   "Bila-gunne ve ihfa"
+  ],
+  "answer": 0,
+  "explanation": "İkinci mim gunneli birleşme doğurur. Lam önünde ilk mim açık okunur."
+ },
+ {
+  "id": "KK8-U2-28",
+  "level": "Zor",
+  "topic": "KK.8.2.4",
+  "outcome": "Vakıf, ibtida, vasıl ve işaretlerini uygular.",
+  "sayfa": "90–95",
+  "question": "İki üç nokta kümesiyle karşılaşan öğrenci birincisinde durdu. İkincisinde ne yapar?",
+  "options": [
+   "Tekrar durur",
+   "Geçer",
+   "Secde eder",
+   "Ayet başına döner"
+  ],
+  "answer": 1,
+  "explanation": "Vakf-ı murâkebede iki işaretten birinde durulur."
+ },
+ {
+  "id": "KK8-U2-29",
+  "level": "Zor",
+  "topic": "KK.8.2.5",
+  "outcome": "Secde ayetlerini ve işaretlerini tanır.",
+  "sayfa": "96–99",
+  "question": "Bir öğrenci Furkan okurken kenardaki secde işaretini buldu. Kitaptaki listeye göre hangi ayeti kaydeder?",
+  "options": [
+   "18",
+   "49",
+   "60",
+   "25"
+  ],
+  "answer": 2,
+  "explanation": "Furkan suresinin 60. ayeti listedeki yedinci yerdir."
+ },
+ {
+  "id": "KK8-U2-30",
+  "level": "Zor",
+  "topic": "KK.8.2.6",
+  "outcome": "Ezberlenecek sureleri usulüne uygun ezberler.",
+  "sayfa": "99–102",
+  "question": "Kadir’in son iki ayetini sırasıyla hatırlamak için hangi anlam dizisi kullanılabilir?",
+  "options": [
+   "Esenlik, zamana yemin",
+   "Zamana yemin, meleklerin inişi",
+   "Bin ay, ilk vahiy",
+   "Meleklerin inişi, fecre kadar esenlik"
+  ],
+  "answer": 3,
+  "explanation": "Dördüncü ayetten son ayete geçerken inişten esenliğe geçilir."
+ }
+]
