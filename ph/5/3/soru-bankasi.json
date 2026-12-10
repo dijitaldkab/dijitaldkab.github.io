@@ -1,0 +1,482 @@
+[
+ {
+  "id": "PH5-U3-01",
+  "level": "Kolay",
+  "topic": "PH.5.3.1",
+  "outcome": "Peygamberimizin temizliğe verdiği önemi müşahede edebilme",
+  "sayfa": "74–83",
+  "question": "Beden, elbise ve çevrenin görünen kirlerden arındırılması hangi başlığa girer?",
+  "options": [
+   "Maddi temizlik",
+   "Manevi temizlik",
+   "İnfak",
+   "İtidal"
+  ],
+  "answer": 0,
+  "explanation": "Üçü de gözle görülen kirlerin giderilmesiyle ilgilidir."
+ },
+ {
+  "id": "PH5-U3-02",
+  "level": "Kolay",
+  "topic": "PH.5.3.2",
+  "outcome": "Peygamberimizin yeme içme ve giyim kuşam konularındaki davranış ve tavsiyelerini anlayabilme",
+  "sayfa": "84–94",
+  "question": "Yemekten sonra “Elhamdülillah” diyen kişi neyi dile getirir?",
+  "options": [
+   "Yemeğin fiyatını",
+   "Nimet için şükrünü",
+   "Sofraya davetini",
+   "Yeni bir siparişini"
+  ],
+  "answer": 1,
+  "explanation": "Şükür, nimeti veren Allah’a teşekkür etmektir."
+ },
+ {
+  "id": "PH5-U3-03",
+  "level": "Kolay",
+  "topic": "PH.5.3.1",
+  "outcome": "Peygamberimizin temizliğe verdiği önemi müşahede edebilme",
+  "sayfa": "74–83",
+  "question": "Hz. Aişe’nin anlattığına göre Peygamberimiz eve girdiğinde dişlerini neyle temizlerdi?",
+  "options": [
+   "Tarakla",
+   "Havluyla",
+   "Misvakla",
+   "Kumaşla"
+  ],
+  "answer": 2,
+  "explanation": "Misvak ağız ve diş bakımında kullanılırdı."
+ },
+ {
+  "id": "PH5-U3-04",
+  "level": "Kolay",
+  "topic": "PH.5.3.2",
+  "outcome": "Peygamberimizin yeme içme ve giyim kuşam konularındaki davranış ve tavsiyelerini anlayabilme",
+  "sayfa": "84–94",
+  "question": "Kitapta giyim kuşam adabının üç ilkesi nasıl verilir?",
+  "options": [
+   "Yeni, pahalı, renkli",
+   "Tek tip, koyu, uzun",
+   "Süslü, parlak, markalı",
+   "Temiz, sade, ölçülü"
+  ],
+  "answer": 3,
+  "explanation": "Üç ilke giysi seçiminde bakım, sadelik ve dengeyi bir araya getirir."
+ },
+ {
+  "id": "PH5-U3-05",
+  "level": "Kolay",
+  "topic": "PH.5.3.1",
+  "outcome": "Peygamberimizin temizliğe verdiği önemi müşahede edebilme",
+  "sayfa": "74–83",
+  "question": "Hangi iş manevi temizliğe örnektir?",
+  "options": [
+   "Hatasından pişman olup tövbe etmek",
+   "Ayakkabısındaki çamuru silmek",
+   "Sınıfın camını temizlemek",
+   "Tırnaklarının bakımını yapmak"
+  ],
+  "answer": 0,
+  "explanation": "Tövbe kişinin iç dünyasıyla ilgilidir."
+ },
+ {
+  "id": "PH5-U3-06",
+  "level": "Kolay",
+  "topic": "PH.5.3.2",
+  "outcome": "Peygamberimizin yeme içme ve giyim kuşam konularındaki davranış ve tavsiyelerini anlayabilme",
+  "sayfa": "84–94",
+  "question": "Ortak tabaktan yerken hangi davranış önerilir?",
+  "options": [
+   "Tabağın karşı kenarından başlamak",
+   "Kendi önünden yemek",
+   "En güzel parçaları toplamak",
+   "Tabağı yalnız kendine çekmek"
+  ],
+  "answer": 1,
+  "explanation": "Kendi önünden yiyen kişi aynı sofradakileri gözetir."
+ },
+ {
+  "id": "PH5-U3-07",
+  "level": "Kolay",
+  "topic": "PH.5.3.1",
+  "outcome": "Peygamberimizin temizliğe verdiği önemi müşahede edebilme",
+  "sayfa": "74–83",
+  "question": "Hangisi çevre temizliğiyle doğrudan ilgilidir?",
+  "options": [
+   "Saçını taramak",
+   "Gömleğini yıkamak",
+   "Yoldaki rahatsız edici şeyi kaldırmak",
+   "Dişlerini fırçalamak"
+  ],
+  "answer": 2,
+  "explanation": "Yoldan geçenlerin kullandığı ortak alan korunur."
+ },
+ {
+  "id": "PH5-U3-08",
+  "level": "Kolay",
+  "topic": "PH.5.3.2",
+  "outcome": "Peygamberimizin yeme içme ve giyim kuşam konularındaki davranış ve tavsiyelerini anlayabilme",
+  "sayfa": "84–94",
+  "question": "Besmele sofrada ne zaman söylenir?",
+  "options": [
+   "Yalnızca yemek pişince",
+   "Ancak sofra toplanınca",
+   "Sadece su kabı örtülürken",
+   "Yemeğe başlarken"
+  ],
+  "answer": 3,
+  "explanation": "Kitap yemeğe besmeleyle başlamayı örnek verir."
+ },
+ {
+  "id": "PH5-U3-09",
+  "level": "Kolay",
+  "topic": "PH.5.3.1",
+  "outcome": "Peygamberimizin temizliğe verdiği önemi müşahede edebilme",
+  "sayfa": "74–83",
+  "question": "Taharet hangi anlamla ilişkilidir?",
+  "options": [
+   "Gösteriş yapma",
+   "İkramda bulunma",
+   "Temiz olma",
+   "Yardım toplama"
+  ],
+  "answer": 2,
+  "explanation": "Bedenin, giysinin ve ibadet yerinin kirlerden arındırılmasını kapsar."
+ },
+ {
+  "id": "PH5-U3-10",
+  "level": "Kolay",
+  "topic": "PH.5.3.2",
+  "outcome": "Peygamberimizin yeme içme ve giyim kuşam konularındaki davranış ve tavsiyelerini anlayabilme",
+  "sayfa": "84–94",
+  "question": "Alçak gönüllü, gösterişsiz kişiyi hangi kelime anlatır?",
+  "options": [
+   "Savurgan",
+   "Israrcı",
+   "Dağınık",
+   "Mütevazı"
+  ],
+  "answer": 3,
+  "explanation": "Sade giyim Peygamberimizin alçak gönüllülüğünü yansıtır."
+ },
+ {
+  "id": "PH5-U3-11",
+  "level": "Orta",
+  "topic": "PH.5.3.1",
+  "outcome": "Peygamberimizin temizliğe verdiği önemi müşahede edebilme",
+  "sayfa": "74–83",
+  "question": "Bir öğrenci misvak örneğini bugüne taşımak istiyor. Hangisini seçmeli?",
+  "options": [
+   "Dişlerini fırçalamayı",
+   "Diş bakımını eve girişle sınırlamayı",
+   "Sadece erak ağacı aramayı",
+   "Saçını her yemekten sonra taramayı"
+  ],
+  "answer": 0,
+  "explanation": "Örnekte korunan alışkanlık ağız ve diş temizliğidir."
+ },
+ {
+  "id": "PH5-U3-12",
+  "level": "Orta",
+  "topic": "PH.5.3.2",
+  "outcome": "Peygamberimizin yeme içme ve giyim kuşam konularındaki davranış ve tavsiyelerini anlayabilme",
+  "sayfa": "84–94",
+  "question": "Piknikte bir sürahi uzun süre açık kalmış. Kitaptaki tavsiyeye göre ne yapılır?",
+  "options": [
+   "Sürahiye üflenerek içi temizlenir.",
+   "İçine bakılır, kullanılmadığında ağzı kapatılır.",
+   "Üstünün açık kalması yeterli görülür.",
+   "Sadece dış yüzüne bakılır."
+  ],
+  "answer": 1,
+  "explanation": "Kabın içine toz ve toprak girebilir."
+ },
+ {
+  "id": "PH5-U3-13",
+  "level": "Orta",
+  "topic": "PH.5.3.1",
+  "outcome": "Peygamberimizin temizliğe verdiği önemi müşahede edebilme",
+  "sayfa": "74–83",
+  "question": "Mescide giderken ağız temizliğine dikkat etmenin toplumsal yönü hangisidir?",
+  "options": [
+   "Her zaman yalnız ibadet etmek",
+   "Bakım araçlarını sergilemek",
+   "Yanındakileri kötü kokuyla rahatsız etmemek",
+   "İnsanların elbiselerini karşılaştırmak"
+  ],
+  "answer": 2,
+  "explanation": "Ortak bir yerde kişinin bakımı başkalarını da etkiler."
+ },
+ {
+  "id": "PH5-U3-14",
+  "level": "Orta",
+  "topic": "PH.5.3.2",
+  "outcome": "Peygamberimizin yeme içme ve giyim kuşam konularındaki davranış ve tavsiyelerini anlayabilme",
+  "sayfa": "84–94",
+  "question": "Yemeğini bitiren Ece sofrada hâlâ yiyen arkadaşını bekliyor. Bunun gerekçesi nedir?",
+  "options": [
+   "Herkesin aynı miktarda yemesi",
+   "Sofrada hiç konuşulmaması",
+   "Yemeğin daha çok sunulması",
+   "Arkadaşının utanmadan yemeğini tamamlaması"
+  ],
+  "answer": 3,
+  "explanation": "Sofra adabı, diğer kişinin ihtiyacına zaman tanımayı içerir."
+ },
+ {
+  "id": "PH5-U3-15",
+  "level": "Orta",
+  "topic": "PH.5.3.1",
+  "outcome": "Peygamberimizin temizliğe verdiği önemi müşahede edebilme",
+  "sayfa": "74–83",
+  "question": "Okul bahçesinde geri dönüştürülebilenleri ayırmak hangi amaca hizmet eder?",
+  "options": [
+   "Kaynakları koruyup çevreyi gelecek kuşaklara bırakmaya",
+   "Kişisel saç bakımını tamamlamaya",
+   "Bütün atıkları aynı yerde toplamaya",
+   "Sadece sınıfın güzel kokmasına"
+  ],
+  "answer": 0,
+  "explanation": "Çevreyi koruyan davranışlar kaynakların verimli kullanılmasını sağlar."
+ },
+ {
+  "id": "PH5-U3-16",
+  "level": "Orta",
+  "topic": "PH.5.3.2",
+  "outcome": "Peygamberimizin yeme içme ve giyim kuşam konularındaki davranış ve tavsiyelerini anlayabilme",
+  "sayfa": "84–94",
+  "question": "Bir öğrenci ihtiyacı olan montu seçerken neye öncelik vermelidir?",
+  "options": [
+   "Markasının görünmesine",
+   "İhtiyacına ve bütçesine uygunluğuna",
+   "En çok konuşulan model olmasına",
+   "Arkadaşının ödediği fiyattan pahalı olmasına"
+  ],
+  "answer": 1,
+  "explanation": "İtidal, harcamada ölçüyü gözetmeyi gerektirir."
+ },
+ {
+  "id": "PH5-U3-17",
+  "level": "Orta",
+  "topic": "PH.5.3.1",
+  "outcome": "Peygamberimizin temizliğe verdiği önemi müşahede edebilme",
+  "sayfa": "74–83",
+  "question": "Bir öğrenci namazdan önce elbisesini ve duracağı yeri kontrol ediyor. Bunu en iyi hangi kavram açıklar?",
+  "options": [
+   "Taharet",
+   "İnfak",
+   "Besmele",
+   "Şükür"
+  ],
+  "answer": 0,
+  "explanation": "İbadet için giysi ve yerin temiz olması taharet kapsamında anlatılır."
+ },
+ {
+  "id": "PH5-U3-18",
+  "level": "Orta",
+  "topic": "PH.5.3.2",
+  "outcome": "Peygamberimizin yeme içme ve giyim kuşam konularındaki davranış ve tavsiyelerini anlayabilme",
+  "sayfa": "84–94",
+  "question": "Sofrada tabakta kalan yiyecek sık sık çöpe gidiyorsa ilk adım ne olabilir?",
+  "options": [
+   "Herkesin tabağını daha çok doldurmak",
+   "Başta yiyebileceği kadar almak",
+   "Bir sonraki öğünü atlamak",
+   "Yiyecekleri görünmeyecek yere bırakmak"
+  ],
+  "answer": 1,
+  "explanation": "İhtiyaç kadar almak nimetin gereksiz tüketimini önler."
+ },
+ {
+  "id": "PH5-U3-19",
+  "level": "Orta",
+  "topic": "PH.5.3.1",
+  "outcome": "Peygamberimizin temizliğe verdiği önemi müşahede edebilme",
+  "sayfa": "74–83",
+  "question": "Peygamberimizin hasta yatağında bile dişlerini temizlemesi hangi çıkarımı destekler?",
+  "options": [
+   "Misvak yalnız hastayken kullanılır.",
+   "Diş temizliği yalnız ev dışında yapılır.",
+   "Ağız bakımına sürekli özen göstermiştir.",
+   "Ağız bakımı toplulukta gereksizdir."
+  ],
+  "answer": 2,
+  "explanation": "Bu örnek farklı koşullarda da süren bir alışkanlığı gösterir."
+ },
+ {
+  "id": "PH5-U3-20",
+  "level": "Orta",
+  "topic": "PH.5.3.2",
+  "outcome": "Peygamberimizin yeme içme ve giyim kuşam konularındaki davranış ve tavsiyelerini anlayabilme",
+  "sayfa": "84–94",
+  "question": "Giysisini ihtiyaç sahibiyle Allah’ın rızasını gözeterek paylaşan kişi hangi kavrama örnek verir?",
+  "options": [
+   "Taharet",
+   "Hijyen",
+   "Besmele",
+   "İnfak"
+  ],
+  "answer": 3,
+  "explanation": "İnfak sahip olunan imkânların Allah’ın rızası için paylaşılmasını içerir."
+ },
+ {
+  "id": "PH5-U3-21",
+  "level": "Zor",
+  "topic": "PH.5.3.1",
+  "outcome": "Peygamberimizin temizliğe verdiği önemi müşahede edebilme",
+  "sayfa": "74–83",
+  "question": "Bir şemada abdestten iki ok çıkıyor. Okların uçlarına hangi ikili yazılmalı?",
+  "options": [
+   "Bedeni temizleme ve ibadete hazırlanma",
+   "Elbise yıkama ve çevreyi süpürme",
+   "Kaynak paylaşma ve giysi seçme",
+   "Şükretme ve besmele çekme"
+  ],
+  "answer": 0,
+  "explanation": "Kitap abdestin maddi ve manevi yönlerini birlikte açıklar."
+ },
+ {
+  "id": "PH5-U3-22",
+  "level": "Zor",
+  "topic": "PH.5.3.2",
+  "outcome": "Peygamberimizin yeme içme ve giyim kuşam konularındaki davranış ve tavsiyelerini anlayabilme",
+  "sayfa": "84–94",
+  "question": "Zeynep “Sade görünmek için üzerime hiç özen göstermemeliyim.” diyor. Hangi örnek düşüncesini düzeltir?",
+  "options": [
+   "Herkesin aynı renkte giysi seçmesi",
+   "Peygamberimizin temiz ve düzenli giysileri tercih etmesi",
+   "Sadece en ucuz giysiyi alması",
+   "Bakımı yalnız özel günlere bırakması"
+  ],
+  "answer": 1,
+  "explanation": "Sadelik ve özen Peygamberimizin giyiminde birlikte görülür."
+ },
+ {
+  "id": "PH5-U3-23",
+  "level": "Zor",
+  "topic": "PH.5.3.1",
+  "outcome": "Peygamberimizin temizliğe verdiği önemi müşahede edebilme",
+  "sayfa": "74–83",
+  "question": "Bir grup yalnızca çöpleri topladıktan sonra “Temizliğin her yönünü gösterdik.” diyor. Hangi ekleme manevi boyutu görünür kılar?",
+  "options": [
+   "Koridordaki kâğıtların toplanması",
+   "Sıra üstlerinin silinmesi",
+   "Kötü niyetten vazgeçmeyi ele alan bir örnek",
+   "Lavaboların temizlenmesi"
+  ],
+  "answer": 2,
+  "explanation": "İlk çalışmada çevreye odaklanılmıştır. İç dünyayı arındırmak ikinci boyuttur."
+ },
+ {
+  "id": "PH5-U3-24",
+  "level": "Zor",
+  "topic": "PH.5.3.2",
+  "outcome": "Peygamberimizin yeme içme ve giyim kuşam konularındaki davranış ve tavsiyelerini anlayabilme",
+  "sayfa": "84–94",
+  "question": "Dımam bin Salebe’nin mescitte Peygamberimizi ayırt edememesi hangi yorumu destekler?",
+  "options": [
+   "Mescitte herkes aynı görevi üstlenirdi.",
+   "Peygamberimiz insanlarla görüşmek istemezdi.",
+   "Misafirlerin soru sorması uygun görülmezdi.",
+   "Peygamberimiz arkadaşları içinde gösterişten uzak dururdu."
+  ],
+  "answer": 3,
+  "explanation": "Anlatı onun mütevazı giyimini ve insanlara yakınlığını örneklendirir."
+ },
+ {
+  "id": "PH5-U3-25",
+  "level": "Zor",
+  "topic": "PH.5.3.1",
+  "outcome": "Peygamberimizin temizliğe verdiği önemi müşahede edebilme",
+  "sayfa": "74–83",
+  "question": "Bir afişte “Bahçeni temiz tut, çünkü yalnız sen kullanıyorsun.” yazıyor. Gerekçe nasıl düzeltilmeli?",
+  "options": [
+   "Temizlik yalnız görünüş içindir.",
+   "Bahçede yalnız insanlar bulunur.",
+   "Bahçeyi başka insanlar ve canlılar da paylaşır.",
+   "Ortak yerler kimsenin sorumluluğunda değildir."
+  ],
+  "answer": 2,
+  "explanation": "Çevre temizliği canlıların sağlığını ve gelecek kuşakları ilgilendirir."
+ },
+ {
+  "id": "PH5-U3-26",
+  "level": "Zor",
+  "topic": "PH.5.3.2",
+  "outcome": "Peygamberimizin yeme içme ve giyim kuşam konularındaki davranış ve tavsiyelerini anlayabilme",
+  "sayfa": "84–94",
+  "question": "Bir öğrenci hem yiyeceğin temizliğine hem onu sağlayan emeğe dikkat ediyor. Hangi örnek iki ölçüyü birlikte karşılar?",
+  "options": [
+   "Meyveyi yalnızca fiyatına göre seçmek",
+   "Temiz göründüğü için sahibine sormadan almak",
+   "Nasıl saklandığına bakmadan sadece parasını ödemek",
+   "Kendi kazancıyla aldığı meyveyi yıkayarak yemek"
+  ],
+  "answer": 3,
+  "explanation": "Yiyeceğin elde edilişi ve temizliği ayrı ayrı gözetilir."
+ },
+ {
+  "id": "PH5-U3-27",
+  "level": "Zor",
+  "topic": "PH.5.3.1",
+  "outcome": "Peygamberimizin temizliğe verdiği önemi müşahede edebilme",
+  "sayfa": "74–83",
+  "question": "Sınıf için yazılan hangi kural ve gerekçe birbiriyle uyumludur?",
+  "options": [
+   "Elleri temiz tutalım, kir temasla başka yerlere taşınabilir.",
+   "Dişlerimizi fırçalayalım, böylece sınıfın zemini temizlenir.",
+   "Gömleğimizi yıkayalım, böylece kötü niyet kendiliğinden gider.",
+   "Saçımızı tarayalım, böylece su kabı temiz kalır."
+  ],
+  "answer": 0,
+  "explanation": "Kitap el ve tırnaktaki kirin temas yoluyla taşınabileceğini belirtir."
+ },
+ {
+  "id": "PH5-U3-28",
+  "level": "Zor",
+  "topic": "PH.5.3.2",
+  "outcome": "Peygamberimizin yeme içme ve giyim kuşam konularındaki davranış ve tavsiyelerini anlayabilme",
+  "sayfa": "84–94",
+  "question": "Bir öğrenci tabağına gereğinden fazla yemek alıyor ve kullanmayacağı bir giysi satın alıyor. Ortak sorun nedir?",
+  "options": [
+   "Elbise ve yiyeceklerin temiz olması",
+   "İhtiyaç sınırının aşılması",
+   "İkram edilenin paylaşılması",
+   "Ürünlerin emekle kazanılması"
+  ],
+  "answer": 1,
+  "explanation": "İsraf hem beslenmede hem giyim harcamasında görülebilir."
+ },
+ {
+  "id": "PH5-U3-29",
+  "level": "Zor",
+  "topic": "PH.5.3.1",
+  "outcome": "Peygamberimizin temizliğe verdiği önemi müşahede edebilme",
+  "sayfa": "74–83",
+  "question": "Bir temizlik sergisinde üç kart var. “Tırnak bakımı”, “temiz gömlek” ve “ağaç dikmek” nasıl sınıflanır?",
+  "options": [
+   "Çevre, beden, elbise",
+   "Elbise, çevre, beden",
+   "Beden, elbise, çevre",
+   "Beden, çevre, elbise"
+  ],
+  "answer": 2,
+  "explanation": "Maddi temizliğin üç alanı örneklerin yöneldiği yere göre ayrılır."
+ },
+ {
+  "id": "PH5-U3-30",
+  "level": "Zor",
+  "topic": "PH.5.3.2",
+  "outcome": "Peygamberimizin yeme içme ve giyim kuşam konularındaki davranış ve tavsiyelerini anlayabilme",
+  "sayfa": "84–94",
+  "question": "Sad bin Ebu Vakkas’a su konusunda yapılan uyarı, bir alışveriş kararına nasıl aktarılabilir?",
+  "options": [
+   "Ucuz olan her üründen çokça almak",
+   "Kaynak bol olduğunda ölçüyü bırakmak",
+   "Alışverişi yalnız başkalarının beğenisine göre yapmak",
+   "İmkân genişken de yalnızca ihtiyaç kadar almak"
+  ],
+  "answer": 3,
+  "explanation": "Bir kaynağa kolay ulaşmak gereğinden fazla tüketmeyi haklı çıkarmaz."
+ }
+]
