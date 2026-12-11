@@ -1,0 +1,512 @@
+[
+ {
+  "id": "TDB2-U2-01",
+  "level": "Kolay",
+  "topic": "TDB 2.2.1",
+  "alt_baslik": "Temizlik İmanın Yarısıdır",
+  "outcome": "İslam’ın temizliğe verdiği önemi ayet ve hadislerle açıklar.",
+  "sayfa": "36",
+  "question": "Temizlik imanın yarısıdır hadisi hangi bağı kurar?",
+  "options": [
+   "İman ile temizlik",
+   "Zenginlik ile giyim",
+   "Yolculuk ile kazanç",
+   "Yaş ile bilgi"
+  ],
+  "answer": 0,
+  "explanation": "Hadis temizliği inançla ilişkilendirir."
+ },
+ {
+  "id": "TDB2-U2-02",
+  "level": "Kolay",
+  "topic": "TDB 2.2.2",
+  "alt_baslik": "Temizlik Çeşitleri",
+  "outcome": "Temizlik çeşitlerini sıralar.",
+  "sayfa": "38",
+  "question": "Bir çocuk yemekten önce ellerini yıkıyor. Bu hangi tür temizliğe örnektir?",
+  "options": [
+   "Hükmi",
+   "Maddi",
+   "Manevi",
+   "Hem hükmi hem manevi"
+  ],
+  "answer": 1,
+  "explanation": "Ellerin kirden arındırılması beden temizliğidir."
+ },
+ {
+  "id": "TDB2-U2-03",
+  "level": "Kolay",
+  "topic": "TDB 2.2.3",
+  "alt_baslik": "İbadete Hazırlanıyorum",
+  "outcome": "Gusül, abdest, teyemmüm ile ilgili hükümleri açıklar.",
+  "sayfa": "46",
+  "question": "Boy abdestinin diğer adı nedir?",
+  "options": [
+   "Mesh",
+   "Mest",
+   "Gusül",
+   "Hades"
+  ],
+  "answer": 2,
+  "explanation": "Gusülde ağız, burun ve bütün beden yıkanır."
+ },
+ {
+  "id": "TDB2-U2-04",
+  "level": "Kolay",
+  "topic": "TDB 2.2.4",
+  "alt_baslik": "Esmayıhüsnayı Tanıyorum",
+  "outcome": "Esmâ-i Hüsnâ’dan el-Kerim, el-Kuddûs, et-Tevvâb isimlerini tanır.",
+  "sayfa": "48",
+  "question": "Karşılıksız nimet vermek hangi güzel isimle ilişkilidir?",
+  "options": [
+   "Kuddüs",
+   "Tevvab",
+   "Esmayıhüsna",
+   "Kerim"
+  ],
+  "answer": 3,
+  "explanation": "Kerim cömertliği ve ikramı anlatır."
+ },
+ {
+  "id": "TDB2-U2-05",
+  "level": "Kolay",
+  "topic": "TDB 2.2.1",
+  "alt_baslik": "Temizlik İmanın Yarısıdır",
+  "outcome": "İslam’ın temizliğe verdiği önemi ayet ve hadislerle açıklar.",
+  "sayfa": "39",
+  "question": "Evlerin önlerini temiz tutma öğüdüne hangi davranış uygundur?",
+  "options": [
+   "Kapının önündeki çöpleri toplamak",
+   "Çöpleri komşunun kapısına bırakmak",
+   "Yalnız kendi giysisini yıkamak",
+   "Toplama işini sürekli ertelemek"
+  ],
+  "answer": 0,
+  "explanation": "Öğüt yaşadığımız çevreyi gözetmeyi gerektirir."
+ },
+ {
+  "id": "TDB2-U2-06",
+  "level": "Kolay",
+  "topic": "TDB 2.2.2",
+  "alt_baslik": "Temizlik Çeşitleri",
+  "outcome": "Temizlik çeşitlerini sıralar.",
+  "sayfa": "40",
+  "question": "İbadete engel abdestsizlik hâli hangi terimle anlatılır?",
+  "options": [
+   "Necaset",
+   "Hades",
+   "Nezafet",
+   "Misvak"
+  ],
+  "answer": 1,
+  "explanation": "Hades hükmi temizliği gerektiren hâldir."
+ },
+ {
+  "id": "TDB2-U2-07",
+  "level": "Kolay",
+  "topic": "TDB 2.2.3",
+  "alt_baslik": "İbadete Hazırlanıyorum",
+  "outcome": "Gusül, abdest, teyemmüm ile ilgili hükümleri açıklar.",
+  "sayfa": "43",
+  "question": "Abdestin farzları arasında hangi işlem vardır?",
+  "options": [
+   "Bütün bedeni yıkamak",
+   "Dişleri fırçalamak",
+   "Yüzü yıkamak",
+   "Saçı taramak"
+  ],
+  "answer": 2,
+  "explanation": "Yüzü yıkamak kitapta sayılan dört farzdan biridir."
+ },
+ {
+  "id": "TDB2-U2-08",
+  "level": "Kolay",
+  "topic": "TDB 2.2.4",
+  "alt_baslik": "Esmayıhüsnayı Tanıyorum",
+  "outcome": "Esmâ-i Hüsnâ’dan el-Kerim, el-Kuddûs, et-Tevvâb isimlerini tanır.",
+  "sayfa": "50",
+  "question": "Allah’ın eksikliklerden uzak oluşunu hangi isim bildirir?",
+  "options": [
+   "Tevvab",
+   "Kerim",
+   "Hades",
+   "Kuddüs"
+  ],
+  "answer": 3,
+  "explanation": "Kuddüs kemal ve güzellik sahibi olmayı bildirir."
+ },
+ {
+  "id": "TDB2-U2-09",
+  "level": "Kolay",
+  "topic": "TDB 2.2.1",
+  "alt_baslik": "Temizlik İmanın Yarısıdır",
+  "outcome": "İslam’ın temizliğe verdiği önemi ayet ve hadislerle açıklar.",
+  "sayfa": "36",
+  "question": "Müddessir suresinin ünitede yer alan öğüdü hangi davranışı içerir?",
+  "options": [
+   "Yolculuğu ertelemek",
+   "Sofrayı büyütmek",
+   "Elbiseyi temiz tutmak",
+   "Giysiyi sık sık yenilemek"
+  ],
+  "answer": 2,
+  "explanation": "Ayette elbise temizliği ve günahlardan uzak durma birlikte anılır."
+ },
+ {
+  "id": "TDB2-U2-10",
+  "level": "Kolay",
+  "topic": "TDB 2.2.2",
+  "alt_baslik": "Temizlik Çeşitleri",
+  "outcome": "Temizlik çeşitlerini sıralar.",
+  "sayfa": "40",
+  "question": "Kalbi kıskançlıktan arındırmak hangi temizlik çeşididir?",
+  "options": [
+   "Maddi",
+   "Hükmi",
+   "Beden temizliği",
+   "Manevi"
+  ],
+  "answer": 3,
+  "explanation": "Burada kişinin duygu ve davranışları söz konusudur."
+ },
+ {
+  "id": "TDB2-U2-11",
+  "level": "Orta",
+  "topic": "TDB 2.2.3",
+  "alt_baslik": "İbadete Hazırlanıyorum",
+  "outcome": "Gusül, abdest, teyemmüm ile ilgili hükümleri açıklar.",
+  "sayfa": "45",
+  "question": "Mest üzerine mesh kolaylığı kitaptaki hangi durumda uygulanır?",
+  "options": [
+   "Abdest alıp mest giyen kişinin sonraki abdestinde",
+   "Her ayakkabı ilk kez denenirken",
+   "Gusülde ağız yıkanırken",
+   "Teyemmüm için toprak bulunamazken"
+  ],
+  "answer": 0,
+  "explanation": "Kitap mestlerin abdest alındıktan sonra giyilmesini belirtir."
+ },
+ {
+  "id": "TDB2-U2-12",
+  "level": "Orta",
+  "topic": "TDB 2.2.4",
+  "alt_baslik": "Esmayıhüsnayı Tanıyorum",
+  "outcome": "Esmâ-i Hüsnâ’dan el-Kerim, el-Kuddûs, et-Tevvâb isimlerini tanır.",
+  "sayfa": "51",
+  "question": "Yanlışını anlayan bir öğrenci Allah’tan af diliyor. Hangi isim ona ümit verir?",
+  "options": [
+   "Kuddüs",
+   "Tevvab",
+   "Kerim",
+   "Nezafet"
+  ],
+  "answer": 1,
+  "explanation": "Tevvab tövbeleri çokça kabul edendir."
+ },
+ {
+  "id": "TDB2-U2-13",
+  "level": "Orta",
+  "topic": "TDB 2.2.1",
+  "alt_baslik": "Temizlik İmanın Yarısıdır",
+  "outcome": "İslam’ın temizliğe verdiği önemi ayet ve hadislerle açıklar.",
+  "sayfa": "38",
+  "question": "Misvakla ilgili hadis hangi alışkanlığa örnek gösterilebilir?",
+  "options": [
+   "Çevre temizliğini ertelemek",
+   "Giysileri her gün değiştirmek",
+   "Dişlerin bakımına zaman ayırmak",
+   "Abdestte başı mesh etmek"
+  ],
+  "answer": 2,
+  "explanation": "Misvak ağız ve diş temizliğinde kullanılır."
+ },
+ {
+  "id": "TDB2-U2-14",
+  "level": "Orta",
+  "topic": "TDB 2.2.2",
+  "alt_baslik": "Temizlik Çeşitleri",
+  "outcome": "Temizlik çeşitlerini sıralar.",
+  "sayfa": "38",
+  "question": "Elbisedeki dinen pis sayılan maddeyi gidermek nasıl adlandırılır?",
+  "options": [
+   "Hadesten taharet",
+   "Mest üzerine mesh",
+   "Tövbe",
+   "Necasetten taharet"
+  ],
+  "answer": 3,
+  "explanation": "Burada elbise dinen pis kabul edilen maddeden temizlenir."
+ },
+ {
+  "id": "TDB2-U2-15",
+  "level": "Orta",
+  "topic": "TDB 2.2.3",
+  "alt_baslik": "İbadete Hazırlanıyorum",
+  "outcome": "Gusül, abdest, teyemmüm ile ilgili hükümleri açıklar.",
+  "sayfa": "47",
+  "question": "Teyemmümde yüz mesh edildikten sonra hangi işlem gelir?",
+  "options": [
+   "Eller tekrar toprağa sürülür ve kollar mesh edilir.",
+   "Ayaklar suyla yıkanır.",
+   "Bütün beden mesh edilir.",
+   "Yalnız ağız çalkalanır."
+  ],
+  "answer": 0,
+  "explanation": "Yüz için yapılan ilk teması kollar için ikinci temas izler."
+ },
+ {
+  "id": "TDB2-U2-16",
+  "level": "Orta",
+  "topic": "TDB 2.2.4",
+  "alt_baslik": "Esmayıhüsnayı Tanıyorum",
+  "outcome": "Esmâ-i Hüsnâ’dan el-Kerim, el-Kuddûs, et-Tevvâb isimlerini tanır.",
+  "sayfa": "49",
+  "question": "Okul kermesinde bir öğrenci karşılık beklemeden malzemesini paylaşıyor. Bu tutum hangi isimle ilişkilendirilir?",
+  "options": [
+   "Tevvab",
+   "Kerim",
+   "Kuddüs",
+   "Taharet"
+  ],
+  "answer": 1,
+  "explanation": "Karşılık beklemeden vermek cömertliğe örnektir."
+ },
+ {
+  "id": "TDB2-U2-17",
+  "level": "Orta",
+  "topic": "TDB 2.2.1",
+  "alt_baslik": "Temizlik İmanın Yarısıdır",
+  "outcome": "İslam’ın temizliğe verdiği önemi ayet ve hadislerle açıklar.",
+  "sayfa": "43",
+  "question": "Akan nehir başında bile abdestte israftan kaçınma öğüdünün sınıftaki karşılığı hangisidir?",
+  "options": [
+   "Suyu ihtiyaca göre kullanmak",
+   "Su bolken musluğu açık bırakmak",
+   "Abdestin farzlarını azaltmak",
+   "Her durumda teyemmüm etmek"
+  ],
+  "answer": 0,
+  "explanation": "Suyun bol olması ölçülü kullanma sorumluluğunu kaldırmaz."
+ },
+ {
+  "id": "TDB2-U2-18",
+  "level": "Orta",
+  "topic": "TDB 2.2.2",
+  "alt_baslik": "Temizlik Çeşitleri",
+  "outcome": "Temizlik çeşitlerini sıralar.",
+  "sayfa": "40–42",
+  "question": "Bir arkadaşının arkasından konuştuğunu fark eden öğrenci manevi temizliğe nasıl yönelir?",
+  "options": [
+   "Yalnız giysisini değiştirir.",
+   "Pişman olur ve hatasını telafi eder.",
+   "Sadece masasını siler.",
+   "Sözü başkasına yükler."
+  ],
+  "answer": 1,
+  "explanation": "Manevi temizlik kötü davranıştan dönmeyi gerektirir."
+ },
+ {
+  "id": "TDB2-U2-19",
+  "level": "Orta",
+  "topic": "TDB 2.2.3",
+  "alt_baslik": "İbadete Hazırlanıyorum",
+  "outcome": "Gusül, abdest, teyemmüm ile ilgili hükümleri açıklar.",
+  "sayfa": "45",
+  "question": "Kitaptaki listede gülmenin abdesti bozduğu durum nasıl sınırlandırılmıştır?",
+  "options": [
+   "Derste sessizce gülümsemek",
+   "Bahçede bir arkadaşla gülmek",
+   "Namazda yanındakilerin duyacağı kadar gülmek",
+   "Namazdan sonra sevinmek"
+  ],
+  "answer": 2,
+  "explanation": "Ana liste hem namazda olmayı hem işitilme ölçüsünü belirtir."
+ },
+ {
+  "id": "TDB2-U2-20",
+  "level": "Orta",
+  "topic": "TDB 2.2.4",
+  "alt_baslik": "Esmayıhüsnayı Tanıyorum",
+  "outcome": "Esmâ-i Hüsnâ’dan el-Kerim, el-Kuddûs, et-Tevvâb isimlerini tanır.",
+  "sayfa": "50–51",
+  "question": "Kuddüs ve Tevvab isimlerini sırayla hangi ifadeler açıklar?",
+  "options": [
+   "Tövbeleri kabul etmek ve nimet vermek",
+   "Karşılıksız vermek ve eksiklikten uzak olmak",
+   "Tövbeleri kabul etmek ve eksiklikten uzak olmak",
+   "Eksiklikten uzak olmak ve tövbeleri kabul etmek"
+  ],
+  "answer": 3,
+  "explanation": "İlk isim kusurdan uzaklığı, ikinci isim tövbelerin kabulünü bildirir."
+ },
+ {
+  "id": "TDB2-U2-21",
+  "level": "Zor",
+  "topic": "TDB 2.2.1",
+  "alt_baslik": "Temizlik İmanın Yarısıdır",
+  "outcome": "İslam’ın temizliğe verdiği önemi ayet ve hadislerle açıklar.",
+  "sayfa": "36–37",
+  "question": "Bir afişte sadece temiz kıyafetli bir kişi resmedilmiş. Müddessir’deki öğüdün diğer yönünü göstermek için ne eklenebilir?",
+  "options": [
+   "Yanlış davranışından dönen bir öğrenci",
+   "Daha pahalı bir gömlek",
+   "Aynı giysinin farklı rengi",
+   "Yeni bir elbise dolabı"
+  ],
+  "answer": 0,
+  "explanation": "Ayet giysi temizliğinin yanında günahlardan uzak durmayı bildirir."
+ },
+ {
+  "id": "TDB2-U2-22",
+  "level": "Zor",
+  "topic": "TDB 2.2.2",
+  "alt_baslik": "Temizlik Çeşitleri",
+  "outcome": "Temizlik çeşitlerini sıralar.",
+  "sayfa": "38–40",
+  "question": "Öğrenci sırasını siliyor, namaz için abdest alıyor ve kıskançlığını yenmeye çalışıyor. Sıra hangisidir?",
+  "options": [
+   "Hükmi, manevi, maddi",
+   "Maddi, hükmi, manevi",
+   "Manevi, maddi, hükmi",
+   "Maddi, manevi, hükmi"
+  ],
+  "answer": 1,
+  "explanation": "Sırasıyla çevre, ibadete hazırlık ve kalbin temizliği söz konusudur."
+ },
+ {
+  "id": "TDB2-U2-23",
+  "level": "Zor",
+  "topic": "TDB 2.2.3",
+  "alt_baslik": "İbadete Hazırlanıyorum",
+  "outcome": "Gusül, abdest, teyemmüm ile ilgili hükümleri açıklar.",
+  "sayfa": "47",
+  "question": "Bir yolcu suyu görmesine rağmen hastalığı nedeniyle kullanamıyor. Hangi çıkarım kitaba uygundur?",
+  "options": [
+   "Su görünüyorsa her koşulda kullanılmalıdır.",
+   "Yalnız giysi temizliği abdest yerine geçer.",
+   "Suyu kullanma engeli teyemmüme gerekçe olabilir.",
+   "Teyemmüm sadece yolculukta yapılır."
+  ],
+  "answer": 2,
+  "explanation": "Kitap suyun bulunmasıyla kullanılabilir olmasını ayrı değerlendirir."
+ },
+ {
+  "id": "TDB2-U2-24",
+  "level": "Zor",
+  "topic": "TDB 2.2.4",
+  "alt_baslik": "Esmayıhüsnayı Tanıyorum",
+  "outcome": "Esmâ-i Hüsnâ’dan el-Kerim, el-Kuddûs, et-Tevvâb isimlerini tanır.",
+  "sayfa": "49–51",
+  "question": "Bir panoda karşılıksız ikram, kusurdan uzaklık ve tövbelerin kabulü yazılıdır. Sıralama nasıl olmalıdır?",
+  "options": [
+   "Tevvab, Kerim, Kuddüs",
+   "Kuddüs, Tevvab, Kerim",
+   "Kerim, Tevvab, Kuddüs",
+   "Kerim, Kuddüs, Tevvab"
+  ],
+  "answer": 3,
+  "explanation": "Başlıklar cömertlik, kemal ve bağışlanma anlamlarını ayırır."
+ },
+ {
+  "id": "TDB2-U2-25",
+  "level": "Zor",
+  "topic": "TDB 2.2.1",
+  "alt_baslik": "Temizlik İmanın Yarısıdır",
+  "outcome": "İslam’ın temizliğe verdiği önemi ayet ve hadislerle açıklar.",
+  "sayfa": "36–39",
+  "question": "Bir sınıf temizlik hadisini panoya yazıyor. Hangi gözlem öğüdün ortak yaşamda uygulandığını gösterir?",
+  "options": [
+   "Panonun yazılarını daha büyük basmaları",
+   "Hadisin kaç kelime olduğunu saymaları",
+   "Son dersten sonra sınıfı sonraki gruba temiz bırakmaları",
+   "Afişi başka duvara taşımaları"
+  ],
+  "answer": 2,
+  "explanation": "Ortak alanı gözetmek öğrenilen öğüdü davranışa dönüştürür."
+ },
+ {
+  "id": "TDB2-U2-26",
+  "level": "Zor",
+  "topic": "TDB 2.2.2",
+  "alt_baslik": "Temizlik Çeşitleri",
+  "outcome": "Temizlik çeşitlerini sıralar.",
+  "sayfa": "38–40",
+  "question": "Giysisinde necaset olan bir kişi abdest aldı. Hangi ihtiyaç ayrı bir işlem gerektirir?",
+  "options": [
+   "Abdestin adının değiştirilmesi",
+   "Manevi temizliğin ertelenmesi",
+   "Başın tamamının kurulanması",
+   "Giysideki pisliğin giderilmesi"
+  ],
+  "answer": 3,
+  "explanation": "Hadesten taharet elbisedeki necaseti kendiliğinden gidermez."
+ },
+ {
+  "id": "TDB2-U2-27",
+  "level": "Zor",
+  "topic": "TDB 2.2.3",
+  "alt_baslik": "İbadete Hazırlanıyorum",
+  "outcome": "Gusül, abdest, teyemmüm ile ilgili hükümleri açıklar.",
+  "sayfa": "43–47",
+  "question": "Üç listede başın dörtte birini mesh etmek, bütün bedeni yıkamak ve temiz toprakla kolları mesh etmek var. Hangi başlıklar sırasıyla uygundur?",
+  "options": [
+   "Abdest, gusül, teyemmüm",
+   "Teyemmüm, abdest, gusül",
+   "Gusül, teyemmüm, abdest",
+   "Abdest, teyemmüm, gusül"
+  ],
+  "answer": 0,
+  "explanation": "Her işlem kitapta ilgili uygulamanın farzları arasında sayılır."
+ },
+ {
+  "id": "TDB2-U2-28",
+  "level": "Zor",
+  "topic": "TDB 2.2.4",
+  "alt_baslik": "Esmayıhüsnayı Tanıyorum",
+  "outcome": "Esmâ-i Hüsnâ’dan el-Kerim, el-Kuddûs, et-Tevvâb isimlerini tanır.",
+  "sayfa": "51",
+  "question": "Bir öğrenci haksız yere suçladığı arkadaşı için Allah’tan af diliyor. Kitaptaki örneğe göre hangi adım eksiktir?",
+  "options": [
+   "Hatasını başka birine yüklemesi",
+   "Arkadaşından özür ve helallik istemesi",
+   "Konuyu arkadaşından saklaması",
+   "Aynı sözü tekrarlaması"
+  ],
+  "answer": 1,
+  "explanation": "Bir başkasının hakkı ihlal edildiğinde o kişinin hakkı da gözetilir."
+ },
+ {
+  "id": "TDB2-U2-29",
+  "level": "Zor",
+  "topic": "TDB 2.2.1",
+  "alt_baslik": "Temizlik İmanın Yarısıdır",
+  "outcome": "İslam’ın temizliğe verdiği önemi ayet ve hadislerle açıklar.",
+  "sayfa": "36–41",
+  "question": "Bir öğrenci temizliği yalnız görünen kirin giderilmesi diye açıklıyor. Hangi delil açıklamanın kapsamını genişletir?",
+  "options": [
+   "Misvakla diş bakımına ilişkin örnek",
+   "Temiz elbise giymeye ilişkin örnek",
+   "Allah’ın kalplere ve amellere baktığını bildiren hadis",
+   "Ev önünü süpürmeye ilişkin öğüt"
+  ],
+  "answer": 2,
+  "explanation": "Kalp ve amellerle ilgili hadis manevi boyutu gösterir."
+ },
+ {
+  "id": "TDB2-U2-30",
+  "level": "Zor",
+  "topic": "TDB 2.2.2",
+  "alt_baslik": "Temizlik Çeşitleri",
+  "outcome": "Temizlik çeşitlerini sıralar.",
+  "sayfa": "40–42",
+  "question": "Aynı gün bir kişi ellerini yıkıyor, guslediyor ve hatasından dönüyor. Bu eylemleri ayırırken hangi ölçü işe yarar?",
+  "options": [
+   "Hepsinde geçen süre",
+   "Yalnız kullanılan su miktarı",
+   "Hepsinin yapıldığı oda",
+   "Görünür kir, ibadete engel hâl ve kalpteki kötülük ayrımı"
+  ],
+  "answer": 3,
+  "explanation": "Sınıflandırmada temizliğin amacı ve giderilen durum dikkate alınır."
+ }
+]
