@@ -1,0 +1,512 @@
+[
+ {
+  "id": "TDB1-U3-01",
+  "level": "Kolay",
+  "topic": "TDB1.3.1",
+  "alt_baslik": "Mahremiyette Ölçümüz",
+  "outcome": "Mahremiyette ölçümüzü müşahede eder.",
+  "sayfa": "86",
+  "question": "Duygu ve davranışlarda denge hangi kavramdır?",
+  "options": [
+   "İtidal",
+   "İsraf",
+   "Ümmet",
+   "Şükür"
+  ],
+  "answer": 0,
+  "explanation": "İtidal hayatın farklı alanlarında ölçüyü korumaktır."
+ },
+ {
+  "id": "TDB1-U3-02",
+  "level": "Kolay",
+  "topic": "TDB1.3.2",
+  "alt_baslik": "Kardeşlikte Ölçümüz",
+  "outcome": "Kardeşlikte ölçümüzü idrak eder.",
+  "sayfa": "92",
+  "question": "Din kardeşliğinin temeli nedir?",
+  "options": [
+   "Aynı dili konuşmak",
+   "İman bağı",
+   "Aynı şehirde yaşamak",
+   "Akraba olmak"
+  ],
+  "answer": 1,
+  "explanation": "Müslümanlar ortak inançla birbirlerine bağlanır."
+ },
+ {
+  "id": "TDB1-U3-03",
+  "level": "Kolay",
+  "topic": "TDB1.3.3",
+  "alt_baslik": "Tasarrufta Ölçümüz",
+  "outcome": "Tasarrufta ölçümüzle ilgili Kur’an-ı Kerim meallerine başvurur.",
+  "sayfa": "102",
+  "question": "Nimetleri gereksiz yere tüketmeye ne denir?",
+  "options": [
+   "Kanaat",
+   "Tasarruf",
+   "İsraf",
+   "Şükür"
+  ],
+  "answer": 2,
+  "explanation": "İsrafta kullanım ihtiyacı aşar."
+ },
+ {
+  "id": "TDB1-U3-04",
+  "level": "Kolay",
+  "topic": "TDB1.3.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim",
+  "outcome": "Allah’ın güzel isimlerini (Hafiz, Vedud, Kerim) ayırt eder.",
+  "sayfa": "107",
+  "question": "Koruyup gözetme hangi ismin anlamıdır?",
+  "options": [
+   "Vedud",
+   "Kerim",
+   "Ümmet",
+   "Hafiz"
+  ],
+  "answer": 3,
+  "explanation": "Hafiz ismi varlıkların Allah’ın gözetiminde olduğunu bildirir."
+ },
+ {
+  "id": "TDB1-U3-05",
+  "level": "Kolay",
+  "topic": "TDB1.3.1",
+  "alt_baslik": "Mahremiyette Ölçümüz",
+  "outcome": "Mahremiyette ölçümüzü müşahede eder.",
+  "sayfa": "88",
+  "question": "Kitapta beden mahremiyeti hangi kavramla açıklanır?",
+  "options": [
+   "Tesettür",
+   "Kanaat",
+   "Ümmet",
+   "İnfak"
+  ],
+  "answer": 0,
+  "explanation": "Kitap beden mahremiyetini tesettürle ilişkilendirir."
+ },
+ {
+  "id": "TDB1-U3-06",
+  "level": "Kolay",
+  "topic": "TDB1.3.2",
+  "alt_baslik": "Kardeşlikte Ölçümüz",
+  "outcome": "Kardeşlikte ölçümüzü idrak eder.",
+  "sayfa": "94",
+  "question": "Hicret eden Müslümanlara Medine’de yardım edenlere ne denir?",
+  "options": [
+   "Muhacir",
+   "Ensar",
+   "Yolcu",
+   "Misafir"
+  ],
+  "answer": 1,
+  "explanation": "Ensar yardım eden Medineli Müslümanlardır."
+ },
+ {
+  "id": "TDB1-U3-07",
+  "level": "Kolay",
+  "topic": "TDB1.3.3",
+  "alt_baslik": "Tasarrufta Ölçümüz",
+  "outcome": "Tasarrufta ölçümüzle ilgili Kur’an-ı Kerim meallerine başvurur.",
+  "sayfa": "102",
+  "question": "Kişinin elindekiyle yetinmesi hangi kavramdır?",
+  "options": [
+   "İsraf",
+   "Cimrilik",
+   "Kanaat",
+   "Hicret"
+  ],
+  "answer": 2,
+  "explanation": "Kanaat ihtiyaç dışında aşırıya kaçmamayı içerir."
+ },
+ {
+  "id": "TDB1-U3-08",
+  "level": "Kolay",
+  "topic": "TDB1.3.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim",
+  "outcome": "Allah’ın güzel isimlerini (Hafiz, Vedud, Kerim) ayırt eder.",
+  "sayfa": "108",
+  "question": "Salih kullarını çok seven anlamındaki isim hangisidir?",
+  "options": [
+   "Hafiz",
+   "Kerim",
+   "Ensar",
+   "Vedud"
+  ],
+  "answer": 3,
+  "explanation": "Vedud isminde sevgi öne çıkar."
+ },
+ {
+  "id": "TDB1-U3-09",
+  "level": "Kolay",
+  "topic": "TDB1.3.1",
+  "alt_baslik": "Mahremiyette Ölçümüz",
+  "outcome": "Mahremiyette ölçümüzü müşahede eder.",
+  "sayfa": "89",
+  "question": "Odaya girmeden önce izin istemek hangi alanla ilgilidir?",
+  "options": [
+   "Tasarruf",
+   "Din kardeşliği",
+   "Mekân mahremiyeti",
+   "Şükür"
+  ],
+  "answer": 2,
+  "explanation": "Odaya girmek için izin istemek özel alana saygıdır."
+ },
+ {
+  "id": "TDB1-U3-10",
+  "level": "Kolay",
+  "topic": "TDB1.3.2",
+  "alt_baslik": "Kardeşlikte Ölçümüz",
+  "outcome": "Kardeşlikte ölçümüzü idrak eder.",
+  "sayfa": "94",
+  "question": "Mekke’den Medine’ye hicret eden Müslümanlara ne denir?",
+  "options": [
+   "Ensar",
+   "Ev sahibi",
+   "Hakem",
+   "Muhacir"
+  ],
+  "answer": 3,
+  "explanation": "Muhacir göç eden kişidir."
+ },
+ {
+  "id": "TDB1-U3-11",
+  "level": "Orta",
+  "topic": "TDB1.3.3",
+  "alt_baslik": "Tasarrufta Ölçümüz",
+  "outcome": "Tasarrufta ölçümüzle ilgili Kur’an-ı Kerim meallerine başvurur.",
+  "sayfa": "105",
+  "question": "Furkan 67’de harcamada önerilen tutum hangisidir?",
+  "options": [
+   "İsrafla cimrilik arasında denge",
+   "Her indirimde alışveriş",
+   "Bütün harcamalardan kaçınma",
+   "Elde olanı hemen tüketme"
+  ],
+  "answer": 0,
+  "explanation": "Ayette iki uç arasında ölçülü harcama anlatılır."
+ },
+ {
+  "id": "TDB1-U3-12",
+  "level": "Orta",
+  "topic": "TDB1.3.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim",
+  "outcome": "Allah’ın güzel isimlerini (Hafiz, Vedud, Kerim) ayırt eder.",
+  "sayfa": "108",
+  "question": "Bahçeden toplanan bol meyveyi Allah’ın ikramı olarak düşünen biri hangi ismi hatırlar?",
+  "options": [
+   "Hafiz",
+   "Kerim",
+   "Vedud",
+   "İtidal"
+  ],
+  "answer": 1,
+  "explanation": "Örneğin ayırıcı ipucu nimetlerin bolca verilmesidir."
+ },
+ {
+  "id": "TDB1-U3-13",
+  "level": "Orta",
+  "topic": "TDB1.3.1",
+  "alt_baslik": "Mahremiyette Ölçümüz",
+  "outcome": "Mahremiyette ölçümüzü müşahede eder.",
+  "sayfa": "89",
+  "question": "Bir arkadaşının özel bilgisini saklamak hangi mahremiyet alanına girer?",
+  "options": [
+   "Mekân",
+   "Beden",
+   "Bilgi",
+   "Giyim"
+  ],
+  "answer": 2,
+  "explanation": "Başkalarının özel hayatına ait bilgiler korunur."
+ },
+ {
+  "id": "TDB1-U3-14",
+  "level": "Orta",
+  "topic": "TDB1.3.2",
+  "alt_baslik": "Kardeşlikte Ölçümüz",
+  "outcome": "Kardeşlikte ölçümüzü idrak eder.",
+  "sayfa": "97",
+  "question": "Arkadaşının sana selam vermediğini düşündün. İlk adımın hangisi olmalı?",
+  "options": [
+   "Niyetini tahmin edip küsmek",
+   "Arkadaş grubunu taraf seçmeye çağırmak",
+   "Açıklamasını beklemeden suçlamak",
+   "Sakince konuşup onu dinlemek"
+  ],
+  "answer": 3,
+  "explanation": "Konuşma yanlış anlamayı giderebilir."
+ },
+ {
+  "id": "TDB1-U3-15",
+  "level": "Orta",
+  "topic": "TDB1.3.3",
+  "alt_baslik": "Tasarrufta Ölçümüz",
+  "outcome": "Tasarrufta ölçümüzle ilgili Kur’an-ı Kerim meallerine başvurur.",
+  "sayfa": "106",
+  "question": "Evinde üç boş defter olan öğrencinin alışverişinde hangi soru ölçü sağlar?",
+  "options": [
+   "Yeni deftere ihtiyacım var mı?",
+   "En parlak kapak hangisi?",
+   "Arkadaşlarım hangi rengi seviyor?",
+   "En pahalı ürün hangisi?"
+  ],
+  "answer": 0,
+  "explanation": "Önce ihtiyaç ile istek ayrılır."
+ },
+ {
+  "id": "TDB1-U3-16",
+  "level": "Orta",
+  "topic": "TDB1.3.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim",
+  "outcome": "Allah’ın güzel isimlerini (Hafiz, Vedud, Kerim) ayırt eder.",
+  "sayfa": "111",
+  "question": "Bir öğrenci emanet aldığı eşyayı özenle koruyor. Kitap bu sorumlulukla hangi ismi ilişkilendirir?",
+  "options": [
+   "Vedud",
+   "Hafiz",
+   "Kerim",
+   "Kanaat"
+  ],
+  "answer": 1,
+  "explanation": "Koruyup gözetme bilinci emanete özenle yaklaşmaya yöneltir."
+ },
+ {
+  "id": "TDB1-U3-17",
+  "level": "Orta",
+  "topic": "TDB1.3.1",
+  "alt_baslik": "Mahremiyette Ölçümüz",
+  "outcome": "Mahremiyette ölçümüzü müşahede eder.",
+  "sayfa": "88",
+  "question": "Üç kez izin istediği hâlde yanıt alamayan ziyaretçinin yapacağı nedir?",
+  "options": [
+   "Geri dönmek",
+   "İçeri girip bakmak",
+   "Pencereden seslenmek için içeri bakmak",
+   "Kapıyı ısrarla zorlamak"
+  ],
+  "answer": 0,
+  "explanation": "Kitaptaki hadis izin verilmediğinde geri dönmeyi öğütler."
+ },
+ {
+  "id": "TDB1-U3-18",
+  "level": "Orta",
+  "topic": "TDB1.3.2",
+  "alt_baslik": "Kardeşlikte Ölçümüz",
+  "outcome": "Kardeşlikte ölçümüzü idrak eder.",
+  "sayfa": "98",
+  "question": "Farklı dilleri konuşan Müslümanları bir toplulukta buluşturan kavram nedir?",
+  "options": [
+   "Akrabalık",
+   "Ümmet",
+   "Komşuluk",
+   "Hemşehrilik"
+  ],
+  "answer": 1,
+  "explanation": "Ümmet ortak inanç etrafında oluşur."
+ },
+ {
+  "id": "TDB1-U3-19",
+  "level": "Orta",
+  "topic": "TDB1.3.3",
+  "alt_baslik": "Tasarrufta Ölçümüz",
+  "outcome": "Tasarrufta ölçümüzle ilgili Kur’an-ı Kerim meallerine başvurur.",
+  "sayfa": "102",
+  "question": "Okul musluğunun açık bırakılması neden herkesi ilgilendirir?",
+  "options": [
+   "Suyun değeri yalnız evde anlaşılır",
+   "Su yalnız kullananın malıdır",
+   "Ortak kaynağın boşa harcanması başkalarının hakkını etkiler",
+   "Suyun her zaman yedeği vardır"
+  ],
+  "answer": 2,
+  "explanation": "Ortak kaynaklarda herkesin hakkı vardır."
+ },
+ {
+  "id": "TDB1-U3-20",
+  "level": "Orta",
+  "topic": "TDB1.3.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim",
+  "outcome": "Allah’ın güzel isimlerini (Hafiz, Vedud, Kerim) ayırt eder.",
+  "sayfa": "107–113",
+  "question": "Sevgiyle ilgili bir panoya hangi meal en doğrudan uygundur?",
+  "options": [
+   "... Rabbim her şeyi koruyup gözetendir.",
+   "... Eğer şükrederseniz elbette size nimetimi artırırım...",
+   "Hiçbir kimse yoktur ki, üzerinde koruyucu bulunmasın.",
+   "O, çok bağışlayandır, çok sevendir."
+  ],
+  "answer": 3,
+  "explanation": "Buruc 14 Allah’ın sevgisini doğrudan ifade eder."
+ },
+ {
+  "id": "TDB1-U3-21",
+  "level": "Zor",
+  "topic": "TDB1.3.1",
+  "alt_baslik": "Mahremiyette Ölçümüz",
+  "outcome": "Mahremiyette ölçümüzü müşahede eder.",
+  "sayfa": "89",
+  "question": "Kapıyı çalmak ve bir sırrı saklamak sırasıyla hangi alanları korur?",
+  "options": [
+   "Mekân ve bilgi",
+   "Bilgi ve beden",
+   "Beden ve mekân",
+   "Mekân ve beden"
+  ],
+  "answer": 0,
+  "explanation": "İlk davranış odaya girişle, ikincisi özel bilgilerle ilgilidir."
+ },
+ {
+  "id": "TDB1-U3-22",
+  "level": "Zor",
+  "topic": "TDB1.3.2",
+  "alt_baslik": "Kardeşlikte Ölçümüz",
+  "outcome": "Kardeşlikte ölçümüzü idrak eder.",
+  "sayfa": "97",
+  "question": "Hakem kendi arkadaşının kuralı çiğnediğini görüyor. Hangi karar kardeşlikte adaleti gözetir?",
+  "options": [
+   "Arkadaşına ayrı kural tanımak",
+   "İki tarafı dinleyip aynı kuralı uygulamak",
+   "İtiraz edenleri susturmak",
+   "Arkadaşının hatasını gizlemek"
+  ],
+  "answer": 1,
+  "explanation": "Yakınlık haklının hakkını değiştirmez."
+ },
+ {
+  "id": "TDB1-U3-23",
+  "level": "Zor",
+  "topic": "TDB1.3.3",
+  "alt_baslik": "Tasarrufta Ölçümüz",
+  "outcome": "Tasarrufta ölçümüzle ilgili Kur’an-ı Kerim meallerine başvurur.",
+  "sayfa": "118",
+  "question": "İsra 29 ile Furkan 67’nin ortak mesajını hangi karar örnekler?",
+  "options": [
+   "Her yardımı yarına bırakmak",
+   "Listeye bakmadan satın almak",
+   "İhtiyaca yetecek kadar harcayıp paylaşmaya pay ayırmak",
+   "Bir günlük ihtiyaca bütün bütçeyi ayırmak"
+  ],
+  "answer": 2,
+  "explanation": "Her iki mealde de harcamanın ölçüsü gözetilir."
+ },
+ {
+  "id": "TDB1-U3-24",
+  "level": "Zor",
+  "topic": "TDB1.3.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim",
+  "outcome": "Allah’ın güzel isimlerini (Hafiz, Vedud, Kerim) ayırt eder.",
+  "sayfa": "108–111",
+  "question": "Korunan çekirdek, yavrusuna sevgi gösteren kuş ve bol ürün hangi sırayla yorumlanabilir?",
+  "options": [
+   "Kerim, Hafiz, Vedud",
+   "Vedud, Kerim, Hafiz",
+   "Hafiz, Kerim, Vedud",
+   "Hafiz, Vedud, Kerim"
+  ],
+  "answer": 3,
+  "explanation": "Vurgular sırasıyla korunma, sevgi ve ikramdır."
+ },
+ {
+  "id": "TDB1-U3-25",
+  "level": "Zor",
+  "topic": "TDB1.3.1",
+  "alt_baslik": "Mahremiyette Ölçümüz",
+  "outcome": "Mahremiyette ölçümüzü müşahede eder.",
+  "sayfa": "90–91",
+  "question": "Mahremiyet gözlemi yapan grup hangi yöntemi kullanmalı?",
+  "options": [
+   "Bir günlüğü okuyup sahibini tanıtmak",
+   "Gizli konuşmayı kaydetmek",
+   "İzin isteme davranışını kişisel bilgileri açıklamadan anlatmak",
+   "Aile sırlarını sınıfta sıralamak"
+  ],
+  "answer": 2,
+  "explanation": "Gözlem yapılırken de özel hayat korunur."
+ },
+ {
+  "id": "TDB1-U3-26",
+  "level": "Zor",
+  "topic": "TDB1.3.2",
+  "alt_baslik": "Kardeşlikte Ölçümüz",
+  "outcome": "Kardeşlikte ölçümüzü idrak eder.",
+  "sayfa": "94–95",
+  "question": "Ensarın muhacirlere yardımı ile Evs ve Hazrec’in barışması hangi ortak sonucu gösterir?",
+  "options": [
+   "Kardeşlik yalnız göçle başlar",
+   "Paylaşma yalnız akrabalar arasındadır",
+   "Anlaşmazlık bağın sonudur",
+   "Kardeşlik yardımlaşmayı ve uzlaşmayı güçlendirir"
+  ],
+  "answer": 3,
+  "explanation": "Bir olay dayanışmayı, diğeri kırgınlıkların giderilmesini örnekler."
+ },
+ {
+  "id": "TDB1-U3-27",
+  "level": "Zor",
+  "topic": "TDB1.3.3",
+  "alt_baslik": "Tasarrufta Ölçümüz",
+  "outcome": "Tasarrufta ölçümüzle ilgili Kur’an-ı Kerim meallerine başvurur.",
+  "sayfa": "104–105",
+  "question": "Furkan 67’yi inceleyen ekip hangi çalışmayla meali günlük yaşama aktarır?",
+  "options": [
+   "Alışveriş listesinde ihtiyaç ve isteği ayırıp seçimlerini gerekçelendirmek",
+   "Yalnız ayet numarasını ezberlemek",
+   "En pahalı alışverişi ödüllendirmek",
+   "Her türlü harcamayı yanlış saymak"
+  ],
+  "answer": 0,
+  "explanation": "Mealdeki denge ilkesi bir harcama kararına uygulanır."
+ },
+ {
+  "id": "TDB1-U3-28",
+  "level": "Zor",
+  "topic": "TDB1.3.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim",
+  "outcome": "Allah’ın güzel isimlerini (Hafiz, Vedud, Kerim) ayırt eder.",
+  "sayfa": "113",
+  "question": "Tarık 4’teki koruyucu vurgusu ile Buruc 14’teki sevgi vurgusu hangi iki isme götürür?",
+  "options": [
+   "Kerim ve Vedud",
+   "Hafiz ve Vedud",
+   "Vedud ve Hafiz",
+   "Hafiz ve Kerim"
+  ],
+  "answer": 1,
+  "explanation": "İlk ayette korunma, ikincisinde sevgi belirleyicidir."
+ },
+ {
+  "id": "TDB1-U3-29",
+  "level": "Zor",
+  "topic": "TDB1.3.1",
+  "alt_baslik": "Mahremiyette Ölçümüz",
+  "outcome": "Mahremiyette ölçümüzü müşahede eder.",
+  "sayfa": "88–89",
+  "question": "Bir öğrenci aile içinde de kapı çalındığını gözlemledi. Hangi sonuca ulaşabilir?",
+  "options": [
+   "İzin yalnız misafir için gereklidir",
+   "Ailede kişisel alan bulunmaz",
+   "Özel alanlara saygı aile içindeki güveni güçlendirir",
+   "İzin istemek bağı zayıflatır"
+  ],
+  "answer": 2,
+  "explanation": "Aile fertlerinin sınırlara özeni güven duygusunu geliştirir."
+ },
+ {
+  "id": "TDB1-U3-30",
+  "level": "Zor",
+  "topic": "TDB1.3.2",
+  "alt_baslik": "Kardeşlikte Ölçümüz",
+  "outcome": "Kardeşlikte ölçümüzü idrak eder.",
+  "sayfa": "96–99",
+  "question": "Bir ekip küs arkadaşları barıştırıyor, sonra uzaktaki ihtiyaç sahipleri için yardım topluyor. İki çalışmayı ne birleştirir?",
+  "options": [
+   "Yalnız kendi grubunu koruma",
+   "Yardımı akrabalıkla sınırlama",
+   "Anlaşmazlıkları görmezden gelme",
+   "Kardeşlik sorumluluğunu davranışa dönüştürme"
+  ],
+  "answer": 3,
+  "explanation": "Barışa ve dayanışmaya katkı iman bağını yaşatır."
+ }
+]
