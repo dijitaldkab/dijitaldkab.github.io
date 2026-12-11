@@ -1,0 +1,512 @@
+[
+ {
+  "id": "TDB2-U3-01",
+  "level": "Kolay",
+  "topic": "TDB 2.3.1",
+  "alt_baslik": "Namazla İlgili Hükümler",
+  "outcome": "Namazla ilgili hükümleri açıklar.",
+  "sayfa": "56",
+  "question": "Namaz vaktinin girdiğini kontrol eden kişi hangi hazırlık şartını gözetir?",
+  "options": [
+   "Vakit",
+   "Kıyam",
+   "Rükû",
+   "Kıraat"
+  ],
+  "answer": 0,
+  "explanation": "Namaz kendi vakti içinde kılınır."
+ },
+ {
+  "id": "TDB2-U3-02",
+  "level": "Kolay",
+  "topic": "TDB 2.3.1",
+  "alt_baslik": "Namazla İlgili Hükümler",
+  "outcome": "Namazla ilgili hükümleri açıklar.",
+  "sayfa": "57",
+  "question": "Kıyamda Kur’an’dan ayet okumaya ne ad verilir?",
+  "options": [
+   "Niyet",
+   "Kıraat",
+   "Secde",
+   "Setriavret"
+  ],
+  "answer": 1,
+  "explanation": "Kıraat ayakta Kur’an okumaktır."
+ },
+ {
+  "id": "TDB2-U3-03",
+  "level": "Kolay",
+  "topic": "TDB 2.3.2",
+  "alt_baslik": "Sehiv ve Tilavet Secdesi",
+  "outcome": "Sehiv ve tilavet secdesiyle ilgili hükümleri söyler.",
+  "sayfa": "59",
+  "question": "Sehiv secdesi kaç secdeden oluşur?",
+  "options": [
+   "Bir",
+   "Üç",
+   "İki",
+   "Dört"
+  ],
+  "answer": 2,
+  "explanation": "Yanılmanın telafisi için iki secde yapılır."
+ },
+ {
+  "id": "TDB2-U3-04",
+  "level": "Kolay",
+  "topic": "TDB 2.3.2",
+  "alt_baslik": "Sehiv ve Tilavet Secdesi",
+  "outcome": "Sehiv ve tilavet secdesiyle ilgili hükümleri söyler.",
+  "sayfa": "59",
+  "question": "Tilavet secdesi hangi olayla ilgilidir?",
+  "options": [
+   "Ezanı işitmek",
+   "Hutbeyi dinlemek",
+   "Namaz vaktini öğrenmek",
+   "Secde ayetini işitmek"
+  ],
+  "answer": 3,
+  "explanation": "Secde ayetini okuyan veya işiten tilavet secdesi yapar."
+ },
+ {
+  "id": "TDB2-U3-05",
+  "level": "Kolay",
+  "topic": "TDB 2.3.3",
+  "alt_baslik": "Namazda Okunan Dua ve Tesbihler",
+  "outcome": "Namazda okunan dua ve tesbihleri doğru olarak telaffuz eder.",
+  "sayfa": "61",
+  "question": "İftitah tekbirinden sonra hangi dua okunur?",
+  "options": [
+   "Sübhaneke",
+   "Tahiyyat",
+   "Kunut",
+   "Rabbena"
+  ],
+  "answer": 0,
+  "explanation": "Sübhaneke namazın başlangıcında okunur."
+ },
+ {
+  "id": "TDB2-U3-06",
+  "level": "Kolay",
+  "topic": "TDB 2.3.3",
+  "alt_baslik": "Namazda Okunan Dua ve Tesbihler",
+  "outcome": "Namazda okunan dua ve tesbihleri doğru olarak telaffuz eder.",
+  "sayfa": "64",
+  "question": "“Allahüekber” ifadesinin kitaptaki anlamı hangisidir?",
+  "options": [
+   "Hamd Allah’adır.",
+   "Allah en büyüktür.",
+   "Rabbimiz hamd senin içindir.",
+   "Allah kendisine hamdedeni işitir."
+  ],
+  "answer": 1,
+  "explanation": "Bu söz tekbirdir."
+ },
+ {
+  "id": "TDB2-U3-07",
+  "level": "Kolay",
+  "topic": "TDB 2.3.4",
+  "alt_baslik": "Allah’ın Evleri: Mescitler",
+  "outcome": "Mescitlerin özellik ve fonksiyonlarını yorumlar.",
+  "sayfa": "67",
+  "question": "Hutbe okumak için nereye çıkılır?",
+  "options": [
+   "Mihrap",
+   "Şadırvan",
+   "Minber",
+   "Şerefe"
+  ],
+  "answer": 2,
+  "explanation": "Minber cuma ve bayram hutbelerinin okunduğu merdivenli yerdir."
+ },
+ {
+  "id": "TDB2-U3-08",
+  "level": "Kolay",
+  "topic": "TDB 2.3.4",
+  "alt_baslik": "Allah’ın Evleri: Mescitler",
+  "outcome": "Mescitlerin özellik ve fonksiyonlarını yorumlar.",
+  "sayfa": "69",
+  "question": "Suffe hangi mescitteydi?",
+  "options": [
+   "Mescid-i Aksâ",
+   "Mescid-i Haram",
+   "Emeviyye Camii",
+   "Mescid-i Nebi"
+  ],
+  "answer": 3,
+  "explanation": "Medine’deki mescidin bu bölümü eğitime ayrılmıştı."
+ },
+ {
+  "id": "TDB2-U3-09",
+  "level": "Kolay",
+  "topic": "TDB 2.3.5",
+  "alt_baslik": "Esmayıhüsnayı Tanıyorum",
+  "outcome": "Esmâ-i Hüsnâ’dan er-Rab, el-Mucîb, el-Ğafûr, el-Câmi’ isimlerini tanır.",
+  "sayfa": "75",
+  "question": "Dua ve dileklere karşılık veren anlamındaki isim hangisidir?",
+  "options": [
+   "Gafur",
+   "Câmi",
+   "Mucib",
+   "Rab"
+  ],
+  "answer": 2,
+  "explanation": "Mucib ismi Allah’ın dualara karşılık vermesini bildirir."
+ },
+ {
+  "id": "TDB2-U3-10",
+  "level": "Kolay",
+  "topic": "TDB 2.3.5",
+  "alt_baslik": "Esmayıhüsnayı Tanıyorum",
+  "outcome": "Esmâ-i Hüsnâ’dan er-Rab, el-Mucîb, el-Ğafûr, el-Câmi’ isimlerini tanır.",
+  "sayfa": "77",
+  "question": "Toplamak ve bir araya getirmek hangi isimle ilişkilidir?",
+  "options": [
+   "Mucib",
+   "Rab",
+   "Gafur",
+   "Câmi"
+  ],
+  "answer": 3,
+  "explanation": "Câmi varlıkları bir arada tutan anlamına gelir."
+ },
+ {
+  "id": "TDB2-U3-11",
+  "level": "Orta",
+  "topic": "TDB 2.3.1",
+  "alt_baslik": "Namazla İlgili Hükümler",
+  "outcome": "Namazla ilgili hükümleri açıklar.",
+  "sayfa": "57",
+  "question": "Rükûdan önce kıraat yapmaya dikkat eden öğrenci hangi vacibi gözetiyor?",
+  "options": [
+   "Rükünleri sırasıyla yapmak",
+   "Vaktin girişini beklemek",
+   "Kıbleye dönmek",
+   "Namaza niyet etmek"
+  ],
+  "answer": 0,
+  "explanation": "Rükünlerin sırasını korumak vacipler arasında sayılır."
+ },
+ {
+  "id": "TDB2-U3-12",
+  "level": "Orta",
+  "topic": "TDB 2.3.1",
+  "alt_baslik": "Namazla İlgili Hükümler",
+  "outcome": "Namazla ilgili hükümleri açıklar.",
+  "sayfa": "58",
+  "question": "Namazdaki bir öğrenciye arkadaşı seslendi. Hangisi namazı bozar?",
+  "options": [
+   "Kıraate devam etmesi",
+   "Sözle karşılık vermesi",
+   "Secdeye varması",
+   "Son oturuşa geçmesi"
+  ],
+  "answer": 1,
+  "explanation": "Namazda konuşmak namazı bozan durumlardandır."
+ },
+ {
+  "id": "TDB2-U3-13",
+  "level": "Orta",
+  "topic": "TDB 2.3.2",
+  "alt_baslik": "Sehiv ve Tilavet Secdesi",
+  "outcome": "Sehiv ve tilavet secdesiyle ilgili hükümleri söyler.",
+  "sayfa": "59",
+  "question": "Yanılarak rükûyu iki kez yapan kişi için hangi uygulama belirtilir?",
+  "options": [
+   "Tilavet secdesi",
+   "Kunut duası",
+   "Sehiv secdesi",
+   "Yeniden abdest"
+  ],
+  "answer": 2,
+  "explanation": "Bir farzın fazla yapılması kitaptaki sehiv örneklerindendir."
+ },
+ {
+  "id": "TDB2-U3-14",
+  "level": "Orta",
+  "topic": "TDB 2.3.2",
+  "alt_baslik": "Sehiv ve Tilavet Secdesi",
+  "outcome": "Sehiv ve tilavet secdesiyle ilgili hükümleri söyler.",
+  "sayfa": "59–60",
+  "question": "Tilavet secdesine hazırlanan kişi hangi şartı yerine getirir?",
+  "options": [
+   "Cuma vaktini bekler.",
+   "Minbere çıkar.",
+   "Cemaat toplanmasını bekler.",
+   "Kıbleye yönelir."
+  ],
+  "answer": 3,
+  "explanation": "Niyetle kıbleye dönülür."
+ },
+ {
+  "id": "TDB2-U3-15",
+  "level": "Orta",
+  "topic": "TDB 2.3.3",
+  "alt_baslik": "Namazda Okunan Dua ve Tesbihler",
+  "outcome": "Namazda okunan dua ve tesbihleri doğru olarak telaffuz eder.",
+  "sayfa": "62",
+  "question": "Son oturuşta Salavat dualarından sonra hangi dualar okunur?",
+  "options": [
+   "Rabbena",
+   "Kunut",
+   "Sübhaneke",
+   "Tahiyyat"
+  ],
+  "answer": 0,
+  "explanation": "Kitaptaki sıra Tahiyyat, Salavat ve Rabbena şeklindedir."
+ },
+ {
+  "id": "TDB2-U3-16",
+  "level": "Orta",
+  "topic": "TDB 2.3.3",
+  "alt_baslik": "Namazda Okunan Dua ve Tesbihler",
+  "outcome": "Namazda okunan dua ve tesbihleri doğru olarak telaffuz eder.",
+  "sayfa": "63",
+  "question": "Kunut dualarının vitirdeki yeri hangisidir?",
+  "options": [
+   "İkinci rekâtta secdeden sonra",
+   "Üçüncü rekâtta kıraat ve tekbirden sonra",
+   "İlk rekâtta iftitah tekbirinden önce",
+   "Son oturuşta selamdan sonra"
+  ],
+  "answer": 1,
+  "explanation": "Kunut duaları rükûya eğilmeden önce okunur."
+ },
+ {
+  "id": "TDB2-U3-17",
+  "level": "Orta",
+  "topic": "TDB 2.3.4",
+  "alt_baslik": "Allah’ın Evleri: Mescitler",
+  "outcome": "Mescitlerin özellik ve fonksiyonlarını yorumlar.",
+  "sayfa": "66–68",
+  "question": "Namazdan sonra mahalledeki hastanın ihtiyaçları konuşuluyor. Mescidin hangi yönü öne çıkar?",
+  "options": [
+   "Toplumsal dayanışma",
+   "Kıbleyi gösterme",
+   "Ezanı duyurma",
+   "Şehri süsleme"
+  ],
+  "answer": 0,
+  "explanation": "Komşunun durumunu öğrenmek yardımlaşmayı mümkün kılar."
+ },
+ {
+  "id": "TDB2-U3-18",
+  "level": "Orta",
+  "topic": "TDB 2.3.4",
+  "alt_baslik": "Allah’ın Evleri: Mescitler",
+  "outcome": "Mescitlerin özellik ve fonksiyonlarını yorumlar.",
+  "sayfa": "72",
+  "question": "Bir caminin selatin camisi sayılmasını hangi bilgi açıklar?",
+  "options": [
+   "Yalnız cuma günleri açılması",
+   "Yaptıranın hanedandan olması ve kendi imkânlarını kullanması",
+   "Her yıl balçıkla sıvanması",
+   "Şehrin en eski yapısı olması"
+  ],
+  "answer": 1,
+  "explanation": "Adlandırma camiyi yaptıranlarla ilgilidir."
+ },
+ {
+  "id": "TDB2-U3-19",
+  "level": "Orta",
+  "topic": "TDB 2.3.5",
+  "alt_baslik": "Esmayıhüsnayı Tanıyorum",
+  "outcome": "Esmâ-i Hüsnâ’dan er-Rab, el-Mucîb, el-Ğafûr, el-Câmi’ isimlerini tanır.",
+  "sayfa": "75",
+  "question": "Bir çocuk tohumun düzen içinde ağaca dönüşmesini düşünüyor. Kitap bu örneği hangi isimle ilişkilendirir?",
+  "options": [
+   "Câmi",
+   "Gafur",
+   "Rab",
+   "Mucib"
+  ],
+  "answer": 2,
+  "explanation": "Rab terbiye eden ve gözetip koruyandır."
+ },
+ {
+  "id": "TDB2-U3-20",
+  "level": "Orta",
+  "topic": "TDB 2.3.5",
+  "alt_baslik": "Esmayıhüsnayı Tanıyorum",
+  "outcome": "Esmâ-i Hüsnâ’dan er-Rab, el-Mucîb, el-Ğafûr, el-Câmi’ isimlerini tanır.",
+  "sayfa": "77",
+  "question": "Birinin kusurunu yaymamak hangi ismin anlamıyla ilişkilendirilir?",
+  "options": [
+   "Rab",
+   "Câmi",
+   "Mucib",
+   "Gafur"
+  ],
+  "answer": 3,
+  "explanation": "Gafur kusurları örten ve bağışlayandır."
+ },
+ {
+  "id": "TDB2-U3-21",
+  "level": "Zor",
+  "topic": "TDB 2.3.1",
+  "alt_baslik": "Namazla İlgili Hükümler",
+  "outcome": "Namazla ilgili hükümleri açıklar.",
+  "sayfa": "56–57",
+  "question": "Ece kıbleye yönelme, ayakta durma ve ayet okuma kartlarını ayırıyor. Sırasıyla hangi başlıkları seçmeli?",
+  "options": [
+   "Hazırlık, rükün, rükün",
+   "Rükün, hazırlık, rükün",
+   "Hazırlık, hazırlık, rükün",
+   "Rükün, rükün, hazırlık"
+  ],
+  "answer": 0,
+  "explanation": "Kıbleye yönelme dış farzdır. Kıyam ve kıraat namazın içindeki farzlardır."
+ },
+ {
+  "id": "TDB2-U3-22",
+  "level": "Zor",
+  "topic": "TDB 2.3.1",
+  "alt_baslik": "Namazla İlgili Hükümler",
+  "outcome": "Namazla ilgili hükümleri açıklar.",
+  "sayfa": "57–59",
+  "question": "Aynı vacibi iki kişiden biri kasten, diğeri unutarak terk ediyor. Kitapta sonuçlar sırasıyla nasıl verilir?",
+  "options": [
+   "Sehiv secdesi ve yeniden kılma",
+   "Yeniden kılma ve sehiv secdesi",
+   "Her ikisinde tilavet secdesi",
+   "Her ikisinde yalnız selam"
+  ],
+  "answer": 1,
+  "explanation": "Vacibin kasten terkiyle unutulması farklı değerlendirilir."
+ },
+ {
+  "id": "TDB2-U3-23",
+  "level": "Zor",
+  "topic": "TDB 2.3.2",
+  "alt_baslik": "Sehiv ve Tilavet Secdesi",
+  "outcome": "Sehiv ve tilavet secdesiyle ilgili hükümleri söyler.",
+  "sayfa": "58–59",
+  "question": "Deniz namazda konuştu, Ali ise bir farzı yanılarak geciktirdi. Sonuçlar sırasıyla hangisidir?",
+  "options": [
+   "İkisinde de sehiv secdesi gerekir.",
+   "İkisinde de tilavet secdesi gerekir.",
+   "Namaz bozulur; sehiv secdesi gerekir.",
+   "Sehiv secdesi gerekir; namaz bozulur."
+  ],
+  "answer": 2,
+  "explanation": "Konuşmak namazı bozar. Yanılarak geciktirilen farz için sehiv secdesi gerekir."
+ },
+ {
+  "id": "TDB2-U3-24",
+  "level": "Zor",
+  "topic": "TDB 2.3.2",
+  "alt_baslik": "Sehiv ve Tilavet Secdesi",
+  "outcome": "Sehiv ve tilavet secdesiyle ilgili hükümleri söyler.",
+  "sayfa": "59–60",
+  "question": "Biri secde ayetini işitiyor, diğeri namazda bir vacibi unutarak terk ediyor. Secde sayıları sırasıyla kaçtır?",
+  "options": [
+   "İki ve bir",
+   "Bir ve bir",
+   "İki ve iki",
+   "Bir ve iki"
+  ],
+  "answer": 3,
+  "explanation": "İlki tilavet, ikincisi sehiv secdesidir."
+ },
+ {
+  "id": "TDB2-U3-25",
+  "level": "Zor",
+  "topic": "TDB 2.3.3",
+  "alt_baslik": "Namazda Okunan Dua ve Tesbihler",
+  "outcome": "Namazda okunan dua ve tesbihleri doğru olarak telaffuz eder.",
+  "sayfa": "64",
+  "question": "Bir öğrenci tek başına, arkadaşı cemaatle namazda tesbihat yapıyor. Kitaba göre fark nedir?",
+  "options": [
+   "İlki imamı bekler, ikincisi önce söyler.",
+   "İkisi de yalnız namazdan sonra söyler.",
+   "İlki yerinde kendisi söyler, ikincisi imamdan sonra içinden tekrar eder.",
+   "İkisi de imama sesli olarak öncülük eder."
+  ],
+  "answer": 2,
+  "explanation": "Kitap tek başına kılarken sırayı ve yeri gözetmeyi, cemaatte imama uymayı anlatır."
+ },
+ {
+  "id": "TDB2-U3-26",
+  "level": "Zor",
+  "topic": "TDB 2.3.3",
+  "alt_baslik": "Namazda Okunan Dua ve Tesbihler",
+  "outcome": "Namazda okunan dua ve tesbihleri doğru olarak telaffuz eder.",
+  "sayfa": "64",
+  "question": "Bir kartta “Allah kendisine hamdedeni işitir.”, ötekinde “Rabbimiz hamd senin içindir.” yazıyor. Kartlar ne zaman okunacak ifadelerin anlamlarıdır?",
+  "options": [
+   "Secdeye varırken ve selamdan sonra",
+   "İlk oturuşta ve son oturuşta",
+   "Namaza başlarken ve secdede",
+   "Rükûdan doğrulurken ve doğrulduktan sonra"
+  ],
+  "answer": 3,
+  "explanation": "İki ifade rükûdan kalkış ile ayakta doğrulmayı ayırır."
+ },
+ {
+  "id": "TDB2-U3-27",
+  "level": "Zor",
+  "topic": "TDB 2.3.4",
+  "alt_baslik": "Allah’ın Evleri: Mescitler",
+  "outcome": "Mescitlerin özellik ve fonksiyonlarını yorumlar.",
+  "sayfa": "68–69",
+  "question": "Bir gezi dosyasında Kâbe, suffe ve ilk kıble için şehir etiketleri eksik. Doğru sıra hangisi?",
+  "options": [
+   "Mekke, Medine, Kudüs",
+   "Medine, Mekke, Kudüs",
+   "Kudüs, Medine, Mekke",
+   "Mekke, Kudüs, Medine"
+  ],
+  "answer": 0,
+  "explanation": "Kâbe Mekke’de, suffe Medine’de, ilk kıble Kudüs’tedir."
+ },
+ {
+  "id": "TDB2-U3-28",
+  "level": "Zor",
+  "topic": "TDB 2.3.4",
+  "alt_baslik": "Allah’ın Evleri: Mescitler",
+  "outcome": "Mescitlerin özellik ve fonksiyonlarını yorumlar.",
+  "sayfa": "73",
+  "question": "Cenne halkı yağışlardan zarar gören balçık duvarları birlikte sıvıyor. Hangi iki sonuç çıkarılabilir?",
+  "options": [
+   "Bütün ulu camiler aynı malzemeden yapılır ve her yıl yenilenir.",
+   "Yerel malzeme mimariyi etkiler ve bakım dayanışma gerektirir.",
+   "Her selatin camisi Afrika’dadır ve balçıktan yapılır.",
+   "Caminin yalnız mimari işlevi vardır ve ibadet yapılmaz."
+  ],
+  "answer": 1,
+  "explanation": "Cenne örneği coğrafi koşullar ile ortak emeği birlikte gösterir."
+ },
+ {
+  "id": "TDB2-U3-29",
+  "level": "Zor",
+  "topic": "TDB 2.3.5",
+  "alt_baslik": "Esmayıhüsnayı Tanıyorum",
+  "outcome": "Esmâ-i Hüsnâ’dan er-Rab, el-Mucîb, el-Ğafûr, el-Câmi’ isimlerini tanır.",
+  "sayfa": "76",
+  "question": "Bir öğrenci duasının sonucu beklediğinden farklı olunca çabasını bırakıyor. Mucib ismini öğrenmesi hangi yorumu destekler?",
+  "options": [
+   "Çaba göstermek duayla bağdaşmaz.",
+   "Dua yalnız istenen sonuçla karşılık bulur.",
+   "Dua eder, çalışır ve hayırlı sonucu Allah’a bırakırım.",
+   "Yalnız sıkıntıdayken dua edilir."
+  ],
+  "answer": 2,
+  "explanation": "Kitap sebepleri gözetmek ve tevekkül etmek üzerinde durur."
+ },
+ {
+  "id": "TDB2-U3-30",
+  "level": "Zor",
+  "topic": "TDB 2.3.5",
+  "alt_baslik": "Esmayıhüsnayı Tanıyorum",
+  "outcome": "Esmâ-i Hüsnâ’dan er-Rab, el-Mucîb, el-Ğafûr, el-Câmi’ isimlerini tanır.",
+  "sayfa": "77–78",
+  "question": "“Hatanın bağışlanmasını istemek” ve “hesap gününde insanların toplanması” hangi iki isimle sırasıyla ilişkilidir?",
+  "options": [
+   "Mucib ve Rab",
+   "Câmi ve Gafur",
+   "Rab ve Mucib",
+   "Gafur ve Câmi"
+  ],
+  "answer": 3,
+  "explanation": "İlk örnek bağışlama, ikincisi bir araya getirme anlamına dayanır."
+ }
+]

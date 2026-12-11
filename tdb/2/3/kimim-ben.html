@@ -1,0 +1,68 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kimim Ben? – İslam’ın Direği Namaz</title><meta name="description" content="7. sınıf Temel Dinî Bilgiler (İslam-2) 3. Ünite İslam’ın Direği Namaz: ipuçlarından ünitenin kavramlarını bulma oyunu.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#F5F0E5;color:#173F35;font:16px/1.45 "Segoe UI",Calibri,Arial,sans-serif}
+header{background:#173F35;color:#fff;padding:14px 18px 16px;border-bottom:5px solid #D5B77A}
+header a{color:#D5B77A;text-decoration:none;font-size:14px}header small{color:#D5B77A;letter-spacing:.06em;font-weight:700}
+header h1{margin:4px 0 2px;font-size:26px}header p{margin:0;opacity:.9}
+main{max-width:860px;margin:18px auto;padding:0 14px}
+.panel{background:#fff;border:1px solid #E4D7BA;border-radius:16px;padding:18px;box-shadow:0 2px 10px rgba(23,63,53,.06)}
+.ust{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px;font-weight:700}
+.rozet{background:#F5F0E5;border:1px solid #D5B77A;border-radius:999px;padding:4px 12px}
+.bar{height:8px;background:#EFE6D2;border-radius:9px;overflow:hidden;margin-bottom:14px}.bar i{display:block;height:100%;background:#D5B77A;width:0}
+h2{margin:0 0 10px;font-size:24px}
+ol.ip{margin:0 0 12px;padding-left:0;list-style:none;counter-reset:n}
+ol.ip li{counter-increment:n;background:#FBF8F1;border-left:4px solid #D5B77A;border-radius:8px;padding:9px 12px 9px 44px;margin:7px 0;position:relative;animation:gel .35s}
+ol.ip li:before{content:counter(n);position:absolute;left:10px;top:8px;width:24px;height:24px;border-radius:50%;background:#173F35;color:#fff;font-weight:700;text-align:center;line-height:24px;font-size:13px}
+@keyframes gel{from{opacity:0;transform:translateY(-6px)}to{opacity:1}}
+.secenek{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+button{font:inherit;cursor:pointer;border-radius:12px;border:2px solid #173F35;background:#fff;color:#173F35;padding:11px 14px;font-weight:700}
+button:hover:not(:disabled){background:#F5F0E5}button:disabled{cursor:default;opacity:.75}
+button.ana{background:#173F35;color:#fff}button.ana:hover:not(:disabled){background:#0F2C25}
+button.dogru{background:#2E7D4F;border-color:#2E7D4F;color:#fff;opacity:1}button.yanlis{background:#B54A3A;border-color:#B54A3A;color:#fff;opacity:1}
+.alt{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.alt .puan{margin-left:auto;font-weight:700}
+.mesaj{min-height:26px;font-weight:700;margin-top:8px}
+.kural{font-size:14px;color:#52665E;margin:10px 0 0}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}td,th{border:1px solid #E4D7BA;padding:7px 9px;text-align:left}th{background:#173F35;color:#fff}
+footer{text-align:center;font-size:13px;color:#52665E;padding:10px 14px 24px}
+@media(max-width:560px){.secenek{grid-template-columns:1fr}header h1{font-size:22px}}
+</style></head><body>
+<header><a href="../../../index.html">← Dosya merkezine dön</a><br><small>DİJİTAL DİN ÖĞRETİMİ ATÖLYESİ · TEVFİK CENGİZ</small>
+<h1>Kimim Ben?</h1><p>7. Sınıf Temel Dinî Bilgiler (İslam-2) | 3. Ünite İslam’ın Direği Namaz | 10 kart · ipuçlarından bul</p></header>
+<main><section class="panel" id="giris"><h2>Nasıl oynanır?</h2>
+<p>Her kartta ünitemizden bir kişi, yer veya kavram kendini anlatıyor. İpuçları en zordan en kolaya doğru açılır.
+Ne kadar az ipucuyla bilirsen o kadar çok puan alırsın: 1 ipucuyla <b>5 puan</b>, 5 ipucuyla <b>1 puan</b>. Yanlış cevap 0 puandır.</p>
+<p class="kural">Klavye: <b>Boşluk</b> yeni ipucu · <b>1–4</b> seçenek · <b>Enter</b> sonraki kart. Sınıfta takım yarışması olarak da oynanabilir.</p>
+<div class="alt" style="margin-top:12px"><button class="ana" id="basla">Oyuna başla</button><button id="tam">Tam ekran</button></div></section>
+<section class="panel" id="oyun" hidden><div class="ust"><span class="rozet" id="sayac"></span><span class="rozet" id="toplam">Puan: 0</span></div>
+<div class="bar"><i id="ilerleme"></i></div><h2>Kimim ben?</h2><ol class="ip" id="ipuclari"></ol>
+<div class="secenek" id="secenekler"></div>
+<div class="alt"><button id="ipucu">Yeni ipucu</button><button class="ana" id="sonraki" hidden>Sonraki kart</button><span class="puan" id="deger"></span></div>
+<div class="mesaj" id="mesaj"></div></section>
+<section class="panel" id="sonuc" hidden><h2>Oyun bitti!</h2><p id="ozet"></p><table><thead><tr><th>Kart</th><th>Cevap</th><th>İpucu</th><th>Puan</th></tr></thead><tbody id="liste"></tbody></table>
+<div class="alt" style="margin-top:14px"><button class="ana" id="tekrar">Yeniden oyna</button></div></section></main>
+<footer>Dijital Din Öğretimi Atölyesi – Tevfik Cengiz · Kaynak: MEB, Temel Dinî Bilgiler (İslam-2) Ders Kitabı, s. 55–82. Özgün etkinlik; öğretmen incelemesine sunulmuştur. İnternet bağlantısı gerektirmez.</footer>
+<script>
+const KARTLAR=[{"cevap": "Kıyam", "secenek": ["Rükû", "Kıyam", "Minber", "Mucib"], "ipuclari": ["Namazın içindeyim.", "Bir duruşum.", "Her rekâtta yerim var.", "Kıraat süresince sürerim.", "Namazda ayakta durmaktır."]}, {"cevap": "Kıraat", "secenek": ["Kıraat", "Secde", "Şerefe", "Gafur"], "ipuclari": ["Bir rüknüm.", "Seslendirmeyle ilgiliyim.", "Kıyamda yapılırım.", "Okunan metin Kur’an’dandır.", "Namazda ayet okumaktır."]}, {"cevap": "Rükû", "secenek": ["Mihrap", "Mucib", "Câmi", "Rükû"], "ipuclari": ["Namazın içindeyim.", "Kıraatten sonra gelirim.", "Eğilerek yapılırım.", "Eller dizlere konur.", "Elleri dizlerin üstüne koyarak eğilmektir."]}, {"cevap": "Secde", "secenek": ["Minber", "Gafur", "Secde", "Kıyam"], "ipuclari": ["Bir rüknüm.", "Yere yaklaşırım.", "Dizler yere değer.", "Yüz de yere konur.", "Yüzü, elleri, dizleri ve ayak parmaklarını yere koymaktır."]}, {"cevap": "Mihrap", "secenek": ["Şerefe", "Mihrap", "Câmi", "Kıraat"], "ipuclari": ["Caminin içindeyim.", "Bir yönü gösteririm.", "Kâbe ile ilişkiliyim.", "İmam burada durur.", "İmamın cemaate namaz kıldırırken durduğu, kıbleyi gösteren yerdir."]}, {"cevap": "Minber", "secenek": ["Minber", "Mucib", "Kıyam", "Rükû"], "ipuclari": ["Caminin içindeyim.", "Yüksekçe bir yerim.", "Merdivenlerim vardır.", "Hutbe benden okunur.", "Cuma ve bayram hutbelerini okumak için çıkılan yerdir."]}, {"cevap": "Şerefe", "secenek": ["Gafur", "Kıraat", "Secde", "Şerefe"], "ipuclari": ["Caminin dışındayım.", "Yüksekteyim.", "Balkona benzerim.", "Minareyi çevrelerim.", "Minarenin etrafındaki korkuluklu bölümdür."]}, {"cevap": "Mucib", "secenek": ["Câmi", "Rükû", "Mucib", "Mihrap"], "ipuclari": ["Güzel bir ismim.", "Dilekle ilişkiliyim.", "Duayı hatırlatırım.", "Karşılık vermeyi anlatırım.", "Allah’ın dua ve dileklere karşılık vermesini bildirir."]}, {"cevap": "Gafur", "secenek": ["Kıyam", "Gafur", "Secde", "Minber"], "ipuclari": ["Güzel isimlerdenim.", "Bağışlamayla ilgiliyim.", "İstiğfarı hatırlatırım.", "Kusurları örtmeyi anlatırım.", "Allah’ın kusurları örten ve bağışlayan olduğunu bildirir."]}, {"cevap": "Câmi", "secenek": ["Câmi", "Kıraat", "Mihrap", "Şerefe"], "ipuclari": ["Güzel isimlerdenim.", "Birliği hatırlatırım.", "Toplamakla ilgiliyim.", "Hesap günüyle bağlantım vardır.", "Allah’ın varlıkları bir araya getirmesini ifade eder."]}];
+const $=id=>document.getElementById(id);let sira=[],k=0,acik=1,puan=0,bitti=false,kayit=[];
+function karistir(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function basla(){sira=karistir(KARTLAR);k=0;puan=0;kayit=[];$("giris").hidden=true;$("sonuc").hidden=true;$("oyun").hidden=false;kart()}
+function kart(){const c=sira[k];acik=1;bitti=false;$("sayac").textContent="Kart "+(k+1)+" / "+sira.length;$("toplam").textContent="Puan: "+puan;
+$("ilerleme").style.width=(k/sira.length*100)+"%";$("mesaj").textContent="";$("sonraki").hidden=true;$("ipucu").disabled=false;
+const s=$("secenekler");s.innerHTML="";karistir(c.secenek).forEach((x,i)=>{const b=document.createElement("button");b.textContent=(i+1)+") "+x;b.dataset.v=x;b.onclick=()=>cevap(b);s.appendChild(b)});ciz()}
+function ciz(){const c=sira[k];$("ipuclari").innerHTML=c.ipuclari.slice(0,acik).map(t=>"<li>"+t+"</li>").join("");
+$("deger").textContent=bitti?"":"Bu kart şu an "+(6-acik)+" puan";$("ipucu").disabled=bitti||acik>=5}
+function ipucu(){if(!bitti&&acik<5){acik++;ciz()}}
+function cevap(b){if(bitti)return;bitti=true;const c=sira[k],ok=b.dataset.v===c.cevap,p=ok?6-acik:0;puan+=p;
+[...$("secenekler").children].forEach(x=>{x.disabled=true;if(x.dataset.v===c.cevap)x.className="dogru"});if(!ok)b.className="yanlis";
+acik=5;ciz();$("mesaj").textContent=ok?"Doğru! +"+p+" puan":"Cevap: "+c.cevap+" (0 puan)";$("toplam").textContent="Puan: "+puan;
+kayit.push([k+1,c.cevap,ok?(6-p)+". ipucu":"—",p]);$("sonraki").hidden=false;$("sonraki").focus()}
+function sonraki(){k++;if(k<sira.length)kart();else son()}
+function son(){$("oyun").hidden=true;$("sonuc").hidden=false;const en=sira.length*5;
+$("ozet").textContent="Toplam puanın: "+puan+" / "+en+". "+(puan>=en*0.8?"Harika, bu üniteyi çok iyi biliyorsun!":puan>=en*0.5?"Güzel! Bir tur daha oynayarak puanını artırabilirsin.":"Ders notlarını okuyup yeniden dene.");
+$("liste").innerHTML=kayit.map(r=>"<tr><td>"+r[0]+"</td><td>"+r[1]+"</td><td>"+r[2]+"</td><td>"+r[3]+"</td></tr>").join("")}
+$("basla").onclick=basla;$("tekrar").onclick=basla;$("ipucu").onclick=ipucu;$("sonraki").onclick=sonraki;
+$("tam").onclick=()=>{const d=document.documentElement;if(d.requestFullscreen)d.requestFullscreen().catch(()=>{})};
+document.addEventListener("keydown",ev=>{if($("oyun").hidden)return;if(ev.key===" "){ev.preventDefault();ipucu()}
+else if(/^[1-4]$/.test(ev.key)){const b=$("secenekler").children[+ev.key-1];if(b)cevap(b)}else if(ev.key==="Enter"&&bitti){ev.preventDefault();sonraki()}});
+</script></body></html>
