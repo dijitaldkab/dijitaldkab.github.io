@@ -1,0 +1,493 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eğitici Oyunlar – İslam Daveti ve Sahabe | Dijital DKAB</title>
+<meta name="description" content="8. sınıf Peygamberimizin Hayatı 5. Ünite İslam Daveti ve Sahabe: akıllı tahta ve dokunmatik ekran uyumlu 14 eğitici oyun.">
+<style>
+:root{--pri:#173F35;--acc:#D5B77A;--bg:#F5F0E5;--ink:#173F35;--muted:#56685F;--line:#E4D7BA;--ok:#2E7D4F;--bad:#B54A3A;--soft:#E7EFEA}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.45 "Segoe UI",Calibri,Arial,sans-serif;-webkit-tap-highlight-color:transparent}
+header{background:var(--pri);color:#fff;padding:12px 18px 14px;border-bottom:5px solid var(--acc);display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header a{color:var(--acc);text-decoration:none;font-size:14px}header .marka{font-size:12px;letter-spacing:.06em;color:var(--acc);font-weight:700}
+header h1{margin:2px 0 0;font-size:22px}header p{margin:0;opacity:.9;font-size:15px}header .sag{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.btn{font:inherit;cursor:pointer;border-radius:12px;border:2px solid var(--pri);background:#fff;color:var(--pri);padding:9px 14px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;touch-action:manipulation;user-select:none}
+.btn:hover:not(:disabled){background:var(--soft)}.btn:disabled{opacity:.45;cursor:default}
+.btn.ana{background:var(--pri);color:#fff}.btn.ana:hover:not(:disabled){background:#0F2C25}
+.btn.altin{background:var(--acc);border-color:var(--acc);color:var(--pri)}.btn.kirmizi{background:var(--bad);border-color:var(--bad);color:#fff}.btn.yesil{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.kucuk{padding:6px 10px;font-size:14px;border-radius:9px}.btn.dev{font-size:24px;padding:16px 28px;border-radius:16px}
+header .btn{border-color:rgba(255,255,255,.45);background:rgba(255,255,255,.12);color:#fff}
+main{max-width:1180px;margin:0 auto;padding:18px}
+.baslik{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:2px 0 14px}.baslik h2{margin:0;font-size:28px}.baslik span{color:var(--muted)}
+.izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:16px}
+.okart{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;cursor:pointer;text-align:left;font:inherit;color:inherit;box-shadow:0 2px 8px rgba(23,63,53,.05);transition:transform .12s,box-shadow .12s}
+.okart:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(23,63,53,.12)}
+.okart .ik{width:48px;height:48px;border-radius:12px;background:var(--soft);display:grid;place-items:center;margin-bottom:12px}
+.okart b{display:block;font-size:19px;margin-bottom:4px}.okart small{color:var(--muted);font-size:15px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 2px 10px rgba(23,63,53,.06);margin-bottom:14px}
+.satir{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.ara{justify-content:space-between}.orta{justify-content:center}
+label.alan{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:14px;color:var(--muted)}
+select,input{font:inherit;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.soru{font-size:24px;font-weight:700;margin:6px 0 14px}
+.baglam{background:#FBF8F1;border:1px dashed var(--acc);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.secenekler{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.secenek{font:inherit;font-size:19px;text-align:left;padding:14px;border-radius:14px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;touch-action:manipulation}
+.secenek:hover:not(:disabled){border-color:var(--pri)}.secenek:disabled{cursor:default}
+.dogru{background:var(--ok)!important;border-color:var(--ok)!important;color:#fff!important}.yanlis{background:var(--bad)!important;border-color:var(--bad)!important;color:#fff!important}
+.secenek.gizli{visibility:hidden}
+.aciklama{margin-top:12px;padding:10px 12px;border-left:4px solid var(--acc);background:#FBF8F1;border-radius:8px;font-weight:400;font-size:17px}
+.skor{display:flex;gap:8px;flex-wrap:wrap}.skor div{padding:8px 14px;border-radius:12px;background:var(--bg);border:2px solid var(--line);font-weight:700}.skor .aktif{border-color:var(--pri);background:var(--soft)}
+.rozet{background:var(--bg);border:1px solid var(--acc);border-radius:999px;padding:4px 12px;font-weight:700}
+.sure{height:10px;background:#EFE6D2;border-radius:9px;overflow:hidden;margin:8px 0;flex:1;min-width:160px}.sure i{display:block;height:100%;background:var(--acc);width:100%}
+.mesaj{min-height:28px;font-weight:700;font-size:19px;margin-top:10px}
+.buyuk{font-size:clamp(34px,7vw,88px);font-weight:800;text-align:center;line-height:1.1;margin:14px 0;word-break:break-word}
+.oyun-alan.tam{position:fixed;inset:0;z-index:50;overflow:auto;background:var(--bg);padding:24px}
+.oyun-alan:fullscreen{overflow:auto;background:var(--bg);padding:24px}
+.oyun-alan:-webkit-full-screen{overflow:auto;background:var(--bg);padding:24px;width:100%;height:100%}
+.arac{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.arac h3{margin:0;font-size:22px;margin-right:auto}
+table.sonuc{width:100%;border-collapse:collapse;margin-top:10px}table.sonuc td,table.sonuc th{border:1px solid var(--line);padding:7px 9px;text-align:left}table.sonuc th{background:var(--pri);color:#fff}
+footer{text-align:center;font-size:13px;color:var(--muted);padding:16px 14px 26px}
+/* Çark */
+.cark-dis{position:relative;width:min(460px,86vw);margin:6px auto}.cark-dis canvas{width:100%;height:auto;display:block}
+.cark-ok{position:absolute;left:50%;top:-6px;transform:translateX(-50%);font-size:40px;color:var(--bad);z-index:2;text-shadow:0 2px 3px rgba(0,0,0,.25)}
+/* Milyoner */
+.mil{display:grid;grid-template-columns:1fr 230px;gap:16px}.merdiven{list-style:none;margin:0;padding:0;font-weight:700;font-size:15px}
+.merdiven li{padding:5px 10px;border-radius:8px;margin:2px 0;color:var(--muted)}.merdiven li.guvenli{color:var(--pri)}.merdiven li.gecti{color:var(--ok)}
+.merdiven li.simdi{background:var(--acc);color:var(--pri)}
+.seyirci{display:flex;gap:12px;align-items:flex-end;height:120px;margin-top:10px}.seyirci div{flex:1;text-align:center;font-weight:700}
+.seyirci i{display:block;background:var(--pri);border-radius:6px 6px 0 0;margin-top:4px}
+/* Eşleştirme */
+.eslesme{display:grid;grid-template-columns:1fr 1fr;gap:14px}.eslesme .kol{display:flex;flex-direction:column;gap:8px}
+.eslesme button{font:inherit;text-align:left;padding:12px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;min-height:54px;touch-action:manipulation}
+.eslesme button.sec{border-color:var(--pri);background:var(--soft)}.eslesme button.tamam{background:var(--ok);border-color:var(--ok);color:#fff;cursor:default}
+.eslesme button.hata{animation:salla .35s}@keyframes salla{0%,100%{transform:none}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+/* Kelime bulmaca */
+.kb{display:grid;gap:3px;touch-action:none;user-select:none;max-width:min(640px,68vh);margin:0 auto}
+.kb div{aspect-ratio:1;display:grid;place-items:center;background:#fff;border:1px solid var(--line);border-radius:6px;font-weight:800;font-size:clamp(14px,2.6vw,24px);cursor:pointer}
+.kb div.isik{background:var(--acc)}.kb div.bulundu{background:var(--pri);color:#fff}.kb div.bas{outline:3px solid var(--acc)}
+.kelimeler{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.kelimeler span{padding:5px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-weight:700}
+.kelimeler span.bulundu{background:var(--ok);color:#fff;text-decoration:line-through}
+/* Çengel */
+.cengel-k{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+.cengel{border-collapse:collapse;margin:0 auto}.cengel td{width:clamp(26px,4vw,40px);height:clamp(26px,4vw,40px);padding:0;position:relative}
+.cengel td.dolu{border:1px solid var(--pri);background:#fff}.cengel td.dolu.isik{background:#FFF3D6}
+.cengel td sup{position:absolute;left:2px;top:0;font-size:10px;font-weight:700;color:var(--muted)}
+.cengel input{width:100%;height:100%;border:0;border-radius:0;text-align:center;font-weight:800;font-size:clamp(14px,2.4vw,22px);padding:0;background:transparent;text-transform:uppercase}
+.cengel input.dogru{background:#DDF1E4!important;color:var(--ok)!important}.cengel input.yanlis{background:#F7DEDA!important;color:var(--bad)!important}
+.ipucu-liste h4{margin:4px 0}.ipucu-liste ol{margin:0 0 10px;padding-left:22px}.ipucu-liste li{cursor:pointer;margin:3px 0}.ipucu-liste li.isik{background:#FFF3D6}
+/* Harf oyunları */
+.kutular{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:14px 0}
+.kutular span,.kutular button{width:clamp(34px,6vw,54px);height:clamp(40px,7vw,62px);display:grid;place-items:center;font-size:clamp(20px,3.6vw,32px);font-weight:800;border-radius:10px}
+.kutular span{border-bottom:4px solid var(--pri);background:#fff}.kutular span.bosluk{border:0;background:none;width:14px}
+.kutular button{font-family:inherit;border:2px solid var(--pri);background:#fff;color:var(--pri);cursor:pointer;touch-action:manipulation}.kutular button.kullanildi{visibility:hidden}
+.klavye{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;max-width:760px;margin:10px auto}
+.klavye button{width:clamp(36px,6vw,52px);height:clamp(40px,6vw,52px);font:inherit;font-weight:800;font-size:20px;border-radius:10px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;touch-action:manipulation}
+.klavye button.var{background:var(--ok);border-color:var(--ok);color:#fff}.klavye button.yok{background:#ddd;color:#999}
+.haklar{font-size:28px;letter-spacing:4px;color:var(--bad);text-align:center}
+.ipuclari{list-style:none;padding:0;margin:0 0 12px;counter-reset:n}
+.ipuclari li{counter-increment:n;background:#FBF8F1;border-left:4px solid var(--acc);border-radius:8px;padding:9px 12px 9px 44px;margin:7px 0;position:relative}
+.ipuclari li:before{content:counter(n);position:absolute;left:10px;top:8px;width:24px;height:24px;border-radius:50%;background:var(--pri);color:#fff;font-weight:700;text-align:center;line-height:24px;font-size:13px}
+/* Hafıza */
+.hafiza{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:880px;margin:0 auto}
+.hkart{min-height:clamp(84px,14vw,130px);border-radius:14px;border:2px solid var(--pri);background:var(--pri);color:#fff;font:inherit;font-weight:700;font-size:clamp(13px,1.8vw,17px);padding:8px;cursor:pointer;touch-action:manipulation}
+.hkart.acik{background:#fff;color:var(--ink)}.hkart.tamam{background:var(--ok);border-color:var(--ok);color:#fff;cursor:default}
+.hkart .on{font-size:30px;color:var(--acc)}
+/* Tabu / Alın bandı */
+.tabu{max-width:520px;margin:0 auto;border-radius:20px;overflow:hidden;border:3px solid var(--pri);background:#fff;text-align:center}
+.tabu .ust{background:var(--pri);color:#fff;font-size:clamp(28px,5vw,46px);font-weight:800;padding:18px}
+.tabu ul{list-style:none;margin:0;padding:14px;font-size:clamp(20px,3vw,28px);font-weight:700;color:var(--bad)}.tabu li{padding:5px 0;border-bottom:1px dashed var(--line)}
+.alin{background:var(--pri);color:#fff;border-radius:24px;padding:30px 16px;border-bottom:8px solid var(--acc)}
+/* Sıralama */
+.sira{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;max-width:760px;margin:0 auto}
+.sira li{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--line);border-radius:12px;padding:8px 10px;font-size:18px;cursor:pointer;touch-action:manipulation}
+.sira li .no{width:30px;height:30px;border-radius:50%;background:var(--pri);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+.sira li .metin{flex:1}.sira li.sec{border-color:var(--acc);background:#FFF8E8}.sira li.dogru{border-color:var(--ok);background:#DDF1E4}.sira li.yanlis{border-color:var(--bad);background:#F7DEDA}
+.sira li button{font:inherit;width:40px;height:40px;border-radius:10px;border:2px solid var(--line);background:#fff;cursor:pointer;font-weight:800;color:var(--pri)}
+@media(max-width:760px){.secenekler,.eslesme{grid-template-columns:1fr}.mil,.cengel-k{grid-template-columns:1fr}.hafiza{grid-template-columns:repeat(3,1fr)}.soru{font-size:20px}}
+@media print{header .sag,.arac .btn{display:none}}
+</style></head><body>
+<header><div><a href="../../../index.html">← Dosya merkezine dön</a><div class="marka">DİJİTAL DİN ÖĞRETİMİ ATÖLYESİ · TEVFİK CENGİZ</div>
+<h1>Eğitici Oyunlar</h1><p>8. Sınıf Peygamberimizin Hayatı | 5. Ünite: İslam Daveti ve Sahabe | akıllı tahta ve dokunmatik ekran uyumlu</p></div>
+<div class="sag"><a class="btn kucuk" href="sorular.html">Soru merkezi</a><a class="btn kucuk" href="soru-bankasi.html">Soru bankası</a><button class="btn kucuk" id="sesBtn" type="button">Ses: açık</button></div></header>
+<main id="alan"></main>
+<footer>Dijital Din Öğretimi Atölyesi – Tevfik Cengiz · Kaynak: MEB, 8. Sınıf Peygamberimizin Hayatı Ders Kitabı, s. 108–127. Özgün etkinlikler; öğretmen incelemesine sunulmuştur. İnternet bağlantısı gerektirmez.</footer>
+<script>
+"use strict";
+var V = {"unite": "İslam Daveti ve Sahabe", "konular": [["8.5.1", "Davette sahabenin rolü"], ["8.5.2", "Sahabenin örnekliği"], ["8.5.3", "Âlim ve şehit sahabiler"], ["8.5.4", "Faydalı ilim hadisi"]], "sorular": [{"q": "İslam’ın ilkelerini yaşamaya çağırmak hangi kavramla ifade edilir?", "o": ["Davet", "Muahat", "Hicret", "Rivayet"], "a": 0, "lv": "Kolay", "k": "8.5.1", "e": "Davet insanları İslam’a ve ilkelerini uygulamaya çağırır."}, {"q": "Ebu Eyyüb Ensari’nin kabri hangi şehirdedir?", "o": ["Medine", "İstanbul", "Kufe", "Basra"], "a": 1, "lv": "Kolay", "k": "8.5.1", "e": "Kitap İstanbul Seferi sırasında vefat ettiğini bildirir."}, {"q": "Medine’ye İslam’ı öğretmesi için kim gönderildi?", "o": ["Enes bin Malik", "Abdullah bin Revaha", "Musab bin Umeyr", "Zeyd bin Sabit"], "a": 2, "lv": "Kolay", "k": "8.5.1", "e": "Bu görev Birinci Akabe Biati’nden sonra Musab’a verildi."}, {"q": "Hz. Ali’ye Hicret sırasında emanetlerin bırakılması hangi özelliği gösterir?", "o": ["Hitabet", "Şairlik", "Dil bilgisi", "Güvenilirlik"], "a": 3, "lv": "Kolay", "k": "8.5.2", "e": "Emaneti sahibine ulaştırmak sorumluluk gerektirir."}, {"q": "Hz. Aişe Kur’an’ı anlamak için hangi yolu izledi?", "o": ["Peygamberimize soru sordu.", "Bir sözlük heyeti kurdu.", "Medine’den Kufe’ye taşındı.", "Yemen’e kadı olarak gitti."], "a": 0, "lv": "Kolay", "k": "8.5.2", "e": "Soru sorması öğrenme gayretine örnektir."}, {"q": "Mushaf heyetine kim başkanlık etti?", "o": ["Zeyd bin Harise", "Zeyd bin Sabit", "Yasir bin Amir", "Cafer bin Ebu Talib"], "a": 1, "lv": "Kolay", "k": "8.5.3", "e": "Hz. Ebu Bekir döneminde görev Zeyd bin Sabit’e verildi."}, {"q": "Habeşistan’da Necaşi huzurunda Müslümanları kim temsil etti?", "o": ["Musab bin Umeyr", "Enes bin Malik", "Cafer bin Ebu Talib", "Abdullah bin Mesud"], "a": 2, "lv": "Kolay", "k": "8.5.3", "e": "Cafer topluluğu adına konuştu."}, {"q": "Şiirlerinde Peygamberimizi savunmasıyla tanıtılan sahabi kimdir?", "o": ["Zeyd bin Sabit", "Abdullah bin Mesud", "Ammar bin Yasir", "Abdullah bin Revaha"], "a": 3, "lv": "Kolay", "k": "8.5.3", "e": "Kitap Abdullah bin Revaha’nın şairliğini vurgular."}, {"q": "Ünite hadisinde hangi dilek yer alır?", "o": ["Her yolculuğu kısaltmak", "Geniş bir ev edinmek", "Öğrendiği bilgiden yararlanmak", "Ticaret gelirini artırmak"], "a": 2, "lv": "Kolay", "k": "8.5.4", "e": "Dua ilmin fayda sağlamasını ister."}, {"q": "Kitap faydalı bilgiye ilmihâl bilgisinin yanında hangi örneği verir?", "o": ["Bir oyunda alınan puan", "Bir eşyanın rengi", "Bir listenin uzunluğu", "Fen bilimleri"], "a": 3, "lv": "Kolay", "k": "8.5.4", "e": "Fen bilimlerini öğrenmek listeleme etkinliğindeki örneklerdendir."}, {"q": "Nahl 125 doğrultusunda bir soruya nasıl karşılık verilir?", "o": ["Soruyu dinleyip güzel öğütle açıklayarak", "Önce herkesin aynı düşünmesini bekleyerek", "Soru soranı susturarak", "Cevabı kişinin itibarına bağlayarak"], "a": 0, "lv": "Orta", "k": "8.5.1", "e": "Ayette hikmet ve güzel öğüt birlikte anılır."}, {"q": "Sahabilerin gittikleri yerlerde Kur’an öğretmesi hangi sonucu açıklar?", "o": ["Bütün öğretimin tek şehirde kalmasını", "Yeni toplulukların İslam’ı öğrenmesini", "Öğretimin yalnız yolculara ayrılmasını", "Yazılı aktarımın sona ermesini"], "a": 1, "lv": "Orta", "k": "8.5.1", "e": "Öğretim bilginin farklı bölgelere ulaşmasına katkı verdi."}, {"q": "Bir arkadaşın görevini unutunca Enes’in aktardığı örneğe göre ne yaparsın?", "o": ["Onu grubun dışında bırakırım.", "Yanlışını herkesin önünde tekrarlarım.", "Yapacağı işi sakin bir dille hatırlatırım.", "Bir daha görev vermem."], "a": 2, "lv": "Orta", "k": "8.5.2", "e": "Peygamberimiz unutan çocuğa gülümseyerek seslendi."}, {"q": "Uzakta okuyan bir arkadaşının sorusunu yazılı cevaplamak kimin davranışıyla ilişkilidir?", "o": ["Sümeyye", "Yasir bin Amir", "Zeyd bin Harise", "Hz. Aişe"], "a": 3, "lv": "Orta", "k": "8.5.2", "e": "Hz. Aişe uzak bölgelerde yaşayanlara mektupla cevap verdi."}, {"q": "Abdullah bin Mesud’un öğrenciler yetiştirmesini hangi etkinlik en iyi yansıtır?", "o": ["Bir arkadaşına Kur’an okumada rehberlik etmek", "Bir şiir dinletisine başkanlık etmek", "Bir temsil heyetini karşılamak", "Bir emanetin sahibini aramak"], "a": 0, "lv": "Orta", "k": "8.5.3", "e": "Abdullah bin Mesud hayatını Kur’an öğretimine adadı."}, {"q": "Sümeyye ile Yasir bin Amir’in ortak örnek vasfı nedir?", "o": ["Miras hukukunda uzmanlık", "Baskı karşısında inançlarında sebat", "Bir eğitim heyetine başkanlık", "Mektupla soruları cevaplama"], "a": 1, "lv": "Orta", "k": "8.5.3", "e": "Yasir ailesi zorluklara rağmen inancına bağlı kaldı."}, {"q": "Taif yolculuğunda Zeyd bin Harise’nin davranışı hangi vasfı gösterir?", "o": ["Zor günde sadakat", "Tefsirde uzmanlık", "Şiirde ustalık", "Yazışmalarda titizlik"], "a": 0, "lv": "Orta", "k": "8.5.3", "e": "Zeyd yolculukta Peygamberimizin yanında kaldı."}, {"q": "İlim duasını okuyan öğrenci hangi adımla duasının mesajını uygular?", "o": ["Bilgisini yalnız puanıyla ölçmek", "Öğrendiği ilk yardımı doğru zamanda kullanmak", "Öğrenmeyi sınav sonuna kadar ertelemek", "Anlamadığı bilgiyi olduğu gibi yaymak"], "a": 1, "lv": "Orta", "k": "8.5.4", "e": "Bilginin işe yaraması duada istenen faydaya örnektir."}, {"q": "Suffe için yer ayrılması sahabilerin öğretme görevine nasıl katkı sağlamıştır?", "o": ["Bütün öğrenmeyi yolculuğa bağlamıştır.", "Öğretimi yalnız yazıya dayandırmıştır.", "Birlikte öğrenebilecekleri ortam sağlamıştır.", "Her öğrencinin kadı olmasını sağlamıştır."], "a": 2, "lv": "Orta", "k": "8.5.1", "e": "Mescid-i Nebevi’nin ayrılan bölümü eğitime hizmet etmiştir."}, {"q": "Bir atlas sahabilerin yaşadığı bölgeleri gösteriyor. Davete katkılarını açıklamak için hangi bilgi eklenmelidir?", "o": ["Haritanın çizildiği kâğıdın boyu", "Şehir adlarının alfabetik sırası", "Bölgelerin yalnız yüzölçümü", "Bu bölgelerde Kur’an öğrettikleri"], "a": 3, "lv": "Orta", "k": "8.5.1", "e": "Öğretim, yolculukla dinin öğrenilmesi arasındaki bağı açıklar."}, {"q": "Bir öğrenci davetin yalnız yüz yüze yapılabildiğini söylüyor. Hangi kanıt iddiayı sınar?", "o": ["Hz. Aişe’nin uzaktaki soruları mektupla cevaplaması", "Enes’in Medine’de büyümesi", "Hz. Ali’nin Mekke’de doğması", "Musab’ın Es‘ad’ın evinde kalması"], "a": 0, "lv": "Zor", "k": "8.5.1", "e": "Yazılı cevap mesafe olsa da öğretimin sürdüğünü gösterir."}, {"q": "Bir anlatıcı küçük çocuklar için örneklerini değiştiriyor. Hz. Ali’nin öğüdü açısından neyi korumalıdır?", "o": ["Her yaşta aynı terimleri kullanmayı", "Bilginin anlamını koruyup dili anlaşılır kılmayı", "Zor görünen soruların sorulmasını önlemeyi", "Çocukların yalnız dinleyici kalmasını"], "a": 1, "lv": "Zor", "k": "8.5.2", "e": "Öğrenenin kavrayışını gözetmek anlatımı düzenlemeyi gerektirir."}, {"q": "Bir öğrenci öfkesini yenmek için konuşmadan önce düşünüyor. Kitap bu davranışı nasıl anlamlandırır?", "o": ["Yalnız topluluk önünde konuşma becerisi olarak", "Mushaf çalışmasına katılma olarak", "Nefsi terbiye etme çabası olarak", "Bir yere hicret etme olarak"], "a": 2, "lv": "Zor", "k": "8.5.2", "e": "Kitap kişinin kendini düzeltme çabasını cihat kapsamında açıklar."}, {"q": "Hz. Aişe’nin soruları ile Enes’in çocukluk anısını birlikte okuyan öğrenci hangi sonucu çıkarabilir?", "o": ["Öğretim ancak mektupla olur.", "Her öğrenci aynı yolla öğrenir.", "Eğitim yalnız yetişkinlerin işidir.", "Öğrencinin merakı ve öğretmenin şefkati öğrenmeyi destekler."], "a": 3, "lv": "Zor", "k": "8.5.2", "e": "İki anlatı öğrenme ilişkisinin farklı yönlerini gösterir."}, {"q": "İki sergi kartında Mushaf heyeti ve Taif yolculuğu anlatılıyor. İsimler sırasıyla nasıl yazılmalı?", "o": ["Zeyd bin Harise ve Zeyd bin Sabit", "Enes bin Malik ve Hz. Ali", "Zeyd bin Sabit ve Zeyd bin Harise", "Hz. Ali ve Enes bin Malik"], "a": 2, "lv": "Zor", "k": "8.5.3", "e": "Heyete Zeyd bin Sabit başkanlık etti, Taif’e Zeyd bin Harise eşlik etti."}, {"q": "Musab’ın Medine’deki göreviyle Cafer’in Habeşistan’daki görevi hangi ortak beceriyi gösterir?", "o": ["Miras hukukunda karar verebilme", "Kur’an’ı Mushaf hâlinde teslim etme", "Aynı şehirde bir okul yönetme", "Muhatabına anlaşılır biçimde hitap edebilme"], "a": 3, "lv": "Zor", "k": "8.5.3", "e": "Biri ders verirken diğeri topluluğunu temsil ederken sözünü etkili kullandı."}, {"q": "İki öğrenci Kur’an öğretimi ve çocuklara şefkatli davranma konulu sunular yapacak. Hangi kaynak eşleştirmesi uygundur?", "o": ["Abdullah bin Mesud’un öğretimi ve Enes’in rivayeti", "Cafer’in konuşması ve Yasir’in sabrı", "Sümeyye’nin sabrı ve Hz. Ali’nin kadılığı", "Abdullah bin Revaha’nın şiiri ve Musab’ın hicreti"], "a": 0, "lv": "Zor", "k": "8.5.3", "e": "İlk örnek Kur’an öğretimini, ikinci örnek çocuğa yaklaşımı aydınlatır."}, {"q": "Bir öğrenci çok bilgi topluyor ama yanlışlarını düzeltmekte kullanmıyor. Duanın hangi iki isteğini birlikte düşünmelidir?", "o": ["Çok yazma ve hızla bitirme", "İlmin artması ve öğrenilenden faydalanma", "Sessiz okuma ve ezberleme", "Öne geçme ve ödül alma"], "a": 1, "lv": "Zor", "k": "8.5.4", "e": "Dua bilginin artmasını onun faydasından ayrı ele almaz."}, {"q": "Bir grup öğrenci su tasarrufunu araştırdı. Hangi sonuç hem öğrenme hem öğretme sorumluluğunu gösterir?", "o": ["Verileri yalnız dosya adlarına göre sıralamaları", "Sonuçları kontrol etmeden duyurmaları", "Ölçtükleri tüketimden öneri çıkarıp yöntemi başka sınıfa anlatmaları", "Yalnız en yüksek puanı tartışmaları"], "a": 2, "lv": "Zor", "k": "8.5.4", "e": "Uygulama yarar sağlar, doğru aktarım başkalarının da öğrenmesini sağlar."}, {"q": "Bir arkadaş faydalı ilmi yalnız bir dersle sınırlıyor. Ünitedeki hangi iki veri bu görüşü değerlendirmeye yeter?", "o": ["Musab’ın ailesi ile Mute’deki sıra", "İstanbul’daki kabir ile Taif yolculuğu", "Yasir ailesi ile Habeşistan’daki temsil", "Duanın yarar vurgusu ile ilmihâl ve fen örnekleri"], "a": 3, "lv": "Zor", "k": "8.5.4", "e": "Örnekler farklı alanlardandır ve ölçüt bilginin sağladığı yarardır."}], "dy": [{"m": "Sahabiler gittikleri bölgelerde Kur’an öğrettiler.", "d": true, "ac": "Kur’an öğretimi tebliğin yollarındandı."}, {"m": "Suffe bir ticaret pazarıydı.", "d": false, "ac": "Mescid-i Nebevi’nin eğitim için ayrılan bölümüydü."}, {"m": "Hz. Aişe uzaktaki soruları mektupla cevapladı.", "d": true, "ac": "Bilginin uzak bölgelerdeki insanlara ulaşmasına katkı verdi."}, {"m": "Zeyd bin Harise Mushaf heyetine başkanlık etti.", "d": false, "ac": "Heyete Zeyd bin Sabit başkanlık etti."}, {"m": "Musab Medine’de İslam’ı öğretti.", "d": true, "ac": "Birinci Akabe Biati’nden sonra gönderildi."}, {"m": "Abdullah bin Revaha miras hukuku uzmanlığıyla tanıtılır.", "d": false, "ac": "Kitap onun şiirlerini, Zeyd bin Sabit’in miras bilgisini anlatır."}, {"m": "Ebu Eyyüb Ensari Peygamberimizi evinde ağırladı.", "d": true, "ac": "Bu misafirlik Hicret’ten sonra gerçekleşti."}, {"m": "Hz. Ali Habeşistan’da Necaşi’ye hitap eden temsilciydi.", "d": false, "ac": "Temsilci Cafer bin Ebu Talib idi."}, {"m": "Enes bin Malik çocuklara yaklaşım hakkında rivayetler aktardı.", "d": true, "ac": "Peygamberimizin kendisine şefkatle seslendiğini anlattı."}, {"m": "Musab Mute’de ilk komutandı.", "d": false, "ac": "Musab Uhud’da şehit oldu. Mute’de ilk komutan Zeyd bin Harise idi."}, {"m": "Yasir ailesinde ilk Müslüman olan Ammar’dı.", "d": true, "ac": "Anne ve babasının da İslam’ı kabul etmesine vesile oldu."}, {"m": "Ünite duası yalnız bilginin miktarını konu alır.", "d": false, "ac": "Öğrenilenden yararlanma da duanın bir dileğidir."}, {"m": "Sahabiler hadisleri sonraki nesillere aktardı.", "d": true, "ac": "Peygamberimizin yaşayışına dair bilgiler böylece korundu."}, {"m": "Cihat yalnız dışarıdaki bir mücadeleyi ifade eder.", "d": false, "ac": "Nefsi terbiye etme çabasını da kapsar."}, {"m": "Hz. Ali Yemen’e kadı olarak gönderildi.", "d": true, "ac": "Peygamberimiz ona hüküm verme konusunda yol gösterdi."}, {"m": "Ebu Eyyüb Ensari’nin kabri Basra’dadır.", "d": false, "ac": "Kitap kabrinin İstanbul’da olduğunu bildirir."}, {"m": "Cafer, Hz. Ali’nin ağabeyidir.", "d": true, "ac": "İkisi de Ebu Talib’in oğludur."}, {"m": "Suffe, Hicret’ten önce Mekke’de kuruldu.", "d": false, "ac": "Suffe Medine’de Mescid-i Nebevi’nin bir bölümüdür."}, {"m": "Faydalı bilgi başkasına öğretilebilir.", "d": true, "ac": "Bilginin doğru aktarılması öğrenenin sorumluluğudur."}, {"m": "Abdullah bin Mesud şiirleriyle anlatılan sahabidir.", "d": false, "ac": "Kitap onun Kur’an öğretimini, Abdullah bin Revaha’nın şiirlerini anlatır."}], "kavramlar": [{"ad": "Hz. Aişe", "tanim": "Peygamberimizin aile hayatına dair hadisler aktardım.", "yasak": ["mektup", "aile", "rivayet", "öğrenci"], "ipucu": ["Mekke’de doğdum.", "Tarih ve edebiyat bilgimi geliştirdim.", "Öğrenciler yetiştirdim.", "Uzak sorulara mektupla cevap verdim."], "kelime": "AİŞE"}, {"ad": "Hz. Ali", "tanim": "Hz. Fatıma ile evlendim.", "yasak": ["emanet", "Yemen", "kadı", "damat"], "ipucu": ["Küçük yaşta Peygamberimizin yanında büyüdüm.", "Vahiy kâtipliği yaptım.", "Emanetleri sahiplerine ulaştırmakla görevlendirildim.", "Yemen’e kadı gönderildim."], "kelime": "ALİ"}, {"ad": "Abdullah bin Mesud", "tanim": "Kâbe’de açıktan Kur’an okuyan ilk sahabilerdenim.", "yasak": ["Kâbe", "çoban", "Kufe", "tilavet"], "ipucu": ["Gençliğimde çobanlık yaptım.", "Habeşistan’a hicret ettim.", "Tefsir ve fıkıhla ilgilendim.", "Kufe’de kadılık yaptım."], "kelime": "ABDULLAHBİNMESUD"}, {"ad": "Enes bin Malik", "tanim": "Peygamberimize on yıl hizmet ettim.", "yasak": ["Basra", "çocuk", "hizmet", "on"], "ipucu": ["Medine’de büyüdüm.", "Muahat evimizde gerçekleşti.", "Basra’da ders verdim.", "Çocuklara nasıl davranıldığını aktardım."], "kelime": "ENESBİNMALİK"}, {"ad": "Zeyd bin Sabit", "tanim": "Mushaf heyetine başkanlık ettim.", "yasak": ["Mushaf", "miras", "dil", "heyet"], "ipucu": ["Medine’de doğdum.", "Çocukken sureler ezberledim.", "Farklı diller öğrendim.", "Miras hukukuyla tanındım."], "kelime": "ZEYDBİNSABİT"}, {"ad": "Musab bin Umeyr", "tanim": "Uhud’da şehit oldum.", "yasak": ["Akabe", "öğretmen", "Medine", "Uhud"], "ipucu": ["Mekke’de varlıklı bir ailede yetiştim.", "Habeşistan’a hicret ettim.", "Medine’de Es‘ad’ın evinde kaldım.", "Birinci Akabe Biati’nden sonra öğretmen gönderildim."], "kelime": "MUSABBİNUMEYR"}, {"ad": "Zeyd bin Harise", "tanim": "Mute’nin ilk komutanıydım.", "yasak": ["Taif", "Mute", "yolculuk", "sadakat"], "ipucu": ["Yemenliyim.", "İlk Müslümanlardanım.", "Peygamberimizin yanında kalmayı seçtim.", "Taif’e onunla gittim."], "kelime": "ZEYDBİNHARİSE"}, {"ad": "Cafer bin Ebu Talib", "tanim": "Hz. Ali’nin ağabeyiyim.", "yasak": ["Necaşi", "Habeşistan", "Esma", "ağabey"], "ipucu": ["İlk Müslümanlardanım.", "Eşim Esma ile hicret ettim.", "Oğlum Abdullah Habeşistan’da doğdu.", "Necaşi’nin huzurunda topluluğumu temsil ettim."], "kelime": "CAFERBİNEBUTALİB"}, {"ad": "Abdullah bin Revaha", "tanim": "Mute’de Cafer’den sonra komutayı aldım.", "yasak": ["şiir", "Akabe", "Mute", "şair"], "ipucu": ["Medineliyim.", "İkinci Akabe Biati’ne katıldım.", "Kâtiplik yaptım.", "Peygamberimizi şiirlerimde savundum."], "kelime": "ABDULLAHBİNREVAHA"}, {"ad": "Sümeyye", "tanim": "Ammar’ın annesiyim.", "yasak": ["Ammar", "Yasir", "anne", "sabır"], "ipucu": ["Mekke’de yaşadım.", "İnancımı açıkça ilan ettim.", "Oğlum ailemizde ilk Müslüman olandı.", "Eşim Yasir ile sabrettim."], "kelime": "SÜMEYYE"}, {"ad": "Davet", "tanim": "İslam’a ve ilkelerini yaşamaya çağrıyım.", "yasak": ["çağrı", "hikmet", "öğüt", "tebliğ"], "ipucu": ["Bir çağrıyım.", "İnsanlara yönelirim.", "Güzel öğütle yapılırım.", "Sahabiler beni sürdürdü."], "kelime": "DAVET"}, {"ad": "İlim", "tanim": "Kesinliği konusunda şüphe olmayan bilgiyim.", "yasak": ["bilgi", "bilim", "öğrenmek", "vahiy"], "ipucu": ["Öğrenmeyle ilişkiliyim.", "Duyularla elde edilebilirim.", "Vahiyle de bildirilebilirim.", "Duada artmam istenir."], "kelime": "İLİM"}, {"ad": "Âlim", "tanim": "Bir ilim dalında uzmanlaşmış kişiyim.", "yasak": ["bilgin", "uzman", "ilim", "öğrenci"], "ipucu": ["Öğrenmekle başlarım.", "Öğrenciler yetiştirebilirim.", "Bir alanda derinleşirim.", "İlim mirasını taşırım."], "kelime": "ALİM"}, {"ad": "Suffe", "tanim": "Mescid-i Nebevi’nin eğitim için ayrılan bölümüyüm.", "yasak": ["mescit", "eğitim", "Medine", "öğrenci"], "ipucu": ["Medine’deydim.", "Bir mescidin parçasıydım.", "Öğrenciler burada buluşurdu.", "Peygamberimiz beni eğitime ayırdı."], "kelime": "SUFFE"}, {"ad": "Mushaf", "tanim": "Kur’an’ın kitap hâlindeki nüshasıyım.", "yasak": ["kitap", "Kur’an", "heyet", "nüsha"], "ipucu": ["Yazıyla korunurum.", "Bir heyetin emeğinde anılırım.", "Zeyd bin Sabit’in göreviyle ilişkiliyim.", "Hz. Ebu Bekir’e teslim edildim."], "kelime": "MUSHAF"}, {"ad": "Hicret", "tanim": "İnanç uğruna başka yurda göçü anlatırım.", "yasak": ["göç", "yurt", "Medine", "Habeşistan"], "ipucu": ["Bir yolculuğum.", "Yurt değiştirmeyi içeririm.", "Habeşistan örneğim vardır.", "Medine ile anılırım."], "kelime": "HİCRET"}, {"ad": "Cihat", "tanim": "Allah yolunda çaba göstermeyi anlatırım.", "yasak": ["çaba", "gayret", "nefis", "mücadele"], "ipucu": ["Gayretle ilgiliyim.", "İyiliği gözetirim.", "Kişinin içinde de gerçekleşirim.", "Nefsi terbiye benim bir yönümdür."], "kelime": "CİHAT"}, {"ad": "Şehitlik", "tanim": "Allah yolunda hayatını kaybedenin manevi derecesiyim.", "yasak": ["mertebe", "Yasir", "Uhud", "Sümeyye"], "ipucu": ["Manevi bir mertebeyim.", "Yasir ailesiyle anılırım.", "Sümeyye buna örnektir.", "Musab Uhud’da bu mertebeye erişti."], "kelime": "ŞEHİTLİK"}, {"ad": "Muahat", "tanim": "Kardeşlik kurulması uygulamasıyım.", "yasak": ["kardeş", "ensar", "muhacir", "dayanışma"], "ipucu": ["Medine’de uygulandım.", "Yakınlık doğurdum.", "Dayanışmayı güçlendirdim.", "Ensar ile muhaciri buluşturdum."], "kelime": "MUAHAT"}, {"ad": "Rivayet", "tanim": "Bir haberin ya da sözün nakledilmesini anlatırım.", "yasak": ["nakil", "hadis", "haber", "aktarım"], "ipucu": ["Aktarmayla ilgiliyim.", "Hafıza bana yardım eder.", "Sözü doğru korumak önemlidir.", "Hadislerin aktarılmasında kullanılırım."], "kelime": "RİVAYET"}], "eslestirme": [["Kavram ve anlam", [["Davet", "İslam’ın ilkelerini yaşamaya çağırma"], ["Âlim", "Bir ilim dalında uzmanlaşan kişi"], ["Cihat", "Nefsi terbiye etmek için de gösterilen çaba"], ["Suffe", "Medine’de eğitime ayrılan mescit bölümü"], ["Mushaf", "Kur’an’ın kitap hâlindeki nüshası"], ["Rivayet", "Bir sözü sonraki kuşağa aktarma"]]], ["Açıklama ve kavram", [["İslam’ın ilkelerini yaşamaya çağırma", "Davet"], ["Bir ilim dalında uzmanlaşan kişi", "Âlim"], ["Nefsi terbiye etmek için de gösterilen çaba", "Cihat"], ["Medine’de eğitime ayrılan mescit bölümü", "Suffe"], ["Kur’an’ın kitap hâlindeki nüshası", "Mushaf"], ["Bir sözü sonraki kuşağa aktarma", "Rivayet"], ["Ensar ile muhacir arasında kardeşlik kurulması", "Muahat"]]], ["Yer ve olay", [["Habeşistan", "Cafer’in hitabı"], ["Medine", "Musab’ın öğretmenliği"], ["Taif", "Zeyd bin Harise’nin yol arkadaşlığı"]]]], "siralama": [["Mushaf heyetinin çalışması", ["Heyetin kurulması", "Zeyd’in heyete başkanlık etmesi", "Çalışmanın tamamlanması", "Mushaf’ın teslimi"]], ["Bilgiyi öğretmek", ["Soruyu dinle", "Gerekli bilgiyi araştır", "Anlaşılır örnek hazırla", "Cevabı paylaş"]], ["Musab’ın hayatından", ["Mekke’de İslam’ı kabul etme", "Habeşistan’a hicret", "Medine’de öğretmenlik", "Uhud’da şehit olma"]]], "kimim": [{"cevap": "Hz. Aişe"}, {"cevap": "Hz. Ali"}, {"cevap": "Abdullah bin Mesud"}, {"cevap": "Enes bin Malik"}, {"cevap": "Zeyd bin Sabit"}, {"cevap": "Musab bin Umeyr"}, {"cevap": "Zeyd bin Harise"}, {"cevap": "Cafer bin Ebu Talib"}, {"cevap": "Abdullah bin Revaha"}, {"cevap": "Sümeyye"}]};
+var $ = function (s, el) { return (el || document).querySelector(s); };
+var $$ = function (s, el) { return Array.prototype.slice.call((el || document).querySelectorAll(s)); };
+function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+function karistir(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function TR(s) { return String(s).toLocaleUpperCase("tr-TR"); }
+function nrm(s) { return TR(s).replace(/HZ\.\s*/g, "").replace(/[ÂÎÛ]/g, function (c) { return { "Â": "A", "Î": "İ", "Û": "U" }[c]; }).replace(/[^A-ZÇĞİÖŞÜ0-9]/g, ""); }
+var HARFLER = "ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ".split("");
+var alan = $("#alan"), temiz = [];
+function sifirla() { temiz.forEach(function (f) { try { f(); } catch (e) { } }); temiz = []; }
+function aralik(f, ms) { var id = setInterval(f, ms); temiz.push(function () { clearInterval(id); }); return id; }
+function gecik(f, ms) { var id = setTimeout(f, ms); temiz.push(function () { clearTimeout(id); }); return id; }
+/* Ses */
+var SES = true, AC = null;
+function bip(tur) { if (!SES) return; try { AC = AC || new (window.AudioContext || window.webkitAudioContext)(); var o = AC.createOscillator(), g = AC.createGain();
+  var f = { ok: 660, hata: 190, tik: 900, bitti: 520 }[tur] || 440; o.type = tur === "hata" ? "square" : "sine"; o.frequency.value = f; g.gain.value = .07;
+  o.connect(g); g.connect(AC.destination); o.start(); o.stop(AC.currentTime + (tur === "hata" ? .28 : tur === "tik" ? .04 : .16)); } catch (e) { } }
+$("#sesBtn").onclick = function () { SES = !SES; this.textContent = "Ses: " + (SES ? "açık" : "kapalı"); };
+/* Tam ekran (eski tarayıcılarda webkit, desteklenmezse sayfa içi) */
+function tamEl() { return document.fullscreenElement || document.webkitFullscreenElement || document.querySelector(".oyun-alan.tam"); }
+function tamCik() { var s = document.querySelector(".oyun-alan.tam"); if (s) { s.classList.remove("tam"); return; }
+  if (document.exitFullscreen && document.fullscreenElement) document.exitFullscreen().catch(function () { }); else if (document.webkitExitFullscreen) document.webkitExitFullscreen(); }
+function tamEkran(el) { if (tamEl()) return tamCik(); var sahte = function () { el.classList.add("tam"); };
+  try { if (el.requestFullscreen) { var p = el.requestFullscreen(); if (p && p.catch) p.catch(sahte); } else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen(); else sahte(); } catch (e) { sahte(); } }
+document.addEventListener("keydown", function (e) { if (e.key === "Escape" && document.querySelector(".oyun-alan.tam")) tamCik(); });
+/* Veri yardımcıları */
+var DUZEY = ["Tümü", "Kolay", "Orta", "Zor"];
+var KONU = ["Tümü"].concat(V.konular.map(function (k) { return k[0] + " " + k[1]; }));
+function havuz(ay) { var d = ay.duzey || "Tümü", k = (ay.konu || "Tümü").split(" ")[0];
+  var h = V.sorular.filter(function (q) { return (d === "Tümü" || q.lv === d) && (k === "Tümü" || q.k === k); });
+  return h.length >= 4 ? h : V.sorular.slice(); }
+function torba(a) { var t = []; return function () { if (!t.length) t = karistir(a); return t.pop(); }; }
+var SVG = function (p) { return '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + p + "</svg>"; };
+/* Ortak bileşenler */
+function kurulum(el, alanlar, basla, not) {
+  el.innerHTML = '<div class="panel"><h3 style="margin-top:0">Oyun kurulumu</h3><div class="satir">' + alanlar.map(function (a) {
+    return '<label class="alan">' + a[1] + '<select data-k="' + a[0] + '">' + a[2].map(function (v) { return "<option" + (String(v) === String(a[3]) ? " selected" : "") + ">" + esc(v) + "</option>"; }).join("") + "</select></label>";
+  }).join("") + '</div>' + (not ? '<p style="color:var(--muted)">' + not + "</p>" : "") + '<div class="satir" style="margin-top:14px"><button class="btn ana dev" type="button" data-basla>▶ Oyunu başlat</button></div></div>';
+  $("[data-basla]", el).onclick = function () { var ay = {}; $$("select", el).forEach(function (s) { ay[s.dataset.k] = s.value; }); basla(ay); };
+}
+function takimlar(n) { var r = ["Mavi", "Kırmızı", "Yeşil", "Sarı", "Mor", "Turuncu"]; var a = []; for (var i = 0; i < n; i++) a.push({ ad: r[i] + " takım", p: 0 }); return a; }
+function skorCiz(el, T, aktif) { el.innerHTML = T.map(function (t, i) { return '<div class="' + (i === aktif ? "aktif" : "") + '">' + esc(t.ad) + ": " + t.p + "</div>"; }).join(""); }
+function sureBar(el, sn, bitti) { el.innerHTML = '<div class="sure"><i></i></div><b class="kalan"></b>'; var bas = Date.now(), i = $("i", el), k = $(".kalan", el), son = -1;
+  var id = aralik(function () { var kal = Math.max(0, sn - (Date.now() - bas) / 1000); i.style.width = (kal / sn * 100) + "%"; var c = Math.ceil(kal); k.textContent = c + " sn";
+    if (c !== son && c <= 3 && c > 0) bip("tik"); son = c; if (kal <= 0) { clearInterval(id); bitti(); } }, 100); return function () { clearInterval(id); }; }
+function siralamaTablosu(T) { var s = T.slice().sort(function (a, b) { return b.p - a.p; });
+  return '<table class="sonuc"><tr><th>Sıra</th><th>Takım / oyuncu</th><th>Puan</th></tr>' + s.map(function (t, i) { return "<tr><td>" + (i + 1) + "</td><td>" + esc(t.ad) + "</td><td>" + t.p + "</td></tr>"; }).join("") + "</table>"; }
+function sonEkran(el, baslik, govde, tekrar) { bip("bitti"); el.innerHTML = '<div class="panel"><h3 style="margin-top:0">🏁 ' + baslik + "</h3>" + govde + '<div class="satir" style="margin-top:14px"><button class="btn ana" type="button" data-t>Yeniden oyna</button><a class="btn" href="#/">Tüm oyunlar</a></div></div>';
+  $("[data-t]", el).onclick = tekrar; }
+/* Çoktan seçmeli soru (bağlam metni varsa üstte) */
+function soruCiz(el, q, cb, ek) {
+  el.innerHTML = (q.b ? '<div class="baglam">' + esc(q.b) + "</div>" : "") + '<div class="soru">' + esc(q.q) + '</div><div class="secenekler">' + q.o.map(function (s, i) { return '<button class="secenek" type="button" data-i="' + i + '">' + "ABCD"[i] + ") " + esc(s) + "</button>"; }).join("") + '</div><div class="mesaj"></div>';
+  var bitti = false, bs = $$(".secenek", el);
+  function sonuc(i) { if (bitti) return; bitti = true; var ok = i === q.a; bs.forEach(function (b) { b.disabled = true; if (+b.dataset.i === q.a) b.classList.add("dogru"); }); if (i >= 0 && !ok) bs[i].classList.add("yanlis");
+    bip(ok ? "ok" : "hata"); $(".mesaj", el).innerHTML = (ok ? "✔ Doğru!" : i < 0 ? "⏰ Süre doldu." : "✘ Yanlış.") + (ek || "") + (q.e ? '<div class="aciklama">' + esc(q.e) + "</div>" : ""); cb(ok, i); }
+  bs.forEach(function (b) { b.onclick = function () { sonuc(+b.dataset.i); }; });
+  return { sonuc: sonuc, bs: bs };
+}
+
+var OYUNLAR = [
+  { id: "cark", ad: "Çarkıfelek", acik: "Çarkı çevir, gelen puan için soruyu cevapla.", ik: '<circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/>' },
+  { id: "milyoner", ad: "Kim Milyoner Olmak İster?", acik: "Kolaydan zora 10 basamak, 3 joker.", ik: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>' },
+  { id: "takim", ad: "Takım Yarışması", acik: "2–6 takım, süreli sorular, puan tablosu.", ik: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-5.5 6.5-5.5s6 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5c3 0 5 1.6 5.5 4.5"/>' },
+  { id: "eslestir", ad: "Eşleştirme Oyunu", acik: "Kavramları ve anlamlarını eşleştir.", ik: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>' },
+  { id: "dy", ad: "Doğru mu, Yanlış mı?", acik: "Hızlı cevapla, seriyi yakala.", ik: '<path d="M3 12l4 4 6-7"/><path d="M15 9l6 6M21 9l-6 6"/>' },
+  { id: "kelime", ad: "Kelime Bulmaca", acik: "Harf tablosunda kavramları bul.", ik: '<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>' },
+  { id: "cengel", ad: "Çengel Bulmaca", acik: "Tanımlardan kavramları yerleştir.", ik: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/>' },
+  { id: "tahmin", ad: "Kavram Tahmini", acik: "Harf harf tahmin et, kavramı bul.", ik: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 1-1 1.7v.5"/><path d="M12 17h.01"/>' },
+  { id: "harf", ad: "Harfleri Birleştir", acik: "Karışık harflerden kavramı oluştur.", ik: '<path d="M4 18l4-12 4 12M5.5 14h5"/><path d="M15 18v-6a2.5 2.5 0 0 1 5 0v6M15 15h5"/>' },
+  { id: "ipucu", ad: "İpuçlarıyla Bul", acik: "Ne kadar az ipucu, o kadar çok puan.", ik: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>' },
+  { id: "hafiza", ad: "Hafıza Oyunu", acik: "Kartları çevir, eşleri bul.", ik: '<rect x="3" y="6" width="12" height="15" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v13"/>' },
+  { id: "tabu", ad: "Tabu (Kavram Anlatma)", acik: "Yasaklı kelimeleri kullanmadan anlat.", ik: '<circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/>' },
+  { id: "alin", ad: "Kimim Ben? (Alın Bandı)", acik: "Sınıf ipucu verir, tahminci bulur.", ik: '<circle cx="12" cy="9" r="5"/><path d="M7 7.5h10"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>' },
+  { id: "sirala", ad: "Sıralama Yarışı", acik: "Olayları ve adımları doğru sıraya diz.", ik: '<path d="M10 6h11M10 12h11M10 18h11"/><path d="M4 4v4M3 12h3l-3 4h3M3 18h0"/>' }
+];
+var OYUN = {}; OYUNLAR.forEach(function (o) { OYUN[o.id] = o; });
+OYUN.eslestir.acik = V.eslestirme.map(function (e) { return e[0]; }).slice(0, 3).join(" · ");
+OYUN.sirala.acik = V.siralama.map(function (e) { return e[0]; }).slice(0, 3).join(" · ") + "…";
+
+function anaSayfa() {
+  sifirla();
+  alan.innerHTML = '<div class="baslik"><h2>Eğitici Oyunlar</h2><span>' + esc(V.unite) + " · akıllı tahta ve dokunmatik ekran uyumlu</span></div>" +
+    '<div class="izgara">' + OYUNLAR.map(function (o) { return '<a class="okart" href="#/' + o.id + '" style="text-decoration:none"><div class="ik">' + SVG(o.ik) + "</div><b>" + o.ad + "</b><small>" + o.acik + "</small></a>"; }).join("") + "</div>";
+}
+function oyunAc(id) {
+  var o = OYUN[id]; if (!o) return anaSayfa(); sifirla();
+  alan.innerHTML = '<div class="oyun-alan" id="oa"><div class="arac"><h3>' + o.ad + '</h3><button class="btn kucuk" type="button" id="tamBtn">⛶ Tam ekran</button><a class="btn kucuk" href="#/">← Tüm oyunlar</a></div><div id="ic"></div></div>';
+  $("#tamBtn").onclick = function () { tamEkran($("#oa")); };
+  window.scrollTo(0, 0); o.f($("#ic"));
+}
+function yonlendir() { var h = location.hash.replace(/^#\/?/, ""); if (tamEl()) tamCik(); if (h && OYUN[h]) oyunAc(h); else anaSayfa(); }
+window.addEventListener("hashchange", yonlendir);
+
+/* 1. Çarkıfelek */
+OYUN.cark.f = function el_(el) { kurulum(el, [["takim", "Takım sayısı", [1, 2, 3, 4], 2], ["tur", "Tur sayısı", [3, 5, 8, 10], 5], ["duzey", "Zorluk", DUZEY, "Tümü"], ["konu", "Konu", KONU, "Tümü"]], function (ay) {
+  var D = ["100", "200", "İFLAS", "300", "400", "x2", "150", "500", "PAS", "250", "350", "450"];
+  var T = takimlar(+ay.takim), sira = 0, tur = 0, cek = torba(havuz(ay)), aci = 0, donuyor = false;
+  el.innerHTML = '<div class="satir ara"><div class="skor" id="skor"></div><span class="rozet" id="turR"></span></div><div class="cark-dis"><div class="cark-ok">▼</div><canvas width="520" height="520"></canvas></div><div class="satir orta"><button class="btn ana dev" type="button" id="cevir">Çarkı çevir</button></div><div id="sA" style="margin-top:12px"></div>';
+  var cv = $("canvas", el), x = cv.getContext("2d"), n = D.length, dilim = 2 * Math.PI / n;
+  function ciz() { x.clearRect(0, 0, 520, 520); for (var i = 0; i < n; i++) { var a0 = aci + i * dilim; x.beginPath(); x.moveTo(260, 260); x.arc(260, 260, 250, a0, a0 + dilim); x.closePath();
+      x.fillStyle = D[i] === "İFLAS" ? "#B54A3A" : D[i] === "x2" ? "#D5B77A" : D[i] === "PAS" ? "#56685F" : (i % 2 ? "#173F35" : "#2F6B5A"); x.fill(); x.strokeStyle = "#F5F0E5"; x.lineWidth = 3; x.stroke();
+      x.save(); x.translate(260, 260); x.rotate(a0 + dilim / 2); x.textAlign = "right"; x.fillStyle = D[i] === "x2" ? "#173F35" : "#fff"; x.font = "bold 28px Segoe UI, Arial"; x.fillText(D[i], 232, 10); x.restore(); }
+    x.beginPath(); x.arc(260, 260, 36, 0, 2 * Math.PI); x.fillStyle = "#F5F0E5"; x.fill(); x.strokeStyle = "#D5B77A"; x.lineWidth = 5; x.stroke(); }
+  function durum() { skorCiz($("#skor", el), T, sira); $("#turR", el).textContent = "Tur " + (tur + 1) + " / " + ay.tur; }
+  function sonraki() { sira = (sira + 1) % T.length; if (sira === 0) tur++; if (tur >= +ay.tur) return sonEkran(el, "Çarkıfelek bitti", siralamaTablosu(T), function () { OYUN.cark.f(el); }); durum(); $("#sA", el).innerHTML = ""; $("#cevir", el).disabled = false; }
+  function devamBtn() { var b = document.createElement("button"); b.className = "btn ana"; b.type = "button"; b.style.marginTop = "10px"; b.textContent = "Sıradaki takım →"; b.onclick = sonraki; $("#sA", el).appendChild(b); }
+  function sonuc() { var ust = ((-Math.PI / 2 - aci) % (2 * Math.PI) + 4 * Math.PI) % (2 * Math.PI), d = D[Math.floor(ust / dilim)], t = T[sira], sA = $("#sA", el);
+    if (d === "İFLAS") { t.p = 0; bip("hata"); sA.innerHTML = '<div class="buyuk" style="color:var(--bad)">İFLAS!</div><p class="orta" style="text-align:center">' + esc(t.ad) + " puanını kaybetti.</p>"; durum(); return devamBtn(); }
+    if (d === "PAS") { sA.innerHTML = '<div class="buyuk">PAS</div>'; return devamBtn(); }
+    var deger = d === "x2" ? 0 : +d; sA.innerHTML = '<p class="rozet" style="display:inline-block">' + esc(t.ad) + " · " + (d === "x2" ? "Doğru cevapta puan ikiye katlanır" : deger + " puanlık soru") + '</p><div id="q"></div>';
+    soruCiz($("#q", sA), cek(), function (ok) { if (ok) t.p = d === "x2" ? Math.max(t.p * 2, t.p + 200) : t.p + deger; durum(); devamBtn(); }); }
+  $("#cevir", el).onclick = function () { if (donuyor) return; donuyor = true; this.disabled = true; $("#sA", el).innerHTML = ""; var bas = aci, hedef = aci + 2 * Math.PI * (4 + Math.random() * 2), t0 = performance.now(), sure = 3600;
+    (function kare(t) { var p = Math.min(1, (t - t0) / sure), e = 1 - Math.pow(1 - p, 3); aci = bas + (hedef - bas) * e; ciz(); if (p < 1) requestAnimationFrame(kare); else { aci = hedef % (2 * Math.PI); donuyor = false; sonuc(); } })(t0); };
+  ciz(); durum(); }, "Takımlar sırayla çarkı çevirir. Doğru cevap gelen puanı kazandırır; İFLAS puanı sıfırlar; PAS sırayı geçirir."); };
+
+/* 2. Kim Milyoner Olmak İster? */
+OYUN.milyoner.f = function (el) { kurulum(el, [["konu", "Konu", KONU, "Tümü"]], function (ay) {
+  var H = havuz({ konu: ay.konu }), al = function (lv, n) { return karistir(H.filter(function (q) { return q.lv === lv; })).slice(0, n); };
+  var S = al("Kolay", 3).concat(al("Orta", 4), al("Zor", 3)); if (S.length < 10) S = S.concat(karistir(H.filter(function (q) { return S.indexOf(q) < 0; }))).slice(0, 10);
+  var P = [100, 200, 300, 500, 1000, 2000, 4000, 8000, 16000, 32000], i = 0, J = { yari: 1, seyirci: 1, cift: 1 }, kazanc = 0;
+  function bitir(p, msj) { sonEkran(el, "Yarışma bitti", '<div class="buyuk">' + p.toLocaleString("tr-TR") + ' puan</div><p style="text-align:center">' + msj + "</p>", function () { OYUN.milyoner.f(el); }); }
+  function ciz() {
+    var q = S[i], cift = false, bitti = false;
+    el.innerHTML = '<div class="mil"><div><div class="satir" style="margin-bottom:10px"><button class="btn kucuk" type="button" data-j="yari"' + (J.yari ? "" : " disabled") + '>%50</button><button class="btn kucuk" type="button" data-j="seyirci"' + (J.seyirci ? "" : " disabled") + '>Seyirciye sor</button><button class="btn kucuk" type="button" data-j="cift"' + (J.cift ? "" : " disabled") + '>Çift cevap</button><button class="btn kucuk kirmizi" type="button" id="cekil" style="margin-left:auto">Çekil (' + kazanc.toLocaleString("tr-TR") + ')</button></div><div class="rozet" style="display:inline-block;margin-bottom:8px">' + (i + 1) + '. soru · ' + q.lv + '</div><div id="q"></div><div id="ek"></div></div><ul class="merdiven">' +
+      P.map(function (p, k) { return '<li class="' + (k === i ? "simdi " : "") + (k < i ? "gecti " : "") + (k === 4 || k === 9 ? "guvenli" : "") + '">' + (k + 1) + ". " + p.toLocaleString("tr-TR") + (k === 4 ? " · baraj" : "") + "</li>"; }).reverse().join("") + "</ul></div>";
+    var sc = soruCiz($("#q", el), q, function () { });
+    sc.bs.forEach(function (b) { b.onclick = function () { if (bitti) return; var s = +b.dataset.i;
+      if (s !== q.a && cift) { cift = false; b.classList.add("yanlis"); b.disabled = true; bip("hata"); $(".mesaj", el).textContent = "Çift cevap hakkın kullanıldı, bir kez daha seç."; return; }
+      bitti = true; sc.sonuc(s); $("#cekil", el).disabled = true; $$("[data-j]", el).forEach(function (j) { j.disabled = true; });
+      var nx = document.createElement("button"); nx.type = "button"; nx.className = "btn ana"; nx.style.marginTop = "10px";
+      if (s === q.a) { kazanc = P[i]; if (i === 9) { nx.textContent = "Sonucu gör"; nx.onclick = function () { bitir(kazanc, "Tebrikler, bütün basamakları geçtin!"); }; } else { nx.textContent = "Sonraki soru →"; nx.onclick = function () { i++; ciz(); }; } }
+      else { var kalan = i > 4 ? P[4] : 0; nx.textContent = "Sonucu gör"; nx.onclick = function () { bitir(kalan, kalan ? "Baraj puanını korudun." : "Bir dahaki sefere!"); }; }
+      $("#ek", el).appendChild(nx); }; });
+    $("#cekil", el).onclick = function () { bitir(kazanc, "Çekilerek kazancını korudun."); };
+    $$("[data-j]", el).forEach(function (j) { j.onclick = function () { var t = j.dataset.j; J[t] = 0; j.disabled = true;
+      if (t === "yari") { karistir([0, 1, 2, 3].filter(function (k) { return k !== q.a; })).slice(0, 2).forEach(function (k) { sc.bs[k].classList.add("gizli"); sc.bs[k].disabled = true; }); }
+      if (t === "cift") { cift = true; $(".mesaj", el).textContent = "Çift cevap: ilk yanlışında ikinci hakkın var."; }
+      if (t === "seyirci") { var W = [0, 1, 2, 3].filter(function (k) { return k !== q.a && !sc.bs[k].classList.contains("gizli"); }), y = {}, dg = 45 + Math.floor(Math.random() * 30), kal = 100 - dg;
+        W.forEach(function (k, n) { var p = n === W.length - 1 ? kal : Math.floor(Math.random() * (kal + 1)); y[k] = p; kal -= p; }); y[q.a] = dg;
+        $("#ek", el).innerHTML = '<div class="seyirci">' + [0, 1, 2, 3].map(function (k) { var p = y[k] || 0; return "<div>" + p + '%<i style="height:' + p + 'px"></i>' + "ABCD"[k] + "</div>"; }).join("") + "</div>"; } }; });
+  }
+  ciz(); }, "10 soru: 3 kolay, 4 orta, 3 zor. 5. basamak baraj puanıdır. Jokerler: %50, seyirciye sor, çift cevap."); };
+
+/* 3. Takım Yarışması */
+OYUN.takim.f = function (el) { kurulum(el, [["takim", "Takım sayısı", [2, 3, 4, 5, 6], 2], ["adet", "Soru sayısı", [10, 12, 16, 20, 30], 12], ["sure", "Süre (sn)", [15, 20, 30, 45, 60], 30], ["duzey", "Zorluk", DUZEY, "Tümü"], ["konu", "Konu", KONU, "Tümü"]], function (ay) {
+  var T = takimlar(+ay.takim), S = karistir(havuz(ay)), adet = Math.min(+ay.adet, S.length), k = 0, PUAN = { Kolay: 10, Orta: 20, Zor: 30 };
+  function ciz() { if (k >= adet) return sonEkran(el, "Takım yarışması bitti", siralamaTablosu(T), function () { OYUN.takim.f(el); });
+    var sira = k % T.length, q = S[k], t = T[sira], dur;
+    el.innerHTML = '<div class="satir ara"><div class="skor" id="skor"></div><span class="rozet">' + (k + 1) + " / " + adet + '</span></div><p><span class="rozet">' + esc(t.ad) + " · " + q.lv + " · " + PUAN[q.lv] + ' puan</span></p><div class="satir" id="sure"></div><div id="q"></div><div id="nx"></div>';
+    skorCiz($("#skor", el), T, sira);
+    var sc = soruCiz($("#q", el), q, function (ok) { dur(); if (ok) t.p += PUAN[q.lv]; skorCiz($("#skor", el), T, sira);
+      var b = document.createElement("button"); b.type = "button"; b.className = "btn ana"; b.style.marginTop = "10px"; b.textContent = k + 1 < adet ? "Sonraki soru →" : "Sonuçları gör"; b.onclick = function () { k++; ciz(); }; $("#nx", el).appendChild(b); });
+    dur = sureBar($("#sure", el), +ay.sure, function () { sc.sonuc(-1); }); }
+  ciz(); }, "Sorular takımlara sırayla gelir. Kolay 10, orta 20, zor 30 puan."); };
+
+/* 4. Eşleştirme */
+OYUN.eslestir.f = function (el) { var setler = [["Kavram – anlam", V.kavramlar.map(function (k) { return [k.ad, k.tanim]; })]].concat(V.eslestirme);
+  kurulum(el, [["set", "Eşleştirme seti", setler.map(function (s) { return s[0]; }), setler[0][0]], ["adet", "Tur başına çift", [4, 5, 6, 8], 6]], function (ay) {
+  var set = setler.filter(function (s) { return s[0] === ay.set; })[0][1], torbaC = torba(set), tur = 0, hata = 0, bas = Date.now();
+  function yeniTur() { tur++; var n = Math.min(+ay.adet, set.length), C = [], g = {}; while (C.length < n) { var c = torbaC(); if (!g[c[0]]) { g[c[0]] = 1; C.push(c); } }
+    var sag = karistir(C.map(function (c, i) { return [c[1], i]; })), secili = null, kalan = n;
+    el.innerHTML = '<div class="satir ara"><span class="rozet">Tur ' + tur + '</span><span class="rozet" id="h">Hata: ' + hata + '</span></div><div class="eslesme" style="margin-top:12px"><div class="kol">' + C.map(function (c, i) { return '<button type="button" data-s="' + i + '"><b>' + esc(c[0]) + "</b></button>"; }).join("") +
+      '</div><div class="kol">' + sag.map(function (s) { return '<button type="button" data-g="' + s[1] + '">' + esc(s[0]) + "</button>"; }).join("") + '</div></div><div class="mesaj"></div>';
+    $$("[data-s]", el).forEach(function (b) { b.onclick = function () { if (b.classList.contains("tamam")) return; $$("[data-s]", el).forEach(function (x) { x.classList.remove("sec"); }); b.classList.add("sec"); secili = b; }; });
+    $$("[data-g]", el).forEach(function (b) { b.onclick = function () { if (!secili || b.classList.contains("tamam")) return;
+      if (b.dataset.g === secili.dataset.s) { b.classList.add("tamam"); secili.classList.add("tamam"); secili.classList.remove("sec"); secili = null; bip("ok"); kalan--;
+        if (!kalan) { $(".mesaj", el).innerHTML = 'Tur tamamlandı! <button class="btn ana" type="button" id="yt">Yeni tur</button> <button class="btn" type="button" id="bt">Bitir</button>';
+          $("#yt", el).onclick = yeniTur; $("#bt", el).onclick = function () { sonEkran(el, "Eşleştirme bitti", '<p>' + tur + " tur · " + hata + " hata · " + Math.round((Date.now() - bas) / 1000) + " saniye</p>", function () { OYUN.eslestir.f(el); }); }; } }
+      else { hata++; $("#h", el).textContent = "Hata: " + hata; bip("hata"); b.classList.remove("hata"); void b.offsetWidth; b.classList.add("hata"); } }; }); }
+  yeniTur(); }, "Önce soldan bir kavram, sonra sağdan eşini seç."); };
+
+/* 5. Doğru mu, Yanlış mı? */
+OYUN.dy.f = function (el) { kurulum(el, [["adet", "İfade sayısı", [10, 15, 20], 10], ["sure", "Süre (sn)", [8, 10, 15, 20], 10]], function (ay) {
+  var S = karistir(V.dy).slice(0, +ay.adet), k = 0, dogru = 0, seri = 0, enSeri = 0, kayit = [];
+  function ciz() { if (k >= S.length) return sonEkran(el, "Doğru mu, Yanlış mı? bitti", '<div class="buyuk">' + dogru + " / " + S.length + '</div><p style="text-align:center">En uzun seri: ' + enSeri + "</p>" +
+      '<table class="sonuc"><tr><th>İfade</th><th>Cevap</th><th>Sen</th></tr>' + kayit.map(function (r) { return "<tr><td>" + esc(r[0]) + "</td><td>" + (r[1] ? "Doğru" : "Yanlış") + "</td><td>" + (r[2] ? "✔" : "✘") + "</td></tr>"; }).join("") + "</table>", function () { OYUN.dy.f(el); });
+    var d = S[k], bitti = false, dur;
+    el.innerHTML = '<div class="satir ara"><span class="rozet">' + (k + 1) + " / " + S.length + '</span><span class="rozet">🔥 Seri: ' + seri + '</span></div><div class="satir" id="sure"></div><div class="soru" style="font-size:clamp(22px,3vw,32px);text-align:center;margin:24px 0">' + esc(d.m) + '</div><div class="satir orta"><button class="btn yesil dev" type="button" data-c="1">✔ Doğru (D)</button><button class="btn kirmizi dev" type="button" data-c="0">✘ Yanlış (Y)</button></div><div class="mesaj" style="text-align:center"></div><div class="satir orta" id="nx"></div>';
+    function cevap(c) { if (bitti) return; bitti = true; dur(); var ok = c === d.d; if (ok) { dogru++; seri++; enSeri = Math.max(enSeri, seri); } else seri = 0; kayit.push([d.m, d.d, ok]); bip(ok ? "ok" : "hata");
+      $$("[data-c]", el).forEach(function (b) { b.disabled = true; }); $(".mesaj", el).innerHTML = (c === null ? "⏰ Süre doldu. " : ok ? "✔ Doğru! " : "✘ Yanlış. ") + "Bu ifade " + (d.d ? "DOĞRU" : "YANLIŞ") + '.<div class="aciklama">' + esc(d.ac) + "</div>";
+      var b = document.createElement("button"); b.type = "button"; b.className = "btn ana"; b.style.marginTop = "10px"; b.textContent = "Devam →"; b.onclick = function () { k++; ciz(); }; $("#nx", el).appendChild(b); b.focus(); }
+    $$("[data-c]", el).forEach(function (b) { b.onclick = function () { cevap(b.dataset.c === "1"); }; });
+    var tus = function (e) { var t = TR(e.key); if (t === "D") cevap(true); if (t === "Y") cevap(false); }; document.addEventListener("keydown", tus); temiz.push(function () { document.removeEventListener("keydown", tus); });
+    dur = sureBar($("#sure", el), +ay.sure, function () { cevap(null); }); }
+  ciz(); }); };
+
+/* 6. Kelime Bulmaca */
+OYUN.kelime.f = function (el) { kurulum(el, [["boyut", "Tablo boyutu", [10, 12, 14], 12], ["adet", "Kelime sayısı", [6, 8, 10], 8], ["yon", "Yönler", ["Kolay (→ ↓ ↘)", "Zor (8 yön)"], "Kolay (→ ↓ ↘)"], ["gor", "Listede göster", ["Kelimeler", "Tanımlar (ipucu)"], "Kelimeler"]], function (ay) {
+  var N = +ay.boyut, Y = ay.yon.charAt(0) === "K" ? [[0, 1], [1, 0], [1, 1]] : [[0, 1], [1, 0], [1, 1], [-1, 1], [0, -1], [-1, 0], [-1, -1], [1, -1]];
+  var G = [], yer = [], adaylar = karistir(V.kavramlar.filter(function (k) { return k.kelime.length <= N && k.kelime.length >= 3; }));
+  for (var r = 0; r < N; r++) { G.push([]); for (var c = 0; c < N; c++) G[r].push(""); }
+  adaylar.forEach(function (k) { if (yer.length >= +ay.adet) return; var w = k.kelime;
+    for (var d = 0; d < 300; d++) { var y = Y[Math.floor(Math.random() * Y.length)], r0 = Math.floor(Math.random() * N), c0 = Math.floor(Math.random() * N), r1 = r0 + y[0] * (w.length - 1), c1 = c0 + y[1] * (w.length - 1);
+      if (r1 < 0 || r1 >= N || c1 < 0 || c1 >= N) continue; var ok = true; for (var i = 0; i < w.length; i++) { var g = G[r0 + y[0] * i][c0 + y[1] * i]; if (g && g !== w[i]) { ok = false; break; } }
+      if (!ok) continue; for (i = 0; i < w.length; i++) G[r0 + y[0] * i][c0 + y[1] * i] = w[i]; yer.push({ k: k, r0: r0, c0: c0, y: y, b: false }); break; } });
+  for (r = 0; r < N; r++) for (c = 0; c < N; c++) if (!G[r][c]) G[r][c] = HARFLER[Math.floor(Math.random() * HARFLER.length)];
+  var bulunan = 0, bas = Date.now();
+  el.innerHTML = '<div class="satir ara"><span class="rozet" id="say">0 / ' + yer.length + '</span><span style="color:var(--muted)">Kelimenin ilk harfinden son harfine sürükle ya da iki harfe sırayla dokun.</span></div><div class="kb" style="grid-template-columns:repeat(' + N + ',1fr);margin-top:10px">' +
+    G.map(function (s, r) { return s.map(function (h, c) { return '<div data-r="' + r + '" data-c="' + c + '">' + h + "</div>"; }).join(""); }).join("") + '</div><div class="kelimeler">' +
+    yer.map(function (p, i) { return '<span data-w="' + i + '">' + esc(ay.gor.charAt(0) === "K" ? p.k.kelime : p.k.tanim) + "</span>"; }).join("") + "</div>";
+  var kb = $(".kb", el), bas0 = null, hucre = function (r, c) { return $('[data-r="' + r + '"][data-c="' + c + '"]', kb); };
+  function cizgi(a, b) { if (!a || !b) return null; var dr = b[0] - a[0], dc = b[1] - a[1], n = Math.max(Math.abs(dr), Math.abs(dc)); if (n && !(dr === 0 || dc === 0 || Math.abs(dr) === Math.abs(dc))) return null;
+    var y = [n ? dr / n : 0, n ? dc / n : 0], L = []; for (var i = 0; i <= n; i++) L.push([a[0] + y[0] * i, a[1] + y[1] * i]); return L; }
+  function isikla(L) { $$(".isik", kb).forEach(function (h) { h.classList.remove("isik"); }); (L || []).forEach(function (p) { hucre(p[0], p[1]).classList.add("isik"); }); }
+  function kontrol(L) { isikla(null); if (!L) return; var s = L.map(function (p) { return G[p[0]][p[1]]; }).join(""), ters = s.split("").reverse().join("");
+    yer.forEach(function (p, i) { if (p.b || (p.k.kelime !== s && p.k.kelime !== ters)) return; var ilk = L[0], son = L[L.length - 1], pe = [p.r0 + p.y[0] * (p.k.kelime.length - 1), p.c0 + p.y[1] * (p.k.kelime.length - 1)];
+      var esit = function (a, b) { return a[0] === b[0] && a[1] === b[1]; }; if (!((esit(ilk, [p.r0, p.c0]) && esit(son, pe)) || (esit(son, [p.r0, p.c0]) && esit(ilk, pe)))) return;
+      p.b = true; bulunan++; L.forEach(function (q) { hucre(q[0], q[1]).classList.add("bulundu"); }); $('[data-w="' + i + '"]', el).classList.add("bulundu"); $('[data-w="' + i + '"]', el).textContent = p.k.kelime; bip("ok");
+      $("#say", el).textContent = bulunan + " / " + yer.length;
+      if (bulunan === yer.length) gecik(function () { sonEkran(el, "Bütün kelimeleri buldun!", "<p>Süre: " + Math.round((Date.now() - bas) / 1000) + " saniye</p>", function () { OYUN.kelime.f(el); }); }, 900); }); }
+  function konum(e) { var t = document.elementFromPoint(e.clientX, e.clientY); return t && t.dataset && t.dataset.r !== undefined && kb.contains(t) ? [+t.dataset.r, +t.dataset.c] : null; }
+  var surukle = false;
+  kb.addEventListener("pointerdown", function (e) { var p = konum(e); if (!p) return; e.preventDefault();
+    if (bas0 && !surukle) { var L = cizgi(bas0, p); hucre(bas0[0], bas0[1]).classList.remove("bas"); bas0 = null; kontrol(L); return; }
+    bas0 = p; surukle = true; hucre(p[0], p[1]).classList.add("bas"); isikla([p]); });
+  kb.addEventListener("pointermove", function (e) { if (!surukle || !bas0) return; isikla(cizgi(bas0, konum(e) || bas0)); });
+  kb.addEventListener("pointerup", function (e) { if (!surukle) return; surukle = false; var p = konum(e);
+    if (p && (p[0] !== bas0[0] || p[1] !== bas0[1])) { var L = cizgi(bas0, p); hucre(bas0[0], bas0[1]).classList.remove("bas"); bas0 = null; kontrol(L); } else isikla([bas0]); });
+  }); };
+
+/* 7. Çengel Bulmaca */
+function cengelUret(K) {
+  var en = null;
+  for (var d = 0; d < 60; d++) {
+    var L = karistir(K).slice(0, 12).sort(function (a, b) { return b.kelime.length - a.kelime.length + (Math.random() - .5) * 3; }), M = {}, Y = [];
+    var al = function (r, c) { return M[r + "," + c]; };
+    var uygun = function (w, r, c, yon) { var dr = yon ? 1 : 0, dc = yon ? 0 : 1, kesisim = 0;
+      if (al(r - dr, c - dc) || al(r + dr * w.length, c + dc * w.length)) return -1;
+      for (var i = 0; i < w.length; i++) { var rr = r + dr * i, cc = c + dc * i, h = al(rr, cc);
+        if (h) { if (h.h !== w[i] || h[yon ? "d" : "a"]) return -1; kesisim++; }
+        else if (al(rr + dc, cc + dr) || al(rr - dc, cc - dr)) return -1; }
+      return kesisim; };
+    var koy = function (k, r, c, yon) { var w = k.kelime; for (var i = 0; i < w.length; i++) { var key = (r + (yon ? i : 0)) + "," + (c + (yon ? 0 : i)); M[key] = M[key] || { h: w[i] }; M[key][yon ? "d" : "a"] = 1; } Y.push({ k: k, r: r, c: c, yon: yon }); };
+    koy(L[0], 0, 0, 0);
+    L.slice(1).forEach(function (k) { var w = k.kelime, sec = [];
+      Object.keys(M).forEach(function (key) { var p = key.split(",").map(Number), h = M[key].h;
+        for (var j = 0; j < w.length; j++) if (w[j] === h) [0, 1].forEach(function (yon) { var r = p[0] - (yon ? j : 0), c = p[1] - (yon ? 0 : j), s = uygun(w, r, c, yon); if (s > 0) sec.push([s, r, c, yon]); }); });
+      if (sec.length) { var mx = Math.max.apply(null, sec.map(function (s) { return s[0]; })); var s = karistir(sec.filter(function (x) { return x[0] === mx; }))[0]; koy(k, s[1], s[2], s[3]); } });
+    var rs = Object.keys(M).map(function (k) { return +k.split(",")[0]; }), cs = Object.keys(M).map(function (k) { return +k.split(",")[1]; });
+    var alanB = (Math.max.apply(null, rs) - Math.min.apply(null, rs) + 1) * (Math.max.apply(null, cs) - Math.min.apply(null, cs) + 1), puan = Y.length * 1000 - alanB;
+    if (!en || puan > en.puan) en = { puan: puan, M: M, Y: Y, r0: Math.min.apply(null, rs), c0: Math.min.apply(null, cs), R: Math.max.apply(null, rs) - Math.min.apply(null, rs) + 1, C: Math.max.apply(null, cs) - Math.min.apply(null, cs) + 1 };
+    if (en.Y.length >= 9) break;
+  }
+  return en;
+}
+OYUN.cengel.f = function (el) {
+  var B = cengelUret(V.kavramlar.filter(function (k) { return k.kelime.length >= 3 && k.kelime.length <= 13; })), no = {}, sayac = 0;
+  B.Y.forEach(function (y) { y.r -= B.r0; y.c -= B.c0; }); var M = {}; Object.keys(B.M).forEach(function (k) { var p = k.split(",").map(Number); M[(p[0] - B.r0) + "," + (p[1] - B.c0)] = B.M[k]; });
+  B.Y.slice().sort(function (a, b) { return a.r - b.r || a.c - b.c; }).forEach(function (y) { var k = y.r + "," + y.c; if (!no[k]) no[k] = ++sayac; y.no = no[k]; });
+  var tablo = "<table class=\"cengel\">"; for (var r = 0; r < B.R; r++) { tablo += "<tr>"; for (var c = 0; c < B.C; c++) { var h = M[r + "," + c];
+    tablo += h ? '<td class="dolu">' + (no[r + "," + c] ? "<sup>" + no[r + "," + c] + "</sup>" : "") + '<input autocomplete="off" autocapitalize="characters" data-r="' + r + '" data-c="' + c + '" aria-label="Harf"></td>' : "<td></td>"; } tablo += "</tr>"; }
+  tablo += "</table>";
+  var liste = function (yon, ad) { return "<h4>" + ad + "</h4><ol>" + B.Y.filter(function (y) { return y.yon === yon; }).sort(function (a, b) { return a.no - b.no; }).map(function (y) { return '<li value="' + y.no + '" data-y="' + B.Y.indexOf(y) + '">' + esc(y.k.tanim) + " (" + y.k.kelime.length + ")</li>"; }).join("") + "</ol>"; };
+  el.innerHTML = '<div class="cengel-k"><div>' + tablo + '</div><div class="ipucu-liste">' + liste(0, "Soldan sağa") + liste(1, "Yukarıdan aşağıya") + '</div></div><div class="satir" style="margin-top:12px"><button class="btn ana" type="button" id="kon">Kontrol et</button><button class="btn" type="button" id="hv">Harf ver</button><button class="btn" type="button" id="coz">Çözümü göster</button><button class="btn" type="button" id="yeni">Yeni bulmaca</button></div><div class="mesaj"></div>';
+  var yon = 0, inp = function (r, c) { return $('input[data-r="' + r + '"][data-c="' + c + '"]', el); };
+  $$("input", el).forEach(function (i) {
+    i.addEventListener("focus", function () { var r = +i.dataset.r, c = +i.dataset.c, h = M[r + "," + c]; if (h.a && !h.d) yon = 0; if (h.d && !h.a) yon = 1; isik(r, c); });
+    i.addEventListener("input", function () { var v = TR(i.value).replace(/[^A-ZÇĞİÖŞÜ]/g, ""); i.value = v.slice(-1); i.classList.remove("dogru", "yanlis");
+      if (i.value) { var n = inp(+i.dataset.r + yon, +i.dataset.c + (yon ? 0 : 1)); if (n) n.focus(); } });
+    i.addEventListener("keydown", function (e) { if (e.key === "Backspace" && !i.value) { var p = inp(+i.dataset.r - yon, +i.dataset.c - (yon ? 0 : 1)); if (p) { p.focus(); p.value = ""; e.preventDefault(); } }
+      var ok = { ArrowRight: [0, 1], ArrowLeft: [0, -1], ArrowDown: [1, 0], ArrowUp: [-1, 0] }[e.key]; if (ok) { var n = inp(+i.dataset.r + ok[0], +i.dataset.c + ok[1]); if (n) { yon = ok[0] ? 1 : 0; n.focus(); } e.preventDefault(); } });
+    i.addEventListener("click", function () { var h = M[i.dataset.r + "," + i.dataset.c]; if (h.a && h.d && document.activeElement === i) { yon = 1 - yon; isik(+i.dataset.r, +i.dataset.c); } }); });
+  function isik(r, c) { $$("td.isik", el).forEach(function (t) { t.classList.remove("isik"); }); $$(".ipucu-liste li", el).forEach(function (l) { l.classList.remove("isik"); });
+    B.Y.forEach(function (y, k) { if (y.yon !== yon) return; var n = y.k.kelime.length; if (yon ? (c === y.c && r >= y.r && r < y.r + n) : (r === y.r && c >= y.c && c < y.c + n)) {
+      for (var i = 0; i < n; i++) inp(y.r + (yon ? i : 0), y.c + (yon ? 0 : i)).parentNode.classList.add("isik"); $('[data-y="' + k + '"]', el).classList.add("isik"); } }); }
+  $$(".ipucu-liste li", el).forEach(function (l) { l.onclick = function () { var y = B.Y[+l.dataset.y]; yon = y.yon; inp(y.r, y.c).focus(); }; });
+  $("#kon", el).onclick = function () { var tamam = true, bos = 0; $$("input", el).forEach(function (i) { var h = M[i.dataset.r + "," + i.dataset.c].h; i.classList.remove("dogru", "yanlis");
+      if (!i.value) { bos++; tamam = false; } else if (i.value === h) i.classList.add("dogru"); else { i.classList.add("yanlis"); tamam = false; } });
+    $(".mesaj", el).textContent = tamam ? "🎉 Tebrikler, bulmaca tamam!" : bos ? bos + " boş kare var." : "Kırmızı harfleri düzelt."; bip(tamam ? "bitti" : "hata"); };
+  $("#hv", el).onclick = function () { var b = karistir($$("input", el).filter(function (i) { return i.value !== M[i.dataset.r + "," + i.dataset.c].h; }))[0]; if (b) { b.value = M[b.dataset.r + "," + b.dataset.c].h; b.classList.add("dogru"); } };
+  $("#coz", el).onclick = function () { $$("input", el).forEach(function (i) { i.value = M[i.dataset.r + "," + i.dataset.c].h; i.classList.remove("yanlis"); }); };
+  $("#yeni", el).onclick = function () { OYUN.cengel.f(el); };
+};
+
+/* 8. Kavram Tahmini (adam asmaca yerine 6 can) */
+OYUN.tahmin.f = function (el) { var cek = torba(V.kavramlar), puan = 0, tur = 0;
+  function yeni() { var k = cek(), w = k.kelime, tah = {}, can = 6, bitti = false; tur++;
+    el.innerHTML = '<div class="satir ara"><span class="rozet">Tur ' + tur + '</span><span class="rozet">Puan: ' + puan + '</span></div><div class="aciklama" style="font-size:20px"><b>İpucu:</b> ' + esc(k.tanim) + '</div><div class="haklar" id="can"></div><div class="kutular" id="kel"></div><div class="klavye">' + HARFLER.map(function (h) { return '<button type="button" data-h="' + h + '">' + h + "</button>"; }).join("") + '</div><div class="mesaj" style="text-align:center"></div><div class="satir orta" id="nx"></div>';
+    function ciz() { $("#kel", el).innerHTML = w.split("").map(function (h) { return "<span>" + (tah[h] || bitti ? h : "") + "</span>"; }).join(""); $("#can", el).textContent = "❤".repeat(can) + "♡".repeat(6 - can); }
+    function son(kazandi) { bitti = true; ciz(); if (kazandi) { puan += can * 10; bip("ok"); } else bip("hata");
+      $(".mesaj", el).innerHTML = (kazandi ? "✔ Bildin! +" + can * 10 + " puan" : "✘ Cevap: " + w) + ' <span style="color:var(--muted)">(' + esc(k.ad) + ")</span>";
+      var b = document.createElement("button"); b.type = "button"; b.className = "btn ana"; b.textContent = "Sonraki kavram →"; b.onclick = yeni; $("#nx", el).appendChild(b); }
+    function harf(h, b) { if (bitti || tah[h]) return; tah[h] = 1; var var_ = w.indexOf(h) >= 0; b.classList.add(var_ ? "var" : "yok"); b.disabled = true; if (!var_) { can--; bip("hata"); } else bip("tik");
+      ciz(); if (w.split("").every(function (x) { return tah[x]; })) son(true); else if (!can) son(false); }
+    $$("[data-h]", el).forEach(function (b) { b.onclick = function () { harf(b.dataset.h, b); }; });
+    var tus = function (e) { var h = TR(e.key); var b = $('[data-h="' + h + '"]', el); if (b && h.length === 1) harf(h, b); }; document.removeEventListener("keydown", window.__tt || function () { }); window.__tt = tus; document.addEventListener("keydown", tus); temiz.push(function () { document.removeEventListener("keydown", tus); });
+    ciz(); }
+  yeni(); };
+
+/* 9. Harfleri Birleştir */
+OYUN.harf.f = function (el) { var cek = torba(V.kavramlar.filter(function (k) { return k.kelime.length <= 13; })), puan = 0, tur = 0;
+  function yeni() { var k = cek(), w = k.kelime, h = w.split(""), kar; do { kar = karistir(h); } while (kar.join("") === w && w.length > 1); var dolu = [], ipucu = 0; tur++;
+    el.innerHTML = '<div class="satir ara"><span class="rozet">Tur ' + tur + '</span><span class="rozet">Puan: ' + puan + '</span></div><div class="aciklama" style="font-size:20px"><b>Tanım:</b> ' + esc(k.tanim) + '</div><div class="kutular" id="cev"></div><div class="kutular" id="har">' + kar.map(function (x, i) { return '<button type="button" data-i="' + i + '">' + x + "</button>"; }).join("") +
+      '</div><div class="satir orta"><button class="btn" type="button" id="ip">İpucu</button><button class="btn" type="button" id="sil">Temizle</button><button class="btn" type="button" id="gec">Geç</button></div><div class="mesaj" style="text-align:center"></div>';
+    function ciz() { $("#cev", el).innerHTML = h.map(function (_, i) { return '<span data-s="' + i + '" style="cursor:pointer">' + (dolu[i] ? kar[dolu[i].i] : "") + "</span>"; }).join("");
+      $$("#har button", el).forEach(function (b) { b.classList.toggle("kullanildi", dolu.some(function (d) { return d && d.i === +b.dataset.i; })); });
+      $$("[data-s]", el).forEach(function (s) { s.onclick = function () { var i = +s.dataset.s; if (dolu[i] && !dolu[i].sabit) { dolu[i] = null; ciz(); } }; });
+      if (dolu.filter(Boolean).length === h.length) { var s = dolu.map(function (d) { return kar[d.i]; }).join("");
+        if (s === w) { var p = Math.max(5, 20 - ipucu * 5); puan += p; bip("ok"); $(".mesaj", el).innerHTML = "✔ Harika! +" + p + ' puan <button class="btn ana" type="button" id="nx">Sonraki →</button>'; $("#nx", el).onclick = yeni; $$("#cev span", el).forEach(function (x) { x.style.background = "#DDF1E4"; }); }
+        else { bip("hata"); $(".mesaj", el).textContent = "Olmadı, harflere dokunup yeniden dene."; } } else $(".mesaj", el).textContent = ""; }
+    $$("#har button", el).forEach(function (b) { b.onclick = function () { var bos = -1; for (var i = 0; i < h.length; i++) if (!dolu[i]) { bos = i; break; } if (bos < 0) return; dolu[bos] = { i: +b.dataset.i }; ciz(); }; });
+    $("#sil", el).onclick = function () { dolu = dolu.map(function (d) { return d && d.sabit ? d : null; }); ciz(); };
+    $("#ip", el).onclick = function () { for (var i = 0; i < h.length; i++) if (!dolu[i] || !dolu[i].sabit) break; if (i >= h.length) return;
+      dolu = dolu.map(function (d) { return d && d.sabit ? d : null; }); var kul = dolu.filter(Boolean).map(function (d) { return d.i; }); for (var j = 0; j < kar.length; j++) if (kar[j] === h[i] && kul.indexOf(j) < 0) { dolu[i] = { i: j, sabit: true }; break; } ipucu++; ciz(); };
+    $("#gec", el).onclick = function () { $(".mesaj", el).innerHTML = "Cevap: <b>" + w + '</b> <button class="btn ana" type="button" id="nx">Sonraki →</button>'; $("#nx", el).onclick = yeni; };
+    ciz(); }
+  yeni(); };
+
+/* 10. İpuçlarıyla Bul */
+OYUN.ipucu.f = function (el) { var S = karistir(V.kavramlar), k = 0, puan = 0, kayit = [], N = Math.min(10, S.length);
+  function ciz() { if (k >= N) return sonEkran(el, "İpuçlarıyla Bul bitti", '<div class="buyuk">' + puan + " puan</div>" + '<table class="sonuc"><tr><th>Kavram</th><th>İpucu</th><th>Puan</th></tr>' + kayit.map(function (r) { return "<tr><td>" + esc(r[0]) + "</td><td>" + r[1] + "</td><td>" + r[2] + "</td></tr>"; }).join("") + "</table>", function () { OYUN.ipucu.f(el); });
+    var c = S[k], ip = c.ipucu.concat([c.tanim]), acik = 1, bitti = false, sec = karistir([c].concat(karistir(V.kavramlar.filter(function (x) { return x !== c; })).slice(0, 3)));
+    el.innerHTML = '<div class="satir ara"><span class="rozet">' + (k + 1) + " / " + N + '</span><span class="rozet">Puan: ' + puan + '</span></div><h3>Ben hangi kavramım?</h3><ol class="ipuclari" id="ip"></ol><div class="secenekler">' + sec.map(function (s, i) { return '<button class="secenek" type="button" data-i="' + i + '">' + (i + 1) + ") " + esc(s.ad) + "</button>"; }).join("") +
+      '</div><div class="satir" style="margin-top:10px"><button class="btn" type="button" id="yeni">Yeni ipucu</button><b id="deger" style="margin-left:auto"></b></div><div class="mesaj"></div>';
+    function goster() { $("#ip", el).innerHTML = ip.slice(0, acik).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join(""); $("#deger", el).textContent = bitti ? "" : "Şu an " + (ip.length + 1 - acik) + " puan"; $("#yeni", el).disabled = bitti || acik >= ip.length; }
+    $("#yeni", el).onclick = function () { if (acik < ip.length) { acik++; goster(); } };
+    $$(".secenek", el).forEach(function (b) { b.onclick = function () { if (bitti) return; bitti = true; var ok = sec[+b.dataset.i] === c, p = ok ? ip.length + 1 - acik : 0; puan += p; kayit.push([c.ad, acik + ". ipucu", p]);
+      $$(".secenek", el).forEach(function (x) { x.disabled = true; if (sec[+x.dataset.i] === c) x.classList.add("dogru"); }); if (!ok) b.classList.add("yanlis"); bip(ok ? "ok" : "hata"); acik = ip.length; goster();
+      $(".mesaj", el).innerHTML = (ok ? "✔ Doğru! +" + p : "✘ Cevap: " + esc(c.ad)) + ' <button class="btn ana" type="button" id="nx">Devam →</button>'; $("#nx", el).onclick = function () { k++; ciz(); }; }; });
+    goster(); }
+  ciz(); };
+
+/* 11. Hafıza */
+OYUN.hafiza.f = function (el) { kurulum(el, [["adet", "Çift sayısı", [6, 8], 6], ["oyuncu", "Oyuncu", [1, 2], 2]], function (ay) {
+  var C = karistir(V.kavramlar).slice(0, +ay.adet), K = [], T = takimlar(+ay.oyuncu), sira = 0, acik = [], hamle = 0, bulunan = 0, kilit = false;
+  C.forEach(function (c, i) { K.push({ i: i, m: c.ad }); K.push({ i: i, m: c.tanim.length > 70 ? c.tanim.slice(0, 68) + "…" : c.tanim }); }); K = karistir(K);
+  el.innerHTML = '<div class="satir ara"><div class="skor" id="skor"></div><span class="rozet" id="hm">Hamle: 0</span></div><div class="hafiza" style="margin-top:12px">' + K.map(function (k, n) { return '<button class="hkart" type="button" data-n="' + n + '"><span class="on">?</span></button>'; }).join("") + "</div>";
+  skorCiz($("#skor", el), T, sira);
+  $$(".hkart", el).forEach(function (b) { b.onclick = function () { var n = +b.dataset.n; if (kilit || b.classList.contains("acik") || b.classList.contains("tamam")) return; b.classList.add("acik"); b.textContent = K[n].m; acik.push(b);
+    if (acik.length < 2) return; hamle++; $("#hm", el).textContent = "Hamle: " + hamle; var a = acik[0], c = acik[1]; acik = [];
+    if (K[+a.dataset.n].i === K[+c.dataset.n].i) { a.classList.add("tamam"); c.classList.add("tamam"); T[sira].p++; bulunan++; bip("ok"); skorCiz($("#skor", el), T, sira);
+      if (bulunan === C.length) gecik(function () { sonEkran(el, "Hafıza oyunu bitti", "<p>" + hamle + " hamle</p>" + (T.length > 1 ? siralamaTablosu(T) : ""), function () { OYUN.hafiza.f(el); }); }, 700); }
+    else { kilit = true; gecik(function () { [a, c].forEach(function (x) { x.classList.remove("acik"); x.innerHTML = '<span class="on">?</span>'; }); kilit = false; sira = (sira + 1) % T.length; skorCiz($("#skor", el), T, sira); }, 1100); } }; });
+  }, "Bir kavram kartıyla onun anlam kartını eşleştir. İki oyunculu modda eşi bulan tekrar oynar."); };
+
+/* 12. Tabu */
+OYUN.tabu.f = function (el) { kurulum(el, [["takim", "Takım sayısı", [2, 3, 4], 2], ["sure", "Tur süresi (sn)", [45, 60, 90, 120], 60], ["tur", "Her takım için tur", [1, 2, 3, 4], 2], ["pas", "Pas hakkı", [1, 2, 3, 5], 3]], function (ay) {
+  var T = takimlar(+ay.takim), sira = 0, tur = 0, cek = torba(V.kavramlar);
+  function hazir() { if (tur >= +ay.tur * T.length) return sonEkran(el, "Tabu bitti", siralamaTablosu(T), function () { OYUN.tabu.f(el); });
+    el.innerHTML = '<div class="skor" id="skor"></div><div class="panel" style="text-align:center;margin-top:14px"><p style="font-size:22px">Sıra <b>' + esc(T[sira].ad) + "</b> takımında. Anlatıcı tahtanın önüne gelsin; takım arkadaşları kartı görmesin.</p>" + '<button class="btn ana dev" type="button" id="bas">▶ Turu başlat (' + ay.sure + " sn)</button></div>";
+    skorCiz($("#skor", el), T, sira); $("#bas", el).onclick = oyna; }
+  function oyna() { var t = T[sira], pas = +ay.pas, k, dur, bitti = false;
+    el.innerHTML = '<div class="satir ara"><div class="skor" id="skor"></div><span class="rozet" id="pas"></span></div><div class="satir" id="sure"></div><div id="kart"></div><div class="satir orta" style="margin-top:14px"><button class="btn yesil dev" type="button" id="d">✔ Doğru</button><button class="btn dev" type="button" id="p">⏭ Pas</button><button class="btn kirmizi dev" type="button" id="t">✘ Tabu</button></div>';
+    function kart() { k = cek(); $("#kart", el).innerHTML = '<div class="tabu"><div class="ust">' + esc(k.ad) + "</div><ul>" + k.yasak.map(function (y) { return "<li>" + esc(y) + "</li>"; }).join("") + "</ul></div>"; $("#pas", el).textContent = "Pas hakkı: " + pas; skorCiz($("#skor", el), T, sira); }
+    $("#d", el).onclick = function () { if (bitti) return; t.p++; bip("ok"); kart(); };
+    $("#t", el).onclick = function () { if (bitti) return; t.p--; bip("hata"); kart(); };
+    $("#p", el).onclick = function () { if (bitti || pas <= 0) return; pas--; kart(); };
+    kart(); dur = sureBar($("#sure", el), +ay.sure, function () { bitti = true; bip("bitti"); tur++; sira = (sira + 1) % T.length; gecik(hazir, 600); }); }
+  hazir(); }, "Anlatıcı kartın üstündeki kavramı, alttaki yasaklı kelimeleri kullanmadan anlatır. Doğru +1, Tabu −1."); };
+
+/* 13. Kimim Ben? (Alın Bandı) */
+OYUN.alin.f = function (el) { var deste = V.kimim.map(function (k) { return k.cevap; }).concat(V.kavramlar.map(function (k) { return k.ad; })).filter(function (x, i, a) { return a.indexOf(x) === i; });
+  kurulum(el, [["sure", "Süre (sn)", [60, 90, 120], 90], ["kart", "Kart destesi", ["Kişiler ve kavramlar", "Yalnız kişiler", "Yalnız kavramlar"], "Kişiler ve kavramlar"]], function (ay) {
+  var D = ay.kart.charAt(0) === "Y" ? (ay.kart.indexOf("kişi") > 0 ? V.kimim.map(function (k) { return k.cevap; }) : V.kavramlar.map(function (k) { return k.ad; })) : deste, cek = torba(D), kayit = [], k, bitti = false;
+  el.innerHTML = '<div class="panel" style="text-align:center"><p style="font-size:20px">Tahminci tahtaya <b>sırtını dönerek</b> sınıfa baksın. Sınıf, ekrandaki kelimeyi söylemeden ipucu verir. Bilince <b>Bildi</b>, geçmek için <b>Pas</b>.</p><button class="btn ana dev" type="button" id="bas">▶ Başlat</button></div>';
+  $("#bas", el).onclick = function () {
+    el.innerHTML = '<div class="satir ara"><span class="rozet" id="say">Bilinen: 0</span></div><div class="satir" id="sure"></div><div class="alin"><div class="buyuk" id="kel"></div></div><div class="satir orta" style="margin-top:14px"><button class="btn yesil dev" type="button" id="b">✔ Bildi</button><button class="btn dev" type="button" id="p">⏭ Pas</button></div>';
+    function yeni() { k = cek(); $("#kel", el).textContent = k; }
+    function isle(ok) { if (bitti) return; kayit.push([k, ok]); bip(ok ? "ok" : "tik"); $("#say", el).textContent = "Bilinen: " + kayit.filter(function (r) { return r[1]; }).length; yeni(); }
+    $("#b", el).onclick = function () { isle(true); }; $("#p", el).onclick = function () { isle(false); };
+    yeni(); sureBar($("#sure", el), +ay.sure, function () { bitti = true; sonEkran(el, "Süre doldu!", '<div class="buyuk">' + kayit.filter(function (r) { return r[1]; }).length + ' bilindi</div><table class="sonuc"><tr><th>Kart</th><th>Sonuç</th></tr>' + kayit.map(function (r) { return "<tr><td>" + esc(r[0]) + "</td><td>" + (r[1] ? "✔ Bildi" : "Pas") + "</td></tr>"; }).join("") + "</table>", function () { OYUN.alin.f(el); }); }); }; }); };
+
+/* 14. Sıralama Yarışı */
+OYUN.sirala.f = function (el) { kurulum(el, [["set", "Sıralanacak konu", V.siralama.map(function (s) { return s[0]; }), V.siralama[0][0]]], function (ay) {
+  var set = V.siralama.filter(function (s) { return s[0] === ay.set; })[0], dogruS = set[1], L, sec = null, bas = Date.now(), deneme = 0;
+  do { L = karistir(dogruS); } while (L.join("|") === dogruS.join("|"));
+  el.innerHTML = '<h3 style="margin-top:0">' + esc(set[0]) + '</h3><p style="color:var(--muted)">İki maddeye sırayla dokunarak yerlerini değiştir ya da ▲ ▼ düğmelerini kullan.</p><ol class="sira" id="L"></ol><div class="satir orta" style="margin-top:14px"><button class="btn ana" type="button" id="kon">Kontrol et</button><button class="btn" type="button" id="coz">Çözümü göster</button><button class="btn" type="button" id="yeni">Başka konu</button></div><div class="mesaj" style="text-align:center"></div>';
+  function ciz(isaret) { $("#L", el).innerHTML = L.map(function (m, i) { return '<li data-i="' + i + '" class="' + (sec === i ? "sec " : "") + (isaret ? (m === dogruS[i] ? "dogru" : "yanlis") : "") + '"><span class="no">' + (i + 1) + '</span><span class="metin">' + esc(m) + '</span><button type="button" data-u="' + i + '" aria-label="Yukarı">▲</button><button type="button" data-a="' + i + '" aria-label="Aşağı">▼</button></li>'; }).join("");
+    $$("#L li", el).forEach(function (li) { li.onclick = function (e) { var i = +li.dataset.i;
+      if (e.target.dataset.u !== undefined) { if (i > 0) { var t = L[i]; L[i] = L[i - 1]; L[i - 1] = t; } sec = null; return ciz(); }
+      if (e.target.dataset.a !== undefined) { if (i < L.length - 1) { var t2 = L[i]; L[i] = L[i + 1]; L[i + 1] = t2; } sec = null; return ciz(); }
+      if (sec === null) sec = i; else { var t3 = L[i]; L[i] = L[sec]; L[sec] = t3; sec = null; } ciz(); }; }); }
+  $("#kon", el).onclick = function () { deneme++; ciz(true); var d = L.filter(function (m, i) { return m === dogruS[i]; }).length;
+    if (d === L.length) { bip("bitti"); $(".mesaj", el).textContent = "🎉 Doğru sıralama! " + deneme + " denemede, " + Math.round((Date.now() - bas) / 1000) + " saniyede."; }
+    else { bip("hata"); $(".mesaj", el).textContent = d + " / " + L.length + " madde doğru yerde."; } };
+  $("#coz", el).onclick = function () { L = dogruS.slice(); ciz(true); };
+  $("#yeni", el).onclick = function () { OYUN.sirala.f(el); };
+  ciz(); }); };
+
+yonlendir();
+</script></body></html>

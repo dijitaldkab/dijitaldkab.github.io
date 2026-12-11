@@ -1,0 +1,512 @@
+[
+ {
+  "id": "PH8-U5-01",
+  "level": "Kolay",
+  "topic": "8.5.1",
+  "alt_baslik": "Davette sahabenin rolü",
+  "outcome": "İslam dininin yayılmasında sahabenin rolünü kavrar.",
+  "sayfa": "110",
+  "question": "İslam’ın ilkelerini yaşamaya çağırmak hangi kavramla ifade edilir?",
+  "options": [
+   "Davet",
+   "Muahat",
+   "Hicret",
+   "Rivayet"
+  ],
+  "answer": 0,
+  "explanation": "Davet insanları İslam’a ve ilkelerini uygulamaya çağırır."
+ },
+ {
+  "id": "PH8-U5-02",
+  "level": "Kolay",
+  "topic": "8.5.1",
+  "alt_baslik": "Davette sahabenin rolü",
+  "outcome": "İslam dininin yayılmasında sahabenin rolünü kavrar.",
+  "sayfa": "110",
+  "question": "Ebu Eyyüb Ensari’nin kabri hangi şehirdedir?",
+  "options": [
+   "Medine",
+   "İstanbul",
+   "Kufe",
+   "Basra"
+  ],
+  "answer": 1,
+  "explanation": "Kitap İstanbul Seferi sırasında vefat ettiğini bildirir."
+ },
+ {
+  "id": "PH8-U5-03",
+  "level": "Kolay",
+  "topic": "8.5.1",
+  "alt_baslik": "Davette sahabenin rolü",
+  "outcome": "İslam dininin yayılmasında sahabenin rolünü kavrar.",
+  "sayfa": "120",
+  "question": "Medine’ye İslam’ı öğretmesi için kim gönderildi?",
+  "options": [
+   "Enes bin Malik",
+   "Abdullah bin Revaha",
+   "Musab bin Umeyr",
+   "Zeyd bin Sabit"
+  ],
+  "answer": 2,
+  "explanation": "Bu görev Birinci Akabe Biati’nden sonra Musab’a verildi."
+ },
+ {
+  "id": "PH8-U5-04",
+  "level": "Kolay",
+  "topic": "8.5.2",
+  "alt_baslik": "Sahabenin örnekliği",
+  "outcome": "İslam dininin yaşanmasında sahabenin örnekliğini fark eder.",
+  "sayfa": "114",
+  "question": "Hz. Ali’ye Hicret sırasında emanetlerin bırakılması hangi özelliği gösterir?",
+  "options": [
+   "Hitabet",
+   "Şairlik",
+   "Dil bilgisi",
+   "Güvenilirlik"
+  ],
+  "answer": 3,
+  "explanation": "Emaneti sahibine ulaştırmak sorumluluk gerektirir."
+ },
+ {
+  "id": "PH8-U5-05",
+  "level": "Kolay",
+  "topic": "8.5.2",
+  "alt_baslik": "Sahabenin örnekliği",
+  "outcome": "İslam dininin yaşanmasında sahabenin örnekliğini fark eder.",
+  "sayfa": "113",
+  "question": "Hz. Aişe Kur’an’ı anlamak için hangi yolu izledi?",
+  "options": [
+   "Peygamberimize soru sordu.",
+   "Bir sözlük heyeti kurdu.",
+   "Medine’den Kufe’ye taşındı.",
+   "Yemen’e kadı olarak gitti."
+  ],
+  "answer": 0,
+  "explanation": "Soru sorması öğrenme gayretine örnektir."
+ },
+ {
+  "id": "PH8-U5-06",
+  "level": "Kolay",
+  "topic": "8.5.3",
+  "alt_baslik": "Âlim ve şehit sahabiler",
+  "outcome": "Bazı âlim ve şehit sahabilerin örnek vasıflarını benimser.",
+  "sayfa": "118",
+  "question": "Mushaf heyetine kim başkanlık etti?",
+  "options": [
+   "Zeyd bin Harise",
+   "Zeyd bin Sabit",
+   "Yasir bin Amir",
+   "Cafer bin Ebu Talib"
+  ],
+  "answer": 1,
+  "explanation": "Hz. Ebu Bekir döneminde görev Zeyd bin Sabit’e verildi."
+ },
+ {
+  "id": "PH8-U5-07",
+  "level": "Kolay",
+  "topic": "8.5.3",
+  "alt_baslik": "Âlim ve şehit sahabiler",
+  "outcome": "Bazı âlim ve şehit sahabilerin örnek vasıflarını benimser.",
+  "sayfa": "121",
+  "question": "Habeşistan’da Necaşi huzurunda Müslümanları kim temsil etti?",
+  "options": [
+   "Musab bin Umeyr",
+   "Enes bin Malik",
+   "Cafer bin Ebu Talib",
+   "Abdullah bin Mesud"
+  ],
+  "answer": 2,
+  "explanation": "Cafer topluluğu adına konuştu."
+ },
+ {
+  "id": "PH8-U5-08",
+  "level": "Kolay",
+  "topic": "8.5.3",
+  "alt_baslik": "Âlim ve şehit sahabiler",
+  "outcome": "Bazı âlim ve şehit sahabilerin örnek vasıflarını benimser.",
+  "sayfa": "122",
+  "question": "Şiirlerinde Peygamberimizi savunmasıyla tanıtılan sahabi kimdir?",
+  "options": [
+   "Zeyd bin Sabit",
+   "Abdullah bin Mesud",
+   "Ammar bin Yasir",
+   "Abdullah bin Revaha"
+  ],
+  "answer": 3,
+  "explanation": "Kitap Abdullah bin Revaha’nın şairliğini vurgular."
+ },
+ {
+  "id": "PH8-U5-09",
+  "level": "Kolay",
+  "topic": "8.5.4",
+  "alt_baslik": "Faydalı ilim hadisi",
+  "outcome": "İlim ile ilgili bir hadisi yorumlar.",
+  "sayfa": "123",
+  "question": "Ünite hadisinde hangi dilek yer alır?",
+  "options": [
+   "Her yolculuğu kısaltmak",
+   "Geniş bir ev edinmek",
+   "Öğrendiği bilgiden yararlanmak",
+   "Ticaret gelirini artırmak"
+  ],
+  "answer": 2,
+  "explanation": "Dua ilmin fayda sağlamasını ister."
+ },
+ {
+  "id": "PH8-U5-10",
+  "level": "Kolay",
+  "topic": "8.5.4",
+  "alt_baslik": "Faydalı ilim hadisi",
+  "outcome": "İlim ile ilgili bir hadisi yorumlar.",
+  "sayfa": "123",
+  "question": "Kitap faydalı bilgiye ilmihâl bilgisinin yanında hangi örneği verir?",
+  "options": [
+   "Bir oyunda alınan puan",
+   "Bir eşyanın rengi",
+   "Bir listenin uzunluğu",
+   "Fen bilimleri"
+  ],
+  "answer": 3,
+  "explanation": "Fen bilimlerini öğrenmek listeleme etkinliğindeki örneklerdendir."
+ },
+ {
+  "id": "PH8-U5-11",
+  "level": "Orta",
+  "topic": "8.5.1",
+  "alt_baslik": "Davette sahabenin rolü",
+  "outcome": "İslam dininin yayılmasında sahabenin rolünü kavrar.",
+  "sayfa": "110",
+  "question": "Nahl 125 doğrultusunda bir soruya nasıl karşılık verilir?",
+  "options": [
+   "Soruyu dinleyip güzel öğütle açıklayarak",
+   "Önce herkesin aynı düşünmesini bekleyerek",
+   "Soru soranı susturarak",
+   "Cevabı kişinin itibarına bağlayarak"
+  ],
+  "answer": 0,
+  "explanation": "Ayette hikmet ve güzel öğüt birlikte anılır."
+ },
+ {
+  "id": "PH8-U5-12",
+  "level": "Orta",
+  "topic": "8.5.1",
+  "alt_baslik": "Davette sahabenin rolü",
+  "outcome": "İslam dininin yayılmasında sahabenin rolünü kavrar.",
+  "sayfa": "111",
+  "question": "Sahabilerin gittikleri yerlerde Kur’an öğretmesi hangi sonucu açıklar?",
+  "options": [
+   "Bütün öğretimin tek şehirde kalmasını",
+   "Yeni toplulukların İslam’ı öğrenmesini",
+   "Öğretimin yalnız yolculara ayrılmasını",
+   "Yazılı aktarımın sona ermesini"
+  ],
+  "answer": 1,
+  "explanation": "Öğretim bilginin farklı bölgelere ulaşmasına katkı verdi."
+ },
+ {
+  "id": "PH8-U5-13",
+  "level": "Orta",
+  "topic": "8.5.2",
+  "alt_baslik": "Sahabenin örnekliği",
+  "outcome": "İslam dininin yaşanmasında sahabenin örnekliğini fark eder.",
+  "sayfa": "117",
+  "question": "Bir arkadaşın görevini unutunca Enes’in aktardığı örneğe göre ne yaparsın?",
+  "options": [
+   "Onu grubun dışında bırakırım.",
+   "Yanlışını herkesin önünde tekrarlarım.",
+   "Yapacağı işi sakin bir dille hatırlatırım.",
+   "Bir daha görev vermem."
+  ],
+  "answer": 2,
+  "explanation": "Peygamberimiz unutan çocuğa gülümseyerek seslendi."
+ },
+ {
+  "id": "PH8-U5-14",
+  "level": "Orta",
+  "topic": "8.5.2",
+  "alt_baslik": "Sahabenin örnekliği",
+  "outcome": "İslam dininin yaşanmasında sahabenin örnekliğini fark eder.",
+  "sayfa": "114",
+  "question": "Uzakta okuyan bir arkadaşının sorusunu yazılı cevaplamak kimin davranışıyla ilişkilidir?",
+  "options": [
+   "Sümeyye",
+   "Yasir bin Amir",
+   "Zeyd bin Harise",
+   "Hz. Aişe"
+  ],
+  "answer": 3,
+  "explanation": "Hz. Aişe uzak bölgelerde yaşayanlara mektupla cevap verdi."
+ },
+ {
+  "id": "PH8-U5-15",
+  "level": "Orta",
+  "topic": "8.5.3",
+  "alt_baslik": "Âlim ve şehit sahabiler",
+  "outcome": "Bazı âlim ve şehit sahabilerin örnek vasıflarını benimser.",
+  "sayfa": "116",
+  "question": "Abdullah bin Mesud’un öğrenciler yetiştirmesini hangi etkinlik en iyi yansıtır?",
+  "options": [
+   "Bir arkadaşına Kur’an okumada rehberlik etmek",
+   "Bir şiir dinletisine başkanlık etmek",
+   "Bir temsil heyetini karşılamak",
+   "Bir emanetin sahibini aramak"
+  ],
+  "answer": 0,
+  "explanation": "Abdullah bin Mesud hayatını Kur’an öğretimine adadı."
+ },
+ {
+  "id": "PH8-U5-16",
+  "level": "Orta",
+  "topic": "8.5.3",
+  "alt_baslik": "Âlim ve şehit sahabiler",
+  "outcome": "Bazı âlim ve şehit sahabilerin örnek vasıflarını benimser.",
+  "sayfa": "119",
+  "question": "Sümeyye ile Yasir bin Amir’in ortak örnek vasfı nedir?",
+  "options": [
+   "Miras hukukunda uzmanlık",
+   "Baskı karşısında inançlarında sebat",
+   "Bir eğitim heyetine başkanlık",
+   "Mektupla soruları cevaplama"
+  ],
+  "answer": 1,
+  "explanation": "Yasir ailesi zorluklara rağmen inancına bağlı kaldı."
+ },
+ {
+  "id": "PH8-U5-17",
+  "level": "Orta",
+  "topic": "8.5.3",
+  "alt_baslik": "Âlim ve şehit sahabiler",
+  "outcome": "Bazı âlim ve şehit sahabilerin örnek vasıflarını benimser.",
+  "sayfa": "120",
+  "question": "Taif yolculuğunda Zeyd bin Harise’nin davranışı hangi vasfı gösterir?",
+  "options": [
+   "Zor günde sadakat",
+   "Tefsirde uzmanlık",
+   "Şiirde ustalık",
+   "Yazışmalarda titizlik"
+  ],
+  "answer": 0,
+  "explanation": "Zeyd yolculukta Peygamberimizin yanında kaldı."
+ },
+ {
+  "id": "PH8-U5-18",
+  "level": "Orta",
+  "topic": "8.5.4",
+  "alt_baslik": "Faydalı ilim hadisi",
+  "outcome": "İlim ile ilgili bir hadisi yorumlar.",
+  "sayfa": "123",
+  "question": "İlim duasını okuyan öğrenci hangi adımla duasının mesajını uygular?",
+  "options": [
+   "Bilgisini yalnız puanıyla ölçmek",
+   "Öğrendiği ilk yardımı doğru zamanda kullanmak",
+   "Öğrenmeyi sınav sonuna kadar ertelemek",
+   "Anlamadığı bilgiyi olduğu gibi yaymak"
+  ],
+  "answer": 1,
+  "explanation": "Bilginin işe yaraması duada istenen faydaya örnektir."
+ },
+ {
+  "id": "PH8-U5-19",
+  "level": "Orta",
+  "topic": "8.5.1",
+  "alt_baslik": "Davette sahabenin rolü",
+  "outcome": "İslam dininin yayılmasında sahabenin rolünü kavrar.",
+  "sayfa": "112",
+  "question": "Suffe için yer ayrılması sahabilerin öğretme görevine nasıl katkı sağlamıştır?",
+  "options": [
+   "Bütün öğrenmeyi yolculuğa bağlamıştır.",
+   "Öğretimi yalnız yazıya dayandırmıştır.",
+   "Birlikte öğrenebilecekleri ortam sağlamıştır.",
+   "Her öğrencinin kadı olmasını sağlamıştır."
+  ],
+  "answer": 2,
+  "explanation": "Mescid-i Nebevi’nin ayrılan bölümü eğitime hizmet etmiştir."
+ },
+ {
+  "id": "PH8-U5-20",
+  "level": "Orta",
+  "topic": "8.5.1",
+  "alt_baslik": "Davette sahabenin rolü",
+  "outcome": "İslam dininin yayılmasında sahabenin rolünü kavrar.",
+  "sayfa": "110–111",
+  "question": "Bir atlas sahabilerin yaşadığı bölgeleri gösteriyor. Davete katkılarını açıklamak için hangi bilgi eklenmelidir?",
+  "options": [
+   "Haritanın çizildiği kâğıdın boyu",
+   "Şehir adlarının alfabetik sırası",
+   "Bölgelerin yalnız yüzölçümü",
+   "Bu bölgelerde Kur’an öğrettikleri"
+  ],
+  "answer": 3,
+  "explanation": "Öğretim, yolculukla dinin öğrenilmesi arasındaki bağı açıklar."
+ },
+ {
+  "id": "PH8-U5-21",
+  "level": "Zor",
+  "topic": "8.5.1",
+  "alt_baslik": "Davette sahabenin rolü",
+  "outcome": "İslam dininin yayılmasında sahabenin rolünü kavrar.",
+  "sayfa": "113–114",
+  "question": "Bir öğrenci davetin yalnız yüz yüze yapılabildiğini söylüyor. Hangi kanıt iddiayı sınar?",
+  "options": [
+   "Hz. Aişe’nin uzaktaki soruları mektupla cevaplaması",
+   "Enes’in Medine’de büyümesi",
+   "Hz. Ali’nin Mekke’de doğması",
+   "Musab’ın Es‘ad’ın evinde kalması"
+  ],
+  "answer": 0,
+  "explanation": "Yazılı cevap mesafe olsa da öğretimin sürdüğünü gösterir."
+ },
+ {
+  "id": "PH8-U5-22",
+  "level": "Zor",
+  "topic": "8.5.2",
+  "alt_baslik": "Sahabenin örnekliği",
+  "outcome": "İslam dininin yaşanmasında sahabenin örnekliğini fark eder.",
+  "sayfa": "115",
+  "question": "Bir anlatıcı küçük çocuklar için örneklerini değiştiriyor. Hz. Ali’nin öğüdü açısından neyi korumalıdır?",
+  "options": [
+   "Her yaşta aynı terimleri kullanmayı",
+   "Bilginin anlamını koruyup dili anlaşılır kılmayı",
+   "Zor görünen soruların sorulmasını önlemeyi",
+   "Çocukların yalnız dinleyici kalmasını"
+  ],
+  "answer": 1,
+  "explanation": "Öğrenenin kavrayışını gözetmek anlatımı düzenlemeyi gerektirir."
+ },
+ {
+  "id": "PH8-U5-23",
+  "level": "Zor",
+  "topic": "8.5.2",
+  "alt_baslik": "Sahabenin örnekliği",
+  "outcome": "İslam dininin yaşanmasında sahabenin örnekliğini fark eder.",
+  "sayfa": "118",
+  "question": "Bir öğrenci öfkesini yenmek için konuşmadan önce düşünüyor. Kitap bu davranışı nasıl anlamlandırır?",
+  "options": [
+   "Yalnız topluluk önünde konuşma becerisi olarak",
+   "Mushaf çalışmasına katılma olarak",
+   "Nefsi terbiye etme çabası olarak",
+   "Bir yere hicret etme olarak"
+  ],
+  "answer": 2,
+  "explanation": "Kitap kişinin kendini düzeltme çabasını cihat kapsamında açıklar."
+ },
+ {
+  "id": "PH8-U5-24",
+  "level": "Zor",
+  "topic": "8.5.2",
+  "alt_baslik": "Sahabenin örnekliği",
+  "outcome": "İslam dininin yaşanmasında sahabenin örnekliğini fark eder.",
+  "sayfa": "113–117",
+  "question": "Hz. Aişe’nin soruları ile Enes’in çocukluk anısını birlikte okuyan öğrenci hangi sonucu çıkarabilir?",
+  "options": [
+   "Öğretim ancak mektupla olur.",
+   "Her öğrenci aynı yolla öğrenir.",
+   "Eğitim yalnız yetişkinlerin işidir.",
+   "Öğrencinin merakı ve öğretmenin şefkati öğrenmeyi destekler."
+  ],
+  "answer": 3,
+  "explanation": "İki anlatı öğrenme ilişkisinin farklı yönlerini gösterir."
+ },
+ {
+  "id": "PH8-U5-25",
+  "level": "Zor",
+  "topic": "8.5.3",
+  "alt_baslik": "Âlim ve şehit sahabiler",
+  "outcome": "Bazı âlim ve şehit sahabilerin örnek vasıflarını benimser.",
+  "sayfa": "117–121",
+  "question": "İki sergi kartında Mushaf heyeti ve Taif yolculuğu anlatılıyor. İsimler sırasıyla nasıl yazılmalı?",
+  "options": [
+   "Zeyd bin Harise ve Zeyd bin Sabit",
+   "Enes bin Malik ve Hz. Ali",
+   "Zeyd bin Sabit ve Zeyd bin Harise",
+   "Hz. Ali ve Enes bin Malik"
+  ],
+  "answer": 2,
+  "explanation": "Heyete Zeyd bin Sabit başkanlık etti, Taif’e Zeyd bin Harise eşlik etti."
+ },
+ {
+  "id": "PH8-U5-26",
+  "level": "Zor",
+  "topic": "8.5.3",
+  "alt_baslik": "Âlim ve şehit sahabiler",
+  "outcome": "Bazı âlim ve şehit sahabilerin örnek vasıflarını benimser.",
+  "sayfa": "119–121",
+  "question": "Musab’ın Medine’deki göreviyle Cafer’in Habeşistan’daki görevi hangi ortak beceriyi gösterir?",
+  "options": [
+   "Miras hukukunda karar verebilme",
+   "Kur’an’ı Mushaf hâlinde teslim etme",
+   "Aynı şehirde bir okul yönetme",
+   "Muhatabına anlaşılır biçimde hitap edebilme"
+  ],
+  "answer": 3,
+  "explanation": "Biri ders verirken diğeri topluluğunu temsil ederken sözünü etkili kullandı."
+ },
+ {
+  "id": "PH8-U5-27",
+  "level": "Zor",
+  "topic": "8.5.3",
+  "alt_baslik": "Âlim ve şehit sahabiler",
+  "outcome": "Bazı âlim ve şehit sahabilerin örnek vasıflarını benimser.",
+  "sayfa": "116–117",
+  "question": "İki öğrenci Kur’an öğretimi ve çocuklara şefkatli davranma konulu sunular yapacak. Hangi kaynak eşleştirmesi uygundur?",
+  "options": [
+   "Abdullah bin Mesud’un öğretimi ve Enes’in rivayeti",
+   "Cafer’in konuşması ve Yasir’in sabrı",
+   "Sümeyye’nin sabrı ve Hz. Ali’nin kadılığı",
+   "Abdullah bin Revaha’nın şiiri ve Musab’ın hicreti"
+  ],
+  "answer": 0,
+  "explanation": "İlk örnek Kur’an öğretimini, ikinci örnek çocuğa yaklaşımı aydınlatır."
+ },
+ {
+  "id": "PH8-U5-28",
+  "level": "Zor",
+  "topic": "8.5.4",
+  "alt_baslik": "Faydalı ilim hadisi",
+  "outcome": "İlim ile ilgili bir hadisi yorumlar.",
+  "sayfa": "123",
+  "question": "Bir öğrenci çok bilgi topluyor ama yanlışlarını düzeltmekte kullanmıyor. Duanın hangi iki isteğini birlikte düşünmelidir?",
+  "options": [
+   "Çok yazma ve hızla bitirme",
+   "İlmin artması ve öğrenilenden faydalanma",
+   "Sessiz okuma ve ezberleme",
+   "Öne geçme ve ödül alma"
+  ],
+  "answer": 1,
+  "explanation": "Dua bilginin artmasını onun faydasından ayrı ele almaz."
+ },
+ {
+  "id": "PH8-U5-29",
+  "level": "Zor",
+  "topic": "8.5.4",
+  "alt_baslik": "Faydalı ilim hadisi",
+  "outcome": "İlim ile ilgili bir hadisi yorumlar.",
+  "sayfa": "123",
+  "question": "Bir grup öğrenci su tasarrufunu araştırdı. Hangi sonuç hem öğrenme hem öğretme sorumluluğunu gösterir?",
+  "options": [
+   "Verileri yalnız dosya adlarına göre sıralamaları",
+   "Sonuçları kontrol etmeden duyurmaları",
+   "Ölçtükleri tüketimden öneri çıkarıp yöntemi başka sınıfa anlatmaları",
+   "Yalnız en yüksek puanı tartışmaları"
+  ],
+  "answer": 2,
+  "explanation": "Uygulama yarar sağlar, doğru aktarım başkalarının da öğrenmesini sağlar."
+ },
+ {
+  "id": "PH8-U5-30",
+  "level": "Zor",
+  "topic": "8.5.4",
+  "alt_baslik": "Faydalı ilim hadisi",
+  "outcome": "İlim ile ilgili bir hadisi yorumlar.",
+  "sayfa": "123",
+  "question": "Bir arkadaş faydalı ilmi yalnız bir dersle sınırlıyor. Ünitedeki hangi iki veri bu görüşü değerlendirmeye yeter?",
+  "options": [
+   "Musab’ın ailesi ile Mute’deki sıra",
+   "İstanbul’daki kabir ile Taif yolculuğu",
+   "Yasir ailesi ile Habeşistan’daki temsil",
+   "Duanın yarar vurgusu ile ilmihâl ve fen örnekleri"
+  ],
+  "answer": 3,
+  "explanation": "Örnekler farklı alanlardandır ve ölçüt bilginin sağladığı yarardır."
+ }
+]
