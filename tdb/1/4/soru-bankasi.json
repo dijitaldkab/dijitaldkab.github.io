@@ -1,0 +1,512 @@
+[
+ {
+  "id": "TDB1-U4-01",
+  "level": "Kolay",
+  "topic": "TDB1.4.1",
+  "alt_baslik": "Müslüman İrade Sahibidir",
+  "outcome": "Müslüman’ın iradesine sahip çıkmasını ve onu bilinçli biçimde kullanmasını müşahede eder.",
+  "sayfa": "126",
+  "question": "Düşünüp bir seçeneği tercih edebilmemizi ne sağlar?",
+  "options": [
+   "İrade",
+   "Nezaket",
+   "Edep",
+   "Alışkanlık"
+  ],
+  "answer": 0,
+  "explanation": "İrade bilinçli karar verme gücüdür."
+ },
+ {
+  "id": "TDB1-U4-02",
+  "level": "Kolay",
+  "topic": "TDB1.4.2",
+  "alt_baslik": "Müslüman İlim ile Yücelir",
+  "outcome": "Müslüman’ın ilimle yücelmesini idrak eder.",
+  "sayfa": "135",
+  "question": "İlim için hangi özellik gereklidir?",
+  "options": [
+   "Sözün çokça tekrarlanması",
+   "Bilginin gerçeğe uygun olması",
+   "Haberin ilgi çekmesi",
+   "Söyleyenin yakın arkadaş olması"
+  ],
+  "answer": 1,
+  "explanation": "İlim doğru ve güvenilir bilgiyle ilgilidir."
+ },
+ {
+  "id": "TDB1-U4-03",
+  "level": "Kolay",
+  "topic": "TDB1.4.3",
+  "alt_baslik": "Müslüman Hayâ ile Güzelleşir",
+  "outcome": "Müslüman’ın hayâ ile güzelleşmesini anlar.",
+  "sayfa": "140",
+  "question": "Başkalarına saygılı ve kibar olmaya ne denir?",
+  "options": [
+   "Kudret",
+   "İlim",
+   "Nezaket",
+   "Kararlılık"
+  ],
+  "answer": 2,
+  "explanation": "Nezaket insanlarla ilişkilerimizde görünür."
+ },
+ {
+  "id": "TDB1-U4-04",
+  "level": "Kolay",
+  "topic": "TDB1.4.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Muktedir, Hakim, Cemil",
+  "outcome": "Allah’ın güzel isimlerini (Muktedir, Hakim, Cemil) ayırt eder.",
+  "sayfa": "146",
+  "question": "Allah’ın her şeye gücünün yetmesini hangi isim ifade eder?",
+  "options": [
+   "Hakim",
+   "Cemil",
+   "Âlim",
+   "Muktedir"
+  ],
+  "answer": 3,
+  "explanation": "Sorudaki ayırıcı ipucu kudrettir."
+ },
+ {
+  "id": "TDB1-U4-05",
+  "level": "Kolay",
+  "topic": "TDB1.4.1",
+  "alt_baslik": "Müslüman İrade Sahibidir",
+  "outcome": "Müslüman’ın iradesine sahip çıkmasını ve onu bilinçli biçimde kullanmasını müşahede eder.",
+  "sayfa": "129",
+  "question": "Kitaptaki hadiste sağlıkla birlikte anılan nimet hangisidir?",
+  "options": [
+   "Boş vakit",
+   "Yolculuk",
+   "Kalabalık",
+   "Şöhret"
+  ],
+  "answer": 0,
+  "explanation": "İnsan zamanının değerini gözden kaçırabilir."
+ },
+ {
+  "id": "TDB1-U4-06",
+  "level": "Kolay",
+  "topic": "TDB1.4.2",
+  "alt_baslik": "Müslüman İlim ile Yücelir",
+  "outcome": "Müslüman’ın ilimle yücelmesini idrak eder.",
+  "sayfa": "134",
+  "question": "İmam Buhari’nin ilim yolculuğunda hangi alan öne çıkar?",
+  "options": [
+   "Mimari",
+   "Hadis",
+   "Coğrafya",
+   "Ticaret"
+  ],
+  "answer": 1,
+  "explanation": "Buhari hadis öğrenmek için farklı şehirlere gitmiştir."
+ },
+ {
+  "id": "TDB1-U4-07",
+  "level": "Kolay",
+  "topic": "TDB1.4.3",
+  "alt_baslik": "Müslüman Hayâ ile Güzelleşir",
+  "outcome": "Müslüman’ın hayâ ile güzelleşmesini anlar.",
+  "sayfa": "140",
+  "question": "Söz ve davranışlarda zarif ve güzel olanı tercih etme hangi kavramdır?",
+  "options": [
+   "İlim",
+   "Kudret",
+   "Edep",
+   "Hafıza"
+  ],
+  "answer": 2,
+  "explanation": "Edep güzel terbiyenin davranışlara yansımasıdır."
+ },
+ {
+  "id": "TDB1-U4-08",
+  "level": "Kolay",
+  "topic": "TDB1.4.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Muktedir, Hakim, Cemil",
+  "outcome": "Allah’ın güzel isimlerini (Muktedir, Hakim, Cemil) ayırt eder.",
+  "sayfa": "147",
+  "question": "Allah’ın güzelliğini anlatan isim hangisidir?",
+  "options": [
+   "Hakim",
+   "Muktedir",
+   "Alîm",
+   "Cemil"
+  ],
+  "answer": 3,
+  "explanation": "Cemil isminde güzellik öne çıkar."
+ },
+ {
+  "id": "TDB1-U4-09",
+  "level": "Kolay",
+  "topic": "TDB1.4.1",
+  "alt_baslik": "Müslüman İrade Sahibidir",
+  "outcome": "Müslüman’ın iradesine sahip çıkmasını ve onu bilinçli biçimde kullanmasını müşahede eder.",
+  "sayfa": "130",
+  "question": "Güzel bir davranışın alışkanlığa dönüşmesine hangisi yardım eder?",
+  "options": [
+   "Bir kez karar verme",
+   "Sürekli erteleme",
+   "Düzenli tekrar",
+   "Yalnız istek duyma"
+  ],
+  "answer": 2,
+  "explanation": "Davranışı sürdürmek alışkanlık kazandırır."
+ },
+ {
+  "id": "TDB1-U4-10",
+  "level": "Kolay",
+  "topic": "TDB1.4.2",
+  "alt_baslik": "Müslüman İlim ile Yücelir",
+  "outcome": "Müslüman’ın ilimle yücelmesini idrak eder.",
+  "sayfa": "137",
+  "question": "İlimle yücelen kişide hangi tutum görülür?",
+  "options": [
+   "Kibir",
+   "Alay",
+   "Gösteriş",
+   "Alçak gönüllülük"
+  ],
+  "answer": 3,
+  "explanation": "Faydalı bilgi ahlakı güzelleştirir."
+ },
+ {
+  "id": "TDB1-U4-11",
+  "level": "Orta",
+  "topic": "TDB1.4.3",
+  "alt_baslik": "Müslüman Hayâ ile Güzelleşir",
+  "outcome": "Müslüman’ın hayâ ile güzelleşmesini anlar.",
+  "sayfa": "139",
+  "question": "İbrahim kantinde sırasını nasıl korur?",
+  "options": [
+   "Sakin bir sesle sırasını hatırlatır",
+   "Arkadaşını herkesin içinde suçlar",
+   "Öne geçmek için başkasını iter",
+   "Bağırarak karşılık verir"
+  ],
+  "answer": 0,
+  "explanation": "İbrahim hakkını ararken incitici sözden kaçınır."
+ },
+ {
+  "id": "TDB1-U4-12",
+  "level": "Orta",
+  "topic": "TDB1.4.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Muktedir, Hakim, Cemil",
+  "outcome": "Allah’ın güzel isimlerini (Muktedir, Hakim, Cemil) ayırt eder.",
+  "sayfa": "146",
+  "question": "Bir işin hikmetle yapılması ve adaletle hükmedilmesi hangi ismi hatırlatır?",
+  "options": [
+   "Cemil",
+   "Hakim",
+   "Muktedir",
+   "Kerem"
+  ],
+  "answer": 1,
+  "explanation": "Hakim isminde işlerin yerli yerince yapılması vurgulanır."
+ },
+ {
+  "id": "TDB1-U4-13",
+  "level": "Orta",
+  "topic": "TDB1.4.1",
+  "alt_baslik": "Müslüman İrade Sahibidir",
+  "outcome": "Müslüman’ın iradesine sahip çıkmasını ve onu bilinçli biçimde kullanmasını müşahede eder.",
+  "sayfa": "128",
+  "question": "Yusuf oyunu uzatınca ertesi gün hangi sonucu yaşar?",
+  "options": [
+   "Ödevini erkenden bitirir",
+   "Dinlenmek için daha çok vakit bulur",
+   "Uykusunu alamadan sınava girer",
+   "Sınava hazırlığını tamamlar"
+  ],
+  "answer": 2,
+  "explanation": "Oyun süresi ödevden ve uykudan alınmıştır."
+ },
+ {
+  "id": "TDB1-U4-14",
+  "level": "Orta",
+  "topic": "TDB1.4.2",
+  "alt_baslik": "Müslüman İlim ile Yücelir",
+  "outcome": "Müslüman’ın ilimle yücelmesini idrak eder.",
+  "sayfa": "137",
+  "question": "Arkadaşından bir haber duyan öğrenci ilk olarak ne yapmalı?",
+  "options": [
+   "En yakın arkadaşına iletmeli",
+   "Kaç kişinin duyduğunu saymalı",
+   "İlginçse gerçek kabul etmeli",
+   "Doğruluğunu araştırmalı"
+  ],
+  "answer": 3,
+  "explanation": "Yaymadan önce kaynağı araştırmak hatayı önler."
+ },
+ {
+  "id": "TDB1-U4-15",
+  "level": "Orta",
+  "topic": "TDB1.4.3",
+  "alt_baslik": "Müslüman Hayâ ile Güzelleşir",
+  "outcome": "Müslüman’ın hayâ ile güzelleşmesini anlar.",
+  "sayfa": "144",
+  "question": "Emre videoyu paylaşmadan önce hangi soruyu düşünür?",
+  "options": [
+   "Ben böyle bir paylaşımı ister miydim?",
+   "Kaç beğeni alırım?",
+   "Kim daha hızlı paylaşır?",
+   "Hangi başlık ilgi çeker?"
+  ],
+  "answer": 0,
+  "explanation": "Emre arkadaşının duygularını hesaba katar."
+ },
+ {
+  "id": "TDB1-U4-16",
+  "level": "Orta",
+  "topic": "TDB1.4.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Muktedir, Hakim, Cemil",
+  "outcome": "Allah’ın güzel isimlerini (Muktedir, Hakim, Cemil) ayırt eder.",
+  "sayfa": "150",
+  "question": "Ömer’in mevsimlerde hiçbir şeyin boşuna olmadığını fark etmesinde hangi isim öne çıkar?",
+  "options": [
+   "Cemil",
+   "Hakim",
+   "Muktedir",
+   "Vekil"
+  ],
+  "answer": 1,
+  "explanation": "Ömer düzeni ve hikmeti düşünmektedir."
+ },
+ {
+  "id": "TDB1-U4-17",
+  "level": "Orta",
+  "topic": "TDB1.4.1",
+  "alt_baslik": "Müslüman İrade Sahibidir",
+  "outcome": "Müslüman’ın iradesine sahip çıkmasını ve onu bilinçli biçimde kullanmasını müşahede eder.",
+  "sayfa": "127",
+  "question": "Güçlü irade bir tartışmada nasıl fark edilir?",
+  "options": [
+   "Öfkeliyken kendine hâkim olmakla",
+   "En son sözü söylemekle",
+   "Rakibini susturmakla",
+   "Sesini yükseltmekle"
+  ],
+  "answer": 0,
+  "explanation": "Öfke anındaki seçimi yönetebilmek iradeyi gösterir."
+ },
+ {
+  "id": "TDB1-U4-18",
+  "level": "Orta",
+  "topic": "TDB1.4.2",
+  "alt_baslik": "Müslüman İlim ile Yücelir",
+  "outcome": "Müslüman’ın ilimle yücelmesini idrak eder.",
+  "sayfa": "136",
+  "question": "Trafik kurallarını bilen öğrencide ilmin etkisini hangi gözlem gösterir?",
+  "options": [
+   "Kural adlarını arkadaşından hızlı sayar",
+   "Yolda kurallara dikkat eder",
+   "Öğrendiği sayfanın numarasını bilir",
+   "Defterin kapağını süsler"
+  ],
+  "answer": 1,
+  "explanation": "Bilginin günlük davranışa yön vermesi aranır."
+ },
+ {
+  "id": "TDB1-U4-19",
+  "level": "Orta",
+  "topic": "TDB1.4.3",
+  "alt_baslik": "Müslüman Hayâ ile Güzelleşir",
+  "outcome": "Müslüman’ın hayâ ile güzelleşmesini anlar.",
+  "sayfa": "144",
+  "question": "Bilmeden arkadaşını kıran öğrenci hangi adımı atar?",
+  "options": [
+   "Olayı başkasına yükler",
+   "Arkadaşının kırılmasını küçümser",
+   "Özür dileyip gönlünü almaya çalışır",
+   "Sözünü daha yüksek sesle tekrarlar"
+  ],
+  "answer": 2,
+  "explanation": "Edep sözün karşıdaki etkisini gözetmeyi gerektirir."
+ },
+ {
+  "id": "TDB1-U4-20",
+  "level": "Orta",
+  "topic": "TDB1.4.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Muktedir, Hakim, Cemil",
+  "outcome": "Allah’ın güzel isimlerini (Muktedir, Hakim, Cemil) ayırt eder.",
+  "sayfa": "157",
+  "question": "Bir güçlük karşısında Allah’ın kudretine güvenen kişi hangi ismin anlamını düşünüyor?",
+  "options": [
+   "Cemil",
+   "Hakim",
+   "Vekil",
+   "Muktedir"
+  ],
+  "answer": 3,
+  "explanation": "Burada belirleyici ifade her şeye gücü yetmedir."
+ },
+ {
+  "id": "TDB1-U4-21",
+  "level": "Zor",
+  "topic": "TDB1.4.1",
+  "alt_baslik": "Müslüman İrade Sahibidir",
+  "outcome": "Müslüman’ın iradesine sahip çıkmasını ve onu bilinçli biçimde kullanmasını müşahede eder.",
+  "sayfa": "152",
+  "question": "İrade gözleminde hangi kayıt seçim ve sonucu birlikte gösterir?",
+  "options": [
+   "Oyunu uzattım, ödeve ayırdığım süre azaldı",
+   "Bugün pazartesiydi",
+   "Hafta yedi gündür",
+   "Defterime tarih attım"
+  ],
+  "answer": 0,
+  "explanation": "İlk kayıtta davranış ve plana etkisi izlenebilir."
+ },
+ {
+  "id": "TDB1-U4-22",
+  "level": "Zor",
+  "topic": "TDB1.4.2",
+  "alt_baslik": "Müslüman İlim ile Yücelir",
+  "outcome": "Müslüman’ın ilimle yücelmesini idrak eder.",
+  "sayfa": "137",
+  "question": "Biri çok sayıda haber aktarıyor, diğeri tek bir haberi kaynağından denetliyor. Güvenilirlik açısından hangi bilgi belirleyicidir?",
+  "options": [
+   "Aktarılan haberlerin sayısı",
+   "Bilginin nasıl doğrulandığı",
+   "Konuşmanın uzunluğu",
+   "Dinleyenlerin kalabalıklığı"
+  ],
+  "answer": 1,
+  "explanation": "Çok haber aktarmak doğruluğun kanıtı olamaz."
+ },
+ {
+  "id": "TDB1-U4-23",
+  "level": "Zor",
+  "topic": "TDB1.4.3",
+  "alt_baslik": "Müslüman Hayâ ile Güzelleşir",
+  "outcome": "Müslüman’ın hayâ ile güzelleşmesini anlar.",
+  "sayfa": "158",
+  "question": "Rukiye parayı almıyor ve arkadaşını incitmeden konuşuyor. Bu iki tutum en iyi nasıl açıklanır?",
+  "options": [
+   "Yalnız kalma isteği ve korku",
+   "Kararsızlık ve çekingenlik",
+   "Yanlıştan sakınma ve nezaket",
+   "Bilgisizlik ve merak"
+  ],
+  "answer": 2,
+  "explanation": "Hayâ yanlıştan uzaklaştırır, nezaket konuşmasına yansır."
+ },
+ {
+  "id": "TDB1-U4-24",
+  "level": "Zor",
+  "topic": "TDB1.4.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Muktedir, Hakim, Cemil",
+  "outcome": "Allah’ın güzel isimlerini (Muktedir, Hakim, Cemil) ayırt eder.",
+  "sayfa": "157",
+  "question": "Bir öğrenci doğada uyumlu renkleri, diğeri her işin hikmetle yapılmasını vurguluyor. Sırasıyla hangi isimler öne çıkar?",
+  "options": [
+   "Hakim ve Cemil",
+   "Muktedir ve Cemil",
+   "Hakim ve Muktedir",
+   "Cemil ve Hakim"
+  ],
+  "answer": 3,
+  "explanation": "Renklerin güzelliği ile işin hikmeti farklı ipuçlarıdır."
+ },
+ {
+  "id": "TDB1-U4-25",
+  "level": "Zor",
+  "topic": "TDB1.4.1",
+  "alt_baslik": "Müslüman İrade Sahibidir",
+  "outcome": "Müslüman’ın iradesine sahip çıkmasını ve onu bilinçli biçimde kullanmasını müşahede eder.",
+  "sayfa": "130",
+  "question": "Her gün çalışmayı planlayan biri iki gün aksatırsa hangi karar iradesini en iyi destekler?",
+  "options": [
+   "Bütün planı bırakmak",
+   "Eksik günü forma yapılmış yazmak",
+   "Engeli belirleyip sürdürebileceği süreyle yeniden başlamak",
+   "Ancak hiç yorulmadığı gün başlamak"
+  ],
+  "answer": 2,
+  "explanation": "Kendi güçlüğünü tanımak ve tekrar etmek sürekliliği sağlar."
+ },
+ {
+  "id": "TDB1-U4-26",
+  "level": "Zor",
+  "topic": "TDB1.4.2",
+  "alt_baslik": "Müslüman İlim ile Yücelir",
+  "outcome": "Müslüman’ın ilimle yücelmesini idrak eder.",
+  "sayfa": "136–137",
+  "question": "Kul hakkını öğrenen iki kişiden hangisinin bilgisi davranışına yön vermiştir?",
+  "options": [
+   "Tanımı uzun uzun söyleyenin",
+   "Dersi ilk bitirenin",
+   "Kavramı daha büyük harflerle yazanın",
+   "Yerde bulduğu parayı sahibine ulaştıranın"
+  ],
+  "answer": 3,
+  "explanation": "Başkasına ait olanı koruma öğrenilen ilkeyi hayata geçirir."
+ },
+ {
+  "id": "TDB1-U4-27",
+  "level": "Zor",
+  "topic": "TDB1.4.3",
+  "alt_baslik": "Müslüman Hayâ ile Güzelleşir",
+  "outcome": "Müslüman’ın hayâ ile güzelleşmesini anlar.",
+  "sayfa": "139–144",
+  "question": "Sırada hakkını aramak ile arkadaşını utandırmaktan kaçınmak nasıl birlikte gerçekleşir?",
+  "options": [
+   "Durumu sakin bir dille açıklayarak",
+   "Hakkından her zaman vazgeçerek",
+   "Arkadaşını yüksek sesle azarlayarak",
+   "Olayın videosunu paylaşarak"
+  ],
+  "answer": 0,
+  "explanation": "Nezaket insanın hakkını korurken kullandığı dile yön verir."
+ },
+ {
+  "id": "TDB1-U4-28",
+  "level": "Zor",
+  "topic": "TDB1.4.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Muktedir, Hakim, Cemil",
+  "outcome": "Allah’ın güzel isimlerini (Muktedir, Hakim, Cemil) ayırt eder.",
+  "sayfa": "149–150",
+  "question": "Aynı fidan bir öğrenciye kudreti, diğerine güzelliği hatırlatıyor. İki yorumu hangi ölçüt ayırır?",
+  "options": [
+   "Fidanı kimin önce gördüğü",
+   "Öğrencinin büyüme gücünü mü görünüşteki güzelliği mi vurguladığı",
+   "Bahçeye girilen saat",
+   "Verilen cevabın uzunluğu"
+  ],
+  "answer": 1,
+  "explanation": "Aynı varlık farklı anlamlara işaret edebilir. Vurgu hangi ismin düşünüldüğünü gösterir."
+ },
+ {
+  "id": "TDB1-U4-29",
+  "level": "Zor",
+  "topic": "TDB1.4.1",
+  "alt_baslik": "Müslüman İrade Sahibidir",
+  "outcome": "Müslüman’ın iradesine sahip çıkmasını ve onu bilinçli biçimde kullanmasını müşahede eder.",
+  "sayfa": "152–153",
+  "question": "Gözlem formundan hangi sonuç çıkarılabilir?",
+  "options": [
+   "Herkesin programı aynı olmalıdır",
+   "Bir hata bütün haftayı değersiz kılar",
+   "Oyuna ayırdığım süre uzadığında çalışmaya geç başladım",
+   "Planı yazmak uygulamakla aynıdır"
+  ],
+  "answer": 2,
+  "explanation": "Kişinin kendi kayıtları kendi seçimleri hakkında kanıt sağlar."
+ },
+ {
+  "id": "TDB1-U4-30",
+  "level": "Zor",
+  "topic": "TDB1.4.2",
+  "alt_baslik": "Müslüman İlim ile Yücelir",
+  "outcome": "Müslüman’ın ilimle yücelmesini idrak eder.",
+  "sayfa": "137",
+  "question": "Bir öğrenci doğru bilgiyi arkadaşını küçümsemek için kullanıyor. Burada eksik olan nedir?",
+  "options": [
+   "Bilgiyi daha sık söylemek",
+   "Daha çok kişinin duymasını sağlamak",
+   "Öğrendiği konunun adını bilmek",
+   "Bilgiyi güzel davranışa dönüştürmek"
+  ],
+  "answer": 3,
+  "explanation": "İlimle yücelmede bilginin kullanılış amacı da önemlidir."
+ }
+]
