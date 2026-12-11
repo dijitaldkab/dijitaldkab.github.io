@@ -1,0 +1,512 @@
+[
+ {
+  "id": "PH8-U1-01",
+  "level": "Kolay",
+  "topic": "8.1.1",
+  "alt_baslik": "Çocukluk ve gençlik",
+  "outcome": "Peygamberimizin çocukluk ve gençlik yıllarını ana hatlarıyla açıklar.",
+  "sayfa": "12",
+  "question": "Hz. Amine’nin vefatının ardından Hz. Muhammed’in bakımını önce kim üstlendi?",
+  "options": [
+   "Abdülmuttalib",
+   "Ebu Talib",
+   "Abdullah",
+   "Abbas"
+  ],
+  "answer": 0,
+  "explanation": "Dedesi Abdülmuttalib’den sonra bu görevi amcası Ebu Talib üstlendi."
+ },
+ {
+  "id": "PH8-U1-02",
+  "level": "Kolay",
+  "topic": "8.1.2",
+  "alt_baslik": "Mekke ve hicret",
+  "outcome": "Peygamberimizin Mekke yıllarını ve Yesrib'e hicreti ana hatlarıyla açıklar.",
+  "sayfa": "14",
+  "question": "İlk vahyin geldiği yer hangisidir?",
+  "options": [
+   "Akabe",
+   "Hira",
+   "Ranuna",
+   "Medine"
+  ],
+  "answer": 1,
+  "explanation": "Alak suresinin ilk beş ayeti Hira’da vahyedildi."
+ },
+ {
+  "id": "PH8-U1-03",
+  "level": "Kolay",
+  "topic": "8.1.3",
+  "alt_baslik": "Medine’de toplum",
+  "outcome": "Peygamberimizin Medine'de yaptığı toplumsal faaliyetleri kavrar.",
+  "sayfa": "23",
+  "question": "Medine’de ilk ezanı kim okudu?",
+  "options": [
+   "Abdullah bin Zeyd",
+   "Hz. Ebu Bekir",
+   "Bilal Habeşi",
+   "Selman"
+  ],
+  "answer": 2,
+  "explanation": "Abdullah bin Zeyd rüyasını aktardı, ezanı Bilal okudu."
+ },
+ {
+  "id": "PH8-U1-04",
+  "level": "Kolay",
+  "topic": "8.1.4",
+  "alt_baslik": "Müşriklerle ilişkiler",
+  "outcome": "Müşriklerle münasebetleri sebep ve sonuçları açısından değerlendirir.",
+  "sayfa": "26",
+  "question": "Kitapta Müslümanlarla Mekkeli müşriklerin ilk savaşı olarak hangisi anlatılır?",
+  "options": [
+   "Uhud",
+   "Hendek",
+   "Mekke’nin fethi",
+   "Bedir"
+  ],
+  "answer": 3,
+  "explanation": "Bedir Gazvesi 624’te gerçekleşti."
+ },
+ {
+  "id": "PH8-U1-05",
+  "level": "Kolay",
+  "topic": "8.1.5",
+  "alt_baslik": "Diğer din mensuplarıyla ilişkiler",
+  "outcome": "Peygamberimizin diğer din mensuplarıyla ilişkilerinin dayandığı ilkeleri kavrar.",
+  "sayfa": "31",
+  "question": "Habeşistan’da Müslümanları himaye eden hükümdarın unvanı nedir?",
+  "options": [
+   "Necaşi",
+   "Hirakl",
+   "Kisra",
+   "Kayser"
+  ],
+  "answer": 0,
+  "explanation": "Kitap Habeşistan hükümdarını Necaşi unvanıyla anar."
+ },
+ {
+  "id": "PH8-U1-06",
+  "level": "Kolay",
+  "topic": "8.1.6",
+  "alt_baslik": "Mekke’nin fethi",
+  "outcome": "Mekke'nin fethini sebep ve sonuçları açısından değerlendirir.",
+  "sayfa": "34–36",
+  "question": "Hudeybiye yolculuğunun başlangıçtaki amacı neydi?",
+  "options": [
+   "Pazar kurmak",
+   "Umre yapmak",
+   "Suffe’yi açmak",
+   "Ezanı duyurmak"
+  ],
+  "answer": 1,
+  "explanation": "Yolculuk Kâbe’yi ziyaret amacıyla başladı."
+ },
+ {
+  "id": "PH8-U1-07",
+  "level": "Kolay",
+  "topic": "8.1.7",
+  "alt_baslik": "Veda Haccı ve Hutbesi",
+  "outcome": "Veda Haccı'nın önemini ve Veda Hutbesi'ndeki evrensel mesajları yorumlar.",
+  "sayfa": "38",
+  "question": "Veda Hutbesi’nde ödünç alınan eşya konusunda ne istenir?",
+  "options": [
+   "Alan kişiye miras kalması",
+   "Pazarda satılması",
+   "Sahibine geri verilmesi",
+   "Başkasına bağışlanması"
+  ],
+  "answer": 2,
+  "explanation": "Ödünç almak kişinin mal üzerindeki mülkiyetini ortadan kaldırmaz."
+ },
+ {
+  "id": "PH8-U1-08",
+  "level": "Kolay",
+  "topic": "8.1.8",
+  "alt_baslik": "Kardeşlik hadisi",
+  "outcome": "Müslümanların kardeşliği ile ilgili bir hadisi yorumlar.",
+  "sayfa": "40",
+  "question": "Ünite hadisinde hangi davranış övülür?",
+  "options": [
+   "Yardım edileni borçlu hissettirmek",
+   "Arkadaşının kusurunu duyurmak",
+   "Yalnız karşılık bekleyerek paylaşmak",
+   "Darda kalanın işini kolaylaştırmak"
+  ],
+  "answer": 3,
+  "explanation": "Hadis kardeşinin yardımında olan kişiye Allah’ın yardımını bildirir."
+ },
+ {
+  "id": "PH8-U1-09",
+  "level": "Kolay",
+  "topic": "8.1.1",
+  "alt_baslik": "Çocukluk ve gençlik",
+  "outcome": "Peygamberimizin çocukluk ve gençlik yıllarını ana hatlarıyla açıklar.",
+  "sayfa": "13",
+  "question": "Hilfülfudul hangi amaçla ilişkilidir?",
+  "options": [
+   "Hac yolculuğunu yönetmek",
+   "Medine’de pazar kurmak",
+   "Haksızlığa uğrayanı korumak",
+   "Namaz vaktini bildirmek"
+  ],
+  "answer": 2,
+  "explanation": "Genç Muhammed mağdurların haklarını savunan bu birliğe katıldı."
+ },
+ {
+  "id": "PH8-U1-10",
+  "level": "Kolay",
+  "topic": "8.1.2",
+  "alt_baslik": "Mekke ve hicret",
+  "outcome": "Peygamberimizin Mekke yıllarını ve Yesrib'e hicreti ana hatlarıyla açıklar.",
+  "sayfa": "16",
+  "question": "Mekke’de eziyet gören ilk kafile hangi ülkeye hicret etti?",
+  "options": [
+   "Bizans",
+   "İran",
+   "Yemen",
+   "Habeşistan"
+  ],
+  "answer": 3,
+  "explanation": "Adaletiyle tanınan hükümdarın ülkesinde güven içinde yaşama imkânı vardı."
+ },
+ {
+  "id": "PH8-U1-11",
+  "level": "Orta",
+  "topic": "8.1.3",
+  "alt_baslik": "Medine’de toplum",
+  "outcome": "Peygamberimizin Medine'de yaptığı toplumsal faaliyetleri kavrar.",
+  "sayfa": "23–24",
+  "question": "Muhacir ile ensarı bir aile gibi yakınlaştıran uygulama hangisidir?",
+  "options": [
+   "Muahat",
+   "Hudeybiye Antlaşması",
+   "Rıdvan Biati",
+   "Veda Haccı"
+  ],
+  "answer": 0,
+  "explanation": "Muahat göç edenlerle onları karşılayanların kardeş ilan edilmesidir."
+ },
+ {
+  "id": "PH8-U1-12",
+  "level": "Orta",
+  "topic": "8.1.4",
+  "alt_baslik": "Müşriklerle ilişkiler",
+  "outcome": "Müşriklerle münasebetleri sebep ve sonuçları açısından değerlendirir.",
+  "sayfa": "27",
+  "question": "Bedir’de bazı esirlerin okuma yazma öğrettikten sonra serbest bırakılması neyi gösterir?",
+  "options": [
+   "Yalnız esirlerin öğrenim gördüğünü",
+   "Eğitimin toplumsal bir ihtiyaç sayıldığını",
+   "Eğitim işinin ertelendiğini",
+   "Her esirin aynı şartla bırakıldığını"
+  ],
+  "answer": 1,
+  "explanation": "Bu düzenlemeyle Müslümanlar okuma yazma öğrenebildi."
+ },
+ {
+  "id": "PH8-U1-13",
+  "level": "Orta",
+  "topic": "8.1.5",
+  "alt_baslik": "Diğer din mensuplarıyla ilişkiler",
+  "outcome": "Peygamberimizin diğer din mensuplarıyla ilişkilerinin dayandığı ilkeleri kavrar.",
+  "sayfa": "33",
+  "question": "Medine Vesikası’nda Yahudilerin haklarının yer alması hangi ilkeyi örnekler?",
+  "options": [
+   "İnanç birliğini zorunlu kılma",
+   "Yalnız bir topluluğa hak tanıma",
+   "Farklı inançlara hukuk güvencesi sağlama",
+   "Komşuluğu soy bağına dayandırma"
+  ],
+  "answer": 2,
+  "explanation": "Vesika şehirdeki farklı toplulukları kapsıyordu."
+ },
+ {
+  "id": "PH8-U1-14",
+  "level": "Orta",
+  "topic": "8.1.6",
+  "alt_baslik": "Mekke’nin fethi",
+  "outcome": "Mekke'nin fethini sebep ve sonuçları açısından değerlendirir.",
+  "sayfa": "36",
+  "question": "Mekke’nin fethine götüren gelişme hangisidir?",
+  "options": [
+   "İlk ezanın okunması",
+   "Suffe’nin kurulması",
+   "İlk vahyin gelmesi",
+   "Kureyş’in Hudeybiye Antlaşması’nı bozması"
+  ],
+  "answer": 3,
+  "explanation": "Antlaşma iki yıl sonra bozulunca Mekke’ye yönelik hazırlık başladı."
+ },
+ {
+  "id": "PH8-U1-15",
+  "level": "Orta",
+  "topic": "8.1.7",
+  "alt_baslik": "Veda Haccı ve Hutbesi",
+  "outcome": "Veda Haccı'nın önemini ve Veda Hutbesi'ndeki evrensel mesajları yorumlar.",
+  "sayfa": "38",
+  "question": "Bir öğrencinin hatası nedeniyle kardeşine ceza verilmesi hangi ilkeye aykırıdır?",
+  "options": [
+   "Suçun şahsiliği",
+   "Emanetin iadesi",
+   "Malın dokunulmazlığı",
+   "Borcun ödenmesi"
+  ],
+  "answer": 0,
+  "explanation": "Hutbeye göre herkes kendi işlediği suçtan sorumludur."
+ },
+ {
+  "id": "PH8-U1-16",
+  "level": "Orta",
+  "topic": "8.1.8",
+  "alt_baslik": "Kardeşlik hadisi",
+  "outcome": "Müslümanların kardeşliği ile ilgili bir hadisi yorumlar.",
+  "sayfa": "40",
+  "question": "Bir öğrenci arkadaşının eksik malzemesini sessizce tamamlıyor. Bu davranış hadisin hangi mesajını yansıtır?",
+  "options": [
+   "Yardımı herkesin görmesini sağlama",
+   "Sıkıntıyı giderirken kişinin onurunu gözetme",
+   "Yardım karşılığında övgü isteme",
+   "Kusurları sınıfın önünde tartışma"
+  ],
+  "answer": 1,
+  "explanation": "Yardım gizliliğe özen gösterilerek de yapılabilir."
+ },
+ {
+  "id": "PH8-U1-17",
+  "level": "Orta",
+  "topic": "8.1.1",
+  "alt_baslik": "Çocukluk ve gençlik",
+  "outcome": "Peygamberimizin çocukluk ve gençlik yıllarını ana hatlarıyla açıklar.",
+  "sayfa": "13",
+  "question": "Kâbe hakemliğinde kabile temsilcilerinin birlikte rol alması hangi sonucu doğurdu?",
+  "options": [
+   "Onurun paylaşılması uzlaşmayı kolaylaştırdı.",
+   "Her kabileye ayrı bir Kâbe kuruldu.",
+   "Yetki yalnız bir kabilede toplandı.",
+   "Onarım başka şehre taşındı."
+  ],
+  "answer": 0,
+  "explanation": "Temsilcilerin katılımı dışlanma duygusunu önleyen bir çözüm sağladı."
+ },
+ {
+  "id": "PH8-U1-18",
+  "level": "Orta",
+  "topic": "8.1.2",
+  "alt_baslik": "Mekke ve hicret",
+  "outcome": "Peygamberimizin Mekke yıllarını ve Yesrib'e hicreti ana hatlarıyla açıklar.",
+  "sayfa": "18–19",
+  "question": "İkinci Akabe Biati’ndeki söz ile hicret arasındaki bağ hangisidir?",
+  "options": [
+   "Hicret sonrasında ilk kez koruma istendi.",
+   "Yesrib’de korunma güvencesi yeni yurdu mümkün kıldı.",
+   "Akabe’de boykot kararı alındı.",
+   "Verilen söz Habeşistan’a göçü başlattı."
+  ],
+  "answer": 1,
+  "explanation": "Koruma sözü Mekke’den ayrılacaklar için güvenli bir yer sağladı."
+ },
+ {
+  "id": "PH8-U1-19",
+  "level": "Orta",
+  "topic": "8.1.3",
+  "alt_baslik": "Medine’de toplum",
+  "outcome": "Peygamberimizin Medine'de yaptığı toplumsal faaliyetleri kavrar.",
+  "sayfa": "22–23",
+  "question": "Bir tarihçi Suffe’nin hem barınma hem eğitim işlevini göstermek istiyor. Hangi bilgi yeterlidir?",
+  "options": [
+   "İlk ezan Bilal tarafından okundu.",
+   "Medine’de bir pazar kuruldu.",
+   "Kalacak yeri olmayan sahabiler orada kalıp öğreniyordu.",
+   "Akabe’de koruma sözü verildi."
+  ],
+  "answer": 2,
+  "explanation": "Aynı örnekte hem konaklama hem öğrenme görülür."
+ },
+ {
+  "id": "PH8-U1-20",
+  "level": "Orta",
+  "topic": "8.1.4",
+  "alt_baslik": "Müşriklerle ilişkiler",
+  "outcome": "Müşriklerle münasebetleri sebep ve sonuçları açısından değerlendirir.",
+  "sayfa": "27–29",
+  "question": "Bedir ve Uhud’u sebep-sonuç ilişkisiyle anlatan ifade hangisidir?",
+  "options": [
+   "Uhud’daki kayıplar Bedir yolculuğunu başlattı.",
+   "İki karşılaşma aynı yıl gerçekleşti.",
+   "Bedir ancak Uhud’dan sonra gerçekleşebildi.",
+   "Bedir yenilgisi Mekkelilerin Uhud’a yönelmesinde etkili oldu."
+  ],
+  "answer": 3,
+  "explanation": "Kitap Uhud’un arka planında Bedir yenilgisinin karşılığını alma isteğini anlatır."
+ },
+ {
+  "id": "PH8-U1-21",
+  "level": "Zor",
+  "topic": "8.1.5",
+  "alt_baslik": "Diğer din mensuplarıyla ilişkiler",
+  "outcome": "Peygamberimizin diğer din mensuplarıyla ilişkilerinin dayandığı ilkeleri kavrar.",
+  "sayfa": "31",
+  "question": "Necaşi’nin iade talebini değerlendirirken Cafer’i de dinlemesi hangi ölçüye dayanır?",
+  "options": [
+   "Karar vermeden her iki tarafa söz hakkı tanımaya",
+   "İlk başvuruyu kesin hüküm saymaya",
+   "Çoğunluğun inancını tek ölçü almaya",
+   "Sığınanların sözünü başkasına devretmeye"
+  ],
+  "answer": 0,
+  "explanation": "Cafer Müslümanların durumunu kendi sözleriyle açıklayabildi."
+ },
+ {
+  "id": "PH8-U1-22",
+  "level": "Zor",
+  "topic": "8.1.6",
+  "alt_baslik": "Mekke’nin fethi",
+  "outcome": "Mekke'nin fethini sebep ve sonuçları açısından değerlendirir.",
+  "sayfa": "36–37",
+  "question": "Bir öğrenci fetih anlatısında hem evinde kalana güvence verilmesini hem de affı işaretliyor. Ortak düşünce nedir?",
+  "options": [
+   "Antlaşma süresini uzatmak",
+   "Şehir halkının korkusunu azaltıp yeniden birlikte yaşamak",
+   "Ticareti yalnız bir aileye bırakmak",
+   "Umreyi ilk kez yasaklamak"
+  ],
+  "answer": 1,
+  "explanation": "Güvence can kaygısını, af ise geçmişteki düşmanlığın sürmesi kaygısını azaltır."
+ },
+ {
+  "id": "PH8-U1-23",
+  "level": "Zor",
+  "topic": "8.1.7",
+  "alt_baslik": "Veda Haccı ve Hutbesi",
+  "outcome": "Veda Haccı'nın önemini ve Veda Hutbesi'ndeki evrensel mesajları yorumlar.",
+  "sayfa": "38",
+  "question": "Bir öğrenci soy üstünlüğünü reddeden sözle can dokunulmazlığını yan yana okuyor. Ortak çıkarımı ne olabilir?",
+  "options": [
+   "Haklar yalnız aynı kabiledekilere verilir.",
+   "Mal güvenliği yalnız borçluyu ilgilendirir.",
+   "İnsanların kökeni haklarının korunmasına engel olamaz.",
+   "İnsan onuru ailenin servetiyle ölçülür."
+  ],
+  "answer": 2,
+  "explanation": "Hutbe ortak kökeni ve insanların haklarının korunmasını birlikte vurgular."
+ },
+ {
+  "id": "PH8-U1-24",
+  "level": "Zor",
+  "topic": "8.1.8",
+  "alt_baslik": "Kardeşlik hadisi",
+  "outcome": "Müslümanların kardeşliği ile ilgili bir hadisi yorumlar.",
+  "sayfa": "40–41",
+  "question": "İki yardım önerisinden biri arkadaşının ihtiyacını ilan etmeyi, diğeri ona özel olarak ulaşmayı içeriyor. Hadise daha uygun gerekçe hangisidir?",
+  "options": [
+   "Yardımın değeri izleyenlerin sayısına bağlıdır.",
+   "Yalnız karşılık verebilen kişiye yardım edilir.",
+   "Sıkıntının duyurulması başlı başına çözümdür.",
+   "İhtiyacı karşılamakla mahremiyeti korumak birlikte mümkündür."
+  ],
+  "answer": 3,
+  "explanation": "Hadis hem işi kolaylaştırmayı hem ayıbı örtmeyi dile getirir."
+ },
+ {
+  "id": "PH8-U1-25",
+  "level": "Zor",
+  "topic": "8.1.2",
+  "alt_baslik": "Mekke ve hicret",
+  "outcome": "Peygamberimizin Mekke yıllarını ve Yesrib'e hicreti ana hatlarıyla açıklar.",
+  "sayfa": "19–21",
+  "question": "Hicretin sebebi ile sonucunu sırasıyla veren çift hangisidir?",
+  "options": [
+   "Medine’de pazar / ilk vahiy",
+   "Takvimin başlaması / Hira’da inziva",
+   "Mekke’de baskı / Medine’de ibadet özgürlüğü",
+   "Mescidin inşası / Akabe görüşmeleri"
+  ],
+  "answer": 2,
+  "explanation": "Baskı göçten önceydi. Yeni yurtta dinin daha özgür yaşanması göçün sonuçlarındandı."
+ },
+ {
+  "id": "PH8-U1-26",
+  "level": "Zor",
+  "topic": "8.1.3",
+  "alt_baslik": "Medine’de toplum",
+  "outcome": "Peygamberimizin Medine'de yaptığı toplumsal faaliyetleri kavrar.",
+  "sayfa": "24–25",
+  "question": "Muahat ve Medine Vesikası farklı ihtiyaçlara cevap verdi. Doğru eşleştirme hangisidir?",
+  "options": [
+   "Umre izni / ezan vaktinin belirlenmesi",
+   "Esirlerin eğitimi / haccın uygulanışı",
+   "Pazar vergisi / kıblenin yönü",
+   "Göç edenlerle dayanışma / şehir topluluklarının hakları"
+  ],
+  "answer": 3,
+  "explanation": "Muahat muhacir ve ensarı, vesika şehirdeki farklı grupları ilgilendiriyordu."
+ },
+ {
+  "id": "PH8-U1-27",
+  "level": "Zor",
+  "topic": "8.1.4",
+  "alt_baslik": "Müşriklerle ilişkiler",
+  "outcome": "Müşriklerle münasebetleri sebep ve sonuçları açısından değerlendirir.",
+  "sayfa": "29–30",
+  "question": "Uhud’da görevin aksaması ile Hendek’te görüşlerin dinlenmesinden çıkarılabilecek ortak ders nedir?",
+  "options": [
+   "Topluluğun sonucu üyelerinin sorumluluğu ve katılımıyla ilişkilidir.",
+   "Her olayın sonucu yalnız sayıya bağlıdır.",
+   "Danışma yalnız Mekke’de uygulanmıştır.",
+   "Farklı olaylar aynı sonucu vermiştir."
+  ],
+  "answer": 0,
+  "explanation": "İki örnekte de kişilerin tutumu topluluğun yaşadıklarında etkili olmuştur."
+ },
+ {
+  "id": "PH8-U1-28",
+  "level": "Zor",
+  "topic": "8.1.5",
+  "alt_baslik": "Diğer din mensuplarıyla ilişkiler",
+  "outcome": "Peygamberimizin diğer din mensuplarıyla ilişkilerinin dayandığı ilkeleri kavrar.",
+  "sayfa": "31–33",
+  "question": "Hirakl’e mektup ile Medine Vesikası’nı karşılaştırırken hangi ayrım korunmalıdır?",
+  "options": [
+   "İkisi de yalnız ticari borç belgesidir.",
+   "Biri inanca davet, diğeri şehirde birlikte yaşam düzenidir.",
+   "İkisi de aynı hükümdara gönderilmiştir.",
+   "Biri pazar, diğeri hac talimatıdır."
+  ],
+  "answer": 1,
+  "explanation": "Mektubun muhatabı bir hükümdar, vesikanın tarafları şehirde yaşayan topluluklardır."
+ },
+ {
+  "id": "PH8-U1-29",
+  "level": "Zor",
+  "topic": "8.1.6",
+  "alt_baslik": "Mekke’nin fethi",
+  "outcome": "Mekke'nin fethini sebep ve sonuçları açısından değerlendirir.",
+  "sayfa": "36–37",
+  "question": "Bir zaman şeridinde hangi dizilim sebep-sonuç bağını korur?",
+  "options": [
+   "Fetih / umrenin ertelenmesi / ilk vahiy",
+   "Af / antlaşma / Akabe Biati",
+   "Hudeybiye’de antlaşma / ihlal / fetih ve af",
+   "İhlal / antlaşma / hicret"
+  ],
+  "answer": 2,
+  "explanation": "Önce antlaşma yapıldı. İhlal seferin gerekçesi, af fethin sonuçlarındandır."
+ },
+ {
+  "id": "PH8-U1-30",
+  "level": "Zor",
+  "topic": "8.1.7",
+  "alt_baslik": "Veda Haccı ve Hutbesi",
+  "outcome": "Veda Haccı'nın önemini ve Veda Hutbesi'ndeki evrensel mesajları yorumlar.",
+  "sayfa": "37–38",
+  "question": "Veda Haccı sırasında yapılan konuşma hangi yönüyle farklı dönemlerde de yol gösterir?",
+  "options": [
+   "Yalnız o yılın yolculuk saatlerini bildirir.",
+   "Sadece Mekke’deki pazarı düzenler.",
+   "Yalnız hac kafilesinin konaklama yerini açıklar.",
+   "Emanete sadakat ve insan onuru gibi herkesi ilgilendiren ilkeler içerir."
+  ],
+  "answer": 3,
+  "explanation": "Hak ve sorumluluklar farklı toplumlarda da gündelik hayata uygulanabilir."
+ }
+]
