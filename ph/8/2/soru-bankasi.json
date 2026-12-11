@@ -1,0 +1,512 @@
+[
+ {
+  "id": "PH8-U2-01",
+  "level": "Kolay",
+  "topic": "8.2.1",
+  "alt_baslik": "Peygamberlik görevleri",
+  "outcome": "Peygamberimizin dindeki konumunu ayet ve hadislerle açıklar.",
+  "sayfa": "48",
+  "question": "Maide 67’de indirilenin insanlara bildirilmesi istenir. Hangi görev vurgulanır?",
+  "options": [
+   "Tebliğ",
+   "Temsil",
+   "Teşri",
+   "Tezkiye"
+  ],
+  "answer": 0,
+  "explanation": "Vahyi muhataba ulaştırma görevi tebliğdir."
+ },
+ {
+  "id": "PH8-U2-02",
+  "level": "Kolay",
+  "topic": "8.2.2",
+  "alt_baslik": "Nebevi uygulamalar",
+  "outcome": "Peygamberimizin nebevi uygulamalarına örnekler verir.",
+  "sayfa": "49",
+  "question": "Hz. Peygamber davete hangi çevreden başladı?",
+  "options": [
+   "Komşu ülke hükümdarları",
+   "Ailesi ve güvendiği dostları",
+   "Uzak şehirlerin tüccarları",
+   "Hac için gelen bütün kabileler"
+  ],
+  "answer": 1,
+  "explanation": "İlk davet yakın çevreye yöneldi."
+ },
+ {
+  "id": "PH8-U2-03",
+  "level": "Kolay",
+  "topic": "8.2.1",
+  "alt_baslik": "Peygamberlik görevleri",
+  "outcome": "Peygamberimizin dindeki konumunu ayet ve hadislerle açıklar.",
+  "sayfa": "52",
+  "question": "Nahl 44’te indirilenin insanlara açıklanması hangi kavrama karşılık gelir?",
+  "options": [
+   "Tebliğ",
+   "Teşri",
+   "Tebyin",
+   "Tezkiye"
+  ],
+  "answer": 2,
+  "explanation": "Tebyin, vahyin insanlarca anlaşılmasına rehberlik eder."
+ },
+ {
+  "id": "PH8-U2-04",
+  "level": "Kolay",
+  "topic": "8.2.2",
+  "alt_baslik": "Nebevi uygulamalar",
+  "outcome": "Peygamberimizin nebevi uygulamalarına örnekler verir.",
+  "sayfa": "53",
+  "question": "Peygamberimiz orta namazı hangi namaz olarak açıkladı?",
+  "options": [
+   "Yatsı",
+   "Sabah",
+   "Öğle",
+   "İkindi"
+  ],
+  "answer": 3,
+  "explanation": "Bakara 238’deki ifade ikindi namazı olarak açıklanmıştır."
+ },
+ {
+  "id": "PH8-U2-05",
+  "level": "Kolay",
+  "topic": "8.2.1",
+  "alt_baslik": "Peygamberlik görevleri",
+  "outcome": "Peygamberimizin dindeki konumunu ayet ve hadislerle açıklar.",
+  "sayfa": "55",
+  "question": "Dinî bir konuda hüküm koyma görevi hangisidir?",
+  "options": [
+   "Teşri",
+   "Tebyin",
+   "Temsil",
+   "Tebliğ"
+  ],
+  "answer": 0,
+  "explanation": "Teşri emir, yasak ve hükümle ilgilidir."
+ },
+ {
+  "id": "PH8-U2-06",
+  "level": "Kolay",
+  "topic": "8.2.2",
+  "alt_baslik": "Nebevi uygulamalar",
+  "outcome": "Peygamberimizin nebevi uygulamalarına örnekler verir.",
+  "sayfa": "50",
+  "question": "Davet mektuplarını götüren elçiler seçilirken hangi özellik gözetildi?",
+  "options": [
+   "Aynı aileden gelmeleri",
+   "Muhatabın dilini bilmeleri",
+   "Aynı mesleği yapmaları",
+   "Gittikleri yerde doğmuş olmaları"
+  ],
+  "answer": 1,
+  "explanation": "Ortak dil, davetin anlaşılmasını kolaylaştırır."
+ },
+ {
+  "id": "PH8-U2-07",
+  "level": "Kolay",
+  "topic": "8.2.1",
+  "alt_baslik": "Peygamberlik görevleri",
+  "outcome": "Peygamberimizin dindeki konumunu ayet ve hadislerle açıklar.",
+  "sayfa": "57",
+  "question": "Ahzab 21’deki güzel örnek ifadesi en doğrudan hangi görevi gösterir?",
+  "options": [
+   "Teşri",
+   "Tebyin",
+   "Temsil",
+   "Tebliğ"
+  ],
+  "answer": 2,
+  "explanation": "Temsil, vahyi yaşayarak örnek olmaktır."
+ },
+ {
+  "id": "PH8-U2-08",
+  "level": "Kolay",
+  "topic": "8.2.2",
+  "alt_baslik": "Nebevi uygulamalar",
+  "outcome": "Peygamberimizin nebevi uygulamalarına örnekler verir.",
+  "sayfa": "58",
+  "question": "Hz. Peygamber hac ibadetinin yapılışını nasıl öğretti?",
+  "options": [
+   "Yalnızca yer adlarını saydı.",
+   "Bir sonraki yıla erteledi.",
+   "Yalnızca süresini açıkladı.",
+   "Uygulayarak gösterdi."
+  ],
+  "answer": 3,
+  "explanation": "Hac uygulamaları izlenerek öğrenildi."
+ },
+ {
+  "id": "PH8-U2-09",
+  "level": "Kolay",
+  "topic": "8.2.3",
+  "alt_baslik": "İtaat hadisi",
+  "outcome": "Peygambere itaat ile ilgili bir hadisi yorumlar.",
+  "sayfa": "61",
+  "question": "Ünite hadisinde itaatin sonucu nasıl belirtilir?",
+  "options": [
+   "Daha çok mal edinmek",
+   "Çevrede ün kazanmak",
+   "Doğru yolu bulmak",
+   "Her güçlükten uzak kalmak"
+  ],
+  "answer": 2,
+  "explanation": "Hadis itaati doğru yolla ilişkilendirir."
+ },
+ {
+  "id": "PH8-U2-10",
+  "level": "Kolay",
+  "topic": "8.2.3",
+  "alt_baslik": "İtaat hadisi",
+  "outcome": "Peygambere itaat ile ilgili bir hadisi yorumlar.",
+  "sayfa": "61",
+  "question": "Hadise göre isyanın zararı kime döner?",
+  "options": [
+   "Öğüdü ileten elçiye",
+   "Haberi dinleyen herkese",
+   "Kişinin bütün komşularına",
+   "İsyan eden kişiye"
+  ],
+  "answer": 3,
+  "explanation": "Kişi seçiminin sonucunu kendisi taşır."
+ },
+ {
+  "id": "PH8-U2-11",
+  "level": "Orta",
+  "topic": "8.2.1",
+  "alt_baslik": "Peygamberlik görevleri",
+  "outcome": "Peygamberimizin dindeki konumunu ayet ve hadislerle açıklar.",
+  "sayfa": "59–60",
+  "question": "Tezkiye için hangi açıklama en uygundur?",
+  "options": [
+   "İnanç ve davranışta kötülükten arınmaya yöneltmek",
+   "Vahyi ilk kez bir topluluğa duyurmak",
+   "İbadetin vaktini bildirmek",
+   "Bir sözün mecaz anlamını açıklamak"
+  ],
+  "answer": 0,
+  "explanation": "Tezkiye manevi arınmayı kapsar."
+ },
+ {
+  "id": "PH8-U2-12",
+  "level": "Orta",
+  "topic": "8.2.2",
+  "alt_baslik": "Nebevi uygulamalar",
+  "outcome": "Peygamberimizin nebevi uygulamalarına örnekler verir.",
+  "sayfa": "54",
+  "question": "Adî bin Hatim’e verilen cevap, iplik benzetmesini neyle ilişkilendirir?",
+  "options": [
+   "İki farklı kumaşla",
+   "Gece karanlığı ve gündüz aydınlığıyla",
+   "Ayın ilk ve son günüyle",
+   "Hac ile umre vakitleriyle"
+  ],
+  "answer": 1,
+  "explanation": "Açıklama oruca başlama vaktine ışık tutar."
+ },
+ {
+  "id": "PH8-U2-13",
+  "level": "Orta",
+  "topic": "8.2.1",
+  "alt_baslik": "Peygamberlik görevleri",
+  "outcome": "Peygamberimizin dindeki konumunu ayet ve hadislerle açıklar.",
+  "sayfa": "55",
+  "question": "Ahzab 36 hangi yargıya dayanak gösterilir?",
+  "options": [
+   "Her hüküm kişisel tercihle değiştirilir.",
+   "Dinî hükümler yalnız ticareti ilgilendirir.",
+   "Allah ve Resulü’nün hükmüne uyulur.",
+   "İbadetlerde örnekliğe ihtiyaç kalmaz."
+  ],
+  "answer": 2,
+  "explanation": "Ayet, hükmün müminler için bağlayıcılığını bildirir."
+ },
+ {
+  "id": "PH8-U2-14",
+  "level": "Orta",
+  "topic": "8.2.2",
+  "alt_baslik": "Nebevi uygulamalar",
+  "outcome": "Peygamberimizin nebevi uygulamalarına örnekler verir.",
+  "sayfa": "56",
+  "question": "Hangi uygulama kitapta mirasla ilgili teşri örneğidir?",
+  "options": [
+   "Elçinin muhatabın dilini bilmesi",
+   "Namazın cemaatle öğretilmesi",
+   "Akrabaların yemeğe çağrılması",
+   "Nineye pay verilmesi"
+  ],
+  "answer": 3,
+  "explanation": "Örnekte bir yakının mirastaki hakkı belirlenir."
+ },
+ {
+  "id": "PH8-U2-15",
+  "level": "Orta",
+  "topic": "8.2.1",
+  "alt_baslik": "Peygamberlik görevleri",
+  "outcome": "Peygamberimizin dindeki konumunu ayet ve hadislerle açıklar.",
+  "sayfa": "51",
+  "question": "Nahl 125’teki güzel öğüt ilkesi davetin hangi yönünü düzenler?",
+  "options": [
+   "Muhataba hitap biçimini",
+   "Mektubun uzunluğunu",
+   "Davetin tek bir dille yapılmasını",
+   "Muhatabın mesleğini"
+  ],
+  "answer": 0,
+  "explanation": "Hikmet ve nezaket mesajı iletme üslubunu belirler."
+ },
+ {
+  "id": "PH8-U2-16",
+  "level": "Orta",
+  "topic": "8.2.2",
+  "alt_baslik": "Nebevi uygulamalar",
+  "outcome": "Peygamberimizin nebevi uygulamalarına örnekler verir.",
+  "sayfa": "58",
+  "question": "Namaz vaktini soran kişiye iki gün birlikte namaz kılma önerisi ne sağlar?",
+  "options": [
+   "Vaktin kişisel tercihle seçilmesini",
+   "Vakti uygulama içinde gözlemlemeyi",
+   "Yalnız namazın adını öğrenmeyi",
+   "Namaz vakitlerinin ertelenmesini"
+  ],
+  "answer": 1,
+  "explanation": "Soruya rehber eşliğinde uygulamalı cevap verilir."
+ },
+ {
+  "id": "PH8-U2-17",
+  "level": "Orta",
+  "topic": "8.2.1",
+  "alt_baslik": "Peygamberlik görevleri",
+  "outcome": "Peygamberimizin dindeki konumunu ayet ve hadislerle açıklar.",
+  "sayfa": "60",
+  "question": "Araf 199’daki iyiliği emretme öğüdü hangi ilkeyle ilişkilidir?",
+  "options": [
+   "Emir bilmaruf nehiy anilmünker",
+   "Miras paylarının belirlenmesi",
+   "Namaz vakitlerinin açıklanması",
+   "Davet mektuplarının gönderilmesi"
+  ],
+  "answer": 0,
+  "explanation": "İlke iyiliğe çağırmayı ve kötülükten sakındırmayı kapsar."
+ },
+ {
+  "id": "PH8-U2-18",
+  "level": "Orta",
+  "topic": "8.2.2",
+  "alt_baslik": "Nebevi uygulamalar",
+  "outcome": "Peygamberimizin nebevi uygulamalarına örnekler verir.",
+  "sayfa": "49",
+  "question": "Safa’daki konuşmada Mekkelilerin hangi tanıklığı öne çıkar?",
+  "options": [
+   "Onun elçilerinden mektup almaları",
+   "Onun yalan söylediğini görmemiş olmaları",
+   "Onunla hac uygulamalarını öğrenmeleri",
+   "Onunla miras paylarını hesaplamaları"
+  ],
+  "answer": 1,
+  "explanation": "Uyarıyı dinleyenler onun doğru sözlülüğünü kabul ettiler."
+ },
+ {
+  "id": "PH8-U2-19",
+  "level": "Orta",
+  "topic": "8.2.3",
+  "alt_baslik": "İtaat hadisi",
+  "outcome": "Peygambere itaat ile ilgili bir hadisi yorumlar.",
+  "sayfa": "61–62",
+  "question": "İtaat hadisini okuyan öğrenci hangi davranışla mesajı uygular?",
+  "options": [
+   "Hadisi yalnız güzel sesle okumayı yeterli bulur.",
+   "Öğüdün yalnız geçmiştekilere yönelik olduğunu düşünür.",
+   "Öğrendiği doğruluk öğüdünü alışverişine taşır.",
+   "Sorumluluğunu başkasına devreder."
+  ],
+  "answer": 2,
+  "explanation": "İtaat öğüdün davranışa yansımasını içerir."
+ },
+ {
+  "id": "PH8-U2-20",
+  "level": "Orta",
+  "topic": "8.2.3",
+  "alt_baslik": "İtaat hadisi",
+  "outcome": "Peygambere itaat ile ilgili bir hadisi yorumlar.",
+  "sayfa": "61",
+  "question": "Hadiste Allah’a zarar verilemeyeceğinin bildirilmesi hangi düşünceyi destekler?",
+  "options": [
+   "Davranışların kişi için sonucu yoktur.",
+   "İtaat yalnız başkalarının yararınadır.",
+   "Rehberliğin değeri çoğunluğa bağlıdır.",
+   "İnsan kendi seçiminin sorumluluğunu taşır."
+  ],
+  "answer": 3,
+  "explanation": "İsyanın sonucu insana döner."
+ },
+ {
+  "id": "PH8-U2-21",
+  "level": "Zor",
+  "topic": "8.2.1",
+  "alt_baslik": "Peygamberlik görevleri",
+  "outcome": "Peygamberimizin dindeki konumunu ayet ve hadislerle açıklar.",
+  "sayfa": "52–54",
+  "question": "Bir elçi ayeti duyuruyor, sonra ayetteki mecazı açıklıyor. Bu iki iş hangi sırayla adlandırılır?",
+  "options": [
+   "Tebliğ ve tebyin",
+   "Tebyin ve teşri",
+   "Teşri ve temsil",
+   "Temsil ve tezkiye"
+  ],
+  "answer": 0,
+  "explanation": "Duyurmak mesajın ulaşmasını, açıklamak anlamının kavranmasını sağlar."
+ },
+ {
+  "id": "PH8-U2-22",
+  "level": "Zor",
+  "topic": "8.2.2",
+  "alt_baslik": "Nebevi uygulamalar",
+  "outcome": "Peygamberimizin nebevi uygulamalarına örnekler verir.",
+  "sayfa": "53",
+  "question": "Sahabe Enam 82’deki zulüm ifadesinden kaygı duyunca Hz. Peygamber nasıl bir yol izledi?",
+  "options": [
+   "Soruyu ibadetin vakitleriyle cevapladı.",
+   "Lokman 13’ten hareketle burada şirkin kastedildiğini açıkladı.",
+   "İfadenin yalnızca mirasla ilgili olduğunu bildirdi.",
+   "Ayetteki kelimeyi başka bir kelimeyle değiştirdi."
+  ],
+  "answer": 1,
+  "explanation": "Açıklamada başka bir ayetin anlamından yararlanıldı."
+ },
+ {
+  "id": "PH8-U2-23",
+  "level": "Zor",
+  "topic": "8.2.1",
+  "alt_baslik": "Peygamberlik görevleri",
+  "outcome": "Peygamberimizin dindeki konumunu ayet ve hadislerle açıklar.",
+  "sayfa": "55–58",
+  "question": "Haccın ömürde bir kez farz olduğunu bildirmek ve yapılışını göstermek hangi iki yönü ayırır?",
+  "options": [
+   "Duyurma ve arındırma",
+   "Arındırma ve hüküm koyma",
+   "Hüküm koyma ve örnek olma",
+   "Örnek olma ve mektup gönderme"
+  ],
+  "answer": 2,
+  "explanation": "İlkinde yükümlülük, ikincisinde uygulamanın nasıl yapılacağı öne çıkar."
+ },
+ {
+  "id": "PH8-U2-24",
+  "level": "Zor",
+  "topic": "8.2.2",
+  "alt_baslik": "Nebevi uygulamalar",
+  "outcome": "Peygamberimizin nebevi uygulamalarına örnekler verir.",
+  "sayfa": "56",
+  "question": "Hakkında açık hüküm bulunmayan bir meselede kitap hangi yolu anlatır?",
+  "options": [
+   "Konuyu yalnız çoğunluk oyuyla çözme",
+   "Daha önceki bütün hükümleri geçersiz sayma",
+   "Her kişiye ayrı bir dinî ölçü tanıma",
+   "Vahyi bekleme ve gerektiğinde vahyin genel ilkeleriyle hüküm verme"
+  ],
+  "answer": 3,
+  "explanation": "İçtihat vahyin genel ilkelerine dayanır."
+ },
+ {
+  "id": "PH8-U2-25",
+  "level": "Zor",
+  "topic": "8.2.1",
+  "alt_baslik": "Peygamberlik görevleri",
+  "outcome": "Peygamberimizin dindeki konumunu ayet ve hadislerle açıklar.",
+  "sayfa": "57–60",
+  "question": "Bir öğrenci temsille tezkiyeyi aynı anlamda kullanıyor. Hangi ayrım yerindedir?",
+  "options": [
+   "Temsil yalnız sözle, tezkiye yalnız yazıyla yapılır.",
+   "Temsil yalnız geçmişe, tezkiye yalnız geleceğe yöneliktir.",
+   "Temsil yaşayarak örnek olmayı, tezkiye manevi arınmaya rehberliği vurgular.",
+   "Temsil hükmü kaldırır, tezkiye yeni hüküm koyar."
+  ],
+  "answer": 2,
+  "explanation": "Aynı davranış örnek olabilirken başkasının kötü bir alışkanlığı bırakmasına da yardım edebilir."
+ },
+ {
+  "id": "PH8-U2-26",
+  "level": "Zor",
+  "topic": "8.2.2",
+  "alt_baslik": "Nebevi uygulamalar",
+  "outcome": "Peygamberimizin nebevi uygulamalarına örnekler verir.",
+  "sayfa": "58",
+  "question": "Hz. Aişe’nin Peygamberimizin ahlakını Kur’an’la açıklamasına hangi gözlem dayanak olur?",
+  "options": [
+   "Davet mektuplarının sayıca çokluğu",
+   "Mektup götürenlerin farklı diller bilmesi",
+   "Açık davetin Safa’da yapılması",
+   "Adalet ve merhametin davranışlarında görülmesi"
+  ],
+  "answer": 3,
+  "explanation": "Ahlaki temsil için ölçü, öğretilen değerin yaşanmasıdır."
+ },
+ {
+  "id": "PH8-U2-27",
+  "level": "Zor",
+  "topic": "8.2.1",
+  "alt_baslik": "Peygamberlik görevleri",
+  "outcome": "Peygamberimizin dindeki konumunu ayet ve hadislerle açıklar.",
+  "sayfa": "52, 58",
+  "question": "Nahl 44 ile namazı görerek öğrenmeyi anlatan hadis birlikte okununca hangi sonuca ulaşılır?",
+  "options": [
+   "Vahyin açıklanması ve yaşanarak gösterilmesi birbirini tamamlar.",
+   "Açıklama her zaman uygulamanın yerini tutar.",
+   "Uygulama yalnızca hüküm koymak içindir.",
+   "Örnek alma ayetin anlaşılmasını engeller."
+  ],
+  "answer": 0,
+  "explanation": "Bir metnin anlamı sözlü açıklama ve uygulamayla öğrenilebilir."
+ },
+ {
+  "id": "PH8-U2-28",
+  "level": "Zor",
+  "topic": "8.2.2",
+  "alt_baslik": "Nebevi uygulamalar",
+  "outcome": "Peygamberimizin nebevi uygulamalarına örnekler verir.",
+  "sayfa": "60",
+  "question": "Bir öğrenci tezkiye için yalnız bedensel temizliği örnek veriyor. Kitaptan hangi uygulama cevabını düzeltir?",
+  "options": [
+   "Elçiyi muhatabın diline göre seçme",
+   "İnsanları hileden ve hak yemekten uzaklaştırma",
+   "Orta namazın vaktini belirtme",
+   "Haccın kaç kez farz olduğunu bildirme"
+  ],
+  "answer": 1,
+  "explanation": "Tezkiye insanın ahlaki ve manevi arınmasıyla ilgilidir."
+ },
+ {
+  "id": "PH8-U2-29",
+  "level": "Zor",
+  "topic": "8.2.3",
+  "alt_baslik": "İtaat hadisi",
+  "outcome": "Peygambere itaat ile ilgili bir hadisi yorumlar.",
+  "sayfa": "61–62",
+  "question": "Bir öğrenci itaatin yalnız elçinin sözünü duymak olduğunu söylüyor. Hangi gerekçe bu yorumu düzeltir?",
+  "options": [
+   "Hadis yalnızca sözü ezberleme süresini belirtir.",
+   "İtaat yalnızca öğüdün kime söylendiğini bilmektir.",
+   "Hadis doğru yolu itaatle ilişkilendirir, öğüdü davranışa aktarmak gerekir.",
+   "Rehberlik, kişinin seçiminde sorumluluğunu kaldırır."
+  ],
+  "answer": 2,
+  "explanation": "Duymakla uygulamak ayrı adımlardır."
+ },
+ {
+  "id": "PH8-U2-30",
+  "level": "Zor",
+  "topic": "8.2.3",
+  "alt_baslik": "İtaat hadisi",
+  "outcome": "Peygambere itaat ile ilgili bir hadisi yorumlar.",
+  "sayfa": "61–62",
+  "question": "Nisa 80 ile s. 61’deki hadisin ortak mesajı hangisidir?",
+  "options": [
+   "Rehberlik yalnız ilk dinleyicileri bağlar.",
+   "Kişisel sorumluluk topluluğa devredilir.",
+   "İtaatin ölçüsü kişinin kazandığı ündür.",
+   "Peygamber’e uymak Allah’ın rehberliğini benimsemeyle bağlantılıdır."
+  ],
+  "answer": 3,
+  "explanation": "Ayet itaatin bağını, hadis ise bu seçimin kişi için sonucunu açıklar."
+ }
+]
