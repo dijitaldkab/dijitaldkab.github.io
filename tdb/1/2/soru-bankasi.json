@@ -1,0 +1,512 @@
+[
+ {
+  "id": "TDB1-U2-01",
+  "level": "Kolay",
+  "topic": "TDB1.2.1",
+  "alt_baslik": "Allah’a Yaklaşmanın Yolu: İbadet",
+  "outcome": "İbadetle ilgili öğrendiklerini kendi hayatına yansıtır.",
+  "sayfa": "52",
+  "question": "İbadetin temel amacı hangisidir?",
+  "options": [
+   "Allah’ın rızasını kazanmak",
+   "Bir geleneği sergilemek",
+   "Arkadaşların ilgisini çekmek",
+   "Günün işlerini bitirmek"
+  ],
+  "answer": 0,
+  "explanation": "Kullukta amaç Allah’ın hoşnutluğudur."
+ },
+ {
+  "id": "TDB1-U2-02",
+  "level": "Kolay",
+  "topic": "TDB1.2.2",
+  "alt_baslik": "İbadetin Temel İlkeleri",
+  "outcome": "İbadetin temel ilkeleri konusunda analitik düşünür.",
+  "sayfa": "61",
+  "question": "Bir ibadeti Allah için yapmaya karar vermek hangi ilkedir?",
+  "options": [
+   "İman",
+   "Niyet",
+   "İhlas",
+   "Sünnete uygunluk"
+  ],
+  "answer": 1,
+  "explanation": "Niyet yapılacak işi ve amacını belirler."
+ },
+ {
+  "id": "TDB1-U2-03",
+  "level": "Kolay",
+  "topic": "TDB1.2.3",
+  "alt_baslik": "Hükümlerine Göre İbadetler",
+  "outcome": "İbadetin hükümlerini mukayese eder.",
+  "sayfa": "65",
+  "question": "Hangi ibadet vaciptir?",
+  "options": [
+   "Ramazan orucu tutmak",
+   "Teravih kılmak",
+   "Fitre vermek",
+   "Nafile namaz kılmak"
+  ],
+  "answer": 2,
+  "explanation": "Fıtır sadakası vacip örnekleri arasında verilir."
+ },
+ {
+  "id": "TDB1-U2-04",
+  "level": "Kolay",
+  "topic": "TDB1.2.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Rakib, Şekur, Hamid",
+  "outcome": "Allah’ın güzel isimlerini (Rakib, Şekur, Hamid) ayırt eder.",
+  "sayfa": "70",
+  "question": "Her varlığı daima gözeten anlamına gelen isim hangisidir?",
+  "options": [
+   "Hamid",
+   "Şekur",
+   "Hamt",
+   "Rakib"
+  ],
+  "answer": 3,
+  "explanation": "Burada ayırıcı özellik gözetmedir."
+ },
+ {
+  "id": "TDB1-U2-05",
+  "level": "Kolay",
+  "topic": "TDB1.2.1",
+  "alt_baslik": "Allah’a Yaklaşmanın Yolu: İbadet",
+  "outcome": "İbadetle ilgili öğrendiklerini kendi hayatına yansıtır.",
+  "sayfa": "54",
+  "question": "Orucun günlük başlangıç ve bitiş vakitleri hangileridir?",
+  "options": [
+   "İmsak ve iftar",
+   "Gün doğumu ve öğle",
+   "Öğle ve ikindi",
+   "İftar ve yatsı"
+  ],
+  "answer": 0,
+  "explanation": "Oruç imsakla başlar, iftar vaktinde açılır."
+ },
+ {
+  "id": "TDB1-U2-06",
+  "level": "Kolay",
+  "topic": "TDB1.2.2",
+  "alt_baslik": "İbadetin Temel İlkeleri",
+  "outcome": "İbadetin temel ilkeleri konusunda analitik düşünür.",
+  "sayfa": "61",
+  "question": "İnanma ve tasdik hangi ilkenin anlamıdır?",
+  "options": [
+   "Niyet",
+   "İman",
+   "İhlas",
+   "Sünnete uygunluk"
+  ],
+  "answer": 1,
+  "explanation": "İbadetin inanç temelini iman oluşturur."
+ },
+ {
+  "id": "TDB1-U2-07",
+  "level": "Kolay",
+  "topic": "TDB1.2.3",
+  "alt_baslik": "Hükümlerine Göre İbadetler",
+  "outcome": "İbadetin hükümlerini mukayese eder.",
+  "sayfa": "66",
+  "question": "Kitap nafile orucu hangi hükme örnek verir?",
+  "options": [
+   "Farz",
+   "Vacip",
+   "Müstehap",
+   "Sünnetimüekkede"
+  ],
+  "answer": 2,
+  "explanation": "Nafile oruç yapılması hoş karşılanan ibadetler arasındadır."
+ },
+ {
+  "id": "TDB1-U2-08",
+  "level": "Kolay",
+  "topic": "TDB1.2.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Rakib, Şekur, Hamid",
+  "outcome": "Allah’ın güzel isimlerini (Rakib, Şekur, Hamid) ayırt eder.",
+  "sayfa": "70",
+  "question": "Hangi isim Allah’ın her türlü övgüye layık olduğunu bildirir?",
+  "options": [
+   "Rakib",
+   "Şekur",
+   "Mükellef",
+   "Hamid"
+  ],
+  "answer": 3,
+  "explanation": "Övgü ve hamt Hamid ismini hatırlatır."
+ },
+ {
+  "id": "TDB1-U2-09",
+  "level": "Kolay",
+  "topic": "TDB1.2.1",
+  "alt_baslik": "Allah’a Yaklaşmanın Yolu: İbadet",
+  "outcome": "İbadetle ilgili öğrendiklerini kendi hayatına yansıtır.",
+  "sayfa": "53",
+  "question": "Müminin Allah rızası için yaptığı yararlı işe ne denir?",
+  "options": [
+   "Fitre",
+   "Mükellef",
+   "Salih amel",
+   "İmsak"
+  ],
+  "answer": 2,
+  "explanation": "Salih amel iyi, doğru ve yararlı işleri kapsar."
+ },
+ {
+  "id": "TDB1-U2-10",
+  "level": "Kolay",
+  "topic": "TDB1.2.2",
+  "alt_baslik": "İbadetin Temel İlkeleri",
+  "outcome": "İbadetin temel ilkeleri konusunda analitik düşünür.",
+  "sayfa": "62",
+  "question": "İbadeti Peygamberimizin öğrettiği biçimde yapmak hangi ilkedir?",
+  "options": [
+   "Niyet",
+   "İman",
+   "İhlas",
+   "Sünnete uygunluk"
+  ],
+  "answer": 3,
+  "explanation": "Örnek alınan uygulama Hz. Muhammed’in uygulamasıdır."
+ },
+ {
+  "id": "TDB1-U2-11",
+  "level": "Orta",
+  "topic": "TDB1.2.3",
+  "alt_baslik": "Hükümlerine Göre İbadetler",
+  "outcome": "İbadetin hükümlerini mukayese eder.",
+  "sayfa": "65",
+  "question": "Deniz farz ve vacip için ortak bir başlık arıyor. Hangisini yazmalı?",
+  "options": [
+   "Yapılması emredilenler",
+   "Ara sıra yapılanlar",
+   "Yalnız ramazanda yapılanlar",
+   "Sadece mal ile yapılanlar"
+  ],
+  "answer": 0,
+  "explanation": "İkisinde de emir vardır, emrin açıklık ve kesinliği farklıdır."
+ },
+ {
+  "id": "TDB1-U2-12",
+  "level": "Orta",
+  "topic": "TDB1.2.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Rakib, Şekur, Hamid",
+  "outcome": "Allah’ın güzel isimlerini (Rakib, Şekur, Hamid) ayırt eder.",
+  "sayfa": "70",
+  "question": "Küçük bir iyiliği Allah’ın bol bol ödüllendirmesini anlatan kart hangisidir?",
+  "options": [
+   "Hamid",
+   "Şekur",
+   "Rakib",
+   "Salih amel"
+  ],
+  "answer": 1,
+  "explanation": "Sorulan, iyi işin adı değil ona bol karşılık verenin ismidir."
+ },
+ {
+  "id": "TDB1-U2-13",
+  "level": "Orta",
+  "topic": "TDB1.2.1",
+  "alt_baslik": "Allah’a Yaklaşmanın Yolu: İbadet",
+  "outcome": "İbadetle ilgili öğrendiklerini kendi hayatına yansıtır.",
+  "sayfa": "59",
+  "question": "İki farklı ülkeden gelen hacıların birlikte ibadeti hangi sonuca örnektir?",
+  "options": [
+   "İmsak vaktinin belirlenmesi",
+   "Fitre miktarının hesaplanması",
+   "Kardeşliğin güçlenmesi",
+   "Namazın vaktinin değişmesi"
+  ],
+  "answer": 2,
+  "explanation": "Hac farklı yerlerden gelen müminleri bir araya getirir."
+ },
+ {
+  "id": "TDB1-U2-14",
+  "level": "Orta",
+  "topic": "TDB1.2.2",
+  "alt_baslik": "İbadetin Temel İlkeleri",
+  "outcome": "İbadetin temel ilkeleri konusunda analitik düşünür.",
+  "sayfa": "62",
+  "question": "Ayşe yardımı için alkış beklemediğini, yalnız Allah’ın rızasını istediğini söylüyor. Hangi ilke öne çıkar?",
+  "options": [
+   "Mükellefiyet",
+   "Hamt",
+   "Vakit",
+   "İhlas"
+  ],
+  "answer": 3,
+  "explanation": "Ayşe yardımındaki samimiyeti anlatıyor."
+ },
+ {
+  "id": "TDB1-U2-15",
+  "level": "Orta",
+  "topic": "TDB1.2.3",
+  "alt_baslik": "Hükümlerine Göre İbadetler",
+  "outcome": "İbadetin hükümlerini mukayese eder.",
+  "sayfa": "65",
+  "question": "Hangisinde ilk ibadet farz, ikincisi sünnettir?",
+  "options": [
+   "Zekât ve teravih",
+   "Fitre ve zekât",
+   "Teravih ve vitir",
+   "Kurban ve fitre"
+  ],
+  "answer": 0,
+  "explanation": "Zekât kesin olarak emredilir, teravih sünnettir."
+ },
+ {
+  "id": "TDB1-U2-16",
+  "level": "Orta",
+  "topic": "TDB1.2.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Rakib, Şekur, Hamid",
+  "outcome": "Allah’ın güzel isimlerini (Rakib, Şekur, Hamid) ayırt eder.",
+  "sayfa": "72",
+  "question": "Sınıfta kimse yokken bulduğu parayı teslim eden Eren, Allah’ın kendisini gördüğünü söylüyor. Hangi ismi hatırlamıştır?",
+  "options": [
+   "Şekur",
+   "Rakib",
+   "Hamid",
+   "İhlas"
+  ],
+  "answer": 1,
+  "explanation": "Gerekçesi her durumda gözetilme bilincidir."
+ },
+ {
+  "id": "TDB1-U2-17",
+  "level": "Orta",
+  "topic": "TDB1.2.1",
+  "alt_baslik": "Allah’a Yaklaşmanın Yolu: İbadet",
+  "outcome": "İbadetle ilgili öğrendiklerini kendi hayatına yansıtır.",
+  "sayfa": "58",
+  "question": "Her gün namazını vaktinde kılmaya çalışan biri hangi alışkanlığı özellikle geliştirir?",
+  "options": [
+   "Zamanını düzenleme",
+   "Kurbanlık seçme",
+   "Zekât miktarını belirleme",
+   "Hac yollarını öğrenme"
+  ],
+  "answer": 0,
+  "explanation": "Gün içindeki vakitleri takip etmek düzenli yaşamayı destekler."
+ },
+ {
+  "id": "TDB1-U2-18",
+  "level": "Orta",
+  "topic": "TDB1.2.2",
+  "alt_baslik": "İbadetin Temel İlkeleri",
+  "outcome": "İbadetin temel ilkeleri konusunda analitik düşünür.",
+  "sayfa": "63",
+  "question": "Namaz için niyet eden biri kılınışını da öğreniyor. İki adım arasındaki ilişki nedir?",
+  "options": [
+   "Niyet kılınışı öğrenmenin yerine geçer.",
+   "Amaç belirleme ile örnek uygulamayı izleme birbirini tamamlar.",
+   "Örnek uygulama niyeti gereksiz kılar.",
+   "Kılınış yalnız toplumsal alışkanlığa bağlıdır."
+  ],
+  "answer": 1,
+  "explanation": "Niyet ve sünnete uygunluk aynı ibadetin farklı yönleridir."
+ },
+ {
+  "id": "TDB1-U2-19",
+  "level": "Orta",
+  "topic": "TDB1.2.3",
+  "alt_baslik": "Hükümlerine Göre İbadetler",
+  "outcome": "İbadetin hükümlerini mukayese eder.",
+  "sayfa": "65–66",
+  "question": "Sabah namazının sünnetiyle ikindinin ilk sünneti hangi bakımdan ayrılır?",
+  "options": [
+   "Biri için mutlaka mal gerekmesi",
+   "İkisinin farklı aylara ait olması",
+   "Peygamberimizin bunları yapmaya devam etme sıklığı",
+   "Birinin farz sayılması"
+  ],
+  "answer": 2,
+  "explanation": "Kitap birincisini müekkede, ikincisini gayrimüekkede örneği verir."
+ },
+ {
+  "id": "TDB1-U2-20",
+  "level": "Orta",
+  "topic": "TDB1.2.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Rakib, Şekur, Hamid",
+  "outcome": "Allah’ın güzel isimlerini (Rakib, Şekur, Hamid) ayırt eder.",
+  "sayfa": "73",
+  "question": "Bir öğrenci sofradan kalkarken elhamdülillah diyor. Hangi açıklama bu söze en yakındır?",
+  "options": [
+   "Bir işin hükmünü ilan eder.",
+   "Oruca başlama vaktini bildirir.",
+   "Yapacağı ibadetin miktarını hesaplar.",
+   "Övgünün Allah’a ait olduğunu dile getirir."
+  ],
+  "answer": 3,
+  "explanation": "Elhamdülillah hamdı Allah’a yöneltir."
+ },
+ {
+  "id": "TDB1-U2-21",
+  "level": "Zor",
+  "topic": "TDB1.2.1",
+  "alt_baslik": "Allah’a Yaklaşmanın Yolu: İbadet",
+  "outcome": "İbadetle ilgili öğrendiklerini kendi hayatına yansıtır.",
+  "sayfa": "56–59",
+  "question": "Bir çizelgede zekât ve komşuya yemek götürme yan yana. Hangisi ikisini doğru karşılaştırır?",
+  "options": [
+   "İkisi de paylaşmadır. Zekâtın miktar ve yükümlülük şartları vardır.",
+   "İkisi için de yılda bir kez şartı vardır.",
+   "Yemek götürmek ancak zekât yerine geçerse değerlidir.",
+   "Zekât vermek için komşu olmak gerekir."
+  ],
+  "answer": 0,
+  "explanation": "Komşuya ikram belli bir miktar veya vakitle sınırlanmaz."
+ },
+ {
+  "id": "TDB1-U2-22",
+  "level": "Zor",
+  "topic": "TDB1.2.2",
+  "alt_baslik": "İbadetin Temel İlkeleri",
+  "outcome": "İbadetin temel ilkeleri konusunda analitik düşünür.",
+  "sayfa": "61–62",
+  "question": "Mert yardım paketine isim yazan herkesi gösterişle suçluyor. Hangi bilgi bu yargıyı gözden geçirmesini sağlar?",
+  "options": [
+   "Gizlice yapılan her iş farzdır.",
+   "İhlas kişinin yardımı hangi amaçla yaptığıyla ilgilidir.",
+   "Kalabalıkta yapılan her iyilik vaciptir.",
+   "Yardım yalnız isim belirtilirse geçerlidir."
+  ],
+  "answer": 1,
+  "explanation": "Paketin üstündeki isim tek başına kişinin iç amacını göstermez."
+ },
+ {
+  "id": "TDB1-U2-23",
+  "level": "Zor",
+  "topic": "TDB1.2.3",
+  "alt_baslik": "Hükümlerine Göre İbadetler",
+  "outcome": "İbadetin hükümlerini mukayese eder.",
+  "sayfa": "65–66",
+  "question": "Bir broşürde farz ve müstehap için aynı zorunluluk işareti kullanılmış. Hangi düzeltme gerekir?",
+  "options": [
+   "Her ikisine de farz yazılmalıdır.",
+   "İşaret yalnız müstehapta kalmalıdır.",
+   "Kesin emir işareti farzda kalmalı, müstehap için gönüllü örnek gösterilmelidir.",
+   "İki başlık da vaciple değiştirilmelidir."
+  ],
+  "answer": 2,
+  "explanation": "Müstehap yapılması hoş karşılanan, zorunlu tutulmayan iştir."
+ },
+ {
+  "id": "TDB1-U2-24",
+  "level": "Zor",
+  "topic": "TDB1.2.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Rakib, Şekur, Hamid",
+  "outcome": "Allah’ın güzel isimlerini (Rakib, Şekur, Hamid) ayırt eder.",
+  "sayfa": "70–73",
+  "question": "Ece iki not alıyor. Biri gizli niyetlerin bilinmesi, diğeri az iyiliğe çok karşılık verilmesi. Notları sırayla hangi isimlere bağlar?",
+  "options": [
+   "Hamid ve Rakib",
+   "Şekur ve Hamid",
+   "Rakib ve Hamid",
+   "Rakib ve Şekur"
+  ],
+  "answer": 3,
+  "explanation": "İlk not gözetilmeye, ikinci not bol mükâfata dayanır."
+ },
+ {
+  "id": "TDB1-U2-25",
+  "level": "Zor",
+  "topic": "TDB1.2.1",
+  "alt_baslik": "Allah’a Yaklaşmanın Yolu: İbadet",
+  "outcome": "İbadetle ilgili öğrendiklerini kendi hayatına yansıtır.",
+  "sayfa": "60",
+  "question": "Bir öğrenci orucun sabrına etkisini gözlemlemek istiyor. Hangi kayıt bu amaca hizmet eder?",
+  "options": [
+   "İftar menüsünde çorba vardı.",
+   "Sınıfta yirmi sıra var.",
+   "Tartışma sırasında durup sesimi alçalttım.",
+   "Defterim kırk sayfa."
+  ],
+  "answer": 2,
+  "explanation": "İlk kayıt kişinin davranışındaki öz denetimi gösterir."
+ },
+ {
+  "id": "TDB1-U2-26",
+  "level": "Zor",
+  "topic": "TDB1.2.2",
+  "alt_baslik": "İbadetin Temel İlkeleri",
+  "outcome": "İbadetin temel ilkeleri konusunda analitik düşünür.",
+  "sayfa": "61–63",
+  "question": "Broşürde ihlas başlığı altında yalnız namazın hareketleri çizilmiş. Hangi ek örnek başlığı açıklar?",
+  "options": [
+   "Namaz vaktinin saat çizelgesi",
+   "Hac yolunun haritası",
+   "Fitre miktarı için hesap tablosu",
+   "Takdir beklemeden Allah rızası için yapılan yardım"
+  ],
+  "answer": 3,
+  "explanation": "Gösterişten uzak bir amaç ihlası örneklendirir."
+ },
+ {
+  "id": "TDB1-U2-27",
+  "level": "Zor",
+  "topic": "TDB1.2.3",
+  "alt_baslik": "Hükümlerine Göre İbadetler",
+  "outcome": "İbadetin hükümlerini mukayese eder.",
+  "sayfa": "65–69",
+  "question": "Ramazan panosunda oruç, teravih ve fitre sıralanmış. Sırayı koruyan hüküm dizisi hangisidir?",
+  "options": [
+   "Farz, sünnet, vacip",
+   "Vacip, farz, sünnet",
+   "Farz, vacip, müstehap",
+   "Sünnet, müstehap, farz"
+  ],
+  "answer": 0,
+  "explanation": "Aynı ayda yapılan bu ibadetlerin hükümleri farklıdır."
+ },
+ {
+  "id": "TDB1-U2-28",
+  "level": "Zor",
+  "topic": "TDB1.2.4",
+  "alt_baslik": "Allah’ın Güzel İsimleri: Rakib, Şekur, Hamid",
+  "outcome": "Allah’ın güzel isimlerini (Rakib, Şekur, Hamid) ayırt eder.",
+  "sayfa": "70–74",
+  "question": "Bir metinde hem bir iyilik hem verilen nimetler geçiyor. Hangi cümle özellikle Hamid ismini açıklar?",
+  "options": [
+   "Küçük iyiliğe bol karşılık verilir.",
+   "Bütün bu güzellikler için övgümü Rabbime yöneltirim.",
+   "Yalnızken de yaptığım bilinir.",
+   "Her varlık gözetim altındadır."
+  ],
+  "answer": 1,
+  "explanation": "Burada ayırıcı ipucu nimete karşı övgüdür."
+ },
+ {
+  "id": "TDB1-U2-29",
+  "level": "Zor",
+  "topic": "TDB1.2.1",
+  "alt_baslik": "Allah’a Yaklaşmanın Yolu: İbadet",
+  "outcome": "İbadetle ilgili öğrendiklerini kendi hayatına yansıtır.",
+  "sayfa": "53–56",
+  "question": "İbadet örneklerini vakti belirlenmiş olanlar ve belli bir vakitle sınırlanmayanlar diye ayıran biri hangi çifti sırasıyla seçer?",
+  "options": [
+   "Dua ve hac",
+   "Misafire ikram ve zekât",
+   "Ramazan orucu ve komşuya ikram",
+   "Güler yüz ve fitre"
+  ],
+  "answer": 2,
+  "explanation": "Oruç ramazanla ilişkilidir. Komşuya ikram için böyle bir şart yoktur."
+ },
+ {
+  "id": "TDB1-U2-30",
+  "level": "Zor",
+  "topic": "TDB1.2.2",
+  "alt_baslik": "İbadetin Temel İlkeleri",
+  "outcome": "İbadetin temel ilkeleri konusunda analitik düşünür.",
+  "sayfa": "61–64",
+  "question": "Bir öğrenci ibadeti incelerken inanç, karar, samimiyet ve örnek alınan uygulama diye dört sütun açıyor. Son iki sütuna hangi başlıkları yazmalı?",
+  "options": [
+   "İman ve niyet",
+   "Niyet ve ihlas",
+   "Sünnete uygunluk ve iman",
+   "İhlas ve sünnete uygunluk"
+  ],
+  "answer": 3,
+  "explanation": "Samimiyet ihlası, uygulamada Hz. Peygamberi izlemek sünnete uygunluğu açıklar."
+ }
+]
