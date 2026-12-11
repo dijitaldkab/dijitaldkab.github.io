@@ -1,0 +1,3530 @@
+[
+  {
+    "unite": 1,
+    "tur": "cikmis",
+    "deneme_no": 1,
+    "baslik": "Kader İnancı · Çıkmış Sorular · 1. Deneme",
+    "pdf": "pdf/cikmis-u1-1.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "lgs-2026-sozel-A",
+        "soru_no": 6,
+        "gorsel": "soru/lgs-2026-sozel-A/6.png",
+        "cevap": "B",
+        "kazanim": "8.1.1",
+        "yil": 2026,
+        "kaynak": "MEB · LGS 2026 · A · Soru 6"
+      },
+      {
+        "kaynak_id": "teog-2014-04",
+        "soru_no": 3,
+        "gorsel": "soru/teog-2014-04/3.png",
+        "cevap": "C",
+        "kazanim": "8.1.1",
+        "yil": 2014,
+        "kaynak": "MEB · TEOG · 28–29 Nisan 2014 · Soru 3"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 8,
+        "gorsel": "soru/teog-2016-12-mazeret/8.png",
+        "cevap": "C",
+        "kazanim": "8.1.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 8"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 3,
+        "gorsel": "soru/teog-2016-11/3.png",
+        "cevap": "C",
+        "kazanim": "8.1.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 3"
+      },
+      {
+        "kaynak_id": "lgs-2023-sozel-A",
+        "soru_no": 8,
+        "gorsel": "soru/lgs-2023-sozel-A/8.png",
+        "cevap": "A",
+        "kazanim": "8.1.2",
+        "yil": 2023,
+        "kaynak": "MEB · LGS 2023 · A · Soru 8"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 9,
+        "gorsel": "soru/teog-2016-12-mazeret/9.png",
+        "cevap": "B",
+        "kazanim": "8.1.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 9"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 18,
+        "gorsel": "soru/teog-2016-11/18.png",
+        "cevap": "A",
+        "kazanim": "8.1.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 18"
+      },
+      {
+        "kaynak_id": "lgs-2024-sozel-A",
+        "soru_no": 1,
+        "gorsel": "soru/lgs-2024-sozel-A/1.png",
+        "cevap": "C",
+        "kazanim": "8.1.3",
+        "yil": 2024,
+        "kaynak": "MEB · LGS 2024 · A · Soru 1"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 12,
+        "gorsel": "soru/teog-2016-11/12.png",
+        "cevap": "D",
+        "kazanim": "8.1.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 12"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 13,
+        "gorsel": "soru/teog-2016-11/13.png",
+        "cevap": "A",
+        "kazanim": "8.1.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 13"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 7,
+        "gorsel": "soru/teog-2016-12-mazeret/7.png",
+        "cevap": "A",
+        "kazanim": "8.1.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 7"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 17,
+        "gorsel": "soru/teog-2017-05-mazeret/17.png",
+        "cevap": "B",
+        "kazanim": "8.1.3",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 17"
+      },
+      {
+        "kaynak_id": "teog-2016-05-mazeret",
+        "soru_no": 18,
+        "gorsel": "soru/teog-2016-05-mazeret/18.png",
+        "cevap": "A",
+        "kazanim": "8.1.6",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · Mayıs 2016 · Soru 18"
+      }
+    ]
+  },
+  {
+    "unite": 1,
+    "tur": "cikmis",
+    "deneme_no": 2,
+    "baslik": "Kader İnancı · Çıkmış Sorular · 2. Deneme",
+    "pdf": "pdf/cikmis-u1-2.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "lgs-2024-sozel-A",
+        "soru_no": 9,
+        "gorsel": "soru/lgs-2024-sozel-A/9.png",
+        "cevap": "B",
+        "kazanim": "8.1.1",
+        "yil": 2024,
+        "kaynak": "MEB · LGS 2024 · A · Soru 9"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 13,
+        "gorsel": "soru/teog-2016-12-mazeret/13.png",
+        "cevap": "B",
+        "kazanim": "8.1.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 13"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 4,
+        "gorsel": "soru/teog-2016-11/4.png",
+        "cevap": "A",
+        "kazanim": "8.1.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 4"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 11,
+        "gorsel": "soru/teog-2017-05-mazeret/11.png",
+        "cevap": "D",
+        "kazanim": "8.1.1",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 11"
+      },
+      {
+        "kaynak_id": "lgs-2025-sozel-A",
+        "soru_no": 3,
+        "gorsel": "soru/lgs-2025-sozel-A/3.png",
+        "cevap": "B",
+        "kazanim": "8.1.2",
+        "yil": 2025,
+        "kaynak": "MEB · LGS 2025 · A · Soru 3"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 3,
+        "gorsel": "soru/teog-2016-12-mazeret/3.png",
+        "cevap": "B",
+        "kazanim": "8.1.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 3"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 10,
+        "gorsel": "soru/teog-2016-12-mazeret/10.png",
+        "cevap": "D",
+        "kazanim": "8.1.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 10"
+      },
+      {
+        "kaynak_id": "lgs-2023-sozel-A",
+        "soru_no": 9,
+        "gorsel": "soru/lgs-2023-sozel-A/9.png",
+        "cevap": "D",
+        "kazanim": "8.1.3",
+        "yil": 2023,
+        "kaynak": "MEB · LGS 2023 · A · Soru 9"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 14,
+        "gorsel": "soru/teog-2016-12-mazeret/14.png",
+        "cevap": "C",
+        "kazanim": "8.1.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 14"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 9,
+        "gorsel": "soru/teog-2016-11/9.png",
+        "cevap": "A",
+        "kazanim": "8.1.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 9"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 8,
+        "gorsel": "soru/teog-2016-11/8.png",
+        "cevap": "D",
+        "kazanim": "8.1.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 8"
+      },
+      {
+        "kaynak_id": "lgs-2022-sozel-A",
+        "soru_no": 7,
+        "gorsel": "soru/lgs-2022-sozel-A/7.png",
+        "cevap": "B",
+        "kazanim": "8.1.6",
+        "yil": 2022,
+        "kaynak": "MEB · LGS 2022 · A · Soru 7"
+      }
+    ]
+  },
+  {
+    "unite": 1,
+    "tur": "cikmis",
+    "deneme_no": 3,
+    "baslik": "Kader İnancı · Çıkmış Sorular · 3. Deneme",
+    "pdf": "pdf/cikmis-u1-3.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "lgs-2025-sozel-A",
+        "soru_no": 2,
+        "gorsel": "soru/lgs-2025-sozel-A/2.png",
+        "cevap": "D",
+        "kazanim": "8.1.1",
+        "yil": 2025,
+        "kaynak": "MEB · LGS 2025 · A · Soru 2"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 17,
+        "gorsel": "soru/teog-2016-12-mazeret/17.png",
+        "cevap": "B",
+        "kazanim": "8.1.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 17"
+      },
+      {
+        "kaynak_id": "teog-2016-04",
+        "soru_no": 8,
+        "gorsel": "soru/teog-2016-04/8.png",
+        "cevap": "A",
+        "kazanim": "8.1.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 27–28 Nisan 2016 · Soru 8"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 7,
+        "gorsel": "soru/teog-2017-04/7.png",
+        "cevap": "C",
+        "kazanim": "8.1.1",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 7"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 16,
+        "gorsel": "soru/teog-2016-12-mazeret/16.png",
+        "cevap": "A",
+        "kazanim": "8.1.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 16"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 15,
+        "gorsel": "soru/teog-2016-11/15.png",
+        "cevap": "B",
+        "kazanim": "8.1.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 15"
+      },
+      {
+        "kaynak_id": "lgs-2022-sozel-A",
+        "soru_no": 2,
+        "gorsel": "soru/lgs-2022-sozel-A/2.png",
+        "cevap": "C",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · LGS 2022 · A · Soru 2"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 15,
+        "gorsel": "soru/teog-2016-12-mazeret/15.png",
+        "cevap": "D",
+        "kazanim": "8.1.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 15"
+      },
+      {
+        "kaynak_id": "teog-2016-04",
+        "soru_no": 13,
+        "gorsel": "soru/teog-2016-04/13.png",
+        "cevap": "C",
+        "kazanim": "8.1.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 27–28 Nisan 2016 · Soru 13"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 20,
+        "gorsel": "soru/teog-2016-12-mazeret/20.png",
+        "cevap": "A",
+        "kazanim": "8.1.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 20"
+      },
+      {
+        "kaynak_id": "lgs-2023-sozel-A",
+        "soru_no": 5,
+        "gorsel": "soru/lgs-2023-sozel-A/5.png",
+        "cevap": "A",
+        "kazanim": "8.1.4",
+        "yil": 2023,
+        "kaynak": "MEB · LGS 2023 · A · Soru 5"
+      },
+      {
+        "kaynak_id": "lgs-2026-sozel-A",
+        "soru_no": 2,
+        "gorsel": "soru/lgs-2026-sozel-A/2.png",
+        "cevap": "C",
+        "kazanim": "8.1.6",
+        "yil": 2026,
+        "kaynak": "MEB · LGS 2026 · A · Soru 2"
+      }
+    ]
+  },
+  {
+    "unite": 1,
+    "tur": "cikmis",
+    "deneme_no": 4,
+    "baslik": "Kader İnancı · Çıkmış Sorular · 4. Deneme",
+    "pdf": "pdf/cikmis-u1-4.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "lgs-2025-sozel-A",
+        "soru_no": 9,
+        "gorsel": "soru/lgs-2025-sozel-A/9.png",
+        "cevap": "A",
+        "kazanim": "8.1.1",
+        "yil": 2025,
+        "kaynak": "MEB · LGS 2025 · A · Soru 9"
+      },
+      {
+        "kaynak_id": "teog-2014-04",
+        "soru_no": 15,
+        "gorsel": "soru/teog-2014-04/15.png",
+        "cevap": "A",
+        "kazanim": "8.1.1",
+        "yil": 2014,
+        "kaynak": "MEB · TEOG · 28–29 Nisan 2014 · Soru 15"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 5,
+        "gorsel": "soru/teog-2016-12-mazeret/5.png",
+        "cevap": "C",
+        "kazanim": "8.1.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 5"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 12,
+        "gorsel": "soru/teog-2016-12-mazeret/12.png",
+        "cevap": "B",
+        "kazanim": "8.1.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 12"
+      },
+      {
+        "kaynak_id": "lgs-2022-sozel-A",
+        "soru_no": 10,
+        "gorsel": "soru/lgs-2022-sozel-A/10.png",
+        "cevap": "C",
+        "kazanim": "8.1.2",
+        "yil": 2022,
+        "kaynak": "MEB · LGS 2022 · A · Soru 10"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 1,
+        "gorsel": "soru/teog-2016-11/1.png",
+        "cevap": "D",
+        "kazanim": "8.1.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 1"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 11,
+        "gorsel": "soru/teog-2016-11/11.png",
+        "cevap": "B",
+        "kazanim": "8.1.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 11"
+      },
+      {
+        "kaynak_id": "lgs-2023-sozel-A",
+        "soru_no": 1,
+        "gorsel": "soru/lgs-2023-sozel-A/1.png",
+        "cevap": "B",
+        "kazanim": "8.1.3",
+        "yil": 2023,
+        "kaynak": "MEB · LGS 2023 · A · Soru 1"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 1,
+        "gorsel": "soru/teog-2016-12-mazeret/1.png",
+        "cevap": "B",
+        "kazanim": "8.1.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 1"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 6,
+        "gorsel": "soru/teog-2016-11/6.png",
+        "cevap": "D",
+        "kazanim": "8.1.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 6"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 17,
+        "gorsel": "soru/teog-2016-11/17.png",
+        "cevap": "D",
+        "kazanim": "8.1.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 17"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 19,
+        "gorsel": "soru/teog-2016-11/19.png",
+        "cevap": "B",
+        "kazanim": "8.1.4",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 19"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 18,
+        "gorsel": "soru/teog-2016-12-mazeret/18.png",
+        "cevap": "D",
+        "kazanim": "8.1.6",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 18"
+      }
+    ]
+  },
+  {
+    "unite": 1,
+    "tur": "cikmis",
+    "deneme_no": 5,
+    "baslik": "Kader İnancı · Çıkmış Sorular · 5. Deneme",
+    "pdf": "pdf/cikmis-u1-5.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "lgs-2024-sozel-A",
+        "soru_no": 6,
+        "gorsel": "soru/lgs-2024-sozel-A/6.png",
+        "cevap": "C",
+        "kazanim": "8.1.1",
+        "yil": 2024,
+        "kaynak": "MEB · LGS 2024 · A · Soru 6"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 5,
+        "gorsel": "soru/teog-2016-11/5.png",
+        "cevap": "C",
+        "kazanim": "8.1.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 5"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 2,
+        "gorsel": "soru/teog-2016-12-mazeret/2.png",
+        "cevap": "D",
+        "kazanim": "8.1.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 2"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 2,
+        "gorsel": "soru/teog-2016-11/2.png",
+        "cevap": "B",
+        "kazanim": "8.1.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 2"
+      },
+      {
+        "kaynak_id": "teog-2014-04",
+        "soru_no": 6,
+        "gorsel": "soru/teog-2014-04/6.png",
+        "cevap": "D",
+        "kazanim": "8.1.2",
+        "yil": 2014,
+        "kaynak": "MEB · TEOG · 28–29 Nisan 2014 · Soru 6"
+      },
+      {
+        "kaynak_id": "teog-2016-04",
+        "soru_no": 7,
+        "gorsel": "soru/teog-2016-04/7.png",
+        "cevap": "B",
+        "kazanim": "8.1.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 27–28 Nisan 2016 · Soru 7"
+      },
+      {
+        "kaynak_id": "lgs-2019-sozel-A",
+        "soru_no": 1,
+        "gorsel": "soru/lgs-2019-sozel-A/1.png",
+        "cevap": "D",
+        "kazanim": "8.1.3",
+        "yil": 2019,
+        "kaynak": "MEB · LGS 2019 · A · Soru 1"
+      },
+      {
+        "kaynak_id": "lgs-2025-sozel-A",
+        "soru_no": 4,
+        "gorsel": "soru/lgs-2025-sozel-A/4.png",
+        "cevap": "B",
+        "kazanim": "8.1.3",
+        "yil": 2025,
+        "kaynak": "MEB · LGS 2025 · A · Soru 4"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 10,
+        "gorsel": "soru/teog-2016-11/10.png",
+        "cevap": "C",
+        "kazanim": "8.1.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 10"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 11,
+        "gorsel": "soru/teog-2016-12-mazeret/11.png",
+        "cevap": "A",
+        "kazanim": "8.1.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 11"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 6,
+        "gorsel": "soru/teog-2016-12-mazeret/6.png",
+        "cevap": "D",
+        "kazanim": "8.1.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 6"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 20,
+        "gorsel": "soru/teog-2016-11/20.png",
+        "cevap": "C",
+        "kazanim": "8.1.4",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 20"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 16,
+        "gorsel": "soru/teog-2016-11/16.png",
+        "cevap": "D",
+        "kazanim": "8.1.6",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 16"
+      }
+    ]
+  },
+  {
+    "unite": 1,
+    "tur": "kazanim",
+    "deneme_no": 1,
+    "baslik": "Kader İnancı · MEB Kazanım Kavrama Testleri · 1. Deneme",
+    "pdf": "pdf/kazanim-u1-1.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 44,
+        "gorsel": "soru/kazanim-dkab8-u1/44.png",
+        "cevap": "A",
+        "kazanim": "8.1.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 44"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 4,
+        "gorsel": "soru/kazanim-dkab8-u1/4.png",
+        "cevap": "C",
+        "kazanim": "8.1.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 4"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 26,
+        "gorsel": "soru/kazanim-dkab8-u1/26.png",
+        "cevap": "A",
+        "kazanim": "8.1.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 26"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 2,
+        "gorsel": "soru/kazanim-dkab8-u1/2.png",
+        "cevap": "D",
+        "kazanim": "8.1.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 2"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 25,
+        "gorsel": "soru/kazanim-dkab8-u1/25.png",
+        "cevap": "D",
+        "kazanim": "8.1.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 25"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 16,
+        "gorsel": "soru/kazanim-dkab8-u1/16.png",
+        "cevap": "A",
+        "kazanim": "8.1.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 16"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 49,
+        "gorsel": "soru/kazanim-dkab8-u1/49.png",
+        "cevap": "D",
+        "kazanim": "8.1.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 49"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 46,
+        "gorsel": "soru/kazanim-dkab8-u1/46.png",
+        "cevap": "C",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 46"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 6,
+        "gorsel": "soru/kazanim-dkab8-u1/6.png",
+        "cevap": "B",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 6"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 37,
+        "gorsel": "soru/kazanim-dkab8-u1/37.png",
+        "cevap": "B",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 37"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 28,
+        "gorsel": "soru/kazanim-dkab8-u1/28.png",
+        "cevap": "B",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 28"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 31,
+        "gorsel": "soru/kazanim-dkab8-u1/31.png",
+        "cevap": "C",
+        "kazanim": "8.1.4",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 31"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 43,
+        "gorsel": "soru/kazanim-dkab8-u1/43.png",
+        "cevap": "D",
+        "kazanim": "8.1.6",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 43"
+      }
+    ]
+  },
+  {
+    "unite": 1,
+    "tur": "kazanim",
+    "deneme_no": 2,
+    "baslik": "Kader İnancı · MEB Kazanım Kavrama Testleri · 2. Deneme",
+    "pdf": "pdf/kazanim-u1-2.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 19,
+        "gorsel": "soru/kazanim-dkab8-u1/19.png",
+        "cevap": "A",
+        "kazanim": "8.1.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 19"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 29,
+        "gorsel": "soru/kazanim-dkab8-u1/29.png",
+        "cevap": "B",
+        "kazanim": "8.1.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 29"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 7,
+        "gorsel": "soru/kazanim-dkab8-u1/7.png",
+        "cevap": "B",
+        "kazanim": "8.1.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 7"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 18,
+        "gorsel": "soru/kazanim-dkab8-u1/18.png",
+        "cevap": "C",
+        "kazanim": "8.1.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 18"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 45,
+        "gorsel": "soru/kazanim-dkab8-u1/45.png",
+        "cevap": "C",
+        "kazanim": "8.1.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 45"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 14,
+        "gorsel": "soru/kazanim-dkab8-u1/14.png",
+        "cevap": "B",
+        "kazanim": "8.1.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 14"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 27,
+        "gorsel": "soru/kazanim-dkab8-u1/27.png",
+        "cevap": "A",
+        "kazanim": "8.1.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 27"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 5,
+        "gorsel": "soru/kazanim-dkab8-u1/5.png",
+        "cevap": "A",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 5"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 50,
+        "gorsel": "soru/kazanim-dkab8-u1/50.png",
+        "cevap": "D",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 50"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 9,
+        "gorsel": "soru/kazanim-dkab8-u1/9.png",
+        "cevap": "B",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 9"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 1,
+        "gorsel": "soru/kazanim-dkab8-u1/1.png",
+        "cevap": "D",
+        "kazanim": "8.1.4",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 1"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 35,
+        "gorsel": "soru/kazanim-dkab8-u1/35.png",
+        "cevap": "A",
+        "kazanim": "8.1.5",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 35"
+      }
+    ]
+  },
+  {
+    "unite": 1,
+    "tur": "kazanim",
+    "deneme_no": 3,
+    "baslik": "Kader İnancı · MEB Kazanım Kavrama Testleri · 3. Deneme",
+    "pdf": "pdf/kazanim-u1-3.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 3,
+        "gorsel": "soru/kazanim-dkab8-u1/3.png",
+        "cevap": "A",
+        "kazanim": "8.1.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 3"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 13,
+        "gorsel": "soru/kazanim-dkab8-u1/13.png",
+        "cevap": "B",
+        "kazanim": "8.1.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 13"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 40,
+        "gorsel": "soru/kazanim-dkab8-u1/40.png",
+        "cevap": "D",
+        "kazanim": "8.1.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 40"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 23,
+        "gorsel": "soru/kazanim-dkab8-u1/23.png",
+        "cevap": "D",
+        "kazanim": "8.1.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 23"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 32,
+        "gorsel": "soru/kazanim-dkab8-u1/32.png",
+        "cevap": "D",
+        "kazanim": "8.1.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 32"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 38,
+        "gorsel": "soru/kazanim-dkab8-u1/38.png",
+        "cevap": "B",
+        "kazanim": "8.1.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 38"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 41,
+        "gorsel": "soru/kazanim-dkab8-u1/41.png",
+        "cevap": "C",
+        "kazanim": "8.1.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 41"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 48,
+        "gorsel": "soru/kazanim-dkab8-u1/48.png",
+        "cevap": "B",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 48"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 12,
+        "gorsel": "soru/kazanim-dkab8-u1/12.png",
+        "cevap": "C",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 12"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 30,
+        "gorsel": "soru/kazanim-dkab8-u1/30.png",
+        "cevap": "B",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 30"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 34,
+        "gorsel": "soru/kazanim-dkab8-u1/34.png",
+        "cevap": "D",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 34"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 11,
+        "gorsel": "soru/kazanim-dkab8-u1/11.png",
+        "cevap": "A",
+        "kazanim": "8.1.6",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 11"
+      }
+    ]
+  },
+  {
+    "unite": 1,
+    "tur": "kazanim",
+    "deneme_no": 4,
+    "baslik": "Kader İnancı · MEB Kazanım Kavrama Testleri · 4. Deneme",
+    "pdf": "pdf/kazanim-u1-4.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 20,
+        "gorsel": "soru/kazanim-dkab8-u1/20.png",
+        "cevap": "D",
+        "kazanim": "8.1.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 20"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 36,
+        "gorsel": "soru/kazanim-dkab8-u1/36.png",
+        "cevap": "C",
+        "kazanim": "8.1.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 36"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 15,
+        "gorsel": "soru/kazanim-dkab8-u1/15.png",
+        "cevap": "B",
+        "kazanim": "8.1.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 15"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 21,
+        "gorsel": "soru/kazanim-dkab8-u1/21.png",
+        "cevap": "A",
+        "kazanim": "8.1.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 21"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 10,
+        "gorsel": "soru/kazanim-dkab8-u1/10.png",
+        "cevap": "D",
+        "kazanim": "8.1.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 10"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 8,
+        "gorsel": "soru/kazanim-dkab8-u1/8.png",
+        "cevap": "C",
+        "kazanim": "8.1.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 8"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 22,
+        "gorsel": "soru/kazanim-dkab8-u1/22.png",
+        "cevap": "B",
+        "kazanim": "8.1.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 22"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 39,
+        "gorsel": "soru/kazanim-dkab8-u1/39.png",
+        "cevap": "A",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 39"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 47,
+        "gorsel": "soru/kazanim-dkab8-u1/47.png",
+        "cevap": "B",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 47"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 24,
+        "gorsel": "soru/kazanim-dkab8-u1/24.png",
+        "cevap": "A",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 24"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 17,
+        "gorsel": "soru/kazanim-dkab8-u1/17.png",
+        "cevap": "D",
+        "kazanim": "8.1.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 17"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 42,
+        "gorsel": "soru/kazanim-dkab8-u1/42.png",
+        "cevap": "B",
+        "kazanim": "8.1.5",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 42"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u1",
+        "soru_no": 33,
+        "gorsel": "soru/kazanim-dkab8-u1/33.png",
+        "cevap": "A",
+        "kazanim": "8.1.6",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 1 · Soru 33"
+      }
+    ]
+  },
+  {
+    "unite": 1,
+    "tur": "ornek",
+    "deneme_no": 1,
+    "baslik": "Kader İnancı · MEB Örnek Sorular · 1. Deneme",
+    "pdf": "pdf/ornek-u1-1.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "ornek-2025-02-sozel",
+        "soru_no": 5,
+        "gorsel": "soru/ornek-2025-02-sozel/5.png",
+        "cevap": "C",
+        "kazanim": "8.1.1",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Şubat 2025 · Soru 5"
+      },
+      {
+        "kaynak_id": "ornek-2025-04-sozel",
+        "soru_no": 2,
+        "gorsel": "soru/ornek-2025-04-sozel/2.png",
+        "cevap": "C",
+        "kazanim": "8.1.2",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Nisan 2025 · Soru 2"
+      },
+      {
+        "kaynak_id": "ornek-2024-11-sozel",
+        "soru_no": 1,
+        "gorsel": "soru/ornek-2024-11-sozel/1.png",
+        "cevap": "A",
+        "kazanim": "8.1.6",
+        "yil": 2024,
+        "kaynak": "MEB · Örnek sorular · Kasım 2024 · Soru 1"
+      }
+    ]
+  },
+  {
+    "unite": 2,
+    "tur": "cikmis",
+    "deneme_no": 1,
+    "baslik": "Zekât ve Sadaka · Çıkmış Sorular · 1. Deneme",
+    "pdf": "pdf/cikmis-u2-1.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 4,
+        "gorsel": "soru/teog-2016-12-mazeret/4.png",
+        "cevap": "A",
+        "kazanim": "8.2.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 4"
+      },
+      {
+        "kaynak_id": "teog-2016-04",
+        "soru_no": 19,
+        "gorsel": "soru/teog-2016-04/19.png",
+        "cevap": "C",
+        "kazanim": "8.2.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 27–28 Nisan 2016 · Soru 19"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 20,
+        "gorsel": "soru/teog-2017-04/20.png",
+        "cevap": "C",
+        "kazanim": "8.2.1",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 20"
+      },
+      {
+        "kaynak_id": "lgs-2019-sozel-A",
+        "soru_no": 3,
+        "gorsel": "soru/lgs-2019-sozel-A/3.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2019,
+        "kaynak": "MEB · LGS 2019 · A · Soru 3"
+      },
+      {
+        "kaynak_id": "lgs-2023-sozel-A",
+        "soru_no": 10,
+        "gorsel": "soru/lgs-2023-sozel-A/10.png",
+        "cevap": "C",
+        "kazanim": "8.2.2",
+        "yil": 2023,
+        "kaynak": "MEB · LGS 2023 · A · Soru 10"
+      },
+      {
+        "kaynak_id": "lgs-2024-sozel-A",
+        "soru_no": 3,
+        "gorsel": "soru/lgs-2024-sozel-A/3.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2024,
+        "kaynak": "MEB · LGS 2024 · A · Soru 3"
+      },
+      {
+        "kaynak_id": "lgs-2026-sozel-A",
+        "soru_no": 4,
+        "gorsel": "soru/lgs-2026-sozel-A/4.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2026,
+        "kaynak": "MEB · LGS 2026 · A · Soru 4"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 14,
+        "gorsel": "soru/teog-2016-11/14.png",
+        "cevap": "B",
+        "kazanim": "8.2.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 14"
+      },
+      {
+        "kaynak_id": "teog-2016-05-mazeret",
+        "soru_no": 10,
+        "gorsel": "soru/teog-2016-05-mazeret/10.png",
+        "cevap": "B",
+        "kazanim": "8.2.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · Mayıs 2016 · Soru 10"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 15,
+        "gorsel": "soru/teog-2017-05-mazeret/15.png",
+        "cevap": "C",
+        "kazanim": "8.2.2",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 15"
+      },
+      {
+        "kaynak_id": "lgs-2022-sozel-A",
+        "soru_no": 4,
+        "gorsel": "soru/lgs-2022-sozel-A/4.png",
+        "cevap": "A",
+        "kazanim": "8.2.3",
+        "yil": 2022,
+        "kaynak": "MEB · LGS 2022 · A · Soru 4"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 18,
+        "gorsel": "soru/teog-2017-05-mazeret/18.png",
+        "cevap": "D",
+        "kazanim": "8.2.3",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 18"
+      }
+    ]
+  },
+  {
+    "unite": 2,
+    "tur": "cikmis",
+    "deneme_no": 2,
+    "baslik": "Zekât ve Sadaka · Çıkmış Sorular · 2. Deneme",
+    "pdf": "pdf/cikmis-u2-2.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "lgs-2023-sozel-A",
+        "soru_no": 7,
+        "gorsel": "soru/lgs-2023-sozel-A/7.png",
+        "cevap": "B",
+        "kazanim": "8.2.1",
+        "yil": 2023,
+        "kaynak": "MEB · LGS 2023 · A · Soru 7"
+      },
+      {
+        "kaynak_id": "teog-2016-11",
+        "soru_no": 7,
+        "gorsel": "soru/teog-2016-11/7.png",
+        "cevap": "B",
+        "kazanim": "8.2.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 23–24 Kasım 2016 · Soru 7"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 5,
+        "gorsel": "soru/teog-2017-05-mazeret/5.png",
+        "cevap": "A",
+        "kazanim": "8.2.1",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 5"
+      },
+      {
+        "kaynak_id": "lgs-2022-sozel-A",
+        "soru_no": 8,
+        "gorsel": "soru/lgs-2022-sozel-A/8.png",
+        "cevap": "D",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · LGS 2022 · A · Soru 8"
+      },
+      {
+        "kaynak_id": "lgs-2023-sozel-A",
+        "soru_no": 2,
+        "gorsel": "soru/lgs-2023-sozel-A/2.png",
+        "cevap": "C",
+        "kazanim": "8.2.2",
+        "yil": 2023,
+        "kaynak": "MEB · LGS 2023 · A · Soru 2"
+      },
+      {
+        "kaynak_id": "lgs-2025-sozel-A",
+        "soru_no": 5,
+        "gorsel": "soru/lgs-2025-sozel-A/5.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2025,
+        "kaynak": "MEB · LGS 2025 · A · Soru 5"
+      },
+      {
+        "kaynak_id": "teog-2016-05-mazeret",
+        "soru_no": 19,
+        "gorsel": "soru/teog-2016-05-mazeret/19.png",
+        "cevap": "D",
+        "kazanim": "8.2.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · Mayıs 2016 · Soru 19"
+      },
+      {
+        "kaynak_id": "teog-2016-04",
+        "soru_no": 16,
+        "gorsel": "soru/teog-2016-04/16.png",
+        "cevap": "B",
+        "kazanim": "8.2.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 27–28 Nisan 2016 · Soru 16"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 10,
+        "gorsel": "soru/teog-2017-04/10.png",
+        "cevap": "D",
+        "kazanim": "8.2.2",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 10"
+      },
+      {
+        "kaynak_id": "lgs-2019-sozel-A",
+        "soru_no": 10,
+        "gorsel": "soru/lgs-2019-sozel-A/10.png",
+        "cevap": "C",
+        "kazanim": "8.2.3",
+        "yil": 2019,
+        "kaynak": "MEB · LGS 2019 · A · Soru 10"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 1,
+        "gorsel": "soru/teog-2017-05-mazeret/1.png",
+        "cevap": "C",
+        "kazanim": "8.2.3",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 1"
+      },
+      {
+        "kaynak_id": "lgs-2024-sozel-A",
+        "soru_no": 2,
+        "gorsel": "soru/lgs-2024-sozel-A/2.png",
+        "cevap": "D",
+        "kazanim": "8.2.5",
+        "yil": 2024,
+        "kaynak": "MEB · LGS 2024 · A · Soru 2"
+      }
+    ]
+  },
+  {
+    "unite": 2,
+    "tur": "cikmis",
+    "deneme_no": 3,
+    "baslik": "Zekât ve Sadaka · Çıkmış Sorular · 3. Deneme",
+    "pdf": "pdf/cikmis-u2-3.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "lgs-2025-sozel-A",
+        "soru_no": 1,
+        "gorsel": "soru/lgs-2025-sozel-A/1.png",
+        "cevap": "C",
+        "kazanim": "8.2.1",
+        "yil": 2025,
+        "kaynak": "MEB · LGS 2025 · A · Soru 1"
+      },
+      {
+        "kaynak_id": "teog-2016-12-mazeret",
+        "soru_no": 19,
+        "gorsel": "soru/teog-2016-12-mazeret/19.png",
+        "cevap": "C",
+        "kazanim": "8.2.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 17–18 Aralık 2016 · Soru 19"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 19,
+        "gorsel": "soru/teog-2017-05-mazeret/19.png",
+        "cevap": "C",
+        "kazanim": "8.2.1",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 19"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 6,
+        "gorsel": "soru/teog-2017-04/6.png",
+        "cevap": "B",
+        "kazanim": "8.2.1",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 6"
+      },
+      {
+        "kaynak_id": "lgs-2019-sozel-A",
+        "soru_no": 8,
+        "gorsel": "soru/lgs-2019-sozel-A/8.png",
+        "cevap": "C",
+        "kazanim": "8.2.2",
+        "yil": 2019,
+        "kaynak": "MEB · LGS 2019 · A · Soru 8"
+      },
+      {
+        "kaynak_id": "lgs-2023-sozel-A",
+        "soru_no": 3,
+        "gorsel": "soru/lgs-2023-sozel-A/3.png",
+        "cevap": "D",
+        "kazanim": "8.2.2",
+        "yil": 2023,
+        "kaynak": "MEB · LGS 2023 · A · Soru 3"
+      },
+      {
+        "kaynak_id": "lgs-2026-sozel-A",
+        "soru_no": 9,
+        "gorsel": "soru/lgs-2026-sozel-A/9.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2026,
+        "kaynak": "MEB · LGS 2026 · A · Soru 9"
+      },
+      {
+        "kaynak_id": "teog-2014-04",
+        "soru_no": 18,
+        "gorsel": "soru/teog-2014-04/18.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2014,
+        "kaynak": "MEB · TEOG · 28–29 Nisan 2014 · Soru 18"
+      },
+      {
+        "kaynak_id": "teog-2016-05-mazeret",
+        "soru_no": 4,
+        "gorsel": "soru/teog-2016-05-mazeret/4.png",
+        "cevap": "D",
+        "kazanim": "8.2.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · Mayıs 2016 · Soru 4"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 3,
+        "gorsel": "soru/teog-2017-04/3.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 3"
+      },
+      {
+        "kaynak_id": "teog-2016-05-mazeret",
+        "soru_no": 11,
+        "gorsel": "soru/teog-2016-05-mazeret/11.png",
+        "cevap": "D",
+        "kazanim": "8.2.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · Mayıs 2016 · Soru 11"
+      },
+      {
+        "kaynak_id": "lgs-2024-sozel-A",
+        "soru_no": 4,
+        "gorsel": "soru/lgs-2024-sozel-A/4.png",
+        "cevap": "B",
+        "kazanim": "8.2.4",
+        "yil": 2024,
+        "kaynak": "MEB · LGS 2024 · A · Soru 4"
+      }
+    ]
+  },
+  {
+    "unite": 2,
+    "tur": "kazanim",
+    "deneme_no": 1,
+    "baslik": "Zekât ve Sadaka · MEB Kazanım Kavrama Testleri · 1. Deneme",
+    "pdf": "pdf/kazanim-u2-1.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 33,
+        "gorsel": "soru/kazanim-dkab8-u2/33.png",
+        "cevap": "B",
+        "kazanim": "8.2.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 33"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 7,
+        "gorsel": "soru/kazanim-dkab8-u2/7.png",
+        "cevap": "D",
+        "kazanim": "8.2.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 7"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 25,
+        "gorsel": "soru/kazanim-dkab8-u2/25.png",
+        "cevap": "B",
+        "kazanim": "8.2.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 25"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 10,
+        "gorsel": "soru/kazanim-dkab8-u2/10.png",
+        "cevap": "B",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 10"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 2,
+        "gorsel": "soru/kazanim-dkab8-u2/2.png",
+        "cevap": "B",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 2"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 19,
+        "gorsel": "soru/kazanim-dkab8-u2/19.png",
+        "cevap": "C",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 19"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 28,
+        "gorsel": "soru/kazanim-dkab8-u2/28.png",
+        "cevap": "B",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 28"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 18,
+        "gorsel": "soru/kazanim-dkab8-u2/18.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 18"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 31,
+        "gorsel": "soru/kazanim-dkab8-u2/31.png",
+        "cevap": "C",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 31"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 6,
+        "gorsel": "soru/kazanim-dkab8-u2/6.png",
+        "cevap": "B",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 6"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 23,
+        "gorsel": "soru/kazanim-dkab8-u2/23.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 23"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 41,
+        "gorsel": "soru/kazanim-dkab8-u2/41.png",
+        "cevap": "B",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 41"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 30,
+        "gorsel": "soru/kazanim-dkab8-u2/30.png",
+        "cevap": "B",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 30"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 38,
+        "gorsel": "soru/kazanim-dkab8-u2/38.png",
+        "cevap": "A",
+        "kazanim": "8.2.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 38"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 14,
+        "gorsel": "soru/kazanim-dkab8-u2/14.png",
+        "cevap": "C",
+        "kazanim": "8.2.4",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 14"
+      }
+    ]
+  },
+  {
+    "unite": 2,
+    "tur": "kazanim",
+    "deneme_no": 2,
+    "baslik": "Zekât ve Sadaka · MEB Kazanım Kavrama Testleri · 2. Deneme",
+    "pdf": "pdf/kazanim-u2-2.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 16,
+        "gorsel": "soru/kazanim-dkab8-u2/16.png",
+        "cevap": "C",
+        "kazanim": "8.2.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 16"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 21,
+        "gorsel": "soru/kazanim-dkab8-u2/21.png",
+        "cevap": "C",
+        "kazanim": "8.2.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 21"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 35,
+        "gorsel": "soru/kazanim-dkab8-u2/35.png",
+        "cevap": "D",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 35"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 45,
+        "gorsel": "soru/kazanim-dkab8-u2/45.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 45"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 40,
+        "gorsel": "soru/kazanim-dkab8-u2/40.png",
+        "cevap": "D",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 40"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 26,
+        "gorsel": "soru/kazanim-dkab8-u2/26.png",
+        "cevap": "D",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 26"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 4,
+        "gorsel": "soru/kazanim-dkab8-u2/4.png",
+        "cevap": "B",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 4"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 5,
+        "gorsel": "soru/kazanim-dkab8-u2/5.png",
+        "cevap": "B",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 5"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 17,
+        "gorsel": "soru/kazanim-dkab8-u2/17.png",
+        "cevap": "B",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 17"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 34,
+        "gorsel": "soru/kazanim-dkab8-u2/34.png",
+        "cevap": "D",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 34"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 29,
+        "gorsel": "soru/kazanim-dkab8-u2/29.png",
+        "cevap": "B",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 29"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 43,
+        "gorsel": "soru/kazanim-dkab8-u2/43.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 43"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 44,
+        "gorsel": "soru/kazanim-dkab8-u2/44.png",
+        "cevap": "B",
+        "kazanim": "8.2.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 44"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 3,
+        "gorsel": "soru/kazanim-dkab8-u2/3.png",
+        "cevap": "D",
+        "kazanim": "8.2.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 3"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 27,
+        "gorsel": "soru/kazanim-dkab8-u2/27.png",
+        "cevap": "C",
+        "kazanim": "8.2.5",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 27"
+      }
+    ]
+  },
+  {
+    "unite": 2,
+    "tur": "kazanim",
+    "deneme_no": 3,
+    "baslik": "Zekât ve Sadaka · MEB Kazanım Kavrama Testleri · 3. Deneme",
+    "pdf": "pdf/kazanim-u2-3.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 37,
+        "gorsel": "soru/kazanim-dkab8-u2/37.png",
+        "cevap": "C",
+        "kazanim": "8.2.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 37"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 22,
+        "gorsel": "soru/kazanim-dkab8-u2/22.png",
+        "cevap": "C",
+        "kazanim": "8.2.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 22"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 13,
+        "gorsel": "soru/kazanim-dkab8-u2/13.png",
+        "cevap": "D",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 13"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 8,
+        "gorsel": "soru/kazanim-dkab8-u2/8.png",
+        "cevap": "C",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 8"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 24,
+        "gorsel": "soru/kazanim-dkab8-u2/24.png",
+        "cevap": "D",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 24"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 39,
+        "gorsel": "soru/kazanim-dkab8-u2/39.png",
+        "cevap": "D",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 39"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 42,
+        "gorsel": "soru/kazanim-dkab8-u2/42.png",
+        "cevap": "C",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 42"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 32,
+        "gorsel": "soru/kazanim-dkab8-u2/32.png",
+        "cevap": "C",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 32"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 9,
+        "gorsel": "soru/kazanim-dkab8-u2/9.png",
+        "cevap": "B",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 9"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 12,
+        "gorsel": "soru/kazanim-dkab8-u2/12.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 12"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 36,
+        "gorsel": "soru/kazanim-dkab8-u2/36.png",
+        "cevap": "D",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 36"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 20,
+        "gorsel": "soru/kazanim-dkab8-u2/20.png",
+        "cevap": "B",
+        "kazanim": "8.2.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 20"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 15,
+        "gorsel": "soru/kazanim-dkab8-u2/15.png",
+        "cevap": "A",
+        "kazanim": "8.2.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 15"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 11,
+        "gorsel": "soru/kazanim-dkab8-u2/11.png",
+        "cevap": "A",
+        "kazanim": "8.2.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 11"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u2",
+        "soru_no": 1,
+        "gorsel": "soru/kazanim-dkab8-u2/1.png",
+        "cevap": "B",
+        "kazanim": "8.2.5",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 2 · Soru 1"
+      }
+    ]
+  },
+  {
+    "unite": 2,
+    "tur": "ornek",
+    "deneme_no": 1,
+    "baslik": "Zekât ve Sadaka · MEB Örnek Sorular · 1. Deneme",
+    "pdf": "pdf/ornek-u2-1.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "ornek-2024-11-sozel",
+        "soru_no": 2,
+        "gorsel": "soru/ornek-2024-11-sozel/2.png",
+        "cevap": "C",
+        "kazanim": "8.2.2",
+        "yil": 2024,
+        "kaynak": "MEB · Örnek sorular · Kasım 2024 · Soru 2"
+      },
+      {
+        "kaynak_id": "ornek-2025-02-sozel",
+        "soru_no": 4,
+        "gorsel": "soru/ornek-2025-02-sozel/4.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Şubat 2025 · Soru 4"
+      },
+      {
+        "kaynak_id": "ornek-2025-04-sozel",
+        "soru_no": 1,
+        "gorsel": "soru/ornek-2025-04-sozel/1.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Nisan 2025 · Soru 1"
+      }
+    ]
+  },
+  {
+    "unite": 3,
+    "tur": "cikmis",
+    "deneme_no": 1,
+    "baslik": "Din ve Hayat · Çıkmış Sorular · 1. Deneme",
+    "pdf": "pdf/cikmis-u3-1.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "lgs-2022-sozel-A",
+        "soru_no": 6,
+        "gorsel": "soru/lgs-2022-sozel-A/6.png",
+        "cevap": "C",
+        "kazanim": "8.3.1",
+        "yil": 2022,
+        "kaynak": "MEB · LGS 2022 · A · Soru 6"
+      },
+      {
+        "kaynak_id": "lgs-2024-sozel-A",
+        "soru_no": 5,
+        "gorsel": "soru/lgs-2024-sozel-A/5.png",
+        "cevap": "C",
+        "kazanim": "8.3.1",
+        "yil": 2024,
+        "kaynak": "MEB · LGS 2024 · A · Soru 5"
+      },
+      {
+        "kaynak_id": "teog-2014-04",
+        "soru_no": 2,
+        "gorsel": "soru/teog-2014-04/2.png",
+        "cevap": "A",
+        "kazanim": "8.3.1",
+        "yil": 2014,
+        "kaynak": "MEB · TEOG · 28–29 Nisan 2014 · Soru 2"
+      },
+      {
+        "kaynak_id": "lgs-2019-sozel-A",
+        "soru_no": 6,
+        "gorsel": "soru/lgs-2019-sozel-A/6.png",
+        "cevap": "A",
+        "kazanim": "8.3.2",
+        "yil": 2019,
+        "kaynak": "MEB · LGS 2019 · A · Soru 6"
+      },
+      {
+        "kaynak_id": "lgs-2023-sozel-A",
+        "soru_no": 4,
+        "gorsel": "soru/lgs-2023-sozel-A/4.png",
+        "cevap": "C",
+        "kazanim": "8.3.2",
+        "yil": 2023,
+        "kaynak": "MEB · LGS 2023 · A · Soru 4"
+      },
+      {
+        "kaynak_id": "lgs-2025-sozel-A",
+        "soru_no": 7,
+        "gorsel": "soru/lgs-2025-sozel-A/7.png",
+        "cevap": "B",
+        "kazanim": "8.3.2",
+        "yil": 2025,
+        "kaynak": "MEB · LGS 2025 · A · Soru 7"
+      },
+      {
+        "kaynak_id": "teog-2014-04",
+        "soru_no": 7,
+        "gorsel": "soru/teog-2014-04/7.png",
+        "cevap": "C",
+        "kazanim": "8.3.2",
+        "yil": 2014,
+        "kaynak": "MEB · TEOG · 28–29 Nisan 2014 · Soru 7"
+      },
+      {
+        "kaynak_id": "teog-2016-04",
+        "soru_no": 5,
+        "gorsel": "soru/teog-2016-04/5.png",
+        "cevap": "B",
+        "kazanim": "8.3.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 27–28 Nisan 2016 · Soru 5"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 13,
+        "gorsel": "soru/teog-2017-04/13.png",
+        "cevap": "A",
+        "kazanim": "8.3.2",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 13"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 15,
+        "gorsel": "soru/teog-2017-04/15.png",
+        "cevap": "B",
+        "kazanim": "8.3.2",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 15"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 3,
+        "gorsel": "soru/teog-2017-05-mazeret/3.png",
+        "cevap": "D",
+        "kazanim": "8.3.2",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 3"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 5,
+        "gorsel": "soru/teog-2017-04/5.png",
+        "cevap": "D",
+        "kazanim": "8.3.3",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 5"
+      }
+    ]
+  },
+  {
+    "unite": 3,
+    "tur": "cikmis",
+    "deneme_no": 2,
+    "baslik": "Din ve Hayat · Çıkmış Sorular · 2. Deneme",
+    "pdf": "pdf/cikmis-u3-2.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "lgs-2022-sozel-A",
+        "soru_no": 9,
+        "gorsel": "soru/lgs-2022-sozel-A/9.png",
+        "cevap": "A",
+        "kazanim": "8.3.1",
+        "yil": 2022,
+        "kaynak": "MEB · LGS 2022 · A · Soru 9"
+      },
+      {
+        "kaynak_id": "lgs-2023-sozel-A",
+        "soru_no": 6,
+        "gorsel": "soru/lgs-2023-sozel-A/6.png",
+        "cevap": "D",
+        "kazanim": "8.3.1",
+        "yil": 2023,
+        "kaynak": "MEB · LGS 2023 · A · Soru 6"
+      },
+      {
+        "kaynak_id": "lgs-2026-sozel-A",
+        "soru_no": 7,
+        "gorsel": "soru/lgs-2026-sozel-A/7.png",
+        "cevap": "D",
+        "kazanim": "8.3.1",
+        "yil": 2026,
+        "kaynak": "MEB · LGS 2026 · A · Soru 7"
+      },
+      {
+        "kaynak_id": "teog-2014-04",
+        "soru_no": 20,
+        "gorsel": "soru/teog-2014-04/20.png",
+        "cevap": "D",
+        "kazanim": "8.3.1",
+        "yil": 2014,
+        "kaynak": "MEB · TEOG · 28–29 Nisan 2014 · Soru 20"
+      },
+      {
+        "kaynak_id": "lgs-2022-sozel-A",
+        "soru_no": 3,
+        "gorsel": "soru/lgs-2022-sozel-A/3.png",
+        "cevap": "B",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · LGS 2022 · A · Soru 3"
+      },
+      {
+        "kaynak_id": "lgs-2024-sozel-A",
+        "soru_no": 7,
+        "gorsel": "soru/lgs-2024-sozel-A/7.png",
+        "cevap": "B",
+        "kazanim": "8.3.2",
+        "yil": 2024,
+        "kaynak": "MEB · LGS 2024 · A · Soru 7"
+      },
+      {
+        "kaynak_id": "lgs-2026-sozel-A",
+        "soru_no": 3,
+        "gorsel": "soru/lgs-2026-sozel-A/3.png",
+        "cevap": "A",
+        "kazanim": "8.3.2",
+        "yil": 2026,
+        "kaynak": "MEB · LGS 2026 · A · Soru 3"
+      },
+      {
+        "kaynak_id": "teog-2016-05-mazeret",
+        "soru_no": 1,
+        "gorsel": "soru/teog-2016-05-mazeret/1.png",
+        "cevap": "A",
+        "kazanim": "8.3.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · Mayıs 2016 · Soru 1"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 2,
+        "gorsel": "soru/teog-2017-04/2.png",
+        "cevap": "D",
+        "kazanim": "8.3.2",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 2"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 17,
+        "gorsel": "soru/teog-2017-04/17.png",
+        "cevap": "B",
+        "kazanim": "8.3.2",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 17"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 13,
+        "gorsel": "soru/teog-2017-05-mazeret/13.png",
+        "cevap": "D",
+        "kazanim": "8.3.2",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 13"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 4,
+        "gorsel": "soru/teog-2017-05-mazeret/4.png",
+        "cevap": "B",
+        "kazanim": "8.3.3",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 4"
+      }
+    ]
+  },
+  {
+    "unite": 3,
+    "tur": "kazanim",
+    "deneme_no": 1,
+    "baslik": "Din ve Hayat · MEB Kazanım Kavrama Testleri · 1. Deneme",
+    "pdf": "pdf/kazanim-u3-1.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 29,
+        "gorsel": "soru/kazanim-dkab8-u3/29.png",
+        "cevap": "C",
+        "kazanim": "8.3.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 29"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 6,
+        "gorsel": "soru/kazanim-dkab8-u3/6.png",
+        "cevap": "D",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 6"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 37,
+        "gorsel": "soru/kazanim-dkab8-u3/37.png",
+        "cevap": "C",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 37"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 8,
+        "gorsel": "soru/kazanim-dkab8-u3/8.png",
+        "cevap": "B",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 8"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 36,
+        "gorsel": "soru/kazanim-dkab8-u3/36.png",
+        "cevap": "C",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 36"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 26,
+        "gorsel": "soru/kazanim-dkab8-u3/26.png",
+        "cevap": "A",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 26"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 20,
+        "gorsel": "soru/kazanim-dkab8-u3/20.png",
+        "cevap": "D",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 20"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 1,
+        "gorsel": "soru/kazanim-dkab8-u3/1.png",
+        "cevap": "D",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 1"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 10,
+        "gorsel": "soru/kazanim-dkab8-u3/10.png",
+        "cevap": "C",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 10"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 22,
+        "gorsel": "soru/kazanim-dkab8-u3/22.png",
+        "cevap": "D",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 22"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 31,
+        "gorsel": "soru/kazanim-dkab8-u3/31.png",
+        "cevap": "C",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 31"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 17,
+        "gorsel": "soru/kazanim-dkab8-u3/17.png",
+        "cevap": "C",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 17"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 25,
+        "gorsel": "soru/kazanim-dkab8-u3/25.png",
+        "cevap": "D",
+        "kazanim": "8.3.4",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 25"
+      }
+    ]
+  },
+  {
+    "unite": 3,
+    "tur": "kazanim",
+    "deneme_no": 2,
+    "baslik": "Din ve Hayat · MEB Kazanım Kavrama Testleri · 2. Deneme",
+    "pdf": "pdf/kazanim-u3-2.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 39,
+        "gorsel": "soru/kazanim-dkab8-u3/39.png",
+        "cevap": "C",
+        "kazanim": "8.3.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 39"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 16,
+        "gorsel": "soru/kazanim-dkab8-u3/16.png",
+        "cevap": "C",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 16"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 18,
+        "gorsel": "soru/kazanim-dkab8-u3/18.png",
+        "cevap": "B",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 18"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 38,
+        "gorsel": "soru/kazanim-dkab8-u3/38.png",
+        "cevap": "A",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 38"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 24,
+        "gorsel": "soru/kazanim-dkab8-u3/24.png",
+        "cevap": "B",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 24"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 4,
+        "gorsel": "soru/kazanim-dkab8-u3/4.png",
+        "cevap": "A",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 4"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 21,
+        "gorsel": "soru/kazanim-dkab8-u3/21.png",
+        "cevap": "A",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 21"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 2,
+        "gorsel": "soru/kazanim-dkab8-u3/2.png",
+        "cevap": "B",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 2"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 19,
+        "gorsel": "soru/kazanim-dkab8-u3/19.png",
+        "cevap": "C",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 19"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 7,
+        "gorsel": "soru/kazanim-dkab8-u3/7.png",
+        "cevap": "C",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 7"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 28,
+        "gorsel": "soru/kazanim-dkab8-u3/28.png",
+        "cevap": "C",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 28"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 11,
+        "gorsel": "soru/kazanim-dkab8-u3/11.png",
+        "cevap": "D",
+        "kazanim": "8.3.4",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 11"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 35,
+        "gorsel": "soru/kazanim-dkab8-u3/35.png",
+        "cevap": "D",
+        "kazanim": "8.3.4",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 35"
+      }
+    ]
+  },
+  {
+    "unite": 3,
+    "tur": "kazanim",
+    "deneme_no": 3,
+    "baslik": "Din ve Hayat · MEB Kazanım Kavrama Testleri · 3. Deneme",
+    "pdf": "pdf/kazanim-u3-3.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 5,
+        "gorsel": "soru/kazanim-dkab8-u3/5.png",
+        "cevap": "C",
+        "kazanim": "8.3.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 5"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 30,
+        "gorsel": "soru/kazanim-dkab8-u3/30.png",
+        "cevap": "A",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 30"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 12,
+        "gorsel": "soru/kazanim-dkab8-u3/12.png",
+        "cevap": "B",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 12"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 15,
+        "gorsel": "soru/kazanim-dkab8-u3/15.png",
+        "cevap": "D",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 15"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 33,
+        "gorsel": "soru/kazanim-dkab8-u3/33.png",
+        "cevap": "D",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 33"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 9,
+        "gorsel": "soru/kazanim-dkab8-u3/9.png",
+        "cevap": "C",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 9"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 23,
+        "gorsel": "soru/kazanim-dkab8-u3/23.png",
+        "cevap": "C",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 23"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 34,
+        "gorsel": "soru/kazanim-dkab8-u3/34.png",
+        "cevap": "B",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 34"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 3,
+        "gorsel": "soru/kazanim-dkab8-u3/3.png",
+        "cevap": "C",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 3"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 14,
+        "gorsel": "soru/kazanim-dkab8-u3/14.png",
+        "cevap": "B",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 14"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 32,
+        "gorsel": "soru/kazanim-dkab8-u3/32.png",
+        "cevap": "C",
+        "kazanim": "8.3.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 32"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 27,
+        "gorsel": "soru/kazanim-dkab8-u3/27.png",
+        "cevap": "A",
+        "kazanim": "8.3.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 27"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u3",
+        "soru_no": 13,
+        "gorsel": "soru/kazanim-dkab8-u3/13.png",
+        "cevap": "D",
+        "kazanim": "8.3.4",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 3 · Soru 13"
+      }
+    ]
+  },
+  {
+    "unite": 3,
+    "tur": "ornek",
+    "deneme_no": 1,
+    "baslik": "Din ve Hayat · MEB Örnek Sorular · 1. Deneme",
+    "pdf": "pdf/ornek-u3-1.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "ornek-2024-11-sozel",
+        "soru_no": 3,
+        "gorsel": "soru/ornek-2024-11-sozel/3.png",
+        "cevap": "D",
+        "kazanim": "8.3.1",
+        "yil": 2024,
+        "kaynak": "MEB · Örnek sorular · Kasım 2024 · Soru 3"
+      },
+      {
+        "kaynak_id": "ornek-2025-04-sozel",
+        "soru_no": 4,
+        "gorsel": "soru/ornek-2025-04-sozel/4.png",
+        "cevap": "C",
+        "kazanim": "8.3.1",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Nisan 2025 · Soru 4"
+      },
+      {
+        "kaynak_id": "ornek-2025-02-sozel",
+        "soru_no": 3,
+        "gorsel": "soru/ornek-2025-02-sozel/3.png",
+        "cevap": "D",
+        "kazanim": "8.3.1",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Şubat 2025 · Soru 3"
+      }
+    ]
+  },
+  {
+    "unite": 4,
+    "tur": "cikmis",
+    "deneme_no": 1,
+    "baslik": "Hz. Muhammed’in Örnekliği · Çıkmış Sorular · 1. Deneme",
+    "pdf": "pdf/cikmis-u4-1.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "teog-2016-04",
+        "soru_no": 6,
+        "gorsel": "soru/teog-2016-04/6.png",
+        "cevap": "D",
+        "kazanim": "8.4.1",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 27–28 Nisan 2016 · Soru 6"
+      },
+      {
+        "kaynak_id": "lgs-2026-sozel-A",
+        "soru_no": 5,
+        "gorsel": "soru/lgs-2026-sozel-A/5.png",
+        "cevap": "C",
+        "kazanim": "8.4.2",
+        "yil": 2026,
+        "kaynak": "MEB · LGS 2026 · A · Soru 5"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 12,
+        "gorsel": "soru/teog-2017-04/12.png",
+        "cevap": "C",
+        "kazanim": "8.4.2",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 12"
+      },
+      {
+        "kaynak_id": "lgs-2025-sozel-A",
+        "soru_no": 8,
+        "gorsel": "soru/lgs-2025-sozel-A/8.png",
+        "cevap": "C",
+        "kazanim": "8.4.3",
+        "yil": 2025,
+        "kaynak": "MEB · LGS 2025 · A · Soru 8"
+      },
+      {
+        "kaynak_id": "teog-2016-05-mazeret",
+        "soru_no": 7,
+        "gorsel": "soru/teog-2016-05-mazeret/7.png",
+        "cevap": "A",
+        "kazanim": "8.4.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · Mayıs 2016 · Soru 7"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 8,
+        "gorsel": "soru/teog-2017-04/8.png",
+        "cevap": "A",
+        "kazanim": "8.4.4",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 8"
+      },
+      {
+        "kaynak_id": "teog-2014-04",
+        "soru_no": 8,
+        "gorsel": "soru/teog-2014-04/8.png",
+        "cevap": "B",
+        "kazanim": "8.4.5",
+        "yil": 2014,
+        "kaynak": "MEB · TEOG · 28–29 Nisan 2014 · Soru 8"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 6,
+        "gorsel": "soru/teog-2017-05-mazeret/6.png",
+        "cevap": "D",
+        "kazanim": "8.4.6",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 6"
+      },
+      {
+        "kaynak_id": "lgs-2026-sozel-A",
+        "soru_no": 10,
+        "gorsel": "soru/lgs-2026-sozel-A/10.png",
+        "cevap": "B",
+        "kazanim": "8.4.7",
+        "yil": 2026,
+        "kaynak": "MEB · LGS 2026 · A · Soru 10"
+      },
+      {
+        "kaynak_id": "teog-2016-05-mazeret",
+        "soru_no": 8,
+        "gorsel": "soru/teog-2016-05-mazeret/8.png",
+        "cevap": "C",
+        "kazanim": "8.4.7",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · Mayıs 2016 · Soru 8"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 16,
+        "gorsel": "soru/teog-2017-04/16.png",
+        "cevap": "C",
+        "kazanim": "8.4.7",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 16"
+      },
+      {
+        "kaynak_id": "teog-2016-04",
+        "soru_no": 1,
+        "gorsel": "soru/teog-2016-04/1.png",
+        "cevap": "B",
+        "kazanim": "8.4.8",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 27–28 Nisan 2016 · Soru 1"
+      }
+    ]
+  },
+  {
+    "unite": 4,
+    "tur": "cikmis",
+    "deneme_no": 2,
+    "baslik": "Hz. Muhammed’in Örnekliği · Çıkmış Sorular · 2. Deneme",
+    "pdf": "pdf/cikmis-u4-2.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "teog-2016-04",
+        "soru_no": 18,
+        "gorsel": "soru/teog-2016-04/18.png",
+        "cevap": "D",
+        "kazanim": "8.4.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 27–28 Nisan 2016 · Soru 18"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 2,
+        "gorsel": "soru/teog-2017-05-mazeret/2.png",
+        "cevap": "A",
+        "kazanim": "8.4.2",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 2"
+      },
+      {
+        "kaynak_id": "lgs-2019-sozel-A",
+        "soru_no": 5,
+        "gorsel": "soru/lgs-2019-sozel-A/5.png",
+        "cevap": "B",
+        "kazanim": "8.4.3",
+        "yil": 2019,
+        "kaynak": "MEB · LGS 2019 · A · Soru 5"
+      },
+      {
+        "kaynak_id": "teog-2016-05-mazeret",
+        "soru_no": 5,
+        "gorsel": "soru/teog-2016-05-mazeret/5.png",
+        "cevap": "B",
+        "kazanim": "8.4.4",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · Mayıs 2016 · Soru 5"
+      },
+      {
+        "kaynak_id": "lgs-2019-sozel-A",
+        "soru_no": 9,
+        "gorsel": "soru/lgs-2019-sozel-A/9.png",
+        "cevap": "A",
+        "kazanim": "8.4.5",
+        "yil": 2019,
+        "kaynak": "MEB · LGS 2019 · A · Soru 9"
+      },
+      {
+        "kaynak_id": "teog-2016-05-mazeret",
+        "soru_no": 17,
+        "gorsel": "soru/teog-2016-05-mazeret/17.png",
+        "cevap": "D",
+        "kazanim": "8.4.5",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · Mayıs 2016 · Soru 17"
+      },
+      {
+        "kaynak_id": "teog-2014-04",
+        "soru_no": 13,
+        "gorsel": "soru/teog-2014-04/13.png",
+        "cevap": "D",
+        "kazanim": "8.4.6",
+        "yil": 2014,
+        "kaynak": "MEB · TEOG · 28–29 Nisan 2014 · Soru 13"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 4,
+        "gorsel": "soru/teog-2017-04/4.png",
+        "cevap": "B",
+        "kazanim": "8.4.6",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 4"
+      },
+      {
+        "kaynak_id": "lgs-2025-sozel-A",
+        "soru_no": 10,
+        "gorsel": "soru/lgs-2025-sozel-A/10.png",
+        "cevap": "A",
+        "kazanim": "8.4.7",
+        "yil": 2025,
+        "kaynak": "MEB · LGS 2025 · A · Soru 10"
+      },
+      {
+        "kaynak_id": "teog-2016-04",
+        "soru_no": 14,
+        "gorsel": "soru/teog-2016-04/14.png",
+        "cevap": "A",
+        "kazanim": "8.4.7",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 27–28 Nisan 2016 · Soru 14"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 14,
+        "gorsel": "soru/teog-2017-05-mazeret/14.png",
+        "cevap": "D",
+        "kazanim": "8.4.7",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 14"
+      },
+      {
+        "kaynak_id": "lgs-2022-sozel-A",
+        "soru_no": 1,
+        "gorsel": "soru/lgs-2022-sozel-A/1.png",
+        "cevap": "A",
+        "kazanim": "8.4.8",
+        "yil": 2022,
+        "kaynak": "MEB · LGS 2022 · A · Soru 1"
+      }
+    ]
+  },
+  {
+    "unite": 4,
+    "tur": "cikmis",
+    "deneme_no": 3,
+    "baslik": "Hz. Muhammed’in Örnekliği · Çıkmış Sorular · 3. Deneme",
+    "pdf": "pdf/cikmis-u4-3.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "lgs-2019-sozel-A",
+        "soru_no": 4,
+        "gorsel": "soru/lgs-2019-sozel-A/4.png",
+        "cevap": "C",
+        "kazanim": "8.4.1",
+        "yil": 2019,
+        "kaynak": "MEB · LGS 2019 · A · Soru 4"
+      },
+      {
+        "kaynak_id": "teog-2016-05-mazeret",
+        "soru_no": 16,
+        "gorsel": "soru/teog-2016-05-mazeret/16.png",
+        "cevap": "B",
+        "kazanim": "8.4.2",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · Mayıs 2016 · Soru 16"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 11,
+        "gorsel": "soru/teog-2017-04/11.png",
+        "cevap": "A",
+        "kazanim": "8.4.2",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 11"
+      },
+      {
+        "kaynak_id": "teog-2014-04",
+        "soru_no": 9,
+        "gorsel": "soru/teog-2014-04/9.png",
+        "cevap": "A",
+        "kazanim": "8.4.3",
+        "yil": 2014,
+        "kaynak": "MEB · TEOG · 28–29 Nisan 2014 · Soru 9"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 7,
+        "gorsel": "soru/teog-2017-05-mazeret/7.png",
+        "cevap": "C",
+        "kazanim": "8.4.3",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 7"
+      },
+      {
+        "kaynak_id": "lgs-2024-sozel-A",
+        "soru_no": 8,
+        "gorsel": "soru/lgs-2024-sozel-A/8.png",
+        "cevap": "D",
+        "kazanim": "8.4.4",
+        "yil": 2024,
+        "kaynak": "MEB · LGS 2024 · A · Soru 8"
+      },
+      {
+        "kaynak_id": "teog-2016-04",
+        "soru_no": 12,
+        "gorsel": "soru/teog-2016-04/12.png",
+        "cevap": "A",
+        "kazanim": "8.4.5",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 27–28 Nisan 2016 · Soru 12"
+      },
+      {
+        "kaynak_id": "teog-2016-04",
+        "soru_no": 10,
+        "gorsel": "soru/teog-2016-04/10.png",
+        "cevap": "B",
+        "kazanim": "8.4.5",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 27–28 Nisan 2016 · Soru 10"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 16,
+        "gorsel": "soru/teog-2017-05-mazeret/16.png",
+        "cevap": "A",
+        "kazanim": "8.4.6",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 16"
+      },
+      {
+        "kaynak_id": "lgs-2025-sozel-A",
+        "soru_no": 6,
+        "gorsel": "soru/lgs-2025-sozel-A/6.png",
+        "cevap": "D",
+        "kazanim": "8.4.7",
+        "yil": 2025,
+        "kaynak": "MEB · LGS 2025 · A · Soru 6"
+      },
+      {
+        "kaynak_id": "teog-2016-05-mazeret",
+        "soru_no": 2,
+        "gorsel": "soru/teog-2016-05-mazeret/2.png",
+        "cevap": "D",
+        "kazanim": "8.4.7",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · Mayıs 2016 · Soru 2"
+      },
+      {
+        "kaynak_id": "teog-2014-04",
+        "soru_no": 4,
+        "gorsel": "soru/teog-2014-04/4.png",
+        "cevap": "B",
+        "kazanim": "8.4.8",
+        "yil": 2014,
+        "kaynak": "MEB · TEOG · 28–29 Nisan 2014 · Soru 4"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 12,
+        "gorsel": "soru/teog-2017-05-mazeret/12.png",
+        "cevap": "B",
+        "kazanim": "8.4.8",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 12"
+      }
+    ]
+  },
+  {
+    "unite": 4,
+    "tur": "kazanim",
+    "deneme_no": 1,
+    "baslik": "Hz. Muhammed’in Örnekliği · MEB Kazanım Kavrama Testleri · 1. Deneme",
+    "pdf": "pdf/kazanim-u4-1.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 4,
+        "gorsel": "soru/kazanim-dkab8-u4/4.png",
+        "cevap": "C",
+        "kazanim": "8.4.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 4"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 8,
+        "gorsel": "soru/kazanim-dkab8-u4/8.png",
+        "cevap": "C",
+        "kazanim": "8.4.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 8"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 12,
+        "gorsel": "soru/kazanim-dkab8-u4/12.png",
+        "cevap": "B",
+        "kazanim": "8.4.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 12"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 1,
+        "gorsel": "soru/kazanim-dkab8-u4/1.png",
+        "cevap": "C",
+        "kazanim": "8.4.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 1"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 11,
+        "gorsel": "soru/kazanim-dkab8-u4/11.png",
+        "cevap": "D",
+        "kazanim": "8.4.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 11"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 17,
+        "gorsel": "soru/kazanim-dkab8-u4/17.png",
+        "cevap": "D",
+        "kazanim": "8.4.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 17"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 9,
+        "gorsel": "soru/kazanim-dkab8-u4/9.png",
+        "cevap": "D",
+        "kazanim": "8.4.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 9"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 13,
+        "gorsel": "soru/kazanim-dkab8-u4/13.png",
+        "cevap": "B",
+        "kazanim": "8.4.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 13"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 16,
+        "gorsel": "soru/kazanim-dkab8-u4/16.png",
+        "cevap": "C",
+        "kazanim": "8.4.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 16"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 7,
+        "gorsel": "soru/kazanim-dkab8-u4/7.png",
+        "cevap": "C",
+        "kazanim": "8.4.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 7"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 2,
+        "gorsel": "soru/kazanim-dkab8-u4/2.png",
+        "cevap": "A",
+        "kazanim": "8.4.5",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 2"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 14,
+        "gorsel": "soru/kazanim-dkab8-u4/14.png",
+        "cevap": "D",
+        "kazanim": "8.4.6",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 14"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 6,
+        "gorsel": "soru/kazanim-dkab8-u4/6.png",
+        "cevap": "D",
+        "kazanim": "8.4.6",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 6"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 10,
+        "gorsel": "soru/kazanim-dkab8-u4/10.png",
+        "cevap": "A",
+        "kazanim": "8.4.7",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 10"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 5,
+        "gorsel": "soru/kazanim-dkab8-u4/5.png",
+        "cevap": "A",
+        "kazanim": "8.4.7",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 5"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 15,
+        "gorsel": "soru/kazanim-dkab8-u4/15.png",
+        "cevap": "B",
+        "kazanim": "8.4.7",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 15"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u4",
+        "soru_no": 3,
+        "gorsel": "soru/kazanim-dkab8-u4/3.png",
+        "cevap": "A",
+        "kazanim": "8.4.8",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 4 · Soru 3"
+      }
+    ]
+  },
+  {
+    "unite": 4,
+    "tur": "ornek",
+    "deneme_no": 1,
+    "baslik": "Hz. Muhammed’in Örnekliği · MEB Örnek Sorular · 1. Deneme",
+    "pdf": "pdf/ornek-u4-1.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "ornek-2025-02-sozel",
+        "soru_no": 2,
+        "gorsel": "soru/ornek-2025-02-sozel/2.png",
+        "cevap": "B",
+        "kazanim": "8.4.1",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Şubat 2025 · Soru 2"
+      },
+      {
+        "kaynak_id": "ornek-2024-11-sozel",
+        "soru_no": 4,
+        "gorsel": "soru/ornek-2024-11-sozel/4.png",
+        "cevap": "C",
+        "kazanim": "8.4.2",
+        "yil": 2024,
+        "kaynak": "MEB · Örnek sorular · Kasım 2024 · Soru 4"
+      },
+      {
+        "kaynak_id": "ornek-2025-04-sozel",
+        "soru_no": 3,
+        "gorsel": "soru/ornek-2025-04-sozel/3.png",
+        "cevap": "B",
+        "kazanim": "8.4.6",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Nisan 2025 · Soru 3"
+      }
+    ]
+  },
+  {
+    "unite": 5,
+    "tur": "cikmis",
+    "deneme_no": 1,
+    "baslik": "Kur’an-ı Kerim ve Özellikleri · Çıkmış Sorular · 1. Deneme",
+    "pdf": "pdf/cikmis-u5-1.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "lgs-2019-sozel-A",
+        "soru_no": 7,
+        "gorsel": "soru/lgs-2019-sozel-A/7.png",
+        "cevap": "D",
+        "kazanim": "8.5.1",
+        "yil": 2019,
+        "kaynak": "MEB · LGS 2019 · A · Soru 7"
+      },
+      {
+        "kaynak_id": "lgs-2022-sozel-A",
+        "soru_no": 5,
+        "gorsel": "soru/lgs-2022-sozel-A/5.png",
+        "cevap": "D",
+        "kazanim": "8.5.1",
+        "yil": 2022,
+        "kaynak": "MEB · LGS 2022 · A · Soru 5"
+      },
+      {
+        "kaynak_id": "lgs-2026-sozel-A",
+        "soru_no": 1,
+        "gorsel": "soru/lgs-2026-sozel-A/1.png",
+        "cevap": "D",
+        "kazanim": "8.5.1",
+        "yil": 2026,
+        "kaynak": "MEB · LGS 2026 · A · Soru 1"
+      },
+      {
+        "kaynak_id": "lgs-2026-sozel-A",
+        "soru_no": 8,
+        "gorsel": "soru/lgs-2026-sozel-A/8.png",
+        "cevap": "C",
+        "kazanim": "8.5.1",
+        "yil": 2026,
+        "kaynak": "MEB · LGS 2026 · A · Soru 8"
+      },
+      {
+        "kaynak_id": "lgs-2024-sozel-A",
+        "soru_no": 10,
+        "gorsel": "soru/lgs-2024-sozel-A/10.png",
+        "cevap": "A",
+        "kazanim": "8.5.3",
+        "yil": 2024,
+        "kaynak": "MEB · LGS 2024 · A · Soru 10"
+      },
+      {
+        "kaynak_id": "teog-2014-04",
+        "soru_no": 16,
+        "gorsel": "soru/teog-2014-04/16.png",
+        "cevap": "D",
+        "kazanim": "8.5.3",
+        "yil": 2014,
+        "kaynak": "MEB · TEOG · 28–29 Nisan 2014 · Soru 16"
+      },
+      {
+        "kaynak_id": "teog-2016-04",
+        "soru_no": 2,
+        "gorsel": "soru/teog-2016-04/2.png",
+        "cevap": "A",
+        "kazanim": "8.5.3",
+        "yil": 2016,
+        "kaynak": "MEB · TEOG · 27–28 Nisan 2016 · Soru 2"
+      },
+      {
+        "kaynak_id": "teog-2017-04",
+        "soru_no": 9,
+        "gorsel": "soru/teog-2017-04/9.png",
+        "cevap": "B",
+        "kazanim": "8.5.3",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 26–27 Nisan 2017 · Soru 9"
+      },
+      {
+        "kaynak_id": "teog-2017-05-mazeret",
+        "soru_no": 8,
+        "gorsel": "soru/teog-2017-05-mazeret/8.png",
+        "cevap": "B",
+        "kazanim": "8.5.3",
+        "yil": 2017,
+        "kaynak": "MEB · TEOG · 20–21 Mayıs 2017 · Soru 8"
+      },
+      {
+        "kaynak_id": "lgs-2019-sozel-A",
+        "soru_no": 2,
+        "gorsel": "soru/lgs-2019-sozel-A/2.png",
+        "cevap": "B",
+        "kazanim": "8.5.4",
+        "yil": 2019,
+        "kaynak": "MEB · LGS 2019 · A · Soru 2"
+      }
+    ]
+  },
+  {
+    "unite": 5,
+    "tur": "kazanim",
+    "deneme_no": 1,
+    "baslik": "Kur’an-ı Kerim ve Özellikleri · MEB Kazanım Kavrama Testleri · 1. Deneme",
+    "pdf": "pdf/kazanim-u5-1.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "kazanim-dkab8-u5",
+        "soru_no": 2,
+        "gorsel": "soru/kazanim-dkab8-u5/2.png",
+        "cevap": "B",
+        "kazanim": "8.5.1",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 5 · Soru 2"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u5",
+        "soru_no": 4,
+        "gorsel": "soru/kazanim-dkab8-u5/4.png",
+        "cevap": "B",
+        "kazanim": "8.5.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 5 · Soru 4"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u5",
+        "soru_no": 5,
+        "gorsel": "soru/kazanim-dkab8-u5/5.png",
+        "cevap": "A",
+        "kazanim": "8.5.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 5 · Soru 5"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u5",
+        "soru_no": 3,
+        "gorsel": "soru/kazanim-dkab8-u5/3.png",
+        "cevap": "D",
+        "kazanim": "8.5.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 5 · Soru 3"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u5",
+        "soru_no": 6,
+        "gorsel": "soru/kazanim-dkab8-u5/6.png",
+        "cevap": "A",
+        "kazanim": "8.5.2",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 5 · Soru 6"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u5",
+        "soru_no": 8,
+        "gorsel": "soru/kazanim-dkab8-u5/8.png",
+        "cevap": "D",
+        "kazanim": "8.5.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 5 · Soru 8"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u5",
+        "soru_no": 1,
+        "gorsel": "soru/kazanim-dkab8-u5/1.png",
+        "cevap": "B",
+        "kazanim": "8.5.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 5 · Soru 1"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u5",
+        "soru_no": 7,
+        "gorsel": "soru/kazanim-dkab8-u5/7.png",
+        "cevap": "C",
+        "kazanim": "8.5.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 5 · Soru 7"
+      },
+      {
+        "kaynak_id": "kazanim-dkab8-u5",
+        "soru_no": 9,
+        "gorsel": "soru/kazanim-dkab8-u5/9.png",
+        "cevap": "B",
+        "kazanim": "8.5.3",
+        "yil": 2022,
+        "kaynak": "MEB · Kazanım testi 2022 · Ünite 5 · Soru 9"
+      }
+    ]
+  },
+  {
+    "unite": 5,
+    "tur": "ornek",
+    "deneme_no": 1,
+    "baslik": "Kur’an-ı Kerim ve Özellikleri · MEB Örnek Sorular · 1. Deneme",
+    "pdf": "pdf/ornek-u5-1.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "ornek-2025-04-sozel",
+        "soru_no": 5,
+        "gorsel": "soru/ornek-2025-04-sozel/5.png",
+        "cevap": "D",
+        "kazanim": "8.5.1",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Nisan 2025 · Soru 5"
+      },
+      {
+        "kaynak_id": "ornek-2024-11-sozel",
+        "soru_no": 5,
+        "gorsel": "soru/ornek-2024-11-sozel/5.png",
+        "cevap": "B",
+        "kazanim": "8.5.2",
+        "yil": 2024,
+        "kaynak": "MEB · Örnek sorular · Kasım 2024 · Soru 5"
+      },
+      {
+        "kaynak_id": "ornek-2025-02-sozel",
+        "soru_no": 1,
+        "gorsel": "soru/ornek-2025-02-sozel/1.png",
+        "cevap": "A",
+        "kazanim": "8.5.2",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Şubat 2025 · Soru 1"
+      }
+    ]
+  },
+  {
+    "unite": 0,
+    "tur": "ornek",
+    "deneme_no": 1,
+    "baslik": "MEB Örnek Sorular – Karma Deneme",
+    "pdf": "pdf/ornek-karma.pdf",
+    "sorular": [
+      {
+        "kaynak_id": "ornek-2025-02-sozel",
+        "soru_no": 5,
+        "gorsel": "soru/ornek-2025-02-sozel/5.png",
+        "cevap": "C",
+        "kazanim": "8.1.1",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Şubat 2025 · Soru 5"
+      },
+      {
+        "kaynak_id": "ornek-2025-04-sozel",
+        "soru_no": 2,
+        "gorsel": "soru/ornek-2025-04-sozel/2.png",
+        "cevap": "C",
+        "kazanim": "8.1.2",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Nisan 2025 · Soru 2"
+      },
+      {
+        "kaynak_id": "ornek-2024-11-sozel",
+        "soru_no": 1,
+        "gorsel": "soru/ornek-2024-11-sozel/1.png",
+        "cevap": "A",
+        "kazanim": "8.1.6",
+        "yil": 2024,
+        "kaynak": "MEB · Örnek sorular · Kasım 2024 · Soru 1"
+      },
+      {
+        "kaynak_id": "ornek-2024-11-sozel",
+        "soru_no": 2,
+        "gorsel": "soru/ornek-2024-11-sozel/2.png",
+        "cevap": "C",
+        "kazanim": "8.2.2",
+        "yil": 2024,
+        "kaynak": "MEB · Örnek sorular · Kasım 2024 · Soru 2"
+      },
+      {
+        "kaynak_id": "ornek-2025-02-sozel",
+        "soru_no": 4,
+        "gorsel": "soru/ornek-2025-02-sozel/4.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Şubat 2025 · Soru 4"
+      },
+      {
+        "kaynak_id": "ornek-2025-04-sozel",
+        "soru_no": 1,
+        "gorsel": "soru/ornek-2025-04-sozel/1.png",
+        "cevap": "A",
+        "kazanim": "8.2.2",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Nisan 2025 · Soru 1"
+      },
+      {
+        "kaynak_id": "ornek-2024-11-sozel",
+        "soru_no": 3,
+        "gorsel": "soru/ornek-2024-11-sozel/3.png",
+        "cevap": "D",
+        "kazanim": "8.3.1",
+        "yil": 2024,
+        "kaynak": "MEB · Örnek sorular · Kasım 2024 · Soru 3"
+      },
+      {
+        "kaynak_id": "ornek-2025-04-sozel",
+        "soru_no": 4,
+        "gorsel": "soru/ornek-2025-04-sozel/4.png",
+        "cevap": "C",
+        "kazanim": "8.3.1",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Nisan 2025 · Soru 4"
+      },
+      {
+        "kaynak_id": "ornek-2025-02-sozel",
+        "soru_no": 3,
+        "gorsel": "soru/ornek-2025-02-sozel/3.png",
+        "cevap": "D",
+        "kazanim": "8.3.1",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Şubat 2025 · Soru 3"
+      },
+      {
+        "kaynak_id": "ornek-2025-02-sozel",
+        "soru_no": 2,
+        "gorsel": "soru/ornek-2025-02-sozel/2.png",
+        "cevap": "B",
+        "kazanim": "8.4.1",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Şubat 2025 · Soru 2"
+      },
+      {
+        "kaynak_id": "ornek-2024-11-sozel",
+        "soru_no": 4,
+        "gorsel": "soru/ornek-2024-11-sozel/4.png",
+        "cevap": "C",
+        "kazanim": "8.4.2",
+        "yil": 2024,
+        "kaynak": "MEB · Örnek sorular · Kasım 2024 · Soru 4"
+      },
+      {
+        "kaynak_id": "ornek-2025-04-sozel",
+        "soru_no": 3,
+        "gorsel": "soru/ornek-2025-04-sozel/3.png",
+        "cevap": "B",
+        "kazanim": "8.4.6",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Nisan 2025 · Soru 3"
+      },
+      {
+        "kaynak_id": "ornek-2025-04-sozel",
+        "soru_no": 5,
+        "gorsel": "soru/ornek-2025-04-sozel/5.png",
+        "cevap": "D",
+        "kazanim": "8.5.1",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Nisan 2025 · Soru 5"
+      },
+      {
+        "kaynak_id": "ornek-2024-11-sozel",
+        "soru_no": 5,
+        "gorsel": "soru/ornek-2024-11-sozel/5.png",
+        "cevap": "B",
+        "kazanim": "8.5.2",
+        "yil": 2024,
+        "kaynak": "MEB · Örnek sorular · Kasım 2024 · Soru 5"
+      },
+      {
+        "kaynak_id": "ornek-2025-02-sozel",
+        "soru_no": 1,
+        "gorsel": "soru/ornek-2025-02-sozel/1.png",
+        "cevap": "A",
+        "kazanim": "8.5.2",
+        "yil": 2025,
+        "kaynak": "MEB · Örnek sorular · Şubat 2025 · Soru 1"
+      }
+    ]
+  }
+]
