@@ -1,0 +1,512 @@
+[
+ {
+  "id": "TDB1-U1-01",
+  "level": "Kolay",
+  "topic": "TDB1.1.1",
+  "alt_baslik": "Kur’an ve sünnetin hayatımdaki yeri",
+  "outcome": "Kur’an ve sünnetin hayatındaki yerini özetler.",
+  "sayfa": "16",
+  "question": "Kur’an-ı Kerim hangi özelliğiyle tanımlanır?",
+  "options": [
+   "Okunması ibadet olan son ilahi kitaptır.",
+   "Sahabenin anılarını bir araya getirir.",
+   "Bir âlimin ibadet yorumlarını içerir.",
+   "İnsanların ortaklaşa hazırladığı öğütlerdir."
+  ],
+  "answer": 0,
+  "explanation": "Kitap vahiy yoluyla Hz. Muhammed’e indirilmiştir."
+ },
+ {
+  "id": "TDB1-U1-02",
+  "level": "Kolay",
+  "topic": "TDB1.1.2",
+  "alt_baslik": "Niçin inanıyorum?",
+  "outcome": "Niçin inandığımızla ilgili Kur’an-ı Kerim meallerine başvurur.",
+  "sayfa": "22",
+  "question": "İnsanın yaratılıştan gelen inanma eğiliminin adı nedir?",
+  "options": [
+   "Tevekkül",
+   "Fıtrat",
+   "Şehadet",
+   "İbadet"
+  ],
+  "answer": 1,
+  "explanation": "Fıtrat yaratılışla ilgilidir."
+ },
+ {
+  "id": "TDB1-U1-03",
+  "level": "Kolay",
+  "topic": "TDB1.1.3",
+  "alt_baslik": "Mümin kimliğim",
+  "outcome": "Mümin kimliği hakkında müşahede eder.",
+  "sayfa": "29",
+  "question": "Kelimeişehadette hangi iki husus ifade edilir?",
+  "options": [
+   "Namazın vakti ve rekâtları",
+   "Haccın zamanı ve yeri",
+   "Allah’ın birliği ve Hz. Muhammed’in elçiliği",
+   "Orucun başlama ve bitiş vakti"
+  ],
+  "answer": 2,
+  "explanation": "Şehadet müminin inancını sözle ifade etmesidir."
+ },
+ {
+  "id": "TDB1-U1-04",
+  "level": "Kolay",
+  "topic": "TDB1.1.4",
+  "alt_baslik": "Hâdi, Selam, Vekîl",
+  "outcome": "Allah’ın güzel isimlerini (Hâdi, Selam, Vekîl) ayırt eder.",
+  "sayfa": "33",
+  "question": "Doğru yolu gösteren anlamındaki isim hangisidir?",
+  "options": [
+   "Selam",
+   "Vekîl",
+   "Mümin",
+   "Hâdi"
+  ],
+  "answer": 3,
+  "explanation": "Hâdi hidayetle ilişkilidir."
+ },
+ {
+  "id": "TDB1-U1-05",
+  "level": "Kolay",
+  "topic": "TDB1.1.1",
+  "alt_baslik": "Kur’an ve sünnetin hayatımdaki yeri",
+  "outcome": "Kur’an ve sünnetin hayatındaki yerini özetler.",
+  "sayfa": "17",
+  "question": "Peygamberimizin söz, davranış ve onaylarına topluca ne denir?",
+  "options": [
+   "Sünnet",
+   "Mushaf",
+   "Meal",
+   "Ayet"
+  ],
+  "answer": 0,
+  "explanation": "Sünnet onun yaşayışını ve örnekliğini kapsar."
+ },
+ {
+  "id": "TDB1-U1-06",
+  "level": "Kolay",
+  "topic": "TDB1.1.2",
+  "alt_baslik": "Niçin inanıyorum?",
+  "outcome": "Niçin inandığımızla ilgili Kur’an-ı Kerim meallerine başvurur.",
+  "sayfa": "23",
+  "question": "Altı inanç esasını birlikte hatırlatan dua hangisidir?",
+  "options": [
+   "Selamlaşma duası",
+   "Amentü",
+   "Yemek duası",
+   "Yolculuk duası"
+  ],
+  "answer": 1,
+  "explanation": "Amentü iman edilen esasları dile getirir."
+ },
+ {
+  "id": "TDB1-U1-07",
+  "level": "Kolay",
+  "topic": "TDB1.1.3",
+  "alt_baslik": "Mümin kimliğim",
+  "outcome": "Mümin kimliği hakkında müşahede eder.",
+  "sayfa": "29",
+  "question": "Hangi ibadet günün belirli vakitlerinde yerine getirilir?",
+  "options": [
+   "Ramazan orucu",
+   "Zekât",
+   "Beş vakit namaz",
+   "Hac"
+  ],
+  "answer": 2,
+  "explanation": "Namaz gün içinde belirlenmiş vakitlerde kılınır."
+ },
+ {
+  "id": "TDB1-U1-08",
+  "level": "Kolay",
+  "topic": "TDB1.1.4",
+  "alt_baslik": "Hâdi, Selam, Vekîl",
+  "outcome": "Allah’ın güzel isimlerini (Hâdi, Selam, Vekîl) ayırt eder.",
+  "sayfa": "34",
+  "question": "Esenlik ve güven veren anlamıyla hangi isim öne çıkar?",
+  "options": [
+   "Vekîl",
+   "Hâdi",
+   "Kadir",
+   "Selam"
+  ],
+  "answer": 3,
+  "explanation": "Selam ismi barış ve esenlikle ilişkilidir."
+ },
+ {
+  "id": "TDB1-U1-09",
+  "level": "Kolay",
+  "topic": "TDB1.1.1",
+  "alt_baslik": "Kur’an ve sünnetin hayatımdaki yeri",
+  "outcome": "Kur’an ve sünnetin hayatındaki yerini özetler.",
+  "sayfa": "18",
+  "question": "Peygamberimiz orta namazı hangi namaz olarak açıklamıştır?",
+  "options": [
+   "Sabah",
+   "Öğle",
+   "İkindi",
+   "Akşam"
+  ],
+  "answer": 2,
+  "explanation": "Kitap bu örneği sünnetin açıklayıcı işlevi için verir."
+ },
+ {
+  "id": "TDB1-U1-10",
+  "level": "Kolay",
+  "topic": "TDB1.1.2",
+  "alt_baslik": "Niçin inanıyorum?",
+  "outcome": "Niçin inandığımızla ilgili Kur’an-ı Kerim meallerine başvurur.",
+  "sayfa": "22",
+  "question": "Rad 28’de kalbin huzur bulması neyle ilişkilendirilir?",
+  "options": [
+   "Toprağı işlemekle",
+   "Yolculuğa çıkmakla",
+   "Mal biriktirmekle",
+   "Allah’ı anmakla"
+  ],
+  "answer": 3,
+  "explanation": "Ayetin mealinde Allah’ı anmak ile huzur arasında bağ kurulur."
+ },
+ {
+  "id": "TDB1-U1-11",
+  "level": "Orta",
+  "topic": "TDB1.1.3",
+  "alt_baslik": "Mümin kimliğim",
+  "outcome": "Mümin kimliği hakkında müşahede eder.",
+  "sayfa": "31",
+  "question": "Oruçlu bir öğrenci kırıcı bir söze sakin karşılık veriyor. Hangi özellik gözlenir?",
+  "options": [
+   "Öz denetim",
+   "Malını paylaşma",
+   "Yol gösterme",
+   "Emanet teslimi"
+  ],
+  "answer": 0,
+  "explanation": "Kişi öfkesini yöneterek sabırlı davranmıştır."
+ },
+ {
+  "id": "TDB1-U1-12",
+  "level": "Orta",
+  "topic": "TDB1.1.4",
+  "alt_baslik": "Hâdi, Selam, Vekîl",
+  "outcome": "Allah’ın güzel isimlerini (Hâdi, Selam, Vekîl) ayırt eder.",
+  "sayfa": "36",
+  "question": "Sınava hazırlanıp sonucu Allah’a bırakan öğrenci hangi ismi hatırlar?",
+  "options": [
+   "Selam",
+   "Vekîl",
+   "Hâdi",
+   "Kerim"
+  ],
+  "answer": 1,
+  "explanation": "Vekîl ismi çabadan sonra Allah’a güvenmeyle ilişkilidir."
+ },
+ {
+  "id": "TDB1-U1-13",
+  "level": "Orta",
+  "topic": "TDB1.1.1",
+  "alt_baslik": "Kur’an ve sünnetin hayatımdaki yeri",
+  "outcome": "Kur’an ve sünnetin hayatındaki yerini özetler.",
+  "sayfa": "18",
+  "question": "Namazın emredilmesi ve kılınışının gösterilmesi hangi ilişkiye örnektir?",
+  "options": [
+   "Sünnetin Kur’an’dan önce indirilmesine",
+   "İbadetlerin yalnız örfle belirlenmesine",
+   "Kur’an’ın hükmünü sünnetin açıklamasına",
+   "Kur’an’da ibadetin yer almamasına"
+  ],
+  "answer": 2,
+  "explanation": "Emir Kur’an’da bildirilir, uygulama Peygamberimizden öğrenilir."
+ },
+ {
+  "id": "TDB1-U1-14",
+  "level": "Orta",
+  "topic": "TDB1.1.2",
+  "alt_baslik": "Niçin inanıyorum?",
+  "outcome": "Niçin inandığımızla ilgili Kur’an-ı Kerim meallerine başvurur.",
+  "sayfa": "26",
+  "question": "Bir öğrenci baharda canlanan toprağı gözlemliyor. Hangi meal ona bu gözlem için doğrudan dayanak sağlar?",
+  "options": [
+   "Rad 28",
+   "Nisa 86",
+   "Fatiha 6",
+   "Rum 50"
+  ],
+  "answer": 3,
+  "explanation": "Rum 50 ölü toprağın canlanmasını düşünmeye çağırır."
+ },
+ {
+  "id": "TDB1-U1-15",
+  "level": "Orta",
+  "topic": "TDB1.1.3",
+  "alt_baslik": "Mümin kimliğim",
+  "outcome": "Mümin kimliği hakkında müşahede eder.",
+  "sayfa": "30–32",
+  "question": "Bir gözlem defterine yazılabilecek en somut kayıt hangisidir?",
+  "options": [
+   "Ödünç aldığı kitabı söz verdiği gün geri getirdi.",
+   "Her zaman çok iyi biridir.",
+   "Bence herkes onu çok sever.",
+   "İçinden geçen her şeyi biliyorum."
+  ],
+  "answer": 0,
+  "explanation": "İlk ifadede görülen bir davranış ve zamanı belirtilir."
+ },
+ {
+  "id": "TDB1-U1-16",
+  "level": "Orta",
+  "topic": "TDB1.1.4",
+  "alt_baslik": "Hâdi, Selam, Vekîl",
+  "outcome": "Allah’ın güzel isimlerini (Hâdi, Selam, Vekîl) ayırt eder.",
+  "sayfa": "35",
+  "question": "Bir öğrenci selam veren komşusuna daha güzel bir selamla karşılık veriyor. Hangi ayetin öğüdünü uygular?",
+  "options": [
+   "Rum 50",
+   "Nisa 86",
+   "Rad 28",
+   "Bakara 285"
+  ],
+  "answer": 1,
+  "explanation": "Nisa 86 verilen selama denk veya daha güzel karşılık verilmesini bildirir."
+ },
+ {
+  "id": "TDB1-U1-17",
+  "level": "Orta",
+  "topic": "TDB1.1.1",
+  "alt_baslik": "Kur’an ve sünnetin hayatımdaki yeri",
+  "outcome": "Kur’an ve sünnetin hayatındaki yerini özetler.",
+  "sayfa": "19",
+  "question": "Bir öğrenci sınıf oyununda kuralları herkese eşit uyguluyor. S. 19’daki hangi öğüdü somutlaştırır?",
+  "options": [
+   "Adaleti gözetmek",
+   "İbadetin vaktini izlemek",
+   "Yolculuğu planlamak",
+   "Bir kıssayı ezberlemek"
+  ],
+  "answer": 0,
+  "explanation": "Oyuncuların hakkını koruması adalet örneğidir."
+ },
+ {
+  "id": "TDB1-U1-18",
+  "level": "Orta",
+  "topic": "TDB1.1.2",
+  "alt_baslik": "Niçin inanıyorum?",
+  "outcome": "Niçin inandığımızla ilgili Kur’an-ı Kerim meallerine başvurur.",
+  "sayfa": "26",
+  "question": "Nahl 78’i okuyan bir öğrenci hangi gözlemi doğrudan bu ayetle ilişkilendirebilir?",
+  "options": [
+   "Bir kuşun yuva kurması",
+   "Sesleri işitip çevresini görebilmesi",
+   "Yağmurdan sonra toprağın yeşermesi",
+   "Bir topluluğun selamlaşması"
+  ],
+  "answer": 1,
+  "explanation": "Meal işitme ve görme nimetlerini şükürle ilişkilendirir."
+ },
+ {
+  "id": "TDB1-U1-19",
+  "level": "Orta",
+  "topic": "TDB1.1.3",
+  "alt_baslik": "Mümin kimliğim",
+  "outcome": "Mümin kimliği hakkında müşahede eder.",
+  "sayfa": "29–31",
+  "question": "Bir mahallede ihtiyaç sahiplerine zekât ulaştırılıyor. Bu örnekte hangi etki gözlenebilir?",
+  "options": [
+   "Namaz vakitlerinin belirlenmesi",
+   "Haccın süresinin değişmesi",
+   "Dayanışmanın güçlenmesi",
+   "İman esaslarının çoğalması"
+  ],
+  "answer": 2,
+  "explanation": "Paylaşılan mal başkasının ihtiyacını karşılar."
+ },
+ {
+  "id": "TDB1-U1-20",
+  "level": "Orta",
+  "topic": "TDB1.1.4",
+  "alt_baslik": "Hâdi, Selam, Vekîl",
+  "outcome": "Allah’ın güzel isimlerini (Hâdi, Selam, Vekîl) ayırt eder.",
+  "sayfa": "33–35",
+  "question": "Fatiha suresinin 6. ayetini okuyan bir kişi hangi isteğini dile getirir?",
+  "options": [
+   "Emeğinin ücretini almayı",
+   "Dilediği sonucun kesinleşmesini",
+   "Kendisine selam verilmesini",
+   "Doğru yola iletilmeyi"
+  ],
+  "answer": 3,
+  "explanation": "Bu dua hidayet istemeyi ifade eder."
+ },
+ {
+  "id": "TDB1-U1-21",
+  "level": "Zor",
+  "topic": "TDB1.1.1",
+  "alt_baslik": "Kur’an ve sünnetin hayatımdaki yeri",
+  "outcome": "Kur’an ve sünnetin hayatındaki yerini özetler.",
+  "sayfa": "17–18",
+  "question": "Bir öğrenci sünnet için yalnızca söylenen sözleri örnek alıyor. Açıklamasını hangi bilgi tamamlar?",
+  "options": [
+   "Davranışlar ve onaylar da rehberlik eder.",
+   "Her alışkanlık aynı değerde kaynaktır.",
+   "Sünnet yalnız namazla ilgilidir.",
+   "Yalnız yazılı belgeler sünnet sayılır."
+  ],
+  "answer": 0,
+  "explanation": "Sünnetin kapsamı söz, davranış ve onayları içerir."
+ },
+ {
+  "id": "TDB1-U1-22",
+  "level": "Zor",
+  "topic": "TDB1.1.2",
+  "alt_baslik": "Niçin inanıyorum?",
+  "outcome": "Niçin inandığımızla ilgili Kur’an-ı Kerim meallerine başvurur.",
+  "sayfa": "25–26",
+  "question": "Bir öğrenci iman ile iyi davranış arasındaki bağı araştırıyor. Hangi meal ve örnek birlikte uygundur?",
+  "options": [
+   "Rum 50 ve orta namazın açıklanması",
+   "Bakara 82 ve ihtiyaç sahibine yardım",
+   "Rad 28 ve namazın rekât sayısı",
+   "Nahl 68 ve selamın karşılığı"
+  ],
+  "answer": 1,
+  "explanation": "Bakara 82’de iman ve salih amel birlikte zikredilir."
+ },
+ {
+  "id": "TDB1-U1-23",
+  "level": "Zor",
+  "topic": "TDB1.1.3",
+  "alt_baslik": "Mümin kimliğim",
+  "outcome": "Mümin kimliği hakkında müşahede eder.",
+  "sayfa": "28–32",
+  "question": "Bir grupta şehadet, oruç ve zekât örnekleri inceleniyor. Üçünü doğru yorumlayan sonuç hangisidir?",
+  "options": [
+   "Hepsi yalnız maddi imkânla yerine getirilir.",
+   "Üçü de yalnız toplu yapılabilir.",
+   "İnancın ifadesi, sabır ve paylaşma müminin hayatında birleşir.",
+   "Üçü de sadece yılın aynı gününde yapılır."
+  ],
+  "answer": 2,
+  "explanation": "Örnekler mümin kimliğinin farklı yönlerini gösterir."
+ },
+ {
+  "id": "TDB1-U1-24",
+  "level": "Zor",
+  "topic": "TDB1.1.4",
+  "alt_baslik": "Hâdi, Selam, Vekîl",
+  "outcome": "Allah’ın güzel isimlerini (Hâdi, Selam, Vekîl) ayırt eder.",
+  "sayfa": "34–36",
+  "question": "Ece karar için rehberlik diliyor, işe başlamadan tedbir alıyor, sonunda Allah’a güveniyor. İlk ve son adımlar hangi sırayla ilişkilendirilir?",
+  "options": [
+   "Vekîl ve Hâdi",
+   "Selam ve Hâdi",
+   "Hâdi ve Selam",
+   "Hâdi ve Vekîl"
+  ],
+  "answer": 3,
+  "explanation": "İlk istek hidayetle, son tutum tevekkülle ilgilidir."
+ },
+ {
+  "id": "TDB1-U1-25",
+  "level": "Zor",
+  "topic": "TDB1.1.1",
+  "alt_baslik": "Kur’an ve sünnetin hayatımdaki yeri",
+  "outcome": "Kur’an ve sünnetin hayatındaki yerini özetler.",
+  "sayfa": "18",
+  "question": "Bir arkadaşın zekâtın Kur’an’da emredildiğini okuyunca hangi mallardan verileceğini soruyor. En uygun araştırma yolu hangisidir?",
+  "options": [
+   "Yalnız kelimenin harf sayısını incelemek",
+   "Her aile için yeni bir şart belirlemek",
+   "Peygamberimizin bu emri nasıl uyguladığını incelemek",
+   "Konuyu sadece kişisel tercihe bırakmak"
+  ],
+  "answer": 2,
+  "explanation": "Zekâtın uygulanmasına ilişkin ayrıntılar sünnetle açıklanır."
+ },
+ {
+  "id": "TDB1-U1-26",
+  "level": "Zor",
+  "topic": "TDB1.1.2",
+  "alt_baslik": "Niçin inanıyorum?",
+  "outcome": "Niçin inandığımızla ilgili Kur’an-ı Kerim meallerine başvurur.",
+  "sayfa": "22, 26",
+  "question": "İki grup Rum 21 ve Rum 50’yi inceliyor. Hangi gözlem sırası meallere uygundur?",
+  "options": [
+   "Toprağın canlanması ve komşuya selam",
+   "Kalpte huzur ve namaza hazırlık",
+   "Arının yuvası ve ailede merhamet",
+   "Ailede merhamet ve kurumuş toprağın canlanması"
+  ],
+  "answer": 3,
+  "explanation": "Rum 21 sevgi ve merhameti, Rum 50 toprağın canlanmasını düşündürür."
+ },
+ {
+  "id": "TDB1-U1-27",
+  "level": "Zor",
+  "topic": "TDB1.1.3",
+  "alt_baslik": "Mümin kimliğim",
+  "outcome": "Mümin kimliği hakkında müşahede eder.",
+  "sayfa": "30–32",
+  "question": "Emaneti iade eden iki öğrenciyi gözlemleyen biri hangi sonuca ulaşabilir?",
+  "options": [
+   "Gözlenen iki davranış güvenilirliğe örnektir.",
+   "İki öğrencinin bütün niyetleri aynıdır.",
+   "Bir davranış gelecekteki her seçimi belirler.",
+   "İki öğrenci her konuda aynı düşünür."
+  ],
+  "answer": 0,
+  "explanation": "Gözlem somut davranışa dayanır ve kişinin iç dünyası hakkında kesin hüküm vermez."
+ },
+ {
+  "id": "TDB1-U1-28",
+  "level": "Zor",
+  "topic": "TDB1.1.4",
+  "alt_baslik": "Hâdi, Selam, Vekîl",
+  "outcome": "Allah’ın güzel isimlerini (Hâdi, Selam, Vekîl) ayırt eder.",
+  "sayfa": "36",
+  "question": "Bir ekip malzemeleri hazırlamadan iyi sonuç bekliyor. Tevekküle uygun düzeltme hangisidir?",
+  "options": [
+   "Hazırlığı tamamen erteleyip beklemek",
+   "Görevleri paylaşıp hazırlığı bitirmek ve sonra Allah’a güvenmek",
+   "Başarıyı kesin görüp denetimi bırakmak",
+   "Aksaklıkların sorumluluğunu başkasına yüklemek"
+  ],
+  "answer": 1,
+  "explanation": "Tevekkül gereken çaba ve tedbirle birlikte düşünülür."
+ },
+ {
+  "id": "TDB1-U1-29",
+  "level": "Zor",
+  "topic": "TDB1.1.1",
+  "alt_baslik": "Kur’an ve sünnetin hayatımdaki yeri",
+  "outcome": "Kur’an ve sünnetin hayatındaki yerini özetler.",
+  "sayfa": "16–20",
+  "question": "Kur’an ve sünnetin hayatındaki yerini özetleyecek bir öğrenci hangi planı seçmelidir?",
+  "options": [
+   "Yalnız sure isimleri listesi",
+   "Sadece ibadetlerin alfabetik sırası",
+   "Bir ilke, Peygamberimizden uygulaması ve kendi hayatından örnek",
+   "Yalnız tarih ve yer adları"
+  ],
+  "answer": 2,
+  "explanation": "İlke ile örnek uygulama arasındaki bağ, kaynakların nasıl yol gösterdiğini açıklar."
+ },
+ {
+  "id": "TDB1-U1-30",
+  "level": "Zor",
+  "topic": "TDB1.1.2",
+  "alt_baslik": "Niçin inanıyorum?",
+  "outcome": "Niçin inandığımızla ilgili Kur’an-ı Kerim meallerine başvurur.",
+  "sayfa": "24–26",
+  "question": "Bir sunuda yalnız ayet numaraları okunuyor. Niçin inanıldığına dair çıkarımı göstermek için hangi adım gerekir?",
+  "options": [
+   "Numaraları büyükten küçüğe sıralamak",
+   "Ayetlerin sayfa düzenini kopyalamak",
+   "Her örneğe aynı başlığı vermek",
+   "Mealin ilgili ifadesini açıklayıp yaşamdan örnekle ilişkilendirmek"
+  ],
+  "answer": 3,
+  "explanation": "Mealden çıkarım, ayetin mesajı ile sorulan konu arasındaki bağı göstermeyi gerektirir."
+ }
+]
