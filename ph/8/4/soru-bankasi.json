@@ -1,0 +1,512 @@
+[
+ {
+  "id": "PH8-U4-01",
+  "level": "Kolay",
+  "topic": "8.4.1",
+  "alt_baslik": "Dünya ve ahiret dengesi",
+  "outcome": "Peygamberimizin hayatındaki dünya ve ahiret dengesi ile ilgili örnekler verir.",
+  "sayfa": "92",
+  "question": "Dünya ve ahiret için birlikte iyilik isteme hangi tutuma uygundur?",
+  "options": [
+   "Dengeyi gözetmeye",
+   "İhtiyaçları ertelemeye",
+   "Sadece kazanca yönelmeye",
+   "Dinlenmeyi bırakmaya"
+  ],
+  "answer": 0,
+  "explanation": "İki hayatın iyiliği aynı duada istenir."
+ },
+ {
+  "id": "PH8-U4-02",
+  "level": "Kolay",
+  "topic": "8.4.2",
+  "alt_baslik": "İnfak ve sadaka",
+  "outcome": "Peygamberimizin hayatında infak ve sadakanın yerini kavrar.",
+  "sayfa": "94",
+  "question": "Allah rızası için maldan harcamaya ne denir?",
+  "options": [
+   "İtidal",
+   "İnfak",
+   "Tefrit",
+   "Tevazu"
+  ],
+  "answer": 1,
+  "explanation": "İnfak kişinin imkânından paylaşmasıdır."
+ },
+ {
+  "id": "PH8-U4-03",
+  "level": "Kolay",
+  "topic": "8.4.3",
+  "alt_baslik": "Sade yaşam",
+  "outcome": "Peygamberimizin sade yaşamına örnekler verir.",
+  "sayfa": "97",
+  "question": "Peygamberimizin evinde kullanılan bardak hangi malzemedendi?",
+  "options": [
+   "Altın",
+   "Gümüş",
+   "Tahta",
+   "Mermer"
+  ],
+  "answer": 2,
+  "explanation": "Kitap günlük eşyalar arasında tahta bardağı sayar."
+ },
+ {
+  "id": "PH8-U4-04",
+  "level": "Kolay",
+  "topic": "8.4.4",
+  "alt_baslik": "Affedicilik",
+  "outcome": "Peygamberimizin affediciliğini kendisine örnek alır.",
+  "sayfa": "99",
+  "question": "Taif’te kötü karşılanan Peygamberimiz halk için ne diledi?",
+  "options": [
+   "Sürgün",
+   "Yalnızlık",
+   "Yoksulluk",
+   "Hidayet"
+  ],
+  "answer": 3,
+  "explanation": "Kendisine kötülük edenler için iyilik istedi."
+ },
+ {
+  "id": "PH8-U4-05",
+  "level": "Kolay",
+  "topic": "8.4.5",
+  "alt_baslik": "Salih amel hadisi",
+  "outcome": "Salih amel ile ilgili bir hadisi yorumlar.",
+  "sayfa": "102",
+  "question": "Hangi eser sadakayıcariyeye örnektir?",
+  "options": [
+   "Kullanılan bir mahalle çeşmesi",
+   "Kişisel hatıra defteri",
+   "Saklanan bilet",
+   "Kullanılmayan rozet"
+  ],
+  "answer": 0,
+  "explanation": "Çeşme insanların su ihtiyacını karşılamaya devam eder."
+ },
+ {
+  "id": "PH8-U4-06",
+  "level": "Kolay",
+  "topic": "8.4.1",
+  "alt_baslik": "Dünya ve ahiret dengesi",
+  "outcome": "Peygamberimizin hayatındaki dünya ve ahiret dengesi ile ilgili örnekler verir.",
+  "sayfa": "93",
+  "question": "Gereken ölçünün gerisinde kalmanın adı nedir?",
+  "options": [
+   "İfrat",
+   "Tefrit",
+   "İnfak",
+   "İtidal"
+  ],
+  "answer": 1,
+  "explanation": "Tefritte sorumluluğun gerektirdiği ölçüye ulaşılamaz."
+ },
+ {
+  "id": "PH8-U4-07",
+  "level": "Kolay",
+  "topic": "8.4.2",
+  "alt_baslik": "İnfak ve sadaka",
+  "outcome": "Peygamberimizin hayatında infak ve sadakanın yerini kavrar.",
+  "sayfa": "95",
+  "question": "Peygamberimiz kendisi için dikilen giysiyi isteyen sahabiye nasıl karşılık verdi?",
+  "options": [
+   "Ödünç almasını istedi.",
+   "Karşılığında hurma istedi.",
+   "Giysiyi hediye etti.",
+   "Giysiyi satılığa çıkardı."
+  ],
+  "answer": 2,
+  "explanation": "Sevdiği eşyayı isteyene verdi."
+ },
+ {
+  "id": "PH8-U4-08",
+  "level": "Kolay",
+  "topic": "8.4.3",
+  "alt_baslik": "Sade yaşam",
+  "outcome": "Peygamberimizin sade yaşamına örnekler verir.",
+  "sayfa": "97",
+  "question": "Sade giyimin kitapta vurgulanan özelliği nedir?",
+  "options": [
+   "Her gün yenilenmesi",
+   "Pahalı kumaştan yapılması",
+   "Başkalarının ilgisini çekmesi",
+   "Temiz ve düzgün olması"
+  ],
+  "answer": 3,
+  "explanation": "Sadelik kişisel bakımla birlikte anlatılır."
+ },
+ {
+  "id": "PH8-U4-09",
+  "level": "Kolay",
+  "topic": "8.4.4",
+  "alt_baslik": "Affedicilik",
+  "outcome": "Peygamberimizin affediciliğini kendisine örnek alır.",
+  "sayfa": "100",
+  "question": "Uhud’da yaralanınca kendisine hangi öneri yapıldı?",
+  "options": [
+   "Bir çeşme yaptırması",
+   "Giysisini vermesi",
+   "Beddua etmesi",
+   "Kervana katılması"
+  ],
+  "answer": 2,
+  "explanation": "Peygamberimiz bu öneriye rahmet olarak gönderildiğini söyleyerek karşılık verdi."
+ },
+ {
+  "id": "PH8-U4-10",
+  "level": "Kolay",
+  "topic": "8.4.2",
+  "alt_baslik": "İnfak ve sadaka",
+  "outcome": "Peygamberimizin hayatında infak ve sadakanın yerini kavrar.",
+  "sayfa": "95",
+  "question": "Kaybolan birine yol tarif etmek hangi kavramın kapsamındadır?",
+  "options": [
+   "Cimrilik",
+   "İfrat",
+   "İsraf",
+   "Sadaka"
+  ],
+  "answer": 3,
+  "explanation": "Bir insana rehberlik etmek de iyiliktir."
+ },
+ {
+  "id": "PH8-U4-11",
+  "level": "Orta",
+  "topic": "8.4.1",
+  "alt_baslik": "Dünya ve ahiret dengesi",
+  "outcome": "Peygamberimizin hayatındaki dünya ve ahiret dengesi ile ilgili örnekler verir.",
+  "sayfa": "92",
+  "question": "Peygamberimizin tebliğ görevi sürerken geçimi için çalışması neyi gösterir?",
+  "options": [
+   "Farklı sorumluluklarını birlikte yürüttüğünü",
+   "Tebliği geçim aracı saydığını",
+   "Aile görevini ertelediğini",
+   "Çalışmayı yalnız yolculuğa ayırdığını"
+  ],
+  "answer": 0,
+  "explanation": "Geçim ve tebliğ hayatında birlikte yer alır."
+ },
+ {
+  "id": "PH8-U4-12",
+  "level": "Orta",
+  "topic": "8.4.2",
+  "alt_baslik": "İnfak ve sadaka",
+  "outcome": "Peygamberimizin hayatında infak ve sadakanın yerini kavrar.",
+  "sayfa": "95",
+  "question": "Bir aile bağış bütçesi ayırırken önce hangi soruyu sormalıdır?",
+  "options": [
+   "Adımız nerede yazılacak?",
+   "Geçimini üstlendiğimiz kişilerin ihtiyacı karşılandı mı?",
+   "Kim bizden daha az verdi?",
+   "Bağışımızın karşılığı ne zaman ödenecek?"
+  ],
+  "answer": 1,
+  "explanation": "Yardım planında bakım sorumluluğu gözetilir."
+ },
+ {
+  "id": "PH8-U4-13",
+  "level": "Orta",
+  "topic": "8.4.3",
+  "alt_baslik": "Sade yaşam",
+  "outcome": "Peygamberimizin sade yaşamına örnekler verir.",
+  "sayfa": "98",
+  "question": "Peygamberimizin mescit inşasında kerpiç taşıması neyi örnekler?",
+  "options": [
+   "İşlerin yalnız yöneticilere ayrılmasını",
+   "İnşaatın kişisel mülk oluşturmasını",
+   "Liderin ortak emeğe katılmasını",
+   "Görevlerin bütünüyle devredilmesini"
+  ],
+  "answer": 2,
+  "explanation": "Makamı onu arkadaşlarıyla çalışmaktan uzaklaştırmadı."
+ },
+ {
+  "id": "PH8-U4-14",
+  "level": "Orta",
+  "topic": "8.4.4",
+  "alt_baslik": "Affedicilik",
+  "outcome": "Peygamberimizin affediciliğini kendisine örnek alır.",
+  "sayfa": "99",
+  "question": "Mekke’nin fethinde geçmişte eziyet edenlerin serbest bırakılması hangi tutumu gösterir?",
+  "options": [
+   "Geçmişi bilmeden karar vermek",
+   "İyiliği ödüle bağlamak",
+   "Özrü bedel karşılığı kabul etmek",
+   "Gücü varken bağışlamak"
+  ],
+  "answer": 3,
+  "explanation": "Peygamberimiz intikam alma yoluna gitmedi."
+ },
+ {
+  "id": "PH8-U4-15",
+  "level": "Orta",
+  "topic": "8.4.5",
+  "alt_baslik": "Salih amel hadisi",
+  "outcome": "Salih amel ile ilgili bir hadisi yorumlar.",
+  "sayfa": "102",
+  "question": "Bir öğrencinin öğrendiği bilgiyi başkalarına öğretmesi hadisin hangi örneğine yakındır?",
+  "options": [
+   "Kendisinden yararlanılan ilim",
+   "Yolculukta nöbetleşme",
+   "İhtiyaç fazlasını ayırma",
+   "Akrabayı ziyaret"
+  ],
+  "answer": 0,
+  "explanation": "Bilgiden yeni kişiler de yararlanır."
+ },
+ {
+  "id": "PH8-U4-16",
+  "level": "Orta",
+  "topic": "8.4.1",
+  "alt_baslik": "Dünya ve ahiret dengesi",
+  "outcome": "Peygamberimizin hayatındaki dünya ve ahiret dengesi ile ilgili örnekler verir.",
+  "sayfa": "93",
+  "question": "Bir öğrenci ibadet amacıyla her gece uykudan vazgeçmeyi düşünüyor. Hangi örnek ona yol gösterir?",
+  "options": [
+   "Mekkelileri serbest bırakması",
+   "Peygamberimizin gece hem namaz kılması hem uyuması",
+   "Sümâme’yi affetmesi",
+   "Tahta bardak kullanması"
+  ],
+  "answer": 1,
+  "explanation": "Üç sahabiye verilen cevap dinlenme ve ibadeti birlikte ele alır."
+ },
+ {
+  "id": "PH8-U4-17",
+  "level": "Orta",
+  "topic": "8.4.2",
+  "alt_baslik": "İnfak ve sadaka",
+  "outcome": "Peygamberimizin hayatında infak ve sadakanın yerini kavrar.",
+  "sayfa": "94",
+  "question": "Harçlığı kalmayan biri üzgün arkadaşına nasıl sadakada bulunabilir?",
+  "options": [
+   "Onu güzel sözle teselli ederek",
+   "Önce borç almasını isteyerek",
+   "Üzüntüsünü herkese anlatarak",
+   "Yardımı gelir elde edene dek erteleyerek"
+  ],
+  "answer": 0,
+  "explanation": "Hadis güzel sözün de iyilik değeri taşıdığını belirtir."
+ },
+ {
+  "id": "PH8-U4-18",
+  "level": "Orta",
+  "topic": "8.4.3",
+  "alt_baslik": "Sade yaşam",
+  "outcome": "Peygamberimizin sade yaşamına örnekler verir.",
+  "sayfa": "96",
+  "question": "Bir öğrenci kullanacağı kalemi alıp fazlasını rafta bırakıyor. Hangi ölçüyü gözetmiştir?",
+  "options": [
+   "Gerekli her alımı ertelemeyi",
+   "İhtiyacını karşılayıp israftan kaçınmayı",
+   "Gösterişli ürünü seçmeyi",
+   "Alışverişte yalnız fiyata bakmayı"
+  ],
+  "answer": 1,
+  "explanation": "Ölçülü harcama ihtiyacı da hesaba katar."
+ },
+ {
+  "id": "PH8-U4-19",
+  "level": "Orta",
+  "topic": "8.4.4",
+  "alt_baslik": "Affedicilik",
+  "outcome": "Peygamberimizin affediciliğini kendisine örnek alır.",
+  "sayfa": "100",
+  "question": "Arkadaşın hatasını kabul etti. Hangi söz bağışlayıcı bir başlangıç sağlar?",
+  "options": [
+   "Bunu sana her gün hatırlatırım.",
+   "Önce seni de kırmam gerekir.",
+   "Beni neyin kırdığını konuşup barışabiliriz.",
+   "Bütün sınıf olayı duymalı."
+  ],
+  "answer": 2,
+  "explanation": "Duyguyu dile getirip ilişkiyi onarmaya kapı açar."
+ },
+ {
+  "id": "PH8-U4-20",
+  "level": "Orta",
+  "topic": "8.4.4",
+  "alt_baslik": "Affedicilik",
+  "outcome": "Peygamberimizin affediciliğini kendisine örnek alır.",
+  "sayfa": "100",
+  "question": "Sümâme’nin affedildikten sonraki sözlerinde hangi değişim görülür?",
+  "options": [
+   "Daha çok mal edinme isteği",
+   "Görevinden çekilme isteği",
+   "Geçmiş öfkesinin artması",
+   "Düşmanlığın yerini sevginin alması"
+  ],
+  "answer": 3,
+  "explanation": "Bağışlandığında önceki olumsuz duygularının değiştiğini anlatır."
+ },
+ {
+  "id": "PH8-U4-21",
+  "level": "Zor",
+  "topic": "8.4.1",
+  "alt_baslik": "Dünya ve ahiret dengesi",
+  "outcome": "Peygamberimizin hayatındaki dünya ve ahiret dengesi ile ilgili örnekler verir.",
+  "sayfa": "92–93",
+  "question": "Bir genç geçim için çalışmayı ahirete hazırlıkla bağdaşmaz buluyor. Hangi iki örnek bu yorumu birlikte düzeltir?",
+  "options": [
+   "Tebliğ sırasında çalışma ve aile görevlerini sürdürme",
+   "Taif’te dua ve Mekke’de af",
+   "Tahta bardak ve deri su kabı",
+   "Köprü ve çeşme yaptırma"
+  ],
+  "answer": 0,
+  "explanation": "İlk iki davranış aynı hayatta dünyevi sorumluluğa ve kulluğa yer açar."
+ },
+ {
+  "id": "PH8-U4-22",
+  "level": "Zor",
+  "topic": "8.4.2",
+  "alt_baslik": "İnfak ve sadaka",
+  "outcome": "Peygamberimizin hayatında infak ve sadakanın yerini kavrar.",
+  "sayfa": "94–95",
+  "question": "Biri zekât veriyor, diğeri gönüllü olarak gıda bağışlıyor. Kitabın infak tanımı bu davranışları nasıl ilişkilendirir?",
+  "options": [
+   "Yalnız gönüllü bağış infaktır.",
+   "Yükümlülükleri farklı olsa da ikisi infak kapsamındadır.",
+   "İkisi de zorunlu oldukları için infaktır.",
+   "Yalnız bağışın miktarı eşitse infaktır."
+  ],
+  "answer": 1,
+  "explanation": "Kitap zekâtı ve gönüllü yardımları bu kapsamda sayar."
+ },
+ {
+  "id": "PH8-U4-23",
+  "level": "Zor",
+  "topic": "8.4.3",
+  "alt_baslik": "Sade yaşam",
+  "outcome": "Peygamberimizin sade yaşamına örnekler verir.",
+  "sayfa": "97–98",
+  "question": "Bir öğrenci yalın ev eşyalarını yalnız imkânsızlıkla açıklıyor. Hangi iki bilgi bu yorumu sınar?",
+  "options": [
+   "Taif’e gitmesi ve dua etmesi",
+   "İlim öğretmesi ve güzel söz söylemesi",
+   "Ticaretle uğraşması ve devlet başkanıyken sadeliği sürdürmesi",
+   "Yol göstermesi ve akraba ziyareti"
+  ],
+  "answer": 2,
+  "explanation": "İmkân ve yetki sahibi olduğunda da benzer tercihler yapmıştır."
+ },
+ {
+  "id": "PH8-U4-24",
+  "level": "Zor",
+  "topic": "8.4.4",
+  "alt_baslik": "Affedicilik",
+  "outcome": "Peygamberimizin affediciliğini kendisine örnek alır.",
+  "sayfa": "99–100",
+  "question": "Taif ile Mekke örneklerinin şartları farklıdır. İkisinde de korunan ilke hangisidir?",
+  "options": [
+   "Her iki şehirde aynı yetkiye sahip olmak",
+   "İki gruptan da önce bedel almak",
+   "Her iki şehirden hemen ayrılmak",
+   "Gördüğü zararı intikam gerekçesine çevirmemek"
+  ],
+  "answer": 3,
+  "explanation": "Taif’te dua etmiş, Mekke’de serbest bırakmıştır."
+ },
+ {
+  "id": "PH8-U4-25",
+  "level": "Zor",
+  "topic": "8.4.5",
+  "alt_baslik": "Salih amel hadisi",
+  "outcome": "Salih amel ile ilgili bir hadisi yorumlar.",
+  "sayfa": "102",
+  "question": "İki çeşmeden biri kullanılabilir durumda, diğeri su vermiyor. Hadisin mesajına göre ilk öncelik ne olmalıdır?",
+  "options": [
+   "İki çeşmenin adını değiştirmek",
+   "Daha pahalı bir tabela seçmek",
+   "Bozuk çeşmenin yeniden fayda vermesini sağlamak",
+   "Yalnız yapım gününü anmak"
+  ],
+  "answer": 2,
+  "explanation": "Sadakayıcariyede eserden yararlanmanın sürmesi önemlidir."
+ },
+ {
+  "id": "PH8-U4-26",
+  "level": "Zor",
+  "topic": "8.4.1",
+  "alt_baslik": "Dünya ve ahiret dengesi",
+  "outcome": "Peygamberimizin hayatındaki dünya ve ahiret dengesi ile ilgili örnekler verir.",
+  "sayfa": "93",
+  "question": "Bir planda aile görevleri sürekli aksıyor, diğerinde ibadete hiç yer ayrılmıyor. İtidal açısından hangi düzenleme uygundur?",
+  "options": [
+   "İki planı da aynen sürdürmek",
+   "Her iki plandan dinlenmeyi çıkarmak",
+   "Yalnız toplam çalışma saatini artırmak",
+   "Her planda ihmal edilen sorumluluğa zaman açmak"
+  ],
+  "answer": 3,
+  "explanation": "Denge, sorumlulukların her birini gözetmeyi gerektirir."
+ },
+ {
+  "id": "PH8-U4-27",
+  "level": "Zor",
+  "topic": "8.4.2",
+  "alt_baslik": "İnfak ve sadaka",
+  "outcome": "Peygamberimizin hayatında infak ve sadakanın yerini kavrar.",
+  "sayfa": "95",
+  "question": "Dağıtılan koyundan evde az et kalması Peygamberimizi niçin sevindirdi?",
+  "options": [
+   "Paylaşılan kısım hayır olarak değerini korudu.",
+   "Evin günlük ihtiyacı artmıştı.",
+   "Dağıtılan et geri alınacaktı.",
+   "Etin satış bedeli artmıştı."
+  ],
+  "answer": 0,
+  "explanation": "Maddi olarak verilen payın manevi karşılığına dikkat çekti."
+ },
+ {
+  "id": "PH8-U4-28",
+  "level": "Zor",
+  "topic": "8.4.3",
+  "alt_baslik": "Sade yaşam",
+  "outcome": "Peygamberimizin sade yaşamına örnekler verir.",
+  "sayfa": "98",
+  "question": "Bedir yolunda iki arkadaşı kendi sırasını vermek isterken Peygamberimiz yürüdü. Bu ayrıntı hangi yorumu destekler?",
+  "options": [
+   "Yolculukta hayvan kullanılmasını uygun görmedi.",
+   "Komutanlığı kendisine rahatlık ayrıcalığı saymadı.",
+   "Arkadaşlarının iyi niyetini kabul etmediği için yürüdü.",
+   "Yalnızlık istediği için yürüdü."
+  ],
+  "answer": 1,
+  "explanation": "Aynı yolculuğun yükünü nöbetleşe üstlendiler."
+ },
+ {
+  "id": "PH8-U4-29",
+  "level": "Zor",
+  "topic": "8.4.4",
+  "alt_baslik": "Affedicilik",
+  "outcome": "Peygamberimizin affediciliğini kendisine örnek alır.",
+  "sayfa": "98–100",
+  "question": "Bir öğrenci kırıcı sözü görmezden geliyor ama sonra karşılık vermeyi planlıyor. Hangi değişiklik affediciliği örnek almasına yardım eder?",
+  "options": [
+   "Karşılığı başkasına verdirmek",
+   "Daha uygun zamanı beklemek",
+   "Kırgınlığı konuşup intikam planından vazgeçmek",
+   "Olayı abartarak yaymak"
+  ],
+  "answer": 2,
+  "explanation": "Affedicilik düşmanlığı sürdürmek yerine onarmaya yönelir."
+ },
+ {
+  "id": "PH8-U4-30",
+  "level": "Zor",
+  "topic": "8.4.5",
+  "alt_baslik": "Salih amel hadisi",
+  "outcome": "Salih amel ile ilgili bir hadisi yorumlar.",
+  "sayfa": "102",
+  "question": "Bir kişi okul yaptırıyor, bir başkası öğrencilere yararlı bilgi öğretiyor. Hadise göre ortak nokta nedir?",
+  "options": [
+   "Her iki çalışmanın aynı maliyette olması",
+   "İkisine de bina gerekmesi",
+   "Yardımın yalnız yakınlara ulaşması",
+   "Başkaları yararlandıkça iyiliğin etkisinin sürmesi"
+  ],
+  "answer": 3,
+  "explanation": "Kalıcı eser ile faydalı ilim farklı yollarla sürekli yarar sağlayabilir."
+ }
+]
