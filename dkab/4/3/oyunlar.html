@@ -1,6 +1,6 @@
 <!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Eğitici Oyunlar – Güzel Ahlak | Dijital DKAB</title>
-<meta name="description" content="4. sınıf DKAB 3. ünite Güzel Ahlak: akıllı tahta ve dokunmatik ekran uyumlu 14 eğitici oyun.">
+<meta name="description" content="4. sınıf DKAB 3. ünite Güzel Ahlak: akıllı tahta ve dokunmatik ekran uyumlu 16 eğitici oyun: Pasaparola, Hazine Sandıkları, Çarkıfelek, Milyoner ve daha fazlası.">
 <style>
 :root{--pri:#173F35;--acc:#D5B77A;--bg:#F5F0E5;--ink:#173F35;--muted:#56685F;--line:#E4D7BA;--ok:#2E7D4F;--bad:#B54A3A;--soft:#E7EFEA}
 *{box-sizing:border-box}html,body{margin:0}
@@ -100,6 +100,28 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:16px 14px 26p
 .sira li .no{width:30px;height:30px;border-radius:50%;background:var(--pri);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
 .sira li .metin{flex:1}.sira li.sec{border-color:var(--acc);background:#FFF8E8}.sira li.dogru{border-color:var(--ok);background:#DDF1E4}.sira li.yanlis{border-color:var(--bad);background:#F7DEDA}
 .sira li button{font:inherit;width:40px;height:40px;border-radius:10px;border:2px solid var(--line);background:#fff;cursor:pointer;font-weight:800;color:var(--pri)}
+/* Pasaparola */
+.pp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:18px;align-items:center}
+.pp-cark{position:relative;width:min(440px,84vw);aspect-ratio:1;margin:0 auto}
+.pp-h{position:absolute;width:clamp(26px,3.6vw,38px);height:clamp(26px,3.6vw,38px);border-radius:50%;transform:translate(-50%,-50%);display:grid;place-items:center;font-weight:800;font-size:clamp(12px,1.7vw,17px);background:var(--pri);color:#fff;border:2px solid var(--acc);transition:transform .2s,background .2s;user-select:none}
+.pp-h.aktif{transform:translate(-50%,-50%) scale(1.35);background:var(--acc);color:var(--pri);border-color:#fff;box-shadow:0 0 0 4px rgba(213,183,122,.45);z-index:2}
+.pp-h.dogru{background:var(--ok)!important;border-color:#bfe3cc!important;color:#fff!important}.pp-h.yanlis{background:var(--bad)!important;border-color:#f1c9c2!important;color:#fff!important}
+.pp-h.pas{background:#F2E3BF;color:var(--pri);border-color:var(--acc)}
+.pp-orta{position:absolute;inset:21%;border-radius:50%;background:#fff;border:3px solid var(--acc);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:inset 0 3px 12px rgba(23,63,53,.12)}
+.pp-orta b{font-size:clamp(44px,8vw,84px);line-height:1;color:var(--pri)}.pp-orta small{font-weight:700;color:var(--muted);font-size:clamp(11px,1.5vw,14px);letter-spacing:.06em}
+.pp-orta .pp-sure{font-size:clamp(18px,2.6vw,26px);font-weight:800;color:var(--pri);margin-top:4px}
+.pp-soru{font-size:clamp(19px,2.3vw,24px);font-weight:700;background:#FBF8F1;border-left:5px solid var(--acc);border-radius:10px;padding:14px 16px;min-height:96px}
+.pp-on{font-size:13px;font-weight:800;letter-spacing:.08em;color:#8a6d2f;text-transform:uppercase;margin-bottom:6px}
+.pp-giris{width:100%;font-size:24px;font-weight:800;text-transform:uppercase;padding:10px 14px;border:2px solid var(--line);border-radius:12px;margin:10px 0}
+.pp-giris:focus{outline:none;border-color:var(--pri)}
+.pp .klavye button{width:clamp(30px,4.2vw,44px);height:clamp(34px,4.4vw,44px);font-size:17px}
+/* Hazine sandıkları */
+.sandiklar{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px;margin-top:12px}
+.sandik{font:inherit;cursor:pointer;border-radius:14px;border:2px solid var(--acc);background:linear-gradient(180deg,#2F6B5A,#173F35);color:#fff;min-height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-weight:800;font-size:22px;touch-action:manipulation;transition:transform .12s}
+.sandik:hover:not(:disabled){transform:translateY(-3px)}.sandik .ik{font-size:34px;line-height:1}
+.sandik:disabled{cursor:default;background:#EFE6D2;color:var(--muted);border-color:var(--line);font-size:14px}
+.surpriz{text-align:center;font-size:clamp(22px,3vw,30px);font-weight:800;padding:18px;border-radius:16px;background:#FFF8E8;border:2px dashed var(--acc)}
+@media(max-width:760px){.pp{grid-template-columns:1fr}}
 @media(max-width:760px){.secenekler,.eslesme{grid-template-columns:1fr}.mil,.cengel-k{grid-template-columns:1fr}.hafiza{grid-template-columns:repeat(3,1fr)}.soru{font-size:20px}}
 @media print{header .sag,.arac .btn{display:none}}
 </style></head><body>
@@ -170,6 +192,8 @@ function soruCiz(el, q, cb, ek) {
 }
 
 var OYUNLAR = [
+  { id: "pasaparola", yeni: 1, ad: "Pasaparola (A'dan Z'ye)", acik: "Harf çarkındaki her harf için kavramı bil; bilemezsen pas geç.", ik: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="3" r="1.4"/><circle cx="21" cy="12" r="1.4"/><circle cx="12" cy="21" r="1.4"/><circle cx="3" cy="12" r="1.4"/><path d="M9.5 14.5l2.5-6 2.5 6M10.4 12.6h3.2"/>' },
+  { id: "hazine", yeni: 1, ad: "Hazine Sandıkları", acik: "Takımlar sandık seçer: soru, hediye puan ya da sürpriz!", ik: '<rect x="3" y="10" width="18" height="10" rx="2"/><path d="M3 10a9 5 0 0 1 18 0"/><path d="M10 13h4v3h-4z"/>' },
   { id: "cark", ad: "Çarkıfelek", acik: "Çarkı çevir, gelen puan için soruyu cevapla.", ik: '<circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/>' },
   { id: "milyoner", ad: "Kim Milyoner Olmak İster?", acik: "Kolaydan zora 10 basamak, 3 joker.", ik: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>' },
   { id: "takim", ad: "Takım Yarışması", acik: "2–6 takım, süreli sorular, puan tablosu.", ik: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-5.5 6.5-5.5s6 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5c3 0 5 1.6 5.5 4.5"/>' },
@@ -192,7 +216,7 @@ OYUN.sirala.acik = V.siralama.map(function (e) { return e[0]; }).slice(0, 3).joi
 function anaSayfa() {
   sifirla();
   alan.innerHTML = '<div class="baslik"><h2>Eğitici Oyunlar</h2><span>' + esc(V.unite) + " · akıllı tahta ve dokunmatik ekran uyumlu</span></div>" +
-    '<div class="izgara">' + OYUNLAR.map(function (o) { return '<a class="okart" href="#/' + o.id + '" style="text-decoration:none"><div class="ik">' + SVG(o.ik) + "</div><b>" + o.ad + "</b><small>" + o.acik + "</small></a>"; }).join("") + "</div>";
+    '<div class="izgara">' + OYUNLAR.map(function (o) { return '<a class="okart" href="#/' + o.id + '" style="text-decoration:none"><div class="ik">' + SVG(o.ik) + "</div><b>" + o.ad + (o.yeni ? ' <span class="rozet" style="font-size:12px;padding:2px 8px;background:var(--acc);color:var(--pri);vertical-align:middle">Yeni</span>' : "") + "</b><small>" + o.acik + "</small></a>"; }).join("") + "</div>";
 }
 function oyunAc(id) {
   var o = OYUN[id]; if (!o) return anaSayfa(); sifirla();
@@ -488,6 +512,86 @@ OYUN.sirala.f = function (el) { kurulum(el, [["set", "Sıralanacak konu", V.sira
   $("#coz", el).onclick = function () { L = dogruS.slice(); ciz(true); };
   $("#yeni", el).onclick = function () { OYUN.sirala.f(el); };
   ciz(); }); };
+
+/* 15. Pasaparola: ünite kavramlarından harf çarkı. Baş harfi boşta olan kavram "ile başlar",
+   baş harfi dolu olan kavram kelimesindeki boş bir harfle "içinde geçer" sorusu olur. */
+function ppMaske(k) { var kok = nrm(k.ad.replace(/^\s*Hz\.\s*/i, "").split(/\s+/)[0]); if (kok.length < 3) return k.tanim;
+  return k.tanim.split(/(\s+)/).map(function (p) { var n = nrm(p), o = 0; while (o < n.length && o < kok.length && n[o] === kok[o]) o++;
+    return n.length >= 3 && (o >= 5 || o === kok.length || o === n.length && n.length >= kok.length - 1) ? "……" + (/[.,;:!?]$/.test(p) ? p.slice(-1) : "") : p; }).join(""); }
+function ppHarfle() { var kul = {}, L = [], kalan = [], K = karistir(V.kavramlar);
+  K.sort(function (a, b) { return (ppMaske(a) !== a.tanim) - (ppMaske(b) !== b.tanim); });
+  K.forEach(function (k) { var h = k.kelime.charAt(0); if (!kul[h]) { kul[h] = 1; L.push({ h: h, mod: "bas", k: k }); } else kalan.push(k); });
+  kalan.forEach(function (k) { var ad = karistir(k.kelime.slice(1).split("").filter(function (h, i, a) { return !kul[h] && a.indexOf(h) === i; })); if (ad.length) { kul[ad[0]] = 1; L.push({ h: ad[0], mod: "ic", k: k }); } });
+  return L.sort(function (a, b) { return HARFLER.indexOf(a.h) - HARFLER.indexOf(b.h); }); }
+OYUN.pasaparola.f = function (el) { kurulum(el, [["oyuncu", "Yarışmacı", ["Tek oyuncu / sınıf", "İki takım"], "Tek oyuncu / sınıf"], ["sure", "Süre (her yarışmacı)", [120, 180, 240, 300], 180]], function (ay) {
+  var iki = ay.oyuncu.charAt(0) === "İ", Y = (iki ? ["Mavi takım", "Kırmızı takım"] : ["Yarışmacı"]).map(function (ad) {
+    return { ad: ad, L: ppHarfle().map(function (x) { return { h: x.h, mod: x.mod, k: x.k, d: "bos", ip: false, cev: "" }; }), i: 0, kalan: +ay.sure * 10, bitti: false }; });
+  var s = 0, kilit = false, tik = null;
+  el.innerHTML = '<div class="satir ara"><div class="skor" id="skor"></div><span class="rozet" id="say"></span></div><div class="pp" style="margin-top:10px"><div><div class="pp-cark" id="cark"></div></div><div><div class="pp-on" id="on"></div><div class="pp-soru" id="soru"></div>' +
+    '<input class="pp-giris" id="gir" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Cevabı yaz…" aria-label="Cevap">' +
+    '<div class="satir"><button class="btn yesil" type="button" id="cvp">✔ Cevapla</button><button class="btn altin" type="button" id="pas">⏭ Pas</button><button class="btn" type="button" id="ipc">💡 İpucu</button><button class="btn kucuk" type="button" id="dur" style="margin-left:auto">⏸ Duraklat</button></div>' +
+    '<div class="klavye" id="kl">' + HARFLER.map(function (h) { return '<button type="button" data-h="' + h + '">' + h + "</button>"; }).join("") + '<button type="button" data-h="␣" style="width:auto;padding:0 10px">Boşluk</button><button type="button" data-h="⌫" style="width:auto;padding:0 10px">Sil</button></div><div class="mesaj" id="msj"></div></div></div>';
+  var gir = $("#gir", el);
+  function o() { return Y[s]; }
+  function sayac(y) { return y.L.filter(function (x) { return x.d === "dogru"; }).length; }
+  function skor() { $("#skor", el).innerHTML = Y.map(function (y, i) { return '<div class="' + (i === s && Y.length > 1 ? "aktif" : "") + '">' + esc(y.ad) + ": " + sayac(y) + " ✔ · " + Math.ceil(y.kalan / 10) + " sn</div>"; }).join("");
+    var y = o(); $("#say", el).textContent = "Kalan harf: " + y.L.filter(function (x) { return x.d === "bos" || x.d === "pas"; }).length + " / " + y.L.length; }
+  function cark() { var y = o(), n = y.L.length; $("#cark", el).innerHTML = y.L.map(function (x, i) { var a = (-90 + i * 360 / n) * Math.PI / 180;
+      return '<div class="pp-h ' + (x.d !== "bos" ? x.d : "") + (i === y.i && !y.bitti ? " aktif" : "") + '" style="left:' + (50 + 45 * Math.cos(a)) + "%;top:" + (50 + 45 * Math.sin(a)) + '%">' + x.h + "</div>"; }).join("") +
+      '<div class="pp-orta"><b>' + (y.bitti ? "🏁" : y.L[y.i].h) + "</b><small>" + (y.bitti ? "BİTTİ" : y.L[y.i].mod === "bas" ? "İLE BAŞLAR" : "İÇİNDE GEÇER") + '</small><div class="pp-sure">⏱ ' + Math.ceil(y.kalan / 10) + "</div></div>"; }
+  function soru() { var y = o(), x = y.L[y.i]; $("#on", el).textContent = (Y.length > 1 ? y.ad + " · " : "") + (x.mod === "bas" ? '"' + x.h + '" ile başlar' : 'İçinde "' + x.h + '" harfi geçer');
+    $("#soru", el).textContent = ppMaske(x.k); gir.value = ""; $("#msj", el).textContent = x.ip ? ipucuMetni(x) : ""; $("#ipc", el).disabled = x.ip; cark(); skor(); }
+  function ipucuMetni(x) { var w = x.k.ad.trim().split(/\s+/); return "💡 " + (w.length > 1 ? w.length + " kelime, " : "") + x.k.kelime.length + " harf · ilk harf: " + x.k.kelime.charAt(0) + " · son harf: " + x.k.kelime.slice(-1); }
+  function siradaki(y) { var n = y.L.length; for (var k = 1; k <= n; k++) { var j = (y.i + k) % n; if (y.L[j].d === "bos" || y.L[j].d === "pas") { y.i = j; return true; } } return false; }
+  function bitir() { clearInterval(tik); kilit = true;
+    var tab = function (y) { return '<h4 style="margin:14px 0 4px">' + esc(y.ad) + ": " + sayac(y) + " doğru · " + y.L.filter(function (x) { return x.d === "yanlis"; }).length + " yanlış · " + y.L.filter(function (x) { return x.d !== "dogru" && x.d !== "yanlis"; }).length + " boş</h4>" +
+      '<table class="sonuc"><tr><th>Harf</th><th>Tanım</th><th>Cevap</th><th>Sonuç</th></tr>' + y.L.map(function (x) { return "<tr><td><b>" + x.h + "</b></td><td>" + esc(ppMaske(x.k)) + "</td><td>" + esc(x.k.ad) + "</td><td>" + (x.d === "dogru" ? "✔" : x.d === "yanlis" ? "✘ " + esc(x.cev) : "—") + "</td></tr>"; }).join("") + "</table>"; };
+    var kaz = ""; if (Y.length > 1) { var a = sayac(Y[0]), b = sayac(Y[1]); kaz = '<div class="buyuk">' + (a === b ? "Berabere!" : esc((a > b ? Y[0] : Y[1]).ad) + " kazandı!") + "</div>"; }
+    else kaz = '<div class="buyuk">' + sayac(Y[0]) + " / " + Y[0].L.length + "</div>";
+    sonEkran(el, "Pasaparola bitti", kaz + Y.map(tab).join(""), function () { OYUN.pasaparola.f(el); }); }
+  function degis() { var y = o(); if (!siradaki(y) || y.kalan <= 0) y.bitti = true;
+    if (Y.length > 1) { var d = Y[1 - s]; if (!d.bitti) s = 1 - s; }
+    if (Y.every(function (z) { return z.bitti; })) return bitir(); if (o().bitti) s = 1 - s; soru(); }
+  function isle(tur) { if (kilit) return; var y = o(), x = y.L[y.i];
+    if (tur === "cvp") { var c = nrm(gir.value); if (!c) return gir.focus(); x.cev = gir.value.trim(); var ok = c === x.k.kelime || c === nrm(x.k.ad); x.d = ok ? "dogru" : "yanlis"; bip(ok ? "ok" : "hata");
+      $("#msj", el).innerHTML = ok ? "✔ Doğru: " + esc(x.k.ad) : "✘ Yanlış. Doğru cevap: <b>" + esc(x.k.ad) + "</b>"; }
+    else { x.d = "pas"; bip("tik"); $("#msj", el).textContent = "⏭ " + x.h + " harfi pas geçildi, tur sonunda yeniden sorulacak."; }
+    cark(); skor(); kilit = true;
+    gecik(function () { kilit = false; var ok = x.d === "dogru"; if (ok) { if (!siradaki(y)) { y.bitti = true; return degis(); } soru(); } else degis(); }, x.d === "yanlis" ? 1800 : 900); }
+  $("#cvp", el).onclick = function () { isle("cvp"); }; $("#pas", el).onclick = function () { isle("pas"); };
+  gir.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); isle("cvp"); } });
+  $("#ipc", el).onclick = function () { var x = o().L[o().i]; x.ip = true; this.disabled = true; $("#msj", el).textContent = ipucuMetni(x); };
+  $$("#kl button", el).forEach(function (b) { b.onclick = function () { var h = b.dataset.h; gir.value = h === "⌫" ? gir.value.slice(0, -1) : gir.value + (h === "␣" ? " " : h); }; });
+  var durdu = false; $("#dur", el).onclick = function () { durdu = !durdu; this.textContent = durdu ? "▶ Devam" : "⏸ Duraklat"; $("#soru", el).style.filter = durdu ? "blur(7px)" : ""; };
+  tik = aralik(function () { if (kilit || durdu) return; var y = o(); y.kalan--; if (y.kalan % 10 === 0) { cark(); skor(); var c = y.kalan / 10; if (c <= 5 && c > 0) bip("tik"); }
+    if (y.kalan <= 0) { y.bitti = true; $("#msj", el).textContent = "⏰ " + y.ad + " için süre doldu."; kilit = true; gecik(function () { kilit = false; degis(); }, 1200); } }, 100);
+  soru(); }, "Her harf için bir kavram sorulur. Doğru cevapta aynı yarışmacı devam eder; yanlışta ya da pasta sıra (iki takımda) diğer takıma geçer. Pas geçilen harfler tur sonunda yeniden gelir. İpucu harf sayısını, ilk ve son harfi gösterir."); };
+
+/* 16. Hazine Sandıkları: sandıkta soru (zorluğa göre puan) ya da sürpriz kart */
+OYUN.hazine.f = function (el) { kurulum(el, [["takim", "Takım sayısı", [2, 3, 4, 5, 6], 2], ["adet", "Sandık sayısı", [12, 16, 20, 24], 16], ["sure", "Soru süresi (sn)", [20, 30, 45, 60], 30], ["duzey", "Zorluk", DUZEY, "Tümü"], ["konu", "Konu", KONU, "Tümü"]], function (ay) {
+  var T = takimlar(+ay.takim), sira = 0, n = +ay.adet, cek = torba(havuz(ay)), PUAN = { Kolay: 10, Orta: 20, Zor: 30 }, acilan = 0;
+  var SUR = [{ t: "hediye", m: "🎁 Hediye sandığı! +15 puan" }, { t: "bos", m: "🕸️ Sandık boş çıktı!" }, { t: "cal", m: "🦊 Puan avcısı! Lider takımdan 15 puan al" }, { t: "cift", m: "⭐ Altın sandık! Bu soru 2 kat puan" }, { t: "paylas", m: "🤝 Paylaşma sandığı! Bütün takımlara +5 puan" }];
+  var S = []; for (var i = 0; i < n; i++) S.push(i % 4 === 3 ? SUR[(i / 4 | 0) % SUR.length] : { t: "soru" }); S = karistir(S);
+  el.innerHTML = '<div class="satir ara"><div class="skor" id="skor"></div><span class="rozet" id="kal"></span></div><div id="sA"></div><div class="sandiklar" id="SB">' + S.map(function (_, i) { return '<button class="sandik" type="button" data-i="' + i + '"><span class="ik">🧰</span>' + (i + 1) + "</button>"; }).join("") + "</div>";
+  function durum() { skorCiz($("#skor", el), T, sira); $("#kal", el).textContent = "Kapalı sandık: " + (n - acilan); }
+  function kilitle(k) { $$(".sandik", el).forEach(function (b) { if (!b.dataset.acik) b.disabled = k; }); }
+  function sonraki() { $("#sA", el).innerHTML = ""; if (acilan >= n) return sonEkran(el, "Bütün sandıklar açıldı", siralamaTablosu(T), function () { OYUN.hazine.f(el); }); sira = (sira + 1) % T.length; durum(); kilitle(false); $("#SB", el).style.display = ""; }
+  function devam() { var b = document.createElement("button"); b.className = "btn ana"; b.type = "button"; b.style.marginTop = "10px"; b.textContent = acilan >= n ? "Sonuçları gör" : "Sıradaki takım →"; b.onclick = sonraki; $("#sA", el).appendChild(b); }
+  function sorSoru(kat) { var q = cek(), t = T[sira], p = PUAN[q.lv] * kat, dur;
+    $("#sA", el).innerHTML += '<p><span class="rozet">' + esc(t.ad) + " · " + q.lv + " · " + p + ' puan</span></p><div class="satir" id="sure"></div><div id="q"></div>';
+    var sc = soruCiz($("#q", el), q, function (ok) { dur(); if (ok) t.p += p; durum(); devam(); });
+    dur = sureBar($("#sure", el), +ay.sure, function () { sc.sonuc(-1); }); }
+  $$(".sandik", el).forEach(function (b) { b.onclick = function () { var i = +b.dataset.i, s = S[i], t = T[sira]; b.dataset.acik = 1; b.disabled = true; acilan++; kilitle(true);
+    b.innerHTML = s.t === "soru" ? "❓ Soru" : s.m.split(" ")[0] + " Sürpriz"; $("#SB", el).style.display = "none"; bip("tik");
+    if (s.t === "soru") return sorSoru(1);
+    $("#sA", el).innerHTML = '<div class="surpriz">' + s.m + "</div>";
+    if (s.t === "hediye") { t.p += 15; bip("ok"); }
+    if (s.t === "paylas") { T.forEach(function (x) { x.p += 5; }); bip("ok"); }
+    if (s.t === "cal") { var L = T.filter(function (x) { return x !== t; }).sort(function (a, c) { return c.p - a.p; })[0], al = Math.min(15, L.p); L.p -= al; t.p += al;
+      $("#sA", el).innerHTML += '<p style="text-align:center">' + esc(t.ad) + ", " + esc(L.ad) + "’dan " + al + " puan aldı.</p>"; bip(al ? "ok" : "tik"); }
+    if (s.t === "cift") return sorSoru(2);
+    durum(); devam(); }; });
+  durum(); }, "Sıradaki takım bir sandık seçer. Soru sandığında kolay 10, orta 20, zor 30 puan; sürpriz sandıklarda hediye, boş sandık, puan avcısı, altın sandık (2 kat) ve paylaşma kartları vardır."); };
 
 yonlendir();
 </script></body></html>
