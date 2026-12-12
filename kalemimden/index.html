@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kalemimden · Tevfik Cengiz · Dijital Din Öğretimi Atölyesi</title>
+<meta name="description" content="Tevfik Cengiz'in kitap, şiir ve kavram haritası çalışmaları. Çevrim içi okuma sayfası.">
+<style>
+:root{--y:#173F35;--a:#D5B77A;--k:#F5F0E5;--m:#5d6b66}
+*{box-sizing:border-box}
+body{margin:0;background:var(--k);color:#1f2a26;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+ -webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+a{color:inherit}
+header{background:var(--y);color:#fff;padding:34px 20px 40px;text-align:center;position:relative;overflow:hidden}
+header:after{content:"";position:absolute;left:50%;bottom:-1px;transform:translateX(-50%);width:120px;height:4px;background:var(--a);border-radius:4px 4px 0 0}
+.ust{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--a);margin:0 0 8px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:clamp(30px,5vw,46px);margin:0}
+header p.al{max-width:640px;margin:12px auto 0;color:#dfe7e3;line-height:1.55}
+header .geri{position:absolute;left:16px;top:14px;font-size:13px;color:#dfe7e3;text-decoration:none}
+header .geri:hover{color:var(--a)}
+main{max-width:1180px;margin:0 auto;padding:26px 18px 40px}
+.suzgec{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 26px}
+.suzgec button{font:inherit;font-size:14px;border:1px solid #cdbf9f;background:#fff;color:var(--y);padding:7px 15px;border-radius:999px;cursor:pointer}
+.suzgec button.on{background:var(--y);border-color:var(--y);color:#fff}
+.izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.kart{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(23,63,53,.08);display:flex;flex-direction:column;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.kart:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(23,63,53,.16)}
+.kapak{aspect-ratio:4/3;background:#e9e1cf;display:flex;align-items:center;justify-content:center;padding:14px}
+.kapak img{max-width:100%;max-height:100%;box-shadow:0 4px 14px rgba(0,0,0,.25);border-radius:3px;pointer-events:none}
+.govde{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.tur{font-size:12px;font-weight:600;color:#8a6d2f;text-transform:uppercase;letter-spacing:.08em}
+.kart h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:21px;color:var(--y);margin:4px 0 2px;line-height:1.25}
+.kart .alt{font-size:14px;color:var(--m);margin:0 0 8px}
+.kart .ac{font-size:14px;line-height:1.5;margin:0 0 14px;color:#3b4642;flex:1}
+.alt-satir{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--m)}
+.oku{background:var(--y);color:#fff;padding:7px 14px;border-radius:8px;font-weight:600}
+.kart:hover .oku{background:#0f2c25}
+.not{max-width:760px;margin:36px auto 0;font-size:13px;color:var(--m);text-align:center;line-height:1.6;border-top:1px solid #ddd2bb;padding-top:18px}
+footer{background:var(--y);color:#cfdad5;text-align:center;font-size:13px;padding:18px}
+footer b{color:var(--a);font-weight:600}
+@media (max-width:640px){header{padding-top:46px}}
+@media print{body{display:none!important}}
+</style>
+</head>
+<body oncontextmenu="return false">
+<header>
+ <a class="geri" href="https://dijitaldkab.blogspot.com/" target="_top">← Dijital DKAB</a>
+ <p class="ust">Dijital Din Öğretimi Atölyesi</p>
+ <h1>Kalemimden</h1>
+ <p class="al">Tevfik Cengiz'in kitap, şiir ve kavram haritası çalışmaları. Eserler yalnızca çevrim içi okunmak için yayımlanmıştır.</p>
+</header>
+<main>
+ <div class="suzgec" id="suzgec"></div>
+ <div class="izgara" id="izgara"></div>
+ <p class="not">© Tevfik Cengiz. Tüm hakları saklıdır. Bu sayfadaki eserlerin tamamı veya bir bölümü yazarın yazılı izni olmadan kopyalanamaz, çoğaltılamaz, basılamaz ve başka bir ortamda yayımlanamaz. Kaynak gösterilerek kısa alıntı yapılabilir.</p>
+</main>
+<footer><b>Dijital Din Öğretimi Atölyesi</b> · Bilgiyle aydınlan, değerlerle yaşa.</footer>
+<script>
+var ESERLER=[{"slug":"dijital-cagda-yurek-atislari","tur":"Kitap","ad":"Dijital Çağda Yürek Atışları","alt":"Kur'an ve Sünnette İnsan ve Toplumu İnşa Eden Erdemler","yil":"","aciklama":"İslam ahlakının kaynaklarından peygamberlerin örnek ahlakına, Kur'an ve Sünnette insanı ve toplumu inşa eden erdemleri dijital çağın sorularıyla birlikte ele alan kitap.","sayfa":154,"boyut":[[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698]]},{"slug":"gel-gor-su-deseni","tur":"Şiir","ad":"Gel, Gör Şu Deseni","alt":"Şiirler","yil":"","aciklama":"Hatıranın sesi, inanç ve tefekkür, şiir diliyle kısa sureler ve birlikte yaşamak bölümlerinden oluşan şiir kitabı.","sayfa":55,"boyut":[[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703]]},{"slug":"akrostis-hadisler","tur":"Şiir","ad":"Akrostiş Şiirlerle Hadis-i Şerifler","alt":"20 hadis, 20 akrostiş şiir","yil":"2022","aciklama":"Her biri bir hadis-i şerifin baş harfleriyle yazılmış yirmi akrostiş şiir.","sayfa":24,"boyut":[[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698]]},{"slug":"esmaul-husna","tur":"Afiş serisi","ad":"Esmâ-i Hüsnâ","alt":"Allah'ın 99 güzel ismi","yil":"","aciklama":"Allah'ın doksan dokuz güzel isminin anlamı, ilgili ayet ve hadislerle hazırlanmış afiş serisi.","sayfa":99,"boyut":[[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200]]},{"slug":"namaz-ibadeti","tur":"Kavram haritası","ad":"Kavram Haritalarıyla Namaz İbadeti","alt":"Vakti Kuşanmak","yil":"","aciklama":"Namazın önemi ve faydaları, ilgili ayet ve hadisler, şartları ve rükünleri, farz ve nafile namazlar kavram haritalarıyla.","sayfa":31,"boyut":[[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900]]},{"slug":"oruc-ibadeti","tur":"Kavram haritası","ad":"Kavram Haritalarıyla Oruç İbadeti","alt":"Vakti Kuşanmak","yil":"","aciklama":"Ramazan ve orucun önemi, orucun şartları ve çeşitleri, orucu bozan durumlar ve iftar duaları kavram haritalarıyla.","sayfa":13,"boyut":[[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900]]},{"slug":"zekat-ibadeti","tur":"Kavram haritası","ad":"Kavram Haritalarıyla Zekât İbadeti","alt":"Vakti Kuşanmak","yil":"","aciklama":"Sadaka çeşitleri, zekâtın hükmü ve şartları, kime ve nelerden verileceği, fıtır sadakası kavram haritalarıyla.","sayfa":14,"boyut":[[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900]]},{"slug":"hac-umre-kurban","tur":"Kavram haritası","ad":"Kavram Haritalarıyla Hac, Umre ve Kurban","alt":"Vakti Kuşanmak","yil":"","aciklama":"Haccın tanımı, fazileti, yapılışı, umre, kurban ve teşrik tekbirleri kavram haritalarıyla.","sayfa":23,"boyut":[[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200]]}];
+var turler=["Tümü"];ESERLER.forEach(function(e){if(turler.indexOf(e.tur)<0)turler.push(e.tur)});
+var sec="Tümü",S=document.getElementById("suzgec"),G=document.getElementById("izgara");
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function ciz(){
+ S.innerHTML=turler.map(function(t){return '<button class="'+(t===sec?"on":"")+'" data-t="'+esc(t)+'">'+esc(t)+'</button>'}).join("");
+ G.innerHTML=ESERLER.filter(function(e){return sec==="Tümü"||e.tur===sec}).map(function(e){
+  return '<a class="kart" href="oku.html?e='+e.slug+'"><div class="kapak"><img src="kapak/'+e.slug+'.webp" alt="" draggable="false" loading="lazy"></div>'+
+   '<div class="govde"><span class="tur">'+esc(e.tur)+'</span><h2>'+esc(e.ad)+'</h2><p class="alt">'+esc(e.alt)+(e.yil?' · '+e.yil:'')+'</p>'+
+   '<p class="ac">'+esc(e.aciklama)+'</p><div class="alt-satir"><span>'+e.sayfa+' sayfa</span><span class="oku">Oku →</span></div></div></a>'}).join("");
+}
+S.addEventListener("click",function(ev){var b=ev.target.closest("button");if(b){sec=b.getAttribute("data-t");ciz()}});
+ciz();
+document.addEventListener("dragstart",function(e){e.preventDefault()});
+document.addEventListener("keydown",function(e){var k=(e.key||"").toLowerCase();if((e.ctrlKey||e.metaKey)&&"spc".indexOf(k)>=0&&k){e.preventDefault()}});
+</script>
+</body>
+</html>

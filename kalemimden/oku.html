@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kalemimden · Okuma</title>
+<style>
+:root{--y:#173F35;--a:#D5B77A;--k:#F5F0E5}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:#2b3330;color:#fff;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;display:flex;flex-direction:column;
+ -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overflow:hidden}
+button,select,input{font:inherit}
+.cubuk{background:var(--y);display:flex;align-items:center;gap:10px;padding:8px 12px;flex:none;border-bottom:3px solid var(--a)}
+.cubuk a{color:#dfe7e3;text-decoration:none;font-size:14px;white-space:nowrap}
+.cubuk a:hover{color:var(--a)}
+.baslik{flex:1;min-width:0;font-family:Georgia,"Times New Roman",serif;font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dg{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:8px;padding:6px 11px;cursor:pointer;line-height:1}
+.dg:hover{background:rgba(255,255,255,.2)}
+.dg.on{background:var(--a);color:var(--y);border-color:var(--a)}
+.sayac{font-size:14px;white-space:nowrap;display:flex;align-items:center;gap:4px}
+.sayac input{width:52px;text-align:center;border-radius:6px;border:none;padding:4px;color:var(--y);-webkit-user-select:text;user-select:text}
+.sahne{flex:1;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:14px}
+.sahne.genis{overflow-y:auto;align-items:flex-start}
+.sayfa{position:relative;max-width:100%;max-height:100%;display:flex;line-height:0}
+.sahne.genis .sayfa{max-height:none;width:min(100%,1100px)}
+.sayfa img{max-width:100%;max-height:calc(100vh - 92px);box-shadow:0 6px 30px rgba(0,0,0,.45);background:#fff;pointer-events:none}
+.sahne.genis .sayfa img{max-height:none;width:100%}
+.kalkan{position:absolute;inset:0;background:transparent}
+.filigran{position:absolute;right:10px;top:8px;font-size:11px;line-height:1;color:rgba(23,63,53,.45);font-weight:600;letter-spacing:.04em;pointer-events:none}
+.ok{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:70px;border:none;border-radius:10px;background:rgba(0,0,0,.35);color:#fff;font-size:30px;cursor:pointer;z-index:2}
+.ok:hover{background:rgba(0,0,0,.6)}
+.ok.sol{left:8px}.ok.sag{right:8px}
+.ok[disabled]{opacity:.2;cursor:default}
+.yuk{position:absolute;color:#cfd8d4;font-size:14px}
+.kucuk{position:fixed;inset:0;background:rgba(18,24,22,.96);z-index:9;display:none;flex-direction:column}
+.kucuk.acik{display:flex}
+.kucuk .ust{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.15)}
+.kucuk .liste{flex:1;overflow-y:auto;padding:16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:14px;align-content:start}
+.kucuk .k{cursor:pointer;text-align:center;font-size:12px;color:#cfd8d4}
+.kucuk .k img{width:100%;aspect-ratio:var(--o,0.71);object-fit:contain;background:#fff;border-radius:3px;display:block;margin-bottom:4px;pointer-events:none;border:3px solid transparent}
+.kucuk .k.bu img{border-color:var(--a)}
+.alt{flex:none;text-align:center;font-size:11px;color:#9fb0aa;padding:4px 8px 6px;background:#232a28}
+.hata{margin:auto;text-align:center;color:#dfe7e3}
+.hata a{color:var(--a)}
+@media (max-width:640px){.cubuk{flex-wrap:wrap;gap:6px}.baslik{order:-1;flex-basis:100%;font-size:16px}.ok{width:36px;height:54px;font-size:22px}.sahne{padding:6px}.sayfa img{max-height:calc(100vh - 120px)}.yazi{display:none}}
+@media print{body{display:none!important}}
+</style>
+</head>
+<body oncontextmenu="return false">
+<div class="cubuk">
+ <a href="./" title="Kalemimden kitaplığı">← <span class="yazi">Kalemimden</span></a>
+ <div class="baslik" id="baslik"></div>
+ <div class="sayac"><input id="no" inputmode="numeric" aria-label="Sayfa numarası"> / <span id="top"></span></div>
+ <button class="dg" id="bGenis" title="Sayfayı genişlet (W)">⤢ <span class="yazi">Genişlet</span></button>
+ <button class="dg" id="bKucuk" title="Tüm sayfalar (T)">▦ <span class="yazi">Sayfalar</span></button>
+ <button class="dg" id="bTam" title="Tam ekran (F)">⛶</button>
+</div>
+<div class="sahne" id="sahne">
+ <button class="ok sol" id="geri" aria-label="Önceki sayfa">‹</button>
+ <span class="yuk" id="yuk">Yükleniyor…</span>
+ <div class="sayfa" id="sayfa"><img id="resim" alt="" draggable="false"><div class="kalkan"></div><div class="filigran">© Tevfik Cengiz · Dijital DKAB</div></div>
+ <button class="ok sag" id="ileri" aria-label="Sonraki sayfa">›</button>
+</div>
+<div class="alt">© Tevfik Cengiz · Tüm hakları saklıdır. Yazarın izni olmadan kopyalanamaz, çoğaltılamaz ve yayımlanamaz.</div>
+<div class="kucuk" id="kucuk"><div class="ust"><b id="kBaslik"></b><button class="dg" id="kKapat">✕ Kapat</button></div><div class="liste" id="liste"></div></div>
+<script>
+var ESERLER=[{"slug":"dijital-cagda-yurek-atislari","tur":"Kitap","ad":"Dijital Çağda Yürek Atışları","alt":"Kur'an ve Sünnette İnsan ve Toplumu İnşa Eden Erdemler","yil":"","aciklama":"İslam ahlakının kaynaklarından peygamberlerin örnek ahlakına, Kur'an ve Sünnette insanı ve toplumu inşa eden erdemleri dijital çağın sorularıyla birlikte ele alan kitap.","sayfa":154,"boyut":[[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698]]},{"slug":"gel-gor-su-deseni","tur":"Şiir","ad":"Gel, Gör Şu Deseni","alt":"Şiirler","yil":"","aciklama":"Hatıranın sesi, inanç ve tefekkür, şiir diliyle kısa sureler ve birlikte yaşamak bölümlerinden oluşan şiir kitabı.","sayfa":55,"boyut":[[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703],[1200,1703]]},{"slug":"akrostis-hadisler","tur":"Şiir","ad":"Akrostiş Şiirlerle Hadis-i Şerifler","alt":"20 hadis, 20 akrostiş şiir","yil":"2022","aciklama":"Her biri bir hadis-i şerifin baş harfleriyle yazılmış yirmi akrostiş şiir.","sayfa":24,"boyut":[[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698],[1200,1698]]},{"slug":"esmaul-husna","tur":"Afiş serisi","ad":"Esmâ-i Hüsnâ","alt":"Allah'ın 99 güzel ismi","yil":"","aciklama":"Allah'ın doksan dokuz güzel isminin anlamı, ilgili ayet ve hadislerle hazırlanmış afiş serisi.","sayfa":99,"boyut":[[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200],[1200,1200]]},{"slug":"namaz-ibadeti","tur":"Kavram haritası","ad":"Kavram Haritalarıyla Namaz İbadeti","alt":"Vakti Kuşanmak","yil":"","aciklama":"Namazın önemi ve faydaları, ilgili ayet ve hadisler, şartları ve rükünleri, farz ve nafile namazlar kavram haritalarıyla.","sayfa":31,"boyut":[[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900]]},{"slug":"oruc-ibadeti","tur":"Kavram haritası","ad":"Kavram Haritalarıyla Oruç İbadeti","alt":"Vakti Kuşanmak","yil":"","aciklama":"Ramazan ve orucun önemi, orucun şartları ve çeşitleri, orucu bozan durumlar ve iftar duaları kavram haritalarıyla.","sayfa":13,"boyut":[[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900]]},{"slug":"zekat-ibadeti","tur":"Kavram haritası","ad":"Kavram Haritalarıyla Zekât İbadeti","alt":"Vakti Kuşanmak","yil":"","aciklama":"Sadaka çeşitleri, zekâtın hükmü ve şartları, kime ve nelerden verileceği, fıtır sadakası kavram haritalarıyla.","sayfa":14,"boyut":[[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900],[1600,900]]},{"slug":"hac-umre-kurban","tur":"Kavram haritası","ad":"Kavram Haritalarıyla Hac, Umre ve Kurban","alt":"Vakti Kuşanmak","yil":"","aciklama":"Haccın tanımı, fazileti, yapılışı, umre, kurban ve teşrik tekbirleri kavram haritalarıyla.","sayfa":23,"boyut":[[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200],[1600,1200]]}];
+(function(){
+var q=new URLSearchParams(location.search),slug=q.get("e"),E=null;
+ESERLER.forEach(function(x){if(x.slug===slug)E=x});
+var $=function(i){return document.getElementById(i)};
+if(!E){$("sahne").innerHTML='<div class="hata"><p>Eser bulunamadı.</p><p><a href="./">Kalemimden kitaplığına dön</a></p></div>';return}
+document.title=E.ad+" · Kalemimden · Tevfik Cengiz";
+$("baslik").textContent=E.ad;$("kBaslik").textContent=E.ad+" · "+E.sayfa+" sayfa";$("top").textContent=E.sayfa;
+var n=E.sayfa,s=1,anahtar="kalemimden:"+slug;
+var m=/s=(\d+)/.exec(location.hash);
+if(m)s=+m[1];else{try{s=+(localStorage.getItem(anahtar)||1)}catch(e){}}
+function yol(i){return "eser/"+slug+"/"+("00"+i).slice(-3)+".webp"}
+function git(i){
+ i=Math.max(1,Math.min(n,i|0||1));s=i;
+ var r=$("resim");$("yuk").style.display="block";r.style.visibility="hidden";
+ r.onload=function(){$("yuk").style.display="none";r.style.visibility="visible"};
+ r.src=yol(i);$("no").value=i;$("geri").disabled=i<=1;$("ileri").disabled=i>=n;
+ $("sahne").scrollTop=0;
+ history.replaceState(null,"","#s="+i);try{localStorage.setItem(anahtar,i)}catch(e){}
+ [i+1,i+2].forEach(function(k){if(k<=n){var im=new Image();im.src=yol(k)}});
+}
+$("geri").onclick=function(){git(s-1)};$("ileri").onclick=function(){git(s+1)};
+$("no").onchange=function(){git(+this.value)};
+$("no").onkeydown=function(e){e.stopPropagation();if(e.key==="Enter")git(+this.value)};
+function genis(){$("sahne").classList.toggle("genis");$("bGenis").classList.toggle("on")}
+$("bGenis").onclick=genis;
+function tam(){var d=document.documentElement;
+ if(document.fullscreenElement||document.webkitFullscreenElement){(document.exitFullscreen||document.webkitExitFullscreen).call(document)}
+ else{var f=d.requestFullscreen||d.webkitRequestFullscreen;if(f)f.call(d)}}
+$("bTam").onclick=tam;
+var dolu=false;
+function kucukAc(){
+ if(!dolu){dolu=true;var h="";for(var i=1;i<=n;i++){var b=E.boyut[i-1];h+='<div class="k" data-i="'+i+'" style="--o:'+(b[0]/b[1]).toFixed(3)+'"><img loading="lazy" draggable="false" src="'+yol(i)+'" alt="">'+i+'</div>'}$("liste").innerHTML=h}
+ [].forEach.call($("liste").children,function(k){k.classList.toggle("bu",+k.getAttribute("data-i")===s)});
+ $("kucuk").classList.add("acik");var bu=$("liste").children[s-1];if(bu)bu.scrollIntoView({block:"center"});
+}
+$("bKucuk").onclick=kucukAc;$("kKapat").onclick=function(){$("kucuk").classList.remove("acik")};
+$("liste").onclick=function(e){var k=e.target.closest(".k");if(k){$("kucuk").classList.remove("acik");git(+k.getAttribute("data-i"))}};
+document.addEventListener("keydown",function(e){
+ var k=(e.key||"").toLowerCase();
+ if((e.ctrlKey||e.metaKey)&&(k==="s"||k==="p"||k==="c"||k==="u")){e.preventDefault();return}
+ if(e.ctrlKey||e.metaKey||e.altKey)return;
+ if($("kucuk").classList.contains("acik")){if(k==="escape")$("kucuk").classList.remove("acik");return}
+ if(k==="arrowright"||k==="pagedown"||(k===" "&&!$("sahne").classList.contains("genis"))){e.preventDefault();git(s+1)}
+ else if(k==="arrowleft"||k==="pageup"){e.preventDefault();git(s-1)}
+ else if(k==="home"){git(1)}else if(k==="end"){git(n)}
+ else if(k==="w"){genis()}else if(k==="t"){kucukAc()}else if(k==="f"){tam()}
+});
+document.addEventListener("dragstart",function(e){e.preventDefault()});
+var x0=null,y0=0;
+$("sahne").addEventListener("touchstart",function(e){if(e.touches.length===1){x0=e.touches[0].clientX;y0=e.touches[0].clientY}else x0=null},{passive:true});
+$("sahne").addEventListener("touchend",function(e){if(x0===null)return;var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;
+ if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5)git(dx<0?s+1:s-1)},{passive:true});
+git(s);
+})();
+</script>
+</body>
+</html>
