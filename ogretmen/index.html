@@ -40,54 +40,76 @@ section{display:none}section.on{display:block}
 footer{text-align:center;font-size:13px;color:var(--muted);padding:16px 14px 26px}
 @media(max-width:760px){.iki{grid-template-columns:1fr}.asama{grid-template-columns:1fr}}
 @media print{header,main,footer,.toast{display:none!important}#baski{display:block}body{background:#fff;font-size:11.5pt}}
-#baski table{width:100%;border-collapse:collapse}#baski td,#baski th{border:1px solid #888;padding:5px 7px;vertical-align:top;text-align:left}
-#baski th{background:#E9E2D0;width:27%}#baski h1{font-size:15pt;margin:0;color:#173F35}#baski .ust{border-bottom:3px solid #D5B77A;margin-bottom:8px;padding-bottom:4px}
-#baski .k{white-space:pre-wrap}
+@page{size:A4;margin:12mm}
+.evrak{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px;margin-bottom:16px}
+.evr{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;background:#fff}
+.evr b{color:var(--pri)}.evr .satir{margin-top:auto}
 </style></head><body>
 <header><a href="../index.html">← Dosya merkezine dön</a><div class="marka">DİJİTAL DİN ÖĞRETİMİ ATÖLYESİ · TEVFİK CENGİZ</div>
 <h1>Öğretmen Paneli</h1><p>4., 5., 6., 7. ve 8. Sınıf Din Kültürü ve Ahlak Bilgisi · 5., 6., 7. ve 8. Sınıf Kur’an-ı Kerim · 5., 6. ve 7. Sınıf Peygamberimizin Hayatı · Temel Dinî Bilgiler (İslam-1) · Türkiye Yüzyılı Maarif Modeli · 2018 Öğretim Programı (4. ve 8. sınıf)</p>
-<nav><a href="#plan">Günlük Ders Planı</a><a href="#kayitli">Kayıtlı Planlarım</a><a href="#kaynak">Ünite Kaynakları</a><a href="#arac">Sınıf Araçları</a></nav></header>
+<nav><a href="#plan">Günlük Ders Planı</a><a href="#kayitli">Kayıtlı Planlarım</a><a href="#kaynak">Ünite Kaynakları</a><a href="#evrak">Evraklar</a><a href="#arac">Sınıf Araçları</a></nav></header>
 <main>
 <section id="s-plan">
  <div class="panel"><h2>1. Genel bilgiler</h2>
   <div class="izgara">
    <label>Okul<input id="okul" autocomplete="off"></label>
    <label>Öğretmen<input id="ogretmen" autocomplete="off"></label>
+   <label>Okul müdürü<input id="mudur" autocomplete="off"></label>
+   <label>Uygulama öğrencisi (varsa)<input id="stajyer" autocomplete="off"></label>
    <label>Sınıf / şube<input id="sinif" value="5/" autocomplete="off"></label>
    <label>Tarih<input id="tarih" type="date"></label>
+   <label>Hafta<input id="hafta" placeholder="Örn. 6. Hafta (19 - 23 Ekim)" autocomplete="off"></label>
    <label>Süre<select id="sure"><option value="40">1 ders saati (40 dk)</option><option value="80">2 ders saati (80 dk)</option></select></label>
   </div>
   <div class="iki" style="margin-top:12px">
-   <label>Ünite<select id="unite"></select></label>
+   <label>Ünite / tema<select id="unite"></select></label>
    <label>Konu<select id="konu"></select></label>
   </div>
   <div class="satir" style="margin-top:12px"><button class="btn altin" type="button" id="doldurBtn">✦ Önerilerle doldur</button>
-   <span class="bilgi">Ünite ve konuya göre öğrenme çıktısı / kazanım, kavramlar, aşamalar ve değerlendirme önerileri yazılır; hepsini düzenleyebilirsiniz.</span></div>
+   <span class="bilgi">Ünite ve konuya göre öğrenme çıktısı / kazanım, içerik çerçevesi, ön değerlendirme, köprü kurma, öğretme uygulamaları ve farklılaştırma önerileri yazılır; hepsini düzenleyebilirsiniz.</span></div>
  </div>
- <div class="panel"><h2>2. Öğrenme çıktısı / kazanım ve bileşenler</h2>
+ <div class="panel"><h2>2. Ders bilgisi ve programlar arası bileşenler</h2>
   <label>Öğrenme çıktısı / kazanım<textarea id="cikti" style="min-height:60px"></textarea></label>
   <div class="iki" style="margin-top:10px">
    <label>Süreç bileşenleri<textarea id="surec" placeholder="Öğretim programındaki süreç bileşenlerini (a, b, c…) yazınız."></textarea></label>
-   <label>Beceriler ve eğilimler<textarea id="beceri" placeholder="Kavramsal beceriler, alan becerileri, eğilimler, sosyal-duygusal öğrenme becerileri, okuryazarlık becerileri…"></textarea></label>
+   <label>İçerik çerçevesi<textarea id="icerik" placeholder="Örn. Melek ve Ahiret İnancının İnsana Kazandırdıkları"></textarea></label>
+  </div>
+  <div class="iki" style="margin-top:10px">
+   <label>Alan becerileri<textarea id="alanBeceri" placeholder="Örn. DAB4. Tefekkür (DAB4.4 Dinî Konularda Analitik Düşünme)"></textarea></label>
+   <label>Kavramsal beceriler<textarea id="kavramsal" placeholder="Örn. KB2.4. Çözümleme, KB2.5. Sınıflandırma"></textarea></label>
+  </div>
+  <div class="iki" style="margin-top:10px">
+   <label>Eğilimler<textarea id="egilim" placeholder="Örn. E1.1. Merak, E3.1. Muhakeme, E3.8. Soru Sorma"></textarea></label>
+   <label>Sosyal-duygusal öğrenme becerileri<textarea id="sdb" placeholder="Örn. SDB1.2. Kendini Düzenleme, SDB3.3. Sorumlu Karar Verme"></textarea></label>
+  </div>
+  <div class="iki" style="margin-top:10px">
+   <label>Okuryazarlık becerileri<textarea id="okuryazar" placeholder="Örn. OB2. Dijital Okuryazarlık"></textarea></label>
+   <label>Beceriler arası ilişki<textarea id="becerilerArasi" placeholder="Örn. DAB1. Temel Kaynakları Kullanma (DAB1.1. Kur’an-ı Kerim Meallerine Başvurma)"></textarea></label>
   </div>
   <label style="margin-top:10px">Anahtar kavramlar<input id="kavram" autocomplete="off"></label>
   <div style="margin-top:10px"><b class="bilgi">Değerler (seçiniz)</b><div class="cips" id="degerler" style="margin-top:6px"></div></div>
  </div>
- <div class="panel"><h2>3. Öğrenme-öğretme uygulamaları</h2>
+ <div class="panel"><h2>3. Öğrenme-öğretme yaşantıları</h2>
+  <label>Temel kabuller<textarea id="temelKabul"></textarea></label>
+  <div class="iki" style="margin-top:10px">
+   <label>Ön değerlendirme süreci<textarea id="onDeg"></textarea></label>
+   <label>Köprü kurma<textarea id="kopru"></textarea></label>
+  </div>
+  <h3 style="margin-top:14px">Öğretme uygulamaları</h3>
   <div class="asama"><b>Giriş<br><span class="bilgi">(dikkat çekme, hazırbulunuşluk)</span></b><textarea id="giris"></textarea><label>Süre (dk)<input id="girisDk" type="number" min="0"></label></div>
   <div class="asama"><b>Gelişme<br><span class="bilgi">(keşfetme, etkinlikler)</span></b><textarea id="etkinlik" style="min-height:130px"></textarea><label>Süre (dk)<input id="etkinlikDk" type="number" min="0"></label></div>
   <div class="asama"><b>Sonuç<br><span class="bilgi">(özetleme, transfer)</span></b><textarea id="sonuc"></textarea><label>Süre (dk)<input id="sonucDk" type="number" min="0"></label></div>
   <div class="bilgi" id="sureUyari"></div>
  </div>
- <div class="panel"><h2>4. Ölçme-değerlendirme ve farklılaştırma</h2>
+ <div class="panel"><h2>4. Öğrenme kanıtları ve farklılaştırma</h2>
   <label>Öğrenme kanıtları (ölçme ve değerlendirme)<textarea id="olcme"></textarea></label>
   <div class="iki" style="margin-top:10px">
-   <label>Farklılaştırma: destekleme<textarea id="destek"></textarea></label>
    <label>Farklılaştırma: zenginleştirme<textarea id="zengin"></textarea></label>
+   <label>Farklılaştırma: destekleme<textarea id="destek"></textarea></label>
   </div>
   <div class="iki" style="margin-top:10px">
-   <label>Araç-gereç ve kaynaklar<textarea id="arac"></textarea></label>
-   <label>Öğretmen yansıtmaları (ders sonrası)<textarea id="yansitma" placeholder="Ders nasıl geçti? Hangi öğrencilere ek destek gerekli? Bir sonraki derste neyi değiştirirsiniz?"></textarea></label>
+   <label>Araç-gereç ve kaynaklar (isteğe bağlı)<textarea id="arac"></textarea></label>
+   <label>Öğretmen yansıtmaları (ders sonrası, isteğe bağlı)<textarea id="yansitma" placeholder="Ders nasıl geçti? Hangi öğrencilere ek destek gerekli? Bir sonraki derste neyi değiştirirsiniz?"></textarea></label>
   </div>
  </div>
  <div class="panel satir" style="position:sticky;bottom:8px">
@@ -102,6 +124,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:16px 14px 26p
  <p class="not">Planlar yalnızca bu tarayıcıda saklanır (internete gönderilmez). Başka bir bilgisayarda kullanmak için Word dosyası olarak indirin.</p>
  <div id="kayitListe"></div></div></section>
 <section id="s-kaynak"><div class="panel"><h2>Ünite kaynakları</h2><div class="izgara" id="kaynakListe"></div></div></section>
+<section id="s-evrak"><div class="panel"><h2>Ölçme, değerlendirme ve veli takip evrakları</h2><p class="not">Boş formlar. Word dosyasını indirip okul ve sınıf bilgilerinizi ekleyebilir ya da PDF’i doğrudan yazdırabilirsiniz.</p><h3>Ölçme ve değerlendirme</h3><div class="evrak"><div class="evr"><b>Ders ve Etkinliklere Katılım Çizelgesi</b><span class="bilgi">27 öğrenci; 6 ölçüt (100 puan), üç değerlendirme ve dönem işaretleme. Öğretmen ve okul müdürü imzalı.</span><span class="bilgi">Yatay A4</span><div class="satir"><a class="btn kucuk" href="evrak/ders-ve-etkinliklere-katilim-cizelgesi.docx" download>⬇ Word</a><a class="btn kucuk" href="evrak/ders-ve-etkinliklere-katilim-cizelgesi.pdf" target="_blank" rel="noopener">📄 PDF</a></div></div><div class="evr"><b>Kur’an-ı Kerim Uygulama Sınavı Ölçeği</b><span class="bilgi">Mahreç, tecvit, harf ve işaret bilgisi, ezber ölçütleri; puanları ölçütlere siz dağıtırsınız.</span><span class="bilgi">Dikey A4</span><div class="satir"><a class="btn kucuk" href="evrak/kuran-uygulama-sinavi-olcegi.docx" download>⬇ Word</a><a class="btn kucuk" href="evrak/kuran-uygulama-sinavi-olcegi.pdf" target="_blank" rel="noopener">📄 PDF</a></div></div><div class="evr"><b>Performans Görevi Değerlendirme Formu</b><span class="bilgi">Dereceli puanlama anahtarı: araştırma, düzenleme, içerik, raporlaştırma (1–3 puan).</span><span class="bilgi">Yatay A4</span><div class="satir"><a class="btn kucuk" href="evrak/performans-gorevi-degerlendirme-formu.docx" download>⬇ Word</a><a class="btn kucuk" href="evrak/performans-gorevi-degerlendirme-formu.pdf" target="_blank" rel="noopener">📄 PDF</a></div></div><div class="evr"><b>Proje Değerlendirme Ölçeği</b><span class="bilgi">7 ölçüt (100 puan): konu seçimi, kavramlar, rapor düzeni, sunum, kaynak kullanımı, zamanında teslim.</span><span class="bilgi">Yatay A4</span><div class="satir"><a class="btn kucuk" href="evrak/proje-degerlendirme-olcegi.docx" download>⬇ Word</a><a class="btn kucuk" href="evrak/proje-degerlendirme-olcegi.pdf" target="_blank" rel="noopener">📄 PDF</a></div></div></div><h3>Veli iletişimi</h3><div class="evrak"><div class="evr"><b>Veli İzleme Formu</b><span class="bilgi">Ekim–Mayıs arası 20 maddelik aylık takip (hiçbir zaman / bazen / her zaman).</span><span class="bilgi">Yatay A4</span><div class="satir"><a class="btn kucuk" href="evrak/veli-izleme-formu.docx" download>⬇ Word</a><a class="btn kucuk" href="evrak/veli-izleme-formu.pdf" target="_blank" rel="noopener">📄 PDF</a></div></div><div class="evr"><b>Veli Görüşme Formu</b><span class="bilgi">Öğrenci, veli, telefon, görüşme tarihi, nedeni ve sonucu; iki sayfa.</span><span class="bilgi">Yatay A4</span><div class="satir"><a class="btn kucuk" href="evrak/veli-gorusme-formu.docx" download>⬇ Word</a><a class="btn kucuk" href="evrak/veli-gorusme-formu.pdf" target="_blank" rel="noopener">📄 PDF</a></div></div></div></div></section>
 <section id="s-arac">
  <div class="iki">
   <div class="panel"><h2>Süre sayacı</h2><div class="sayac" id="sayac">05:00</div>
@@ -137,7 +160,8 @@ function sekme() { var h = (location.hash || "#plan").slice(1); if (!$("#s-" + h
   if (h === "kayitli") kayitCiz(); }
 window.addEventListener("hashchange", sekme);
 /* Plan formu */
-var ALANLAR = ["okul", "ogretmen", "sinif", "tarih", "sure", "cikti", "surec", "beceri", "kavram", "giris", "girisDk", "etkinlik", "etkinlikDk", "sonuc", "sonucDk", "olcme", "destek", "zengin", "arac", "yansitma"];
+var ICERIK = ["cikti", "surec", "icerik", "alanBeceri", "kavramsal", "egilim", "sdb", "okuryazar", "becerilerArasi", "kavram", "temelKabul", "onDeg", "kopru", "giris", "etkinlik", "sonuc", "olcme", "zengin", "destek", "arac", "yansitma"];
+var ALANLAR = ["okul", "ogretmen", "mudur", "stajyer", "sinif", "tarih", "hafta", "sure", "girisDk", "etkinlikDk", "sonucDk"].concat(ICERIK);
 var DEGERLER = ["Adalet", "Aile bütünlüğü", "Çalışkanlık", "Dostluk", "Duyarlılık", "Estetik", "Merhamet", "Mahremiyet", "Sabır", "Sağlıklı yaşam", "Saygı", "Sevgi", "Sorumluluk", "Tasarruf", "Temizlik", "Vatanseverlik", "Yardımseverlik", "Doğruluk", "Samimiyet", "Şükür"];
 var seciliDeger = {}, aktifId = null;
 $("#degerler").innerHTML = DEGERLER.map(function (d) { return '<button type="button" class="cip" data-d="' + esc(d) + '">' + esc(d) + "</button>"; }).join("");
@@ -162,7 +186,10 @@ function oneriler() { var s = secim(), u = s.u, k = s.k, yol = ders(u) + "/" + (
     "• Ders kitabı (s. " + k.sayfa + " ve devamı): " + k.etk + ".",
     u.materyal && k.oyun ? "• Akıllı tahtada eğitici oyun (takım hâlinde): " + k.oyun + "." : "",
     u.materyal ? "• Çalışma kâğıdının ilgili bölümü bireysel veya eşli olarak yapılır, sınıfça kontrol edilir." : "• Öğrenciler küçük gruplarda konuyla ilgili bir ürün (afiş, tablo, kavram haritası) hazırlar."].filter(Boolean).join("\n");
-  return { cikti: k.cikti, kavram: u.kavram,
+  return { cikti: k.cikti, kavram: u.kavram, icerik: k.ad,
+    temelKabul: "Öğrencilerin " + (u.no > 1 ? "önceki ünitelerde ve " : "") + "önceki sınıflarda " + u.ad.toLocaleLowerCase("tr-TR") + " konusuyla ilgili temel düzeyde bilgi sahibi olduğu kabul edilmektedir.",
+    onDeg: "• Öğrencilere “" + k.soru + "” sorusu yöneltilerek ön bilgileri yoklanır.\n• Konuyla ilgili bildikleri ve merak ettikleri kısa bir listeyle (bildiklerim / merak ettiklerim) tespit edilebilir.",
+    kopru: "• Önceki derste öğrenilenler hatırlatılarak “" + k.ad + "” konusuyla ilişkilendirilir.\n• Öğrencilerin günlük hayattan örnekleri ile yeni bilgiler arasında köprü kurulur.",
     giris: "• Dikkat çekme: “" + k.soru + "”\n• Hazırbulunuşluk: Önceki dersle bağlantı kurulur; ders kitabı s. " + k.sayfa + " giriş soruları ve etkinlikleri tartışılır.\n• Dersin öğrenme çıktısı / kazanımı öğrencilerle paylaşılır.",
     etkinlik: gelisme,
     sonuc: "• Öğrenciler konunun ana fikrini kendi cümleleriyle özetler.\n• Çıkış kartı (3-2-1): öğrendiğim 3 bilgi, ilginç bulduğum 2 bilgi, sormak istediğim 1 soru.\n• Öğrenilenler günlük hayattan bir örnekle ilişkilendirilir.",
@@ -178,37 +205,68 @@ $("#doldurBtn").onclick = function () { var o = oneriler(), dolu = ["giris", "et
 function topla() { var p = {}; ALANLAR.forEach(function (id) { p[id] = $("#" + id).value; }); var s = secim();
   p.uniteSinif = sinifNo(s.u); p.ders = dersAd(s.u); p.birim = birim(s.u); p.uniteNo = s.u.no; p.uniteAd = s.u.ad; p.uIdx = +$("#unite").value; p.kIdx = +$("#konu").value; p.konuAd = s.k.kod + " " + s.k.ad;
   p.degerler = DEGERLER.filter(function (d) { return seciliDeger[d]; }); return p; }
-function yukle(p) { ALANLAR.forEach(function (id) { if (id in p) $("#" + id).value = p[id]; });
+function yukle(p) { if (p.beceri && !p.kavramsal) p.kavramsal = p.beceri;
+  ALANLAR.forEach(function (id) { if (id in p) $("#" + id).value = p[id]; else if (ICERIK.indexOf(id) >= 0 || id === "hafta") $("#" + id).value = ""; });
   $("#unite").value = p.uIdx || 0; konuDoldur(); $("#konu").value = p.kIdx || 0;
   seciliDeger = {}; (p.degerler || []).forEach(function (d) { seciliDeger[d] = true; }); $$("#degerler .cip").forEach(function (b) { b.classList.toggle("on", !!seciliDeger[b.dataset.d]); });
   sureKontrol(); }
 /* Okul ve öğretmen adı hatırlanır */
-var kimlik = oku("dkab-ogretmen", {}); $("#okul").value = kimlik.okul || ""; $("#ogretmen").value = kimlik.ogretmen || "";
+var kimlik = oku("dkab-ogretmen", {}); ["okul", "ogretmen", "mudur", "stajyer"].forEach(function (id) { $("#" + id).value = kimlik[id] || ""; });
 $("#tarih").value = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 sureDagit();
 $("#kaydetBtn").onclick = function () { var p = topla(), L = oku("dkab-planlar", []);
-  yazLS("dkab-ogretmen", { okul: p.okul, ogretmen: p.ogretmen });
+  yazLS("dkab-ogretmen", { okul: p.okul, ogretmen: p.ogretmen, mudur: p.mudur, stajyer: p.stajyer });
   if (!aktifId) aktifId = "p" + Date.now(); p.id = aktifId; p.zaman = new Date().toLocaleString("tr-TR");
   var i = L.findIndex(function (x) { return x.id === aktifId; }); if (i >= 0) L[i] = p; else L.unshift(p);
   if (yazLS("dkab-planlar", L)) { $("#durum").textContent = "Kaydedildi: " + p.zaman; bildir("Plan kaydedildi."); } };
 $("#yeniBtn").onclick = function () { if (!confirm("Formdaki plan temizlensin mi? (Kaydedilmiş planlar silinmez.)")) return;
-  aktifId = null; ["cikti", "surec", "beceri", "kavram", "giris", "etkinlik", "sonuc", "olcme", "destek", "zengin", "arac", "yansitma"].forEach(function (id) { $("#" + id).value = ""; });
+  aktifId = null; ICERIK.concat(["hafta"]).forEach(function (id) { $("#" + id).value = ""; });
   seciliDeger = {}; $$("#degerler .cip").forEach(function (b) { b.classList.remove("on"); }); sureDagit(); $("#durum").textContent = ""; };
 /* Yazdırma ve Word */
-function satirlar(p) { var tarih = p.tarih ? p.tarih.split("-").reverse().join(".") : "";
+function satirlarEski(p) { var tarih = p.tarih ? p.tarih.split("-").reverse().join(".") : "";
   return [["Ders", p.ders || "Din Kültürü ve Ahlak Bilgisi"], ["Sınıf / şube", p.sinif], ["Tarih", tarih], ["Süre", p.sure + " dk"],
     [p.birim || "Ünite", (p.uniteSinif ? p.uniteSinif + ". Sınıf · " : "") + p.uniteNo + ". " + (p.birim || "Ünite") + ": " + p.uniteAd], ["Konu", p.konuAd], ["Öğrenme çıktısı / kazanım", p.cikti], ["Süreç bileşenleri", p.surec],
     ["Anahtar kavramlar", p.kavram], ["Beceriler ve eğilimler", p.beceri], ["Değerler", (p.degerler || []).join(", ")],
     ["Giriş (" + (p.girisDk || 0) + " dk)", p.giris], ["Gelişme (" + (p.etkinlikDk || 0) + " dk)", p.etkinlik], ["Sonuç (" + (p.sonucDk || 0) + " dk)", p.sonuc],
     ["Öğrenme kanıtları (ölçme ve değerlendirme)", p.olcme], ["Farklılaştırma: destekleme", p.destek], ["Farklılaştırma: zenginleştirme", p.zengin],
     ["Araç-gereç ve kaynaklar", p.arac], ["Öğretmen yansıtmaları", p.yansitma]]; }
-function planHTML(p) { return '<div class="ust"><h1>GÜNLÜK DERS PLANI</h1><div>' + esc(p.okul || "") + "</div></div><table>" +
-  satirlar(p).map(function (r) { return "<tr><th>" + esc(r[0]) + '</th><td class="k">' + esc(r[1] || "") + "</td></tr>"; }).join("") +
-  '</table><table style="margin-top:14px;border:0"><tr><td style="border:0;width:50%">Ders öğretmeni<br><br>' + esc(p.ogretmen || "") + '</td><td style="border:0;text-align:right">Uygundur<br>' + esc(p.tarih ? p.tarih.split("-").reverse().join(".") : "") + "<br><br>Okul müdürü</td></tr></table>"; }
+var PLAN_CSS = ".plan{font-family:Calibri,Arial,sans-serif;font-size:10.5pt;color:#111}.plan *{-webkit-print-color-adjust:exact;print-color-adjust:exact}" +
+  ".plan .bas{text-align:center;margin:0 0 8px;line-height:1.45}.plan .bas b{display:block;font-size:12pt}.plan .bas span{display:block;font-weight:700}" +
+  ".plan table.gv{width:100%;border-collapse:collapse}.plan .gv th,.plan .gv td{border:1px solid #777;padding:4px 6px;vertical-align:top;text-align:left}" +
+  ".plan .gv th{background:#F5F0E5;width:24%;font-weight:700}.plan .gv th.dar{width:10%}.plan .gv td.pb{background:#173F35;color:#fff;font-weight:700;text-align:center;letter-spacing:.05em}" +
+  ".plan .k{white-space:pre-wrap}.plan table.imza{width:100%;margin-top:22px;border-collapse:collapse}.plan .imza td{border:0;text-align:center;vertical-align:top;padding:2px 6px}" +
+  ".plan .onay{text-align:center;margin-top:16px;line-height:1.5}.plan tr{page-break-inside:avoid}";
+function satirlar(p) { return satirlarEski(p); }
+function planHTML(p) { var tarih = p.tarih ? p.tarih.split("-").reverse().join(".") : "......./......./20.....";
+  var bos = "................................", dersAd = p.ders || "Din Kültürü ve Ahlak Bilgisi", up = function (s) { return String(s || "").toLocaleUpperCase("tr-TR"); };
+  var sinifNo = String(p.sinif || "").split("/")[0].trim() || p.uniteSinif || "";
+  var bas = function (s) { return '<tr><td colspan="4" class="pb">' + s + "</td></tr>"; };
+  var sat = function (a, b) { return "<tr><th>" + esc(a) + '</th><td colspan="3" class="k">' + esc(b || "") + "</td></tr>"; };
+  var ek = function (a, b) { return b && String(b).trim() ? sat(a, b) : ""; };
+  var asama = [["Giriş", p.girisDk, p.giris], ["Gelişme", p.etkinlikDk, p.etkinlik], ["Sonuç", p.sonucDk, p.sonuc]].filter(function (x) { return x[2] && x[2].trim(); })
+    .map(function (x) { return x[0] + " (" + (x[1] || 0) + " dk)\n" + x[2].trim(); }).join("\n\n");
+  var sure = p.sure === "80" ? "2 Ders Saati (80 dk)" : "1 Ders Saati (40 dk)";
+  var birimAd = (p.birim || "Ünite"), unite = p.uniteNo + ". " + up(birimAd) + ": " + up(p.uniteAd);
+  var imza = "<tr>" + (p.stajyer ? "<td>" + esc(p.stajyer) + "<br><b>Uygulama Öğrencisi</b></td>" : "") + "<td>" + esc(p.ogretmen || bos) + "<br><b>Din Kültürü ve Ahlak Bilgisi Öğretmeni</b></td></tr>";
+  return '<div class="plan"><style>' + PLAN_CSS + '</style><div class="bas"><b>' + esc(up(p.okul)) + "</b><b>" + esc(sinifNo ? sinifNo + ". SINIF " : "") + esc(up(dersAd)) + " DERSİ GÜNLÜK PLANI</b>" +
+    (p.hafta ? "<span>" + esc(up(p.hafta)) + "</span>" : "") + '</div><table class="gv">' +
+    bas("DERS BİLGİSİ") +
+    "<tr><th>Sınıf</th><td>" + esc(p.sinif || "") + '</td><th class="dar">Ders</th><td>' + esc(dersAd) + "</td></tr>" +
+    "<tr><th>" + esc(birimAd === "Tema" ? "Tema" : "Ünite") + "</th><td>" + esc(unite) + '</td><th class="dar">Süre</th><td>' + sure + "</td></tr>" +
+    sat("Konu", p.konuAd) + sat("Alan Becerileri", p.alanBeceri) + sat("Kavramsal Beceriler", p.kavramsal) + sat("Eğilimler", p.egilim) +
+    bas("PROGRAMLAR ARASI BİLEŞENLER") +
+    sat("Sosyal-Duygusal Öğr. Bec.", p.sdb) + sat("Değerler", (p.degerler || []).join(", ")) + sat("Okuryazarlık Becerileri", p.okuryazar) + sat("Beceriler Arası İlişki", p.becerilerArasi) +
+    sat("Öğrenme Çıktıları ve Süreç Bileşenleri", [p.cikti, p.surec].filter(function (x) { return x && x.trim(); }).join("\n")) +
+    sat("İçerik Çerçevesi", p.icerik) + ek("Anahtar Kavramlar", p.kavram) + sat("Öğrenme Kanıtları", p.olcme) +
+    bas("ÖĞRENME-ÖĞRETME YAŞANTILARI") +
+    sat("Temel Kabuller", p.temelKabul) + sat("Ön Değerlendirme Süreci", p.onDeg) + sat("Köprü Kurma", p.kopru) + sat("Öğretme Uygulamaları", asama) +
+    bas("FARKLILAŞTIRMA") + sat("Zenginleştirme", p.zengin) + sat("Destekleme", p.destek) +
+    (p.arac && p.arac.trim() || p.yansitma && p.yansitma.trim() ? bas("EKLER") + ek("Araç-Gereç ve Kaynaklar", p.arac) + ek("Öğretmen Yansıtmaları", p.yansitma) : "") +
+    '</table><table class="imza">' + imza + '</table><div class="onay"><b>UYGUNDUR</b><br>' + esc(tarih) + "<br><br><br>" + esc(p.mudur || bos) + "<br><b>Okul Müdürü</b></div></div>"; }
 $("#yazdirBtn").onclick = function () { $("#baski").innerHTML = planHTML(topla()); window.print(); };
 $("#wordBtn").onclick = function () { var p = topla();
   var doc = '<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>Günlük Ders Planı</title>' +
-    "<style>body{font-family:Calibri,Arial;font-size:11pt}table{border-collapse:collapse;width:100%}td,th{border:1px solid #888;padding:4pt 6pt;vertical-align:top;text-align:left}th{background:#E9E2D0;width:27%}h1{font-size:15pt;color:#173F35;margin:0}.k{white-space:pre-wrap}</style></head><body>" +
+    "<style>@page{size:21cm 29.7cm;margin:1.5cm 1.5cm 1.2cm}body{font-family:Calibri,Arial;font-size:10.5pt}" + PLAN_CSS + "</style></head><body>" +
     planHTML(p).replace(/\n/g, "<br>") + "</body></html>";
   var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["﻿" + doc], { type: "application/msword" }));
   a.download = "gunluk-plan-" + (p.konuAd.split(" ")[0] || "dkab") + "-" + (p.tarih || "") + ".doc"; document.body.appendChild(a); a.click(); a.remove(); };
