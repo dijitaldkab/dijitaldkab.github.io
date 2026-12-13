@@ -1,11 +1,24 @@
 /* Dijital DKAB – Çevrim İçi Sınav sunucusu (Google Apps Script)
    Dijital Din Öğretimi Atölyesi – Tevfik Cengiz · https://dijitaldkab.github.io/sinav/
-   KURULUM: Boş bir Google E-Tablo açın > Uzantılar > Apps Script > bu kodun tamamını yapıştırın > Kaydet >
+   KURULUM: script.google.com > Yeni proje > bu kodun tamamını yapıştırın > Kaydet >
    Dağıt > Yeni dağıtım > Tür: Web uygulaması > Yürüten: Ben > Erişim: Herkes > Dağıt > çıkan adresi
-   öğretmen sayfasındaki “Kurulum” bölümüne yapıştırın.
-   Sınavlar, öğrenci oturumları ve sonuçlar bu E-Tablo'daki “Sinavlar”, “Oturumlar”, “Sonuclar” sayfalarında durur;
-   veriler yalnız sizin Google hesabınızdadır. Cevap anahtarı öğrenciye gönderilmez, puanlama burada yapılır. */
-const SURUM = '1.0';
+   öğretmen sayfasındaki “Kurulum” bölümüne yapıştırın. (Bir E-Tablo içinden Uzantılar > Apps Script ile de kurulabilir.)
+   Sonuçlar Google Drive'ınızda kendiliğinden oluşan “DKAB Sınav Sonuçları” E-Tablosu'nun “Sinavlar”, “Oturumlar”,
+   “Sonuclar” sayfalarında durur; veriler yalnız sizin Google hesabınızdadır. Cevap anahtarı öğrenciye gönderilmez,
+   puanlama burada yapılır. */
+const SURUM = '1.1';
+
+/* E-Tablo: betik bir E-Tablo'ya bağlıysa o, değilse ilk kullanımda oluşturulan “DKAB Sınav Sonuçları” */
+let _tablo = null;
+function tablo() {
+  if (_tablo) return _tablo;
+  const aktif = SpreadsheetApp.getActiveSpreadsheet && SpreadsheetApp.getActiveSpreadsheet();
+  if (aktif) return (_tablo = aktif);
+  const p = PropertiesService.getScriptProperties(), id = p.getProperty('TABLO');
+  if (id) return (_tablo = SpreadsheetApp.openById(id));
+  _tablo = SpreadsheetApp.create('DKAB Sınav Sonuçları'); p.setProperty('TABLO', _tablo.getId());
+  return _tablo;
+}
 
 function doGet() { return cikti({ ok: true, surum: SURUM, mesaj: 'Dijital DKAB sınav sunucusu çalışıyor.' }); }
 function doPost(e) {
@@ -25,8 +38,12 @@ const BASLIK = {
   Sonuclar: ['sinavId', 'oturum', 'ad', 'sinif', 'no', 'baslama', 'bitis', 'sureSn', 'dogru', 'yanlis', 'bos', 'net', 'not', 'puan', 'sekme', 'gec', 'ogrNot', 'cevaplar', 'sureler']
 };
 function sayfa(ad) {
-  const ss = SpreadsheetApp.getActiveSpreadsheet(); let s = ss.getSheetByName(ad);
-  if (!s) { s = ss.insertSheet(ad); s.appendRow(BASLIK[ad]); s.setFrozenRows(1); }
+  const ss = tablo(); let s = ss.getSheetByName(ad);
+  if (!s) {
+    const ilk = ss.getSheets ? ss.getSheets() : [], bos = ilk.length === 1 && ilk[0].getLastRow() === 0 && !BASLIK[ilk[0].getName()] ? ilk[0] : null;
+    if (bos) { s = bos; s.setName(ad); } else s = ss.insertSheet(ad);
+    s.appendRow(BASLIK[ad]); s.setFrozenRows(1);
+  }
   return s;
 }
 function satirlar(ad) { const v = sayfa(ad).getDataRange().getValues(); return v.slice(1); }
@@ -61,8 +78,8 @@ function puanla(sinav, cevaplar, sureler) {
 const ISLEM = {
   kurulum(g) {
     const p = PropertiesService.getScriptProperties(), a = p.getProperty('ANAHTAR');
-    if (!a) { if (!g.anahtar || String(g.anahtar).length < 6) throw new Error('Şifre en az 6 karakter olmalı.'); p.setProperty('ANAHTAR', String(g.anahtar)); ['Sinavlar', 'Oturumlar', 'Sonuclar'].forEach(sayfa); return { surum: SURUM, yeni: true }; }
-    ogretmen(g); return { surum: SURUM, yeni: false };
+    if (!a) { if (!g.anahtar || String(g.anahtar).length < 6) throw new Error('Şifre en az 6 karakter olmalı.'); p.setProperty('ANAHTAR', String(g.anahtar)); ['Sinavlar', 'Oturumlar', 'Sonuclar'].forEach(sayfa); return { surum: SURUM, yeni: true, tablo: tablo().getUrl ? tablo().getUrl() : '' }; }
+    ogretmen(g); return { surum: SURUM, yeni: false, tablo: tablo().getUrl ? tablo().getUrl() : '' };
   },
   sinavKaydet(g) {
     ogretmen(g); const s = g.sinav || {};

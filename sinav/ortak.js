@@ -3,7 +3,7 @@
 const SN = {};
 SN.esc = t => String(t == null ? '' : t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 SN.HARF = ['A', 'B', 'C', 'D', 'E'];
-SN.SURUM = '1';
+SN.SURUM = '2';
 SN.KOK = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? 'https://dijitaldkab.github.io/' : '../';
 /* Sitedeki soru bankasından soruları getir → [{m,s,d}] */
 SN.bankaGetir = async yol => {

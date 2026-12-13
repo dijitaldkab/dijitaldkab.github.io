@@ -80,7 +80,7 @@ code{background:#f3eee1;border-radius:5px;padding:1px 5px;font-size:13px}
 <body>
 <header>
   <div><small>DİJİTAL DİN ÖĞRETİMİ ATÖLYESİ</small><h1>📝 Çevrim İçi Sınav</h1></div>
-  <div class="sag"><span id="baglanti">Bağlı değil</span><a href="../ogretmen/">Öğretmen Paneli</a><a href="https://dijitaldkab.blogspot.com/">Blog</a></div>
+  <div class="sag"><span id="baglanti">Bağlı değil</span><a id="tabloLink" class="gizli" target="_blank" rel="noopener">E-Tabloyu aç ↗</a><a href="../ogretmen/">Öğretmen Paneli</a><a href="https://dijitaldkab.blogspot.com/">Blog</a></div>
 </header>
 <main>
 
@@ -100,8 +100,7 @@ code{background:#f3eee1;border-radius:5px;padding:1px 5px;font-size:13px}
     <div class="kart">
       <h2>2) Gerçek sınav için kurulum <small class="not">(bir kez, ~3 dakika)</small></h2>
       <ol class="adim">
-        <li><a href="https://sheets.new" target="_blank" rel="noopener">sheets.new</a> ile boş bir Google E-Tablo açın; adını örneğin <i>DKAB Sınav Sonuçları</i> yapın.</li>
-        <li>Menüden <b>Uzantılar → Apps Script</b>'i açın. İçindeki kodu silin, aşağıdaki düğmeyle kopyaladığınız kodu yapıştırıp <b>Kaydet</b>'e basın.<br><button class="kucuk" id="kodKopyala">📋 Sunucu kodunu kopyala</button> <a class="not" href="sunucu.js" target="_blank">kodu görüntüle</a></li>
+        <li><a href="https://script.google.com/home/projects/create" target="_blank" rel="noopener">script.google.com</a> adresinde <b>Yeni proje</b> açın (Google hesabınızla). İçindeki kodu silin, aşağıdaki düğmeyle kopyaladığınız kodu yapıştırıp <b>Kaydet</b>'e (💾) basın. Sonuçların tutulacağı <i>DKAB Sınav Sonuçları</i> E-Tablosu Drive'ınızda kendiliğinden oluşur.<br><button class="kucuk" id="kodKopyala">📋 Sunucu kodunu kopyala</button> <a class="not" href="sunucu.js" target="_blank">kodu görüntüle</a></li>
         <li><b>Dağıt → Yeni dağıtım</b> → tür olarak <b>Web uygulaması</b> → <i>Yürüten: Ben</i>, <i>Erişimi olan: Herkes</i> → <b>Dağıt</b>. Google izin isterse hesabınızı seçip izin verin (“Gelişmiş → … sayfasına git”).</li>
         <li>Çıkan <b>Web uygulaması URL'sini</b> aşağıya yapıştırın ve kendinize bir <b>öğretmen şifresi</b> belirleyin.</li>
       </ol>
@@ -208,8 +207,8 @@ Cevap: B</pre><span class="not">Doğru şıkkın sonuna * da koyabilirsiniz.</sp
 
 <dialog id="dlg"><div class="bas"><h3 id="dlgB"></h3><button class="kucuk" onclick="dlg.close()">✕</button></div><div class="ic" id="dlgI"></div></dialog>
 
-<script src="uniteler.js?v=1"></script>
-<script src="ortak.js?v=1"></script>
+<script src="uniteler.js?v=2"></script>
+<script src="ortak.js?v=2"></script>
 <script>
 'use strict';
 const $ = s => document.querySelector(s), esc = SN.esc, H = SN.HARF;
@@ -227,6 +226,7 @@ const tarihYaz = t => t ? new Date(t).toLocaleString('tr-TR', { day: 'numeric', 
 async function basla() {
   if (!ayar) { goster('kurulum'); $('#baglanti').textContent = 'Bağlı değil'; return; }
   $('#baglanti').textContent = ayar.kimlik === 'yerel' ? '🧪 Deneme modu' : '🟢 Google E-Tablo bağlı';
+  $('#tabloLink').classList.toggle('gizli', !ayar.tablo); if (ayar.tablo) $('#tabloLink').href = ayar.tablo;
   $('#denemeUyari').classList.toggle('gizli', ayar.kimlik !== 'yerel');
   goster('liste'); listele();
 }
@@ -237,7 +237,7 @@ $('#kurBtn').onclick = async () => {
   if (!kimlik) { $('#kurMesaj').textContent = 'URL “https://script.google.com/macros/s/…/exec” biçiminde olmalı.'; return; }
   if (anahtar.length < 6) { $('#kurMesaj').textContent = 'Şifre en az 6 karakter olmalı.'; return; }
   const bit = bekle($('#kurBtn'), 'Bağlanıyor…');
-  try { const r = await SN.cagir(kimlik, 'kurulum', { anahtar }); ayar = { kimlik, anahtar }; localStorage.setItem('sn-ogretmen', JSON.stringify(ayar));
+  try { const r = await SN.cagir(kimlik, 'kurulum', { anahtar }); ayar = { kimlik, anahtar, tablo: r.tablo || '' }; localStorage.setItem('sn-ogretmen', JSON.stringify(ayar));
     $('#kurMesaj').textContent = r.yeni ? 'Kurulum tamamlandı.' : 'Bağlandı.'; basla(); }
   catch (e) { $('#kurMesaj').textContent = '⚠ ' + e.message; } finally { bit(); }
 };
