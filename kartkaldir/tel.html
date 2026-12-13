@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#173F35">
+<title>Kart Kaldır – Telefon | Dijital Din Öğretimi Atölyesi</title>
+<style>
+:root{--y:#173F35;--a:#D5B77A;--k:#F5F0E5;--d:#2e7d4f;--h:#b3473b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;font-family:'Segoe UI',system-ui,Arial,sans-serif;background:var(--y);color:#fff}
+.giris{max-width:460px;margin:0 auto;padding:28px 22px}
+.giris small{color:var(--a);letter-spacing:.14em;font-size:12px}
+.giris h1{font:700 30px Georgia,serif;margin:4px 0 18px}
+.giris p{line-height:1.5;color:#dfe7e3}
+input{width:100%;font:700 34px Consolas,monospace;letter-spacing:.2em;text-align:center;text-transform:uppercase;padding:14px;border-radius:14px;border:0;margin:8px 0 14px}
+button{font:700 18px 'Segoe UI',Arial;border:0;border-radius:14px;padding:15px 18px;width:100%;cursor:pointer;background:var(--a);color:var(--y);margin:6px 0}
+button.cizgi{background:transparent;border:2px solid rgba(255,255,255,.5);color:#fff}
+.hata{color:#ffd2cc;min-height:22px;font-weight:700}
+#tara{display:none;position:fixed;inset:0;background:#000}
+#tara video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#tara canvas{position:absolute;inset:0;width:100%;height:100%}
+.bant{position:absolute;left:0;right:0;top:0;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;background:rgba(23,63,53,.92);display:flex;align-items:center;gap:10px;font-weight:700}
+.bant .bos{flex:1}.bant .hap{background:var(--a);color:var(--y);border-radius:999px;padding:5px 12px;font-size:14px}
+.bant .hap.kotu{background:var(--h);color:#fff}
+.alt{position:absolute;left:0;right:0;bottom:0;padding:10px 12px calc(12px + env(safe-area-inset-bottom));background:rgba(23,63,53,.92)}
+.nolar{display:flex;flex-wrap:wrap;gap:4px;max-height:92px;overflow:auto}
+.nolar span{min-width:30px;text-align:center;border-radius:7px;padding:4px 0;font:800 13px Arial;background:rgba(255,255,255,.14);color:#c9d6d0}
+.nolar span.v{background:var(--a);color:var(--y)}.nolar span.d{background:var(--d);color:#fff}.nolar span.y{background:var(--h);color:#fff}
+.dag{display:flex;gap:6px;margin-top:8px}.dag div{flex:1;background:rgba(255,255,255,.1);border-radius:8px;text-align:center;padding:4px;font-weight:800}
+.dag div.dogru{background:var(--d)}
+.ipucu{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.55);padding:10px 16px;border-radius:12px;text-align:center;font-weight:700;pointer-events:none}
+.kucuk{display:flex;gap:8px;margin-top:8px}.kucuk button{padding:9px;font-size:14px;margin:0}
+</style>
+</head>
+<body>
+<section class="giris" id="giris">
+  <small>DİJİTAL DİN ÖĞRETİMİ ATÖLYESİ</small>
+  <h1>Kart Kaldır · Telefon</h1>
+  <p>Akıllı tahtadaki <b>eşleştirme kodunu</b> yazın. Bağlandıktan sonra kamerayı sınıfa doğru tutup yavaşça gezdirin; kartlar okundukça tahtaya yansır.</p>
+  <input id="kod" maxlength="5" autocomplete="off" autocapitalize="characters" placeholder="KOD">
+  <div class="hata" id="hata"></div>
+  <button id="baglan">Bağlan ve taramaya başla</button>
+  <button class="cizgi" id="yalniz">Tahtasız kullan (sonuçlar yalnız bu telefonda)</button>
+  <p style="font-size:13px;color:#b9c9c3">Kamera görüntüsü telefondan çıkmaz; tahtaya yalnız kart numarası ve harf gönderilir. Kartlar: dijitaldkab.github.io/kartkaldir/kartlar.pdf</p>
+</section>
+
+<section id="tara">
+  <video id="v" muted playsinline></video><canvas id="c"></canvas>
+  <div class="bant"><span id="bBas">Kart Kaldır</span><span class="bos"></span><span class="hap" id="bDur">Bağlanıyor…</span></div>
+  <div class="ipucu" id="ipucu">Kamerayı kartlara doğru tutun</div>
+  <div class="alt">
+    <div style="display:flex;font-weight:800;margin-bottom:6px"><span id="aSoru">Soru –</span><span style="flex:1"></span><span id="aSay">0 kart</span></div>
+    <div class="nolar" id="nolar"></div>
+    <div class="dag" id="dag"></div>
+    <div class="kucuk" id="yalnizTus" style="display:none"><button id="yeniSoru">Yeni soru</button><button class="cizgi" id="dogruSec">Doğru şık: –</button></div>
+  </div>
+</section>
+
+<script src="kk.js?v=1"></script>
+<script>
+'use strict';
+const $ = s => document.querySelector(s), HARF = ['A', 'B', 'C', 'D'];
+let bag = null, yalniz = false, soru = 0, mevcut = 40, acik = false, dogru = null, cevap = {}, sonGonder = 0;
+$('#kod').value = (location.hash.slice(1) || '').toUpperCase().slice(0, 5);
+let kilit = null; async function uyanik() { try { kilit = await navigator.wakeLock.request('screen'); } catch (e) {} }
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && $('#tara').style.display === 'block') uyanik(); });
+
+$('#baglan').onclick = async () => {
+  const k = $('#kod').value.trim().toUpperCase(); if (k.length < 5) { $('#hata').textContent = 'Kod 5 karakter olmalı.'; return; }
+  $('#hata').textContent = ''; $('#baglan').disabled = true; $('#baglan').textContent = 'Bağlanıyor…';
+  try { await kameraAc(); } catch (e) { $('#baglan').disabled = false; $('#baglan').textContent = 'Bağlan ve taramaya başla'; return; }
+  history.replaceState(null, '', '#' + k);
+  bag = new KKBag(k, 'telefon');
+  bag.onMesaj = m => { if (m.t === 'durum') durumAl(m); };
+  bag.onDurum = s => {
+    if (s === 'bagli') { deneme = 0; dur('Bağlı ✓'); bag.gonder({ t: 'merhaba' }); }
+    else if (s === 'koptu' || s === 'failed') { dur('Bağlantı koptu', 1); setTimeout(yeniden, 2500); }
+  };
+  baglan();
+};
+let deneme = 0;
+async function baglan() {
+  try { if (!bag.es || bag.es.readyState === 2) await bag.sinyal(); dur('Bağlanıyor…'); await bag.baglan();
+    setTimeout(() => { if (!bag.acikMi()) { dur('Tahta yanıt vermiyor – yeniden deneniyor', 1); yeniden(); } }, 10000); }
+  catch (e) { dur('İnternete ulaşılamadı', 1); setTimeout(baglan, 4000); }
+}
+function yeniden() { if (bag.acikMi() || ++deneme > 6) { if (deneme > 6) dur('Bağlanamadı – kodu kontrol edip sayfayı yenileyin', 1); return; } baglan(); }
+function dur(t, kotu) { $('#bDur').textContent = t; $('#bDur').classList.toggle('kotu', !!kotu); }
+
+$('#yalniz').onclick = async () => { yalniz = true; try { await kameraAc(); } catch (e) { yalniz = false; return; }
+  dur('Tahtasız'); $('#yalnizTus').style.display = 'flex'; soru = 0; mevcut = 40; yeniSoru(); };
+$('#yeniSoru').onclick = () => { soru++; yeniSoru(); };
+$('#dogruSec').onclick = () => { dogru = HARF[(HARF.indexOf(dogru) + 1) % 5] || null; acik = !!dogru; $('#dogruSec').textContent = 'Doğru şık: ' + (dogru || '–'); ciz(); };
+function yeniSoru() { cevap = {}; acik = false; dogru = null; $('#dogruSec').textContent = 'Doğru şık: –'; $('#aSoru').textContent = 'Soru ' + (soru + 1); ciz(); }
+
+let durdur = null;
+async function kameraAc() {
+  try {
+    $('#giris').style.display = 'none'; $('#tara').style.display = 'block'; uyanik();
+    durdur = await kkKameraBaslat($('#v'), $('#c'), okumalar);
+  } catch (e) {
+    $('#tara').style.display = 'none'; $('#giris').style.display = 'block';
+    $('#hata').textContent = 'Kamera açılamadı: ' + (e.name === 'NotAllowedError' ? 'kamera izni verilmedi.' : e.message); throw e;
+  }
+}
+function durumAl(m) {
+  const yeni = m.soru !== soru || !m.oyunda;
+  soru = m.soru; mevcut = m.mevcut || 40; acik = m.acik; dogru = m.dogru;
+  if (yeni) cevap = {};
+  $('#bBas').textContent = m.bas || 'Kart Kaldır';
+  $('#aSoru').textContent = m.oyunda ? (m.toplam ? `Soru ${m.soru + 1} / ${m.toplam}` : `Soru ${m.soru + 1}`) : 'Tahtada tur başlamadı';
+  ciz();
+}
+function okumalar(r) {
+  $('#ipucu').style.display = r.length ? 'none' : 'block';
+  let degisti = false;
+  for (const k of r) {
+    if (k.no > mevcut || acik) continue;
+    if (cevap[k.no] !== k.harf) { cevap[k.no] = k.harf; degisti = true;
+      if (bag) bag.gonder({ t: 'cevap', no: k.no, harf: k.harf, soru }); }
+  }
+  if (degisti) { if (navigator.vibrate) navigator.vibrate(25); ciz(); }
+  if (bag && Date.now() - sonGonder > 3000) { sonGonder = Date.now(); bag.gonder({ t: 'liste', soru, cevaplar: cevap }); }
+}
+function ciz() {
+  const n = Object.keys(cevap).length; $('#aSay').textContent = `${n} / ${mevcut} kart`;
+  $('#nolar').innerHTML = [...Array(mevcut)].map((_, i) => { const h = cevap[i + 1];
+    const s = !h ? '' : acik && dogru ? (h === dogru ? 'd' : 'y') : 'v'; return `<span class="${s}">${i + 1}</span>`; }).join('');
+  const say = [0, 0, 0, 0]; Object.values(cevap).forEach(h => say[HARF.indexOf(h)]++);
+  $('#dag').innerHTML = HARF.map((h, i) => `<div class="${acik && dogru === h ? 'dogru' : ''}">${h}: ${say[i]}</div>`).join('');
+}
+</script>
+</body>
+</html>

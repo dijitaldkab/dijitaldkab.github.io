@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kart Kaldır – Akıllı Tahta | Dijital Din Öğretimi Atölyesi</title>
+<meta name="description" content="Kartla anlık sınıf değerlendirmesi: soru tahtada, öğrenciler kartını kaldırır, öğretmen telefonla okutur.">
+<style>
+:root{--y:#173F35;--y2:#22584a;--a:#D5B77A;--k:#F5F0E5;--m:#2f6b9a;--d:#2e7d4f;--h:#b3473b}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Segoe UI',system-ui,Arial,sans-serif;background:var(--k);color:#1d2b27;min-height:100vh}
+header{background:var(--y);color:#fff;display:flex;align-items:center;gap:14px;padding:12px 24px;border-bottom:4px solid var(--a)}
+header b{font:700 24px Georgia,serif}header small{color:var(--a);letter-spacing:.12em;font-size:12px;display:block}
+header .bos{flex:1}
+.hap{border-radius:999px;padding:7px 14px;font-weight:700;font-size:14px;background:rgba(255,255,255,.12);color:#fff}
+.hap.ok{background:var(--a);color:var(--y)}
+a{color:var(--y)}
+button,.btn{font:700 16px 'Segoe UI',Arial;border:0;border-radius:12px;padding:12px 20px;cursor:pointer;background:var(--y);color:#fff;text-decoration:none;display:inline-block}
+button.altin,.btn.altin{background:var(--a);color:var(--y)}
+button.cizgi{background:transparent;border:2px solid var(--y);color:var(--y)}
+button:disabled{opacity:.45;cursor:default}
+main{max-width:1500px;margin:0 auto;padding:22px}
+.izgara{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}
+.kutu{background:#fff;border-radius:18px;padding:22px 24px;box-shadow:0 6px 20px rgba(23,63,53,.08)}
+.kutu h2{margin:0 0 14px;font:700 22px Georgia,serif;color:var(--y)}
+label{display:block;font-weight:700;margin:14px 0 6px}
+select,input{font:16px 'Segoe UI',Arial;padding:10px 12px;border-radius:10px;border:2px solid #d9d2c1;width:100%;background:#fff}
+.satir{display:flex;gap:12px}.satir>*{flex:1}
+.not{color:#5b6b66;font-size:14px;line-height:1.5}
+#qr{display:block;margin:6px auto 10px;border-radius:12px;border:6px solid #fff;box-shadow:0 0 0 2px var(--a)}
+.kod{font:700 44px Consolas,monospace;letter-spacing:.18em;text-align:center;color:var(--y);margin:4px 0}
+.adim{display:flex;gap:10px;margin:8px 0;font-size:15px;line-height:1.45}.adim i{font-style:normal;background:var(--a);color:var(--y);border-radius:50%;width:26px;height:26px;flex:none;display:grid;place-items:center;font-weight:800}
+/* oyun */
+#oyun{display:none}
+.ust{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.ust .bas{font:700 20px Georgia,serif;color:var(--y)}.ust .bos{flex:1}
+.sayac{font-weight:800;font-size:22px;color:var(--y);background:#fff;border-radius:12px;padding:8px 16px}
+.soru{background:var(--y);color:#fff;border-radius:22px;padding:30px 36px;font:600 clamp(24px,2.6vw,42px)/1.35 'Segoe UI',Arial;border-bottom:6px solid var(--a);min-height:140px}
+.soru small{display:block;color:var(--a);font-size:16px;letter-spacing:.12em;margin-bottom:10px}
+.siklar{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.sik{background:#fff;border-radius:18px;padding:18px 22px;display:flex;align-items:center;gap:18px;font:600 clamp(20px,2vw,32px)/1.3 'Segoe UI',Arial;border:4px solid transparent;position:relative;overflow:hidden}
+.sik .h{flex:none;width:58px;height:58px;border-radius:14px;background:var(--y);color:var(--a);display:grid;place-items:center;font:800 30px Arial}
+.sik .bar{position:absolute;left:0;bottom:0;height:8px;background:var(--a);width:0;transition:width .5s}
+.sik .n{margin-left:auto;font-weight:800;color:var(--y);display:none}
+.acik .sik .n{display:block}
+.sik.dogru{border-color:var(--d);background:#e7f4ec}.sik.dogru .h{background:var(--d);color:#fff}
+.acik .sik:not(.dogru){opacity:.7}
+.ogr{display:grid;grid-template-columns:repeat(auto-fill,minmax(54px,1fr));gap:8px;margin:12px 0 18px}
+.ogr span{background:#fff;border-radius:10px;text-align:center;padding:10px 0;font:800 20px Arial;color:#9aa6a2;border:2px solid #e3dccb}
+.ogr span.v{background:var(--y);color:#fff;border-color:var(--y)}
+.acik .ogr span.d{background:var(--d);border-color:var(--d);color:#fff}
+.acik .ogr span.y{background:var(--h);border-color:var(--h);color:#fff}
+.alt{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+#kamKutu{display:none;position:fixed;right:18px;bottom:18px;width:320px;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.3);background:#000;z-index:5}
+#kamKutu video,#kamKutu canvas{width:100%;display:block}#kamKutu canvas{position:absolute;inset:0;height:100%}
+/* sonuç */
+#sonuc{display:none}
+table{border-collapse:collapse;width:100%;background:#fff;border-radius:14px;overflow:hidden}
+th,td{padding:9px 10px;border-bottom:1px solid #eee6d6;text-align:center;font-size:15px}
+th{background:var(--y);color:#fff}td.ok{color:var(--d);font-weight:800}td.no{color:var(--h);font-weight:800}
+.ozet{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0 18px}.ozet div{background:#fff;border-radius:14px;padding:14px 20px}.ozet b{display:block;font-size:28px;color:var(--y)}
+@media(max-width:900px){.izgara{grid-template-columns:1fr}.siklar{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div><small>DİJİTAL DİN ÖĞRETİMİ ATÖLYESİ</small><b>Kart Kaldır</b></div>
+  <div class="bos"></div>
+  <span class="hap" id="durum">Telefon bekleniyor…</span>
+</header>
+
+<main>
+<section id="kurulum" class="izgara">
+  <div class="kutu">
+    <h2>1. Soruları seç</h2>
+    <div class="satir">
+      <div><label for="ders">Ders</label><select id="ders"></select></div>
+      <div><label for="sinif">Sınıf</label><select id="sinif"></select></div>
+    </div>
+    <label for="unite">Ünite</label><select id="unite"></select>
+    <div class="satir">
+      <div><label for="adet">Soru sayısı</label>
+        <select id="adet"><option value="10">10 soru (karışık)</option><option value="15">15 soru (karışık)</option><option value="0">Tüm sorular (sırayla)</option></select></div>
+      <div><label for="mevcut">Sınıf mevcudu</label><input id="mevcut" type="number" min="1" max="40" value="30"></div>
+    </div>
+    <p class="not">“Serbest soru” seçilirse soru ekranda yazmaz; soruyu siz sorarsınız, doğru şıkkı cevabı gösterirken seçersiniz.</p>
+    <p style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
+      <button class="altin" id="basla">Başla &#9654;</button>
+      <a class="btn" style="background:#fff;color:var(--y);border:2px solid var(--y)" href="kartlar.pdf" target="_blank" rel="noopener">&#128424; Kartları yazdır (PDF)</a>
+    </p>
+  </div>
+  <div class="kutu">
+    <h2>2. Telefonu bağla</h2>
+    <canvas id="qr" width="260" height="260"></canvas>
+    <div class="kod" id="kod">·····</div>
+    <div class="adim"><i>1</i><span>Telefonun kamerasıyla QR kodu okutun <b>veya</b> telefonda <b>dijitaldkab.github.io/kartkaldir/tel.html</b> adresini açıp yukarıdaki kodu yazın.</span></div>
+    <div class="adim"><i>2</i><span>Bağlanınca üstte “Telefon bağlı” yazar. Soru tahtaya gelir, öğrenciler kartını kaldırır, siz telefonla sınıfı tararsınız.</span></div>
+    <div class="adim"><i>3</i><span>Telefon yoksa: tahtanın/bilgisayarın kamerası varsa <a href="#" id="kamAc">bu cihazın kamerasını kullanın</a>.</span></div>
+    <p class="not">Tahta ile telefon doğrudan haberleşir; yalnız bağlantı kurulurken ücretsiz ntfy.sh bildirim hizmeti kullanılır. Yalnız kart numarası, harf ve soru sırası iletilir. İsim veya kişisel bilgi gönderilmez, hiçbir şey kaydedilmez.</p>
+  </div>
+</section>
+
+<section id="oyun">
+  <div class="ust"><span class="bas" id="oBas"></span><span class="bos"></span><span class="sayac" id="oSira"></span><span class="sayac" id="oSay"></span></div>
+  <div id="oAlan">
+    <div class="soru" id="oSoru"></div>
+    <div class="siklar" id="oSik"></div>
+    <div class="ogr" id="oOgr"></div>
+  </div>
+  <div class="alt">
+    <button class="altin" id="goster">Cevabı göster</button>
+    <button id="sonraki" disabled>Sonraki soru &#8594;</button>
+    <button class="cizgi" id="sifirla">Bu soruyu yeniden başlat</button>
+    <span class="bos" style="flex:1"></span>
+    <button class="cizgi" id="bitir">Turu bitir</button>
+  </div>
+  <p class="not">Kısayol: Boşluk tuşu = cevabı göster / sonraki soru.</p>
+</section>
+
+<section id="sonuc">
+  <div class="kutu">
+    <h2>Tur sonucu</h2>
+    <div class="ozet" id="sOzet"></div>
+    <div style="overflow:auto"><table id="sTablo"></table></div>
+    <p style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap"><button class="altin" id="csv">Sonucu indir (CSV)</button><button id="yeni">Yeni tur</button></p>
+  </div>
+</section>
+</main>
+<div id="kamKutu"><video id="kamV" muted playsinline></video><canvas id="kamC"></canvas></div>
+
+<script src="kk.js?v=1"></script>
+<script>
+'use strict';
+const $ = s => document.querySelector(s), HARF = ['A', 'B', 'C', 'D'];
+const DERS_SINIF = {};
+KK_UNITE.forEach(([yol]) => { const [d, s] = yol.split('/'); (DERS_SINIF[d] = DERS_SINIF[d] || new Set()).add(s); });
+const sinifAd = (d, s) => d === 'tdb' ? 'Temel Dinî Bilgiler ' + s : s + '. Sınıf';
+function doldur() {
+  $('#ders').innerHTML = Object.keys(DERS_SINIF).map(d => `<option value="${d}">${KK_DERS[d]}</option>`).join('');
+  $('#ders').onchange = () => { const d = $('#ders').value;
+    $('#sinif').innerHTML = [...DERS_SINIF[d]].map(s => `<option value="${s}">${sinifAd(d, s)}</option>`).join(''); uniteDoldur(); };
+  $('#sinif').onchange = uniteDoldur; $('#ders').onchange();
+}
+function uniteDoldur() {
+  const on = $('#ders').value + '/' + $('#sinif').value + '/';
+  $('#unite').innerHTML = KK_UNITE.filter(u => u[0].startsWith(on)).map(([y, b]) => `<option value="${y}">${y.split('/')[2]}. ${b}</option>`).join('')
+    + '<option value="serbest">Serbest soru (soruyu ben soracağım)</option>';
+}
+doldur();
+// ders/sınıf/ünite tercihini hatırla
+try { const t = JSON.parse(localStorage.getItem('kk-tercih') || '{}');
+  if (t.ders) { $('#ders').value = t.ders; $('#ders').onchange(); } if (t.sinif) { $('#sinif').value = t.sinif; uniteDoldur(); }
+  if (t.unite) $('#unite').value = t.unite; if (t.mevcut) $('#mevcut').value = t.mevcut; if (t.adet) $('#adet').value = t.adet; } catch (e) {}
+
+/* ---- eşleştirme ---- */
+let bag = null, kod = '', telefon = false;
+function durum(t, ok) { $('#durum').textContent = t; $('#durum').classList.toggle('ok', !!ok); }
+async function eslestir() {
+  kod = kkKod(5); $('#kod').textContent = kod;
+  const url = location.origin + location.pathname.replace(/[^/]*$/, '') + 'tel.html#' + kod;
+  try { kkQRCiz($('#qr'), url, 260); } catch (e) { $('#qr').style.display = 'none'; }
+  bag = new KKBag(kod, 'tahta');
+  bag.onMesaj = mesaj;
+  bag.onDurum = s => {
+    if (s === 'bagli') { telefon = true; durum('Telefon bağlı ✓', true); gonderDurum(); }
+    else if (s === 'koptu' || s === 'failed' || s === 'disconnected') { if (!bag.acikMi()) { telefon = false; durum('Telefon bağlantısı koptu – yeniden bekleniyor'); } }
+    else if (s.startsWith('hata:')) durum('Bağlantı hatası – telefonda yeniden “Bağlan”a basın');
+  };
+  try { await bag.sinyal(); durum('Telefon bekleniyor…'); }
+  catch (e) { durum('İnternet bağlantısı yok – eşleştirme yapılamıyor'); setTimeout(() => bag.sinyal().then(() => durum('Telefon bekleniyor…')).catch(() => {}), 5000); }
+}
+eslestir();
+
+/* ---- oyun durumu ---- */
+let sorular = [], sira = 0, cevap = {}, acik = false, kayit = [], mevcut = 30, uniteAd = '', serbest = false, serbestDogru = null;
+function karistir(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+$('#basla').onclick = async () => {
+  const u = $('#unite').value; mevcut = Math.max(1, Math.min(40, +$('#mevcut').value || 30));
+  localStorage.setItem('kk-tercih', JSON.stringify({ ders: $('#ders').value, sinif: $('#sinif').value, unite: u, mevcut, adet: $('#adet').value }));
+  serbest = u === 'serbest';
+  if (serbest) { sorular = [...Array(40)].map((_, i) => ({ question: '', options: ['', '', '', ''], answer: null })); uniteAd = 'Serbest soru'; }
+  else {
+    $('#basla').disabled = true; $('#basla').textContent = 'Sorular yükleniyor…';
+    const kok = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? 'https://dijitaldkab.github.io/' : '../';
+    try { const r = await fetch(kok + u + '/soru-bankasi.json'); if (!r.ok) throw 0; sorular = (await r.json()).filter(s => s.options && s.options.length === 4); }
+    catch (e) { alert('Sorular yüklenemedi. İnternet bağlantısını kontrol edin.'); $('#basla').disabled = false; $('#basla').textContent = 'Başla ▶'; return; }
+    $('#basla').disabled = false; $('#basla').textContent = 'Başla ▶';
+    const n = +$('#adet').value; if (n) sorular = karistir(sorular.slice()).slice(0, n);
+    uniteAd = $('#unite').selectedOptions[0].textContent;
+  }
+  sira = 0; kayit = []; goster('oyun'); soruKur();
+};
+function goster(id) { ['kurulum', 'oyun', 'sonuc'].forEach(s => $('#' + s).style.display = s === id ? (s === 'kurulum' ? 'grid' : 'block') : 'none'); }
+function soruKur() {
+  cevap = {}; acik = false; serbestDogru = null; $('#oAlan').classList.remove('acik');
+  const s = sorular[sira];
+  $('#oBas').textContent = uniteAd; $('#oSira').textContent = serbest ? `Soru ${sira + 1}` : `Soru ${sira + 1} / ${sorular.length}`;
+  $('#oSoru').innerHTML = serbest ? '<small>SERBEST SORU</small>Soruyu sorun; öğrenciler cevabının harfini üste getirerek kartını kaldırsın.'
+    : `<small>SORU ${sira + 1}</small>` + esc(s.question);
+  $('#oSik').innerHTML = HARF.map((h, i) => `<div class="sik" data-i="${i}"><span class="h">${h}</span><span>${serbest ? '' : esc(s.options[i])}</span><span class="n"></span><span class="bar"></span></div>`).join('');
+  $('#oOgr').innerHTML = [...Array(mevcut)].map((_, i) => `<span data-no="${i + 1}">${i + 1}</span>`).join('');
+  $('#goster').disabled = false; $('#sonraki').disabled = true; $('#goster').textContent = serbest ? 'Doğru şıkkı seç ve göster' : 'Cevabı göster';
+  if (serbest) $('#oSik').querySelectorAll('.sik').forEach(e => e.onclick = () => { if (!acik) { serbestDogru = +e.dataset.i; ac(); } });
+  sayacYaz(); gonderDurum();
+}
+function esc(t) { return String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+function sayacYaz() {
+  const n = Object.keys(cevap).filter(k => +k <= mevcut).length; $('#oSay').textContent = `${n} / ${mevcut} cevap`;
+  $('#oOgr').querySelectorAll('span').forEach(e => e.classList.toggle('v', !!cevap[e.dataset.no]));
+}
+function okuma(no, harf, soruNo) {
+  if (soruNo !== undefined && soruNo !== sira) return;
+  if (acik || no > mevcut || !HARF.includes(harf)) return;
+  if (cevap[no] === harf) return; cevap[no] = harf; sayacYaz();
+}
+function dogruIndex() { return serbest ? serbestDogru : sorular[sira].answer; }
+function ac() {
+  if (serbest && serbestDogru === null) { alert('Doğru şıkkın kutusuna dokunun.'); return; }
+  acik = true; $('#oAlan').classList.add('acik');
+  const d = dogruIndex(), say = [0, 0, 0, 0], top = Object.keys(cevap).length || 1;
+  Object.values(cevap).forEach(h => say[HARF.indexOf(h)]++);
+  $('#oSik').querySelectorAll('.sik').forEach((e, i) => { e.classList.toggle('dogru', i === d); e.querySelector('.n').textContent = say[i];
+    e.querySelector('.bar').style.width = (say[i] / top * 100) + '%'; });
+  $('#oOgr').querySelectorAll('span').forEach(e => { const h = cevap[e.dataset.no]; e.classList.toggle('d', h === HARF[d]); e.classList.toggle('y', !!h && h !== HARF[d]); });
+  kayit[sira] = { soru: serbest ? `Serbest ${sira + 1}` : sorular[sira].question, dogru: HARF[d], cevap: { ...cevap } };
+  $('#goster').disabled = true; $('#sonraki').disabled = false;
+  $('#sonraki').textContent = (!serbest && sira === sorular.length - 1) ? 'Sonuçları gör →' : 'Sonraki soru →';
+  gonderDurum();
+}
+$('#goster').onclick = () => { if (serbest) alert('Doğru şıkkın kutusuna dokunun.'); else ac(); };
+$('#sonraki').onclick = () => { if (!serbest && sira >= sorular.length - 1) return sonuc(); sira++; soruKur(); };
+$('#sifirla').onclick = () => { if (confirm('Bu sorudaki okumalar silinsin mi?')) { kayit[sira] = undefined; soruKur(); } };
+$('#bitir').onclick = () => { if (confirm('Tur bitirilsin mi?')) sonuc(); };
+document.addEventListener('keydown', e => { if ($('#oyun').style.display !== 'block' || e.target.tagName === 'INPUT') return;
+  if (e.code === 'Space') { e.preventDefault(); if (!acik) $('#goster').click(); else $('#sonraki').click(); } });
+
+/* ---- telefon mesajları ---- */
+function mesaj(m) {
+  if (m.t === 'cevap') okuma(+m.no, m.harf, m.soru);
+  else if (m.t === 'liste' && m.soru === sira) Object.entries(m.cevaplar || {}).forEach(([no, h]) => okuma(+no, h, m.soru));
+  else if (m.t === 'merhaba') gonderDurum();
+}
+function gonderDurum() {
+  if (!bag) return;
+  const oyunda = $('#oyun').style.display === 'block';
+  bag.gonder({ t: 'durum', oyunda, soru: sira, toplam: serbest ? 0 : sorular.length, mevcut, acik, dogru: acik ? HARF[dogruIndex()] : null, bas: uniteAd });
+}
+
+/* ---- sonuç ---- */
+function sonuc() {
+  goster('sonuc'); gonderDurum();
+  const k = kayit.filter(Boolean), no = [...Array(mevcut)].map((_, i) => i + 1);
+  const satir = no.map(n => { let d = 0, c = 0; k.forEach(r => { if (r.cevap[n]) { c++; if (r.cevap[n] === r.dogru) d++; } }); return { n, d, c }; });
+  const katil = satir.filter(s => s.c).length, dogru = k.reduce((a, r) => a + Object.values(r.cevap).filter(h => h === r.dogru).length, 0),
+    cevapT = k.reduce((a, r) => a + Object.keys(r.cevap).length, 0);
+  $('#sOzet').innerHTML = `<div><b>${k.length}</b>soru</div><div><b>${katil}</b>katılan öğrenci</div><div><b>${cevapT ? Math.round(dogru / cevapT * 100) : 0}%</b>doğru cevap oranı</div>`;
+  $('#sTablo').innerHTML = '<tr><th>Kart</th>' + k.map((r, i) => `<th title="${esc(r.soru)}">S${i + 1}<br>${r.dogru}</th>`).join('') + '<th>Doğru</th><th>%</th></tr>'
+    + satir.map(s => `<tr><td><b>${s.n}</b></td>` + k.map(r => { const h = r.cevap[s.n]; return `<td class="${h ? (h === r.dogru ? 'ok' : 'no') : ''}">${h || '–'}</td>`; }).join('')
+    + (s.c ? `<td>${s.d}/${k.length}</td><td>${k.length ? Math.round(s.d / k.length * 100) : 0}</td></tr>` : '<td>–</td><td>–</td></tr>')).join('')
+    + '<tr><td><b>Doğru %</b></td>' + k.map(r => { const t = Object.keys(r.cevap).length, d = Object.values(r.cevap).filter(h => h === r.dogru).length; return `<td><b>${t ? Math.round(d / t * 100) : 0}</b></td>`; }).join('') + '<td></td><td></td></tr>';
+  window._csv = [['Kart', ...k.map((r, i) => `S${i + 1} (${r.dogru})`), 'Doğru', 'Yüzde'].join(';'),
+    ...satir.map(s => [s.n, ...k.map(r => r.cevap[s.n] || ''), s.d, k.length ? Math.round(s.d / k.length * 100) : 0].join(';'))].join('\r\n');
+}
+$('#csv').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['﻿' + window._csv], { type: 'text/csv' }));
+  a.download = 'kart-kaldir-' + new Date().toISOString().slice(0, 10) + '.csv'; a.click(); };
+$('#yeni').onclick = () => { goster('kurulum'); gonderDurum(); };
+
+/* ---- bu cihazın kamerası ---- */
+let kamDur = null;
+$('#kamAc').onclick = async e => { e.preventDefault();
+  if (kamDur) { kamDur(); kamDur = null; $('#kamKutu').style.display = 'none'; $('#kamAc').textContent = 'bu cihazın kamerasını kullanın'; return; }
+  try { $('#kamKutu').style.display = 'block';
+    kamDur = await kkKameraBaslat($('#kamV'), $('#kamC'), r => r.forEach(k => okuma(k.no, k.harf)));
+    $('#kamAc').textContent = 'kamerayı kapatın'; }
+  catch (x) { $('#kamKutu').style.display = 'none'; alert('Kamera açılamadı: ' + x.message); } };
+</script>
+</body>
+</html>
