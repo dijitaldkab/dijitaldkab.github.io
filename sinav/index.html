@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Çevrim İçi Sınav – Öğretmen | Dijital DKAB</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--y:#173F35;--y2:#235847;--a:#D5B77A;--k:#F5F0E5;--m:#5d6b66;--c:#e3dccb;--kir:#b3412f;--yes:#2f7d4f}
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:var(--k);color:#1f2a27;line-height:1.45}
+header{background:var(--y);color:#fff;padding:14px 22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-bottom:3px solid var(--a)}
+header h1{font-family:Georgia,serif;font-size:22px;margin:0;font-weight:600}header small{color:var(--a);letter-spacing:.12em;font-size:11px;display:block;font-weight:700}
+header .sag{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+header a{color:#fff;font-size:14px}
+#baglanti{font-size:13px;background:rgba(255,255,255,.1);padding:5px 10px;border-radius:99px}
+main{max-width:1180px;margin:0 auto;padding:22px 18px 60px}
+.kart{background:#fff;border:1px solid var(--c);border-radius:16px;padding:20px 22px;margin-bottom:18px;box-shadow:0 2px 10px rgba(23,63,53,.05)}
+h2{font-family:Georgia,serif;color:var(--y);margin:0 0 12px;font-size:22px}h3{color:var(--y);margin:16px 0 8px;font-size:16px}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--y);background:#fff;color:var(--y);border-radius:10px;padding:9px 15px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+button:hover,.btn:hover{background:#eef4f1}button.ana,.btn.ana{background:var(--y);color:#fff}button.ana:hover{background:var(--y2)}
+button.altin{background:var(--a);border-color:var(--a);color:var(--y)}button.kucuk{padding:5px 10px;font-size:13px;border-radius:8px}
+button.sil{border-color:#d9b2aa;color:var(--kir)}button:disabled{opacity:.5;cursor:default}
+input,select,textarea{font:inherit;border:1px solid #cfc6b2;border-radius:9px;padding:8px 10px;background:#fff;color:inherit;max-width:100%}
+textarea{width:100%;min-height:180px;font-family:Consolas,monospace;font-size:14px}
+label.al{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600;color:var(--y)}
+label.al span{font-weight:400;color:var(--m);font-size:12.5px}
+.izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.satir{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.secenek{display:flex;gap:8px;align-items:flex-start;font-size:14px;cursor:pointer}.secenek input{margin-top:3px}
+.not{font-size:13.5px;color:var(--m)}.uyari{background:#fff6e2;border:1px solid #ecd59f;border-radius:10px;padding:10px 14px;font-size:14px}
+.hata{background:#fbeae6;border:1px solid #e6b9ae;color:#7a2a1c;border-radius:10px;padding:10px 14px;font-size:14px}
+.sekmeler{display:flex;gap:6px;border-bottom:2px solid var(--c);margin:6px 0 14px;flex-wrap:wrap}
+.sekmeler button{border:0;border-radius:10px 10px 0 0;background:none;padding:9px 14px;color:var(--m)}
+.sekmeler button.on{background:var(--y);color:#fff}
+.liste-sinav{display:grid;gap:12px}
+.sv{border:1px solid var(--c);border-radius:14px;padding:14px 16px;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;background:#fffdf8}
+.sv b{font-size:17px;color:var(--y)}.sv .bilgi{font-size:13px;color:var(--m);margin-top:3px}
+.rozet{display:inline-block;font-size:12px;font-weight:700;border-radius:99px;padding:2px 9px;margin-left:6px;vertical-align:middle}
+.rozet.acik{background:#dff0e5;color:var(--yes)}.rozet.kapali{background:#eee;color:#666}
+.soru-k{border:1px solid var(--c);border-radius:12px;padding:10px 12px;margin-bottom:8px;display:grid;grid-template-columns:28px 1fr auto;gap:10px;background:#fff}
+.soru-k .no{font-weight:700;color:var(--a);font-size:18px}.soru-k ol{margin:4px 0 0;padding-left:22px;font-size:14px}
+.soru-k li.d{font-weight:700;color:var(--yes)}.soru-k .ar{display:flex;flex-direction:column;gap:4px}
+.banka{max-height:420px;overflow:auto;border:1px solid var(--c);border-radius:12px}
+.banka label{display:flex;gap:10px;padding:9px 12px;border-bottom:1px solid #f0ebe0;font-size:14px;cursor:pointer}
+.banka label:hover{background:#faf7f0}.banka .z{font-size:11px;color:var(--m);white-space:nowrap}
+.yapis-on{max-height:260px;overflow:auto;font-size:13.5px}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:8px 9px;border-bottom:1px solid #eee6d6;text-align:left}
+th{background:#f3eee1;color:var(--y);position:sticky;top:0;cursor:pointer;white-space:nowrap;font-size:13px}
+tbody tr:hover{background:#faf7f0}td.s{text-align:right;font-variant-numeric:tabular-nums}
+.tablo{overflow:auto;max-height:560px;border:1px solid var(--c);border-radius:12px}
+.ozet{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.ozet div{background:var(--y);color:#fff;border-radius:14px;padding:12px 14px}.ozet b{display:block;font-size:26px;font-family:Georgia,serif;color:var(--a)}
+.ozet span{font-size:12.5px;opacity:.9}
+.cubuk{height:8px;border-radius:9px;background:#eee;overflow:hidden;min-width:80px}.cubuk i{display:block;height:100%;background:var(--yes)}
+.analiz td{vertical-align:top}.dag{display:flex;gap:4px;flex-wrap:wrap}.dag span{font-size:12px;border-radius:6px;padding:1px 6px;background:#f1ede3}
+.dag span.d{background:#dff0e5;color:var(--yes);font-weight:700}
+.zor td:first-child{border-left:4px solid var(--kir)}
+.isaret{font-size:12px;font-weight:700;color:var(--kir)}
+dialog{border:0;border-radius:16px;padding:0;max-width:760px;width:94vw;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(10,30,25,.55)}dialog .ic{padding:20px 22px;max-height:80vh;overflow:auto}
+dialog .bas{background:var(--y);color:#fff;padding:14px 22px;display:flex;justify-content:space-between;align-items:center}
+dialog .bas h3{color:#fff;margin:0}
+.paylas{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.paylas canvas{background:#fff;border-radius:10px}
+.baglink{font-family:Consolas,monospace;font-size:12.5px;word-break:break-all;background:#f6f3ec;border-radius:8px;padding:8px 10px}
+.lider{background:var(--y);color:#fff;border-radius:18px;padding:22px}
+.lider h2{color:var(--a);text-align:center;font-size:30px}.lider ol{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.lider li{display:grid;grid-template-columns:54px 1fr auto auto;gap:14px;align-items:center;background:rgba(255,255,255,.08);border-radius:12px;padding:10px 16px;font-size:22px}
+.lider li .s{font-family:Georgia,serif;font-size:26px;color:var(--a);text-align:center}
+.lider li:nth-child(1){background:var(--a);color:var(--y)}.lider li:nth-child(1) .s{color:var(--y)}
+.lider small{font-size:15px;opacity:.8}
+.adim{counter-reset:a;padding:0;list-style:none}.adim li{counter-increment:a;position:relative;padding:6px 0 6px 40px;font-size:14.5px}
+.adim li::before{content:counter(a);position:absolute;left:0;top:5px;width:28px;height:28px;border-radius:50%;background:var(--a);color:var(--y);font-weight:700;display:grid;place-items:center}
+code{background:#f3eee1;border-radius:5px;padding:1px 5px;font-size:13px}
+.gizli{display:none!important}
+@media(max-width:640px){.sv{grid-template-columns:1fr}.paylas{grid-template-columns:1fr}.lider li{font-size:17px;grid-template-columns:40px 1fr auto}.lider li .sure{display:none}}
+@media print{header,.yazdirma,button{display:none!important}body{background:#fff}.kart{border:0;box-shadow:none}.tablo{max-height:none;overflow:visible}}
+</style>
+</head>
+<body>
+<header>
+  <div><small>DİJİTAL DİN ÖĞRETİMİ ATÖLYESİ</small><h1>📝 Çevrim İçi Sınav</h1></div>
+  <div class="sag"><span id="baglanti">Bağlı değil</span><a href="../ogretmen/">Öğretmen Paneli</a><a href="https://dijitaldkab.blogspot.com/">Blog</a></div>
+</header>
+<main>
+
+<!-- ============ KURULUM ============ -->
+<section id="v-kurulum" class="gizli">
+  <div class="kart">
+    <h2>Hoş geldiniz</h2>
+    <p>Sınavlarınızı burada hazırlar, öğrencilerinize bir bağlantı (veya QR kod) ile gönderirsiniz. Öğrenciler adını ve sınıfını yazarak süreli sınava girer; doğru sayısı ve hıza göre puanlanır, <b>tüm sonuçlar size gelir</b>.</p>
+    <p class="not">Sonuçlar <b>sizin Google hesabınızdaki</b> bir Google E-Tablo'da toplanır: öğrenci adları başka bir yere gitmez, cevap anahtarı öğrenciye gönderilmez, puanlama orada yapılır.</p>
+  </div>
+  <div class="izgara" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
+    <div class="kart">
+      <h2>1) Önce deneyin</h2>
+      <p>Kurulum yapmadan sistemi tanıyın. Deneme modunda her şey <b>yalnız bu tarayıcıda</b> çalışır: öğrenci sayfasını ikinci bir sekmede açıp kendiniz sınava girebilirsiniz. Gerçek sınıf için uygun değildir.</p>
+      <button class="altin" id="denemeBtn">▶ Deneme modunu aç</button>
+    </div>
+    <div class="kart">
+      <h2>2) Gerçek sınav için kurulum <small class="not">(bir kez, ~3 dakika)</small></h2>
+      <ol class="adim">
+        <li><a href="https://sheets.new" target="_blank" rel="noopener">sheets.new</a> ile boş bir Google E-Tablo açın; adını örneğin <i>DKAB Sınav Sonuçları</i> yapın.</li>
+        <li>Menüden <b>Uzantılar → Apps Script</b>'i açın. İçindeki kodu silin, aşağıdaki düğmeyle kopyaladığınız kodu yapıştırıp <b>Kaydet</b>'e basın.<br><button class="kucuk" id="kodKopyala">📋 Sunucu kodunu kopyala</button> <a class="not" href="sunucu.js" target="_blank">kodu görüntüle</a></li>
+        <li><b>Dağıt → Yeni dağıtım</b> → tür olarak <b>Web uygulaması</b> → <i>Yürüten: Ben</i>, <i>Erişimi olan: Herkes</i> → <b>Dağıt</b>. Google izin isterse hesabınızı seçip izin verin (“Gelişmiş → … sayfasına git”).</li>
+        <li>Çıkan <b>Web uygulaması URL'sini</b> aşağıya yapıştırın ve kendinize bir <b>öğretmen şifresi</b> belirleyin.</li>
+      </ol>
+      <div class="izgara">
+        <label class="al">Web uygulaması URL'si<input id="kUrl" placeholder="https://script.google.com/macros/s/…/exec"></label>
+        <label class="al">Öğretmen şifresi<input id="kSifre" type="password" placeholder="en az 6 karakter" autocomplete="new-password"><span>Sınavları ve sonuçları yalnız bu şifreyle görebilirsiniz.</span></label>
+      </div>
+      <p class="satir" style="margin-top:12px"><button class="ana" id="kurBtn">Bağlan</button><span id="kurMesaj" class="not"></span></p>
+      <p class="not">Başka bir bilgisayarda kullanmak için aynı URL'yi ve şifreyi girmeniz yeterlidir.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SINAVLARIM ============ -->
+<section id="v-liste" class="gizli">
+  <div class="kart">
+    <div class="satir" style="justify-content:space-between"><h2 style="margin:0">Sınavlarım</h2>
+      <div class="satir"><button class="ana" id="yeniBtn">＋ Yeni sınav</button><button id="yenileBtn">↻ Yenile</button></div></div>
+    <div id="denemeUyari" class="uyari gizli" style="margin-top:12px">Deneme modundasınız: sınavlar ve sonuçlar yalnız bu tarayıcıda tutulur. Öğrenci sayfasını bu tarayıcıda yeni sekmede açarak deneyin. <button class="kucuk" id="cikBtn2">Deneme modundan çık</button></div>
+    <div id="liste" class="liste-sinav" style="margin-top:14px"></div>
+  </div>
+</section>
+
+<!-- ============ SINAV HAZIRLA ============ -->
+<section id="v-duzen" class="gizli">
+  <div class="kart">
+    <div class="satir" style="justify-content:space-between"><h2 style="margin:0" id="dBaslikH">Yeni sınav</h2><button id="dGeri">← Sınavlarım</button></div>
+    <h3>Genel bilgiler</h3>
+    <div class="izgara">
+      <label class="al" style="grid-column:span 2">Sınav adı<input id="dBaslik" maxlength="120" placeholder="Örn. 7. Sınıf 1. Ünite Değerlendirme"></label>
+      <label class="al">Süre (dakika)<input id="dSure" type="number" min="1" max="300" value="20"></label>
+      <label class="al">Sonuç ekranı (öğrenci)<select id="dGoster"><option value="puan">Not ve puanını görsün</option><option value="detay">Not + doğru cevapları görsün</option><option value="yok">Yalnız “gönderildi” yazsın</option></select></label>
+      <label class="al">Başlangıç <span>(boş: hemen)</span><input id="dBas" type="datetime-local"></label>
+      <label class="al">Bitiş <span>(boş: siz kapatana kadar)</span><input id="dBit" type="datetime-local"></label>
+      <label class="al" style="grid-column:1/-1">Öğrenciye açıklama <span>(isteğe bağlı)</span><input id="dAcik" maxlength="1000" placeholder="Örn. Her sorunun tek doğru cevabı vardır. Başarılar!"></label>
+    </div>
+    <div class="izgara" style="margin-top:12px">
+      <label class="secenek"><input type="checkbox" id="dKS" checked><span><b>Soruları karıştır</b><br><span class="not">Her öğrenci farklı sırayla görür.</span></span></label>
+      <label class="secenek"><input type="checkbox" id="dKSik" checked><span><b>Şıkları karıştır</b></span></label>
+      <label class="secenek"><input type="checkbox" id="dTek" checked><span><b>Tek giriş hakkı</b><br><span class="not">Aynı ad + sınıf ikinci kez gönderemez.</span></span></label>
+      <label class="secenek"><input type="checkbox" id="dYG"><span><b>4 yanlış 1 doğruyu götürsün</b></span></label>
+    </div>
+
+    <h3>Sorular <span id="dSay" class="rozet acik">0</span></h3>
+    <div class="sekmeler" id="kaynakSekme">
+      <button data-k="banka" class="on">📚 Soru bankasından</button><button data-k="yapis">📋 Toplu yapıştır</button><button data-k="tek">✏️ Tek tek ekle</button>
+    </div>
+    <div data-p="banka">
+      <div class="satir"><select id="bDers"></select><select id="bSinif"></select><select id="bUnite" style="min-width:240px"></select><button id="bGetir">Soruları getir</button></div>
+      <div id="bAlan" class="gizli" style="margin-top:10px">
+        <div class="satir" style="margin-bottom:8px"><label class="secenek"><input type="checkbox" id="bHepsi"> Tümünü seç</label>
+          <span class="not" id="bBilgi"></span><span style="margin-left:auto" class="satir">Rastgele <input id="bRast" type="number" min="1" value="10" style="width:70px"> soru <button class="kucuk" id="bRastBtn">seç</button></span></div>
+        <div class="banka" id="bListe"></div>
+        <p><button class="altin" id="bEkle">Seçilenleri sınava ekle</button></p>
+      </div>
+    </div>
+    <div data-p="yapis" class="gizli">
+      <p class="not">Word'den, Excel'den ya da elle yazılmış soruları yapıştırın. Desteklenen biçimler:</p>
+      <div class="izgara" style="font-size:13px">
+        <div class="uyari"><b>Blok biçimi</b><pre style="margin:6px 0 0;white-space:pre-wrap">1. Meleklerin görevi hangisidir?
+A) …
+B) …
+C) …
+D) …
+Cevap: B</pre><span class="not">Doğru şıkkın sonuna * da koyabilirsiniz.</span></div>
+        <div class="uyari"><b>Excel / tablo satırı</b><pre style="margin:6px 0 0;white-space:pre-wrap">Soru | A | B | C | D | Cevap</pre><span class="not">Excel'de sütunları seçip kopyalamanız yeterli (sekme, ; veya | ayraç).</span></div>
+      </div>
+      <textarea id="yMetin" style="margin-top:10px" placeholder="Sorularınızı buraya yapıştırın…"></textarea>
+      <div class="satir" style="margin-top:8px"><button id="yKontrol">Önizle</button><button class="altin" id="yEkle" disabled>Sınava ekle</button><span id="yBilgi" class="not"></span></div>
+      <div id="yOn" class="yapis-on"></div>
+    </div>
+    <div data-p="tek" class="gizli">
+      <label class="al">Soru metni<textarea id="tSoru" style="min-height:80px;font-family:inherit"></textarea></label>
+      <div class="izgara" id="tSiklar" style="margin-top:8px"></div>
+      <div class="satir" style="margin-top:10px"><label class="al" style="flex-direction:row;align-items:center;gap:8px">Doğru cevap <select id="tDogru"></select></label>
+        <button class="kucuk" id="tSikEkle">＋ E şıkkı</button><button class="altin" id="tEkle">Soruyu ekle</button><span id="tBilgi" class="not"></span></div>
+    </div>
+
+    <div id="dSorular" style="margin-top:16px"></div>
+    <div id="dHata" class="hata gizli"></div>
+    <p class="satir" style="margin-top:16px"><button class="ana" id="dKaydet">💾 Kaydet ve yayınla</button><span class="not" id="dMesaj"></span></p>
+  </div>
+</section>
+
+<!-- ============ SONUÇLAR ============ -->
+<section id="v-sonuc" class="gizli">
+  <div class="kart">
+    <div class="satir" style="justify-content:space-between"><div><h2 style="margin:0" id="rBaslik">Sonuçlar</h2><div class="not" id="rAlt"></div></div>
+      <div class="satir yazdirma"><button id="rGeri">← Sınavlarım</button><button id="rPaylas">🔗 Öğrenci bağlantısı</button><button id="rYenile">↻ Yenile</button>
+        <label class="secenek" style="align-items:center"><input type="checkbox" id="rCanli"> Canlı izle</label></div></div>
+    <div class="sekmeler yazdirma" id="rSekme" style="margin-top:14px"><button data-k="ogr" class="on">👥 Öğrenciler</button><button data-k="soru">📊 Soru analizi</button><button data-k="lider">🏆 Sıralama (tahta)</button></div>
+    <div data-p="ogr">
+      <div class="ozet" id="rOzet"></div>
+      <div class="satir yazdirma" style="margin-bottom:10px">Sınıf: <select id="rSinif"></select><input id="rAra" placeholder="Öğrenci ara…"><span style="margin-left:auto" class="satir"><button id="rCsv">⬇ Excel (CSV)</button><button id="rYaz">🖨 Yazdır</button></span></div>
+      <div class="tablo"><table id="rTablo"></table></div>
+      <p class="not" id="rDevam"></p>
+      <p class="not">Puan: her doğru cevap 100 puan + hız bonusu (0–50). Not: doğru sayısının (yanlış götürme açıksa netin) 100'lük karşılığı. <span class="isaret">⚠</span> sekme/uygulama değiştirme sayısıdır; kesin kopya kanıtı değildir.</p>
+    </div>
+    <div data-p="soru" class="gizli"><p class="not">Doğru oranı %40'ın altındaki sorular kırmızı işaretlidir; bu konuları tekrar etmeniz önerilir.</p><div class="tablo"><table id="rAnaliz" class="analiz"></table></div></div>
+    <div data-p="lider" class="gizli"><div class="lider" id="rLider"></div></div>
+  </div>
+</section>
+</main>
+
+<dialog id="dlg"><div class="bas"><h3 id="dlgB"></h3><button class="kucuk" onclick="dlg.close()">✕</button></div><div class="ic" id="dlgI"></div></dialog>
+
+<script src="uniteler.js?v=1"></script>
+<script src="ortak.js?v=1"></script>
+<script>
+'use strict';
+const $ = s => document.querySelector(s), esc = SN.esc, H = SN.HARF;
+let ayar = JSON.parse(localStorage.getItem('sn-ogretmen') || 'null');   // {kimlik, anahtar}
+const cagir = (islem, veri = {}) => SN.cagir(ayar.kimlik, islem, Object.assign({ anahtar: ayar.anahtar }, veri));
+function goster(v) { ['kurulum', 'liste', 'duzen', 'sonuc'].forEach(x => $('#v-' + x).classList.toggle('gizli', x !== v)); scrollTo(0, 0); if (v !== 'sonuc') canliDur(); }
+function sekmeKur(kap, cb) { const k = $(kap); k.querySelectorAll('button').forEach(b => b.onclick = () => {
+  k.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+  k.parentElement.querySelectorAll('[data-p]').forEach(p => p.classList.toggle('gizli', p.dataset.p !== b.dataset.k)); cb && cb(b.dataset.k); }); }
+function bekle(btn, yazi) { const e = btn.innerHTML; btn.disabled = true; btn.textContent = yazi || 'Bekleyin…'; return () => { btn.disabled = false; btn.innerHTML = e; }; }
+const ogrLink = id => location.origin + location.pathname.replace(/[^/]*$/, '') + 'ogrenci.html#k=' + ayar.kimlik + '&s=' + id;
+const tarihYaz = t => t ? new Date(t).toLocaleString('tr-TR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
+
+/* ---------- Kurulum ---------- */
+async function basla() {
+  if (!ayar) { goster('kurulum'); $('#baglanti').textContent = 'Bağlı değil'; return; }
+  $('#baglanti').textContent = ayar.kimlik === 'yerel' ? '🧪 Deneme modu' : '🟢 Google E-Tablo bağlı';
+  $('#denemeUyari').classList.toggle('gizli', ayar.kimlik !== 'yerel');
+  goster('liste'); listele();
+}
+$('#denemeBtn').onclick = async () => { ayar = { kimlik: 'yerel', anahtar: 'deneme-modu' }; await cagir('kurulum'); localStorage.setItem('sn-ogretmen', JSON.stringify(ayar)); basla(); };
+$('#kodKopyala').onclick = async () => { const t = await (await fetch('sunucu.js?v=' + SN.SURUM)).text(); await navigator.clipboard.writeText(t); $('#kodKopyala').textContent = '✓ Kopyalandı – Apps Script\'e yapıştırın'; };
+$('#kurBtn').onclick = async () => {
+  const kimlik = SN.kimlik($('#kUrl').value.trim()), anahtar = $('#kSifre').value;
+  if (!kimlik) { $('#kurMesaj').textContent = 'URL “https://script.google.com/macros/s/…/exec” biçiminde olmalı.'; return; }
+  if (anahtar.length < 6) { $('#kurMesaj').textContent = 'Şifre en az 6 karakter olmalı.'; return; }
+  const bit = bekle($('#kurBtn'), 'Bağlanıyor…');
+  try { const r = await SN.cagir(kimlik, 'kurulum', { anahtar }); ayar = { kimlik, anahtar }; localStorage.setItem('sn-ogretmen', JSON.stringify(ayar));
+    $('#kurMesaj').textContent = r.yeni ? 'Kurulum tamamlandı.' : 'Bağlandı.'; basla(); }
+  catch (e) { $('#kurMesaj').textContent = '⚠ ' + e.message; } finally { bit(); }
+};
+function cik() { if (!confirm(ayar.kimlik === 'yerel' ? 'Deneme modundan çıkılsın mı? (Deneme verileri bu tarayıcıda kalır.)' : 'Bu bilgisayarda bağlantı bilgileri silinsin mi? Sınavlarınız E-Tablo\'da kalır.')) return;
+  localStorage.removeItem('sn-ogretmen'); ayar = null; basla(); }
+$('#cikBtn2').onclick = cik;
+$('#baglanti').onclick = () => ayar && cik(); $('#baglanti').style.cursor = 'pointer'; $('#baglanti').title = 'Bağlantıyı kapat';
+
+/* ---------- Sınav listesi ---------- */
+let sinavlar = [];
+async function listele() {
+  $('#liste').innerHTML = '<p class="not">Yükleniyor…</p>';
+  try { sinavlar = (await cagir('sinavlar')).liste; }
+  catch (e) { $('#liste').innerHTML = `<div class="hata">${esc(e.message)}</div>`; return; }
+  if (!sinavlar.length) { $('#liste').innerHTML = '<p class="not">Henüz sınav yok. “＋ Yeni sınav” ile başlayın.</p>'; return; }
+  $('#liste').innerHTML = sinavlar.map(s => `<div class="sv"><div><b>${esc(s.baslik)}</b><span class="rozet ${s.acik ? 'acik' : 'kapali'}">${s.acik ? 'Açık' : 'Kapalı'}</span>
+    <div class="bilgi">${s.soru} soru · ${s.sure} dk · <b>${s.katilim}</b> öğrenci tamamladı${s.baslangic ? ' · başlangıç ' + tarihYaz(s.baslangic) : ''}${s.bitis ? ' · bitiş ' + tarihYaz(s.bitis) : ''}</div></div>
+    <div class="satir"><button class="kucuk ana" data-i="sonuc" data-id="${s.id}">📊 Sonuçlar</button><button class="kucuk" data-i="paylas" data-id="${s.id}">🔗 Bağlantı / QR</button>
+    <button class="kucuk" data-i="duzen" data-id="${s.id}">✏️ Düzenle</button><button class="kucuk" data-i="kopya" data-id="${s.id}">⧉ Kopyala</button>
+    <button class="kucuk" data-i="durum" data-id="${s.id}">${s.acik ? '⏸ Kapat' : '▶ Aç'}</button><button class="kucuk sil" data-i="sil" data-id="${s.id}">🗑</button></div></div>`).join('');
+}
+$('#liste').onclick = async e => {
+  const b = e.target.closest('button[data-i]'); if (!b) return; const id = b.dataset.id, s = sinavlar.find(x => x.id === id);
+  if (b.dataset.i === 'sonuc') sonucAc(id);
+  if (b.dataset.i === 'paylas') paylas(id, s.baslik);
+  if (b.dataset.i === 'duzen' || b.dataset.i === 'kopya') { const bit = bekle(b, '…'); try { const r = await cagir('sinavGetirTam', { id }); duzenAc(r.sinav, b.dataset.i === 'kopya'); } catch (er) { alert(er.message); } finally { bit(); } }
+  if (b.dataset.i === 'durum') { const bit = bekle(b, '…'); try { await cagir('sinavDurum', { id, acik: !s.acik }); } catch (er) { alert(er.message); } bit(); listele(); }
+  if (b.dataset.i === 'sil') { if (!confirm(`“${s.baslik}” sınavı silinsin mi? Sonuçlar E-Tablo'daki “Sonuclar” sayfasında kalır.`)) return; try { await cagir('sinavSil', { id }); } catch (er) { alert(er.message); } listele(); }
+};
+$('#yeniBtn').onclick = () => duzenAc(null); $('#yenileBtn').onclick = listele;
+
+/* ---------- Paylaşım (bağlantı + QR) ---------- */
+let qrHazir = null;
+const qrYukle = () => qrHazir || (qrHazir = new Promise((ok, red) => { const s = document.createElement('script'); s.src = '../kartkaldir/kk.js?v=1'; s.onload = ok; s.onerror = red; document.head.appendChild(s); }));
+async function paylas(id, baslik) {
+  const url = ogrLink(id);
+  $('#dlgB').textContent = 'Öğrenci bağlantısı – ' + baslik;
+  $('#dlgI').innerHTML = `<div class="paylas"><canvas id="qr" width="230" height="230"></canvas><div>
+    <p>Öğrenciler QR kodu telefonla okutabilir ya da bağlantıyı açabilir. Bağlantıyı e-Okul mesajı, WhatsApp grubu veya Google Classroom ile paylaşabilirsiniz.</p>
+    <div class="baglink" id="pLink">${esc(url)}</div>
+    <p class="satir"><button class="ana kucuk" id="pKop">📋 Bağlantıyı kopyala</button><a class="btn kucuk" href="${esc(url)}" target="_blank">Öğrenci sayfasını aç ↗</a><button class="kucuk" id="pBuyuk">⛶ Tahtada büyük göster</button></p>
+    ${ayar.kimlik === 'yerel' ? '<p class="uyari">Deneme modu: bağlantı yalnız bu tarayıcıda çalışır.</p>' : ''}</div></div>`;
+  dlg.showModal();
+  $('#pKop').onclick = async () => { await navigator.clipboard.writeText(url); $('#pKop').textContent = '✓ Kopyalandı'; };
+  $('#pBuyuk').onclick = () => { $('#qr').width = $('#qr').height = Math.min(innerHeight - 220, 560); kkQRCiz($('#qr'), url, $('#qr').width); $('#qr').scrollIntoView(); };
+  try { await qrYukle(); kkQRCiz($('#qr'), url, 230); } catch (e) { $('#qr').style.display = 'none'; $('#pBuyuk').style.display = 'none'; }
+}
+
+/* ---------- Sınav düzenleyici ---------- */
+let dSinav = null, dSorular = [];
+function duzenAc(s, kopya) {
+  dSinav = s && !kopya ? s : null; dSorular = s ? s.sorular.map(q => ({ m: q.m, s: q.s.slice(), d: q.d })) : [];
+  $('#dBaslikH').textContent = dSinav ? 'Sınavı düzenle' : 'Yeni sınav';
+  const yerelT = t => { if (!t) return ''; const d = new Date(t); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 16); };
+  $('#dBaslik').value = s ? (kopya ? s.baslik + ' (kopya)' : s.baslik) : ''; $('#dSure').value = s ? s.sure : 20; $('#dGoster').value = s ? s.sonucGoster || 'puan' : 'puan';
+  $('#dBas').value = s && !kopya ? yerelT(s.baslangic) : ''; $('#dBit').value = s && !kopya ? yerelT(s.bitis) : ''; $('#dAcik').value = s ? s.aciklama || '' : '';
+  $('#dKS').checked = s ? !!s.karistirSoru : true; $('#dKSik').checked = s ? !!s.karistirSik : true; $('#dTek').checked = s ? s.tekHak !== false : true; $('#dYG').checked = s ? !!s.yanlisGoturur : false;
+  $('#dMesaj').textContent = ''; $('#dHata').classList.add('gizli'); sorulariCiz(); goster('duzen');
+  if (dSinav) $('#dMesaj').textContent = 'Not: soruları değiştirirseniz daha önce gönderilmiş sonuçlar eski haliyle kalır.';
+}
+$('#dGeri').onclick = () => { if (dSorular.length && !confirm('Kaydedilmemiş değişiklikler kaybolacak. Çıkılsın mı?')) return; goster('liste'); listele(); };
+function sorulariCiz() {
+  $('#dSay').textContent = dSorular.length;
+  $('#dSorular').innerHTML = dSorular.length ? dSorular.map((q, i) => `<div class="soru-k"><div class="no">${i + 1}</div><div>${esc(q.m)}<ol type="A">${q.s.map((x, j) => `<li class="${j === q.d ? 'd' : ''}">${esc(x)}${j === q.d ? ' ✓' : ''}</li>`).join('')}</ol></div>
+    <div class="ar"><button class="kucuk" data-y="-1" data-i="${i}" title="Yukarı">↑</button><button class="kucuk" data-y="1" data-i="${i}" title="Aşağı">↓</button><button class="kucuk" data-e="${i}" title="Düzenle">✏️</button><button class="kucuk sil" data-s="${i}" title="Çıkar">✕</button></div></div>`).join('')
+    : '<p class="uyari">Sınava henüz soru eklenmedi. Yukarıdan soru bankasından seçin, toplu yapıştırın ya da tek tek ekleyin.</p>';
+}
+$('#dSorular').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.s) dSorular.splice(+b.dataset.s, 1);
+  if (b.dataset.y) { const i = +b.dataset.i, j = i + +b.dataset.y; if (j >= 0 && j < dSorular.length) [dSorular[i], dSorular[j]] = [dSorular[j], dSorular[i]]; }
+  if (b.dataset.e) { const i = +b.dataset.e, q = dSorular[i]; tekDoldur(q); dSorular.splice(i, 1); $('#kaynakSekme [data-k=tek]').click(); $('#tBilgi').textContent = (i + 1) + '. soru düzenleniyor – bitince “Soruyu ekle” deyin (sona eklenir).'; $('#tSoru').scrollIntoView({ block: 'center' }); }
+  sorulariCiz();
+};
+sekmeKur('#kaynakSekme');
+
+/* Soru bankası */
+const DS = {}; SN_UNITE.forEach(([y]) => { const [d, s] = y.split('/'); (DS[d] = DS[d] || new Set()).add(s); });
+$('#bDers').innerHTML = Object.keys(DS).map(d => `<option value="${d}">${SN_DERS[d]}</option>`).join('');
+$('#bDers').onchange = () => { $('#bSinif').innerHTML = [...DS[$('#bDers').value]].map(s => `<option value="${s}">${$('#bDers').value === 'tdb' ? 'Temel Dinî Bilgiler ' + s : s + '. Sınıf'}</option>`).join(''); $('#bSinif').onchange(); };
+$('#bSinif').onchange = () => { const on = $('#bDers').value + '/' + $('#bSinif').value + '/'; $('#bUnite').innerHTML = SN_UNITE.filter(u => u[0].startsWith(on)).map(([y, b]) => `<option value="${y}">${y.split('/')[2]}. Ünite – ${esc(b)}</option>`).join(''); };
+$('#bDers').onchange();
+let banka = [];
+$('#bGetir').onclick = async () => {
+  const bit = bekle($('#bGetir'), 'Yükleniyor…');
+  try { banka = await SN.bankaGetir($('#bUnite').value); } catch (e) { alert(e.message); bit(); return; } bit();
+  const var_ = new Set(dSorular.map(q => q.m));
+  $('#bListe').innerHTML = banka.map((q, i) => `<label><input type="checkbox" data-i="${i}" ${var_.has(q.m) ? 'disabled' : ''}><span style="flex:1">${esc(q.m)}<br><span class="not">${q.s.map((x, j) => H[j] + ') ' + esc(x)).join(' · ')}</span></span><span class="z">${esc(q.z)}${var_.has(q.m) ? '<br>eklendi' : ''}</span></label>`).join('');
+  $('#bBilgi').textContent = banka.length + ' soru'; $('#bHepsi').checked = false; $('#bAlan').classList.remove('gizli');
+};
+const bKutular = () => [...$('#bListe').querySelectorAll('input:not(:disabled)')];
+$('#bHepsi').onchange = () => bKutular().forEach(k => k.checked = $('#bHepsi').checked);
+$('#bRastBtn').onclick = () => { const k = bKutular(); k.forEach(x => x.checked = false); SN.karistir(k, Math.random).slice(0, +$('#bRast').value || 10).forEach(x => x.checked = true); };
+$('#bEkle').onclick = () => { const sec = bKutular().filter(k => k.checked).map(k => banka[+k.dataset.i]);
+  if (!sec.length) { alert('Önce soru seçin.'); return; }
+  sec.forEach(q => dSorular.push({ m: q.m, s: q.s.slice(), d: q.d })); sorulariCiz(); $('#bGetir').click();
+  if (!$('#dBaslik').value) $('#dBaslik').value = $('#bUnite').selectedOptions[0].textContent.replace(/^(\d+)\. Ünite – /, ($('#bDers').value === 'tdb' ? '' : $('#bSinif').value + '. Sınıf ') + '$1. Ünite: '); };
+
+/* Toplu yapıştır */
+let yParca = [];
+$('#yKontrol').onclick = () => {
+  const r = SN.ayristir($('#yMetin').value); yParca = r.sorular;
+  $('#yBilgi').textContent = `${r.sorular.length} soru okundu` + (r.hatalar.length ? `, ${r.hatalar.length} sorun var` : '');
+  $('#yEkle').disabled = !r.sorular.length;
+  $('#yOn').innerHTML = (r.hatalar.length ? `<div class="hata">${r.hatalar.map(esc).join('<br>')}</div>` : '') + r.sorular.map((q, i) => `<div class="soru-k" style="grid-template-columns:28px 1fr"><div class="no">${i + 1}</div><div>${esc(q.m)}<ol type="A">${q.s.map((x, j) => `<li class="${j === q.d ? 'd' : ''}">${esc(x)}</li>`).join('')}</ol></div></div>`).join('');
+};
+$('#yEkle').onclick = () => { dSorular.push(...yParca); yParca = []; $('#yMetin').value = ''; $('#yOn').innerHTML = ''; $('#yEkle').disabled = true; $('#yBilgi').textContent = 'Eklendi.'; sorulariCiz(); };
+
+/* Tek tek ekle */
+let tSik = 4;
+function tekCiz(deg) { deg = deg || [];
+  $('#tSiklar').innerHTML = [...Array(tSik)].map((_, j) => `<label class="al">${H[j]} şıkkı<input data-j="${j}" value="${esc(deg[j] || '')}"></label>`).join('');
+  $('#tDogru').innerHTML = [...Array(tSik)].map((_, j) => `<option value="${j}">${H[j]}</option>`).join(''); $('#tSikEkle').classList.toggle('gizli', tSik >= 5); }
+function tekDoldur(q) { tSik = Math.max(4, q.s.length); tekCiz(q.s); $('#tSoru').value = q.m; $('#tDogru').value = q.d; }
+tekCiz();
+$('#tSikEkle').onclick = () => { const d = [...$('#tSiklar').querySelectorAll('input')].map(i => i.value); tSik = 5; tekCiz(d); };
+$('#tEkle').onclick = () => {
+  const m = $('#tSoru').value.trim(), s = [...$('#tSiklar').querySelectorAll('input')].map(i => i.value.trim()), d = +$('#tDogru').value;
+  while (s.length > 2 && !s[s.length - 1] && d < s.length - 1) s.pop();
+  if (!m) { $('#tBilgi').textContent = 'Soru metnini yazın.'; return; }
+  if (s.length < 2 || s.some(x => !x)) { $('#tBilgi').textContent = 'Şıkları doldurun.'; return; }
+  dSorular.push({ m, s, d }); $('#tSoru').value = ''; tSik = 4; tekCiz(); $('#tBilgi').textContent = '✓ Eklendi (' + dSorular.length + '. soru)'; sorulariCiz(); $('#tSoru').focus();
+};
+
+/* Kaydet */
+$('#dKaydet').onclick = async () => {
+  const hata = m => { $('#dHata').textContent = m; $('#dHata').classList.remove('gizli'); $('#dHata').scrollIntoView({ block: 'center' }); };
+  $('#dHata').classList.add('gizli');
+  if (!$('#dBaslik').value.trim()) return hata('Sınava bir ad verin.');
+  if (!dSorular.length) return hata('Sınavda en az bir soru olmalı.');
+  const bas = $('#dBas').value ? new Date($('#dBas').value).toISOString() : '', bit_ = $('#dBit').value ? new Date($('#dBit').value).toISOString() : '';
+  if (bas && bit_ && bit_ <= bas) return hata('Bitiş zamanı başlangıçtan sonra olmalı.');
+  const s = { id: dSinav ? dSinav.id : undefined, baslik: $('#dBaslik').value.trim(), aciklama: $('#dAcik').value.trim(), sure: +$('#dSure').value || 20,
+    baslangic: bas, bitis: bit_, karistirSoru: $('#dKS').checked, karistirSik: $('#dKSik').checked, tekHak: $('#dTek').checked, yanlisGoturur: $('#dYG').checked,
+    sonucGoster: $('#dGoster').value, sorular: dSorular };
+  const bit = bekle($('#dKaydet'), 'Kaydediliyor…');
+  try { const r = await cagir('sinavKaydet', { sinav: s }); dSorular = []; goster('liste'); await listele(); paylas(r.id, s.baslik); }
+  catch (e) { hata(e.message); } finally { bit(); }
+};
+
+/* ---------- Sonuçlar ---------- */
+let R = null, rId = null, rSira = { k: 'puan', y: -1 }, canliT = null;
+function canliDur() { clearInterval(canliT); canliT = null; if ($('#rCanli')) $('#rCanli').checked = false; }
+$('#rCanli').onchange = () => { clearInterval(canliT); canliT = $('#rCanli').checked ? setInterval(() => sonucGetir(true), 15000) : null; };
+async function sonucAc(id) { rId = id; R = null; $('#rBaslik').textContent = 'Sonuçlar'; $('#rOzet').innerHTML = '<p class="not">Yükleniyor…</p>'; $('#rTablo').innerHTML = ''; goster('sonuc'); await sonucGetir(); }
+async function sonucGetir(sessiz) {
+  try { R = await cagir('sonuclar', { id: rId }); } catch (e) { if (!sessiz) $('#rOzet').innerHTML = `<div class="hata">${esc(e.message)}</div>`; return; }
+  $('#rBaslik').textContent = R.sinav.baslik;
+  $('#rAlt').textContent = `${R.sinav.sorular.length} soru · ${R.sinav.sure} dk · ${R.acik ? 'sınav açık' : 'sınav kapalı'} · son güncelleme ${new Date().toLocaleTimeString('tr-TR')}`;
+  const sec = $('#rSinif').value, sn = [...new Set(R.sonuclar.map(o => String(o.sinif)))].sort((a, b) => a.localeCompare(b, 'tr', { numeric: true }));
+  $('#rSinif').innerHTML = '<option value="">Tümü</option>' + sn.map(s => `<option>${esc(s)}</option>`).join(''); if (sn.includes(sec)) $('#rSinif').value = sec;
+  ciz();
+}
+$('#rYenile').onclick = () => sonucGetir(); $('#rGeri').onclick = () => { goster('liste'); listele(); };
+$('#rPaylas').onclick = () => R && paylas(rId, R.sinav.baslik);
+$('#rSinif').onchange = ciz; $('#rAra').oninput = ciz;
+sekmeKur('#rSekme', ciz);
+const filtreli = () => { const s = $('#rSinif').value, a = $('#rAra').value.toLocaleLowerCase('tr'); return R.sonuclar.filter(o => (!s || String(o.sinif) === s) && (!a || String(o.ad).toLocaleLowerCase('tr').includes(a))); };
+function ciz() {
+  if (!R) return; const L = filtreli(), n = R.sinav.sorular.length, ort = (f) => L.length ? L.reduce((t, o) => t + f(o), 0) / L.length : 0;
+  $('#rOzet').innerHTML = [[L.length, 'öğrenci tamamladı'], [L.length ? Math.round(ort(o => o.not)) : '–', 'ortalama not'], [L.length ? Math.max(...L.map(o => o.not)) : '–', 'en yüksek not'],
+    [L.length ? (ort(o => o.dogru)).toFixed(1) : '–', 'ortalama doğru / ' + n], [L.length ? SN.sure(ort(o => o.sureSn)) : '–', 'ortalama süre'], [R.devam.length, 'şu an sınavda']]
+    .map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
+  // öğrenci tablosu
+  const S = [['sira', '#'], ['ad', 'Ad Soyad'], ['sinif', 'Sınıf'], ['no', 'No'], ['dogru', 'D'], ['yanlis', 'Y'], ['bos', 'B'], ['net', 'Net'], ['not', 'Not'], ['puan', 'Puan'], ['sureSn', 'Süre'], ['sekme', '⚠'], ['bitis', 'Gönderim']];
+  const sirali = L.slice().sort((a, b) => b.puan - a.puan).map((o, i) => Object.assign(o, { sira: i + 1 }));
+  sirali.sort((a, b) => { const x = a[rSira.k], y = b[rSira.k]; return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y), 'tr', { numeric: true })) * rSira.y; });
+  $('#rTablo').innerHTML = `<thead><tr>${S.map(([k, b]) => `<th data-k="${k}">${b}${rSira.k === k ? (rSira.y > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('')}<th></th></tr></thead><tbody>` +
+    (sirali.length ? sirali.map(o => `<tr><td class="s">${o.sira}</td><td>${esc(o.ad)}</td><td>${esc(o.sinif)}</td><td>${esc(o.no)}</td><td class="s">${o.dogru}</td><td class="s">${o.yanlis}</td><td class="s">${o.bos}</td><td class="s">${o.net}</td>
+      <td class="s"><b>${o.not}</b></td><td class="s">${o.puan}</td><td class="s">${SN.sure(o.sureSn)}${o.gec ? ' <span class="isaret" title="Süre aşımı">⏱</span>' : ''}</td><td class="s">${o.sekme ? `<span class="isaret" title="Sekme/uygulama değiştirme">${o.sekme}</span>` : ''}</td>
+      <td>${tarihYaz(o.bitis)}</td><td><button class="kucuk" data-o="${esc(o.oturum)}">Cevaplar</button></td></tr>`).join('') : `<tr><td colspan="14" class="not">Henüz sonuç yok${R.devam.length ? ' – ' + R.devam.length + ' öğrenci sınavda' : ''}.</td></tr>`) + '</tbody>';
+  $('#rDevam').textContent = R.devam.length ? 'Sınavda (henüz göndermedi): ' + R.devam.map(o => `${o.ad} (${o.sinif})`).join(', ') : '';
+  // soru analizi
+  $('#rAnaliz').innerHTML = '<thead><tr><th>#</th><th>Soru</th><th>Doğru oranı</th><th>Şık dağılımı</th><th>Ort. süre</th></tr></thead><tbody>' + R.sinav.sorular.map((q, i) => {
+    const say = q.s.map(() => 0); let bos = 0, dg = 0, sure = 0; L.forEach(o => { const c = o.cevaplar[i]; if (c === null || c === undefined) bos++; else { say[c] = (say[c] || 0) + 1; if (c === q.d) dg++; } sure += (o.sureler[i] || 0) / 1000; });
+    const or = L.length ? Math.round(dg / L.length * 100) : 0;
+    return `<tr class="${L.length && or < 40 ? 'zor' : ''}"><td class="s">${i + 1}</td><td style="max-width:460px">${esc(q.m)}</td><td><div class="satir" style="flex-wrap:nowrap"><div class="cubuk"><i style="width:${or}%"></i></div><b>%${or}</b></div></td>
+      <td><div class="dag">${q.s.map((x, j) => `<span class="${j === q.d ? 'd' : ''}" title="${esc(x)}">${H[j]}: ${say[j]}</span>`).join('')}<span>boş: ${bos}</span></div></td><td class="s">${L.length ? Math.round(sure / L.length) + ' sn' : '–'}</td></tr>`; }).join('') + '</tbody>';
+  // sıralama (tahta)
+  const ilk = L.slice().sort((a, b) => b.puan - a.puan || a.sureSn - b.sureSn).slice(0, 10);
+  $('#rLider').innerHTML = `<h2>🏆 ${esc(R.sinav.baslik)}</h2>` + (ilk.length ? '<ol>' + ilk.map((o, i) => `<li><span class="s">${['🥇', '🥈', '🥉'][i] || i + 1}</span><span>${esc(o.ad)} <small>${esc(o.sinif)}</small></span><span class="sure"><small>${o.dogru}/${n} doğru · ${SN.sure(o.sureSn)}</small></span><span class="s">${o.puan}</span></li>`).join('') + '</ol>' : '<p style="text-align:center">Henüz sonuç yok.</p>');
+}
+$('#rTablo').onclick = e => {
+  const th = e.target.closest('th[data-k]'); if (th) { const k = th.dataset.k; rSira = { k, y: rSira.k === k ? -rSira.y : (['ad', 'sinif', 'no', 'sira'].includes(k) ? 1 : -1) }; ciz(); return; }
+  const b = e.target.closest('button[data-o]'); if (!b) return; const o = R.sonuclar.find(x => x.oturum === b.dataset.o);
+  $('#dlgB').textContent = `${o.ad} (${o.sinif}) – ${o.dogru} doğru, not ${o.not}, puan ${o.puan}`;
+  $('#dlgI').innerHTML = `<p class="not">Süre ${SN.sure(o.sureSn)} · sekme değiştirme: ${o.sekme}${o.gec ? ' · <b>süre aşımı</b>' : ''}${o.ogrNot ? '<br>Öğrencinin notu: ' + esc(o.ogrNot) : ''}</p>` + R.sinav.sorular.map((q, i) => { const c = o.cevaplar[i];
+    return `<div class="soru-k" style="grid-template-columns:28px 1fr auto"><div class="no">${i + 1}</div><div>${esc(q.m)}<ol type="A">${q.s.map((x, j) => `<li class="${j === q.d ? 'd' : ''}" style="${j === c && c !== q.d ? 'color:var(--kir);text-decoration:line-through' : ''}">${esc(x)}${j === c ? ' ← öğrenci' : ''}</li>`).join('')}</ol></div>
+    <div style="font-size:22px">${c === null || c === undefined ? '◻️' : c === q.d ? '✅' : '❌'}<div class="not">${Math.round((o.sureler[i] || 0) / 1000)} sn</div></div></div>`; }).join('');
+  dlg.showModal();
+};
+$('#rCsv').onclick = () => {
+  const L = filtreli().slice().sort((a, b) => b.puan - a.puan), n = R.sinav.sorular.length, q = v => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
+  const bas = ['Sıra', 'Ad Soyad', 'Sınıf', 'No', 'Doğru', 'Yanlış', 'Boş', 'Net', 'Not', 'Puan', 'Süre (sn)', 'Sekme değiştirme', 'Süre aşımı', 'Gönderim', ...R.sinav.sorular.map((_, i) => 'S' + (i + 1))];
+  const sat = L.map((o, i) => [i + 1, o.ad, o.sinif, o.no, o.dogru, o.yanlis, o.bos, String(o.net).replace('.', ','), o.not, o.puan, o.sureSn, o.sekme, o.gec ? 'evet' : '', new Date(o.bitis).toLocaleString('tr-TR'),
+    ...o.cevaplar.map(c => c === null || c === undefined ? '' : H[c])]);
+  sat.push([], ['', 'Cevap anahtarı', '', '', '', '', '', '', '', '', '', '', '', '', ...R.sinav.sorular.map(x => H[x.d])]);
+  const csv = '﻿' + [bas, ...sat].map(r => r.map(q).join(';')).join('\r\n');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+  a.download = R.sinav.baslik.replace(/[\\/:*?"<>|]/g, '') + ' - sonuçlar.csv'; a.click();
+};
+$('#rYaz').onclick = () => print();
+
+basla();
+</script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sınav | Dijital DKAB</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#173F35">
+<style>
+:root{--y:#173F35;--y2:#235847;--a:#D5B77A;--k:#F5F0E5;--m:#5d6b66;--c:#e3dccb;--kir:#b3412f;--yes:#2f7d4f}
+*{box-sizing:border-box}html,body{margin:0}body{font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:var(--k);color:#1f2a27;line-height:1.45;min-height:100vh}
+header{background:var(--y);color:#fff;padding:10px 16px;display:flex;align-items:center;gap:12px;border-bottom:3px solid var(--a);position:sticky;top:0;z-index:5}
+header .ad{font-family:Georgia,serif;font-size:17px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header .ad small{display:block;font-family:"Segoe UI",sans-serif;font-size:11px;color:var(--a);letter-spacing:.1em;font-weight:700}
+#saat{font-variant-numeric:tabular-nums;font-size:22px;font-weight:700;background:rgba(255,255,255,.12);border-radius:10px;padding:4px 12px;min-width:86px;text-align:center}
+#saat.az{background:var(--kir);animation:yan 1s infinite}@keyframes yan{50%{opacity:.6}}
+main{max-width:760px;margin:0 auto;padding:18px 14px 110px}
+.kart{background:#fff;border:1px solid var(--c);border-radius:18px;padding:20px;box-shadow:0 2px 12px rgba(23,63,53,.06);margin-bottom:14px}
+h1{font-family:Georgia,serif;color:var(--y);font-size:24px;margin:0 0 8px}h2{color:var(--y);font-size:18px;margin:0 0 8px}
+label{display:flex;flex-direction:column;gap:5px;font-weight:600;color:var(--y);font-size:15px;margin-bottom:12px}
+input{font:inherit;font-size:17px;border:1.5px solid #cfc6b2;border-radius:12px;padding:11px 13px;width:100%}input:focus{outline:3px solid rgba(213,183,122,.5);border-color:var(--a)}
+button{font:inherit;font-weight:700;border:1.5px solid var(--y);background:#fff;color:var(--y);border-radius:12px;padding:12px 18px;cursor:pointer;font-size:16px}
+button.ana{background:var(--y);color:#fff}button.altin{background:var(--a);border-color:var(--a);color:var(--y)}button:disabled{opacity:.5}
+.genis{width:100%}.not{color:var(--m);font-size:14px}.hata{background:#fbeae6;border:1px solid #e6b9ae;color:#7a2a1c;border-radius:12px;padding:12px 14px;margin:10px 0}
+.bilgi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}.bilgi div{background:var(--k);border-radius:12px;padding:10px;text-align:center}
+.bilgi b{display:block;font-size:22px;color:var(--y);font-family:Georgia,serif}.bilgi span{font-size:12.5px;color:var(--m)}
+ul.kural{padding-left:20px;font-size:14.5px;color:#34413d}ul.kural li{margin:3px 0}
+.ilerleme{height:6px;background:#e7e0d0;border-radius:9px;overflow:hidden;margin-bottom:12px}.ilerleme i{display:block;height:100%;background:var(--a);transition:width .3s}
+.sno{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;color:var(--m);font-size:14px;font-weight:600}
+.sno b{color:var(--y);font-size:16px}
+.soru{font-size:19px;line-height:1.5;margin:4px 0 16px;user-select:none;-webkit-user-select:none}
+.siklar{display:grid;gap:10px}
+.sik{display:grid;grid-template-columns:42px 1fr;gap:12px;align-items:center;text-align:left;font-weight:500;font-size:17px;padding:12px 14px;border:2px solid var(--c);background:#fffdf8;border-radius:14px;user-select:none;-webkit-user-select:none}
+.sik .h{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--k);color:var(--y);font-weight:800;font-size:18px}
+.sik:hover{border-color:var(--a)}.sik.sec{border-color:var(--y);background:#eaf3ef}.sik.sec .h{background:var(--y);color:#fff}
+.sik.dogru{border-color:var(--yes);background:#e6f4ea}.sik.dogru .h{background:var(--yes);color:#fff}.sik.yanlis{border-color:var(--kir);background:#fbeae6}.sik.yanlis .h{background:var(--kir);color:#fff}
+.alt{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--c);padding:10px 14px calc(10px + env(safe-area-inset-bottom));z-index:5;box-shadow:0 -4px 16px rgba(0,0,0,.06)}
+.alt .ic{max-width:760px;margin:0 auto;display:flex;gap:8px;align-items:center}
+.alt button{padding:11px 14px}.alt .bos{flex:1}
+#isaretBtn.on{background:#fff3d6;border-color:#d9a22b;color:#8a5b00}
+.numaralar{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.numaralar button{width:40px;height:40px;padding:0;border-radius:10px;font-size:14px;border:1.5px solid var(--c);color:var(--m);position:relative}
+.numaralar button.cv{background:var(--y);border-color:var(--y);color:#fff}.numaralar button.su{outline:3px solid var(--a);outline-offset:1px}
+.numaralar button.is::after{content:"";position:absolute;top:-4px;right:-4px;width:11px;height:11px;border-radius:50%;background:#e0a021;border:2px solid #fff}
+.uyari{position:fixed;left:50%;top:70px;transform:translateX(-50%);background:#7a2a1c;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;z-index:9;max-width:92vw;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.sonuc-b{text-align:center}.sonuc-b .buyuk{font-size:64px;font-family:Georgia,serif;color:var(--y);line-height:1}.sonuc-b .puan{display:inline-block;background:var(--a);color:var(--y);font-weight:800;border-radius:99px;padding:6px 16px;margin:8px 0}
+.dyb{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}.dyb div{border-radius:12px;padding:10px;font-weight:700}.dyb b{display:block;font-size:26px}
+.d1{background:#e6f4ea;color:var(--yes)}.d2{background:#fbeae6;color:var(--kir)}.d3{background:#eee;color:#555}
+.gozden{margin-top:10px}.gozden .g{border-top:1px solid var(--c);padding:12px 0}.gozden .g p{margin:0 0 6px;font-weight:600}.gozden ol{margin:0;padding-left:22px;font-size:15px}
+.gozden li.d{color:var(--yes);font-weight:700}.gozden li.y{color:var(--kir);text-decoration:line-through}
+dialog{border:0;border-radius:18px;max-width:440px;width:92vw;padding:22px}dialog::backdrop{background:rgba(10,30,25,.55)}
+.gizli{display:none!important}
+.alt-imza{text-align:center;font-size:12px;color:var(--m);margin-top:20px}
+</style>
+</head>
+<body>
+<header><div class="ad"><small>DİJİTAL DKAB · SINAV</small><span id="hBaslik">Sınav</span></div><div id="saat" class="gizli">--:--</div></header>
+<main>
+  <section id="v-yuk" class="kart"><p class="not">Sınav yükleniyor…</p></section>
+
+  <section id="v-hata" class="kart gizli"><h1>Sınava girilemiyor</h1><div class="hata" id="hataM"></div><button onclick="location.reload()">↻ Tekrar dene</button></section>
+
+  <section id="v-bekle" class="kart gizli" style="text-align:center"><h1 id="bBaslik"></h1><p>Sınav henüz başlamadı.</p><p class="not">Başlangıç: <b id="bZaman"></b></p>
+    <div style="font-size:44px;font-weight:800;color:var(--y);font-variant-numeric:tabular-nums" id="bSayac"></div><p class="not">Bu sayfa açık kalsın; sınav başlayınca kendiliğinden açılır.</p></section>
+
+  <section id="v-giris" class="gizli">
+    <div class="kart">
+      <h1 id="gBaslik"></h1><p id="gAcik" class="not"></p>
+      <div class="bilgi"><div><b id="gSoru"></b><span>soru</span></div><div><b id="gSure"></b><span>dakika</span></div><div><b>⚡</b><span>hız bonusu</span></div></div>
+      <ul class="kural">
+        <li>Süre “Başla”ya bastığınızda işlemeye başlar; süre bitince cevaplarınız <b>kendiliğinden gönderilir</b>.</li>
+        <li>Her doğru cevap <b>100 puan</b>; hızlı ve doğru cevaplara <b>+50'ye kadar bonus</b>.</li>
+        <li id="gYG" class="gizli">4 yanlış 1 doğruyu götürür; emin olmadığınız soruyu boş bırakabilirsiniz.</li>
+        <li>Sorular arasında gidip gelebilir, emin olmadıklarınızı 🚩 ile işaretleyebilirsiniz.</li>
+        <li>Sınav sırasında başka sekmeye/uygulamaya geçmek öğretmeninize bildirilir.</li>
+      </ul>
+    </div>
+    <div class="kart">
+      <label>Adınız ve soyadınız<input id="gAd" autocomplete="name" maxlength="80" placeholder="Örn. Ayşe Yılmaz"></label>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+        <label>Sınıfınız / şubeniz<input id="gSinif" maxlength="20" placeholder="Örn. 7-A"></label>
+        <label>Okul no (varsa)<input id="gNo" inputmode="numeric" maxlength="10"></label>
+      </div>
+      <div id="gHata" class="hata gizli"></div>
+      <button class="ana genis" id="gBasla">Sınava başla ▶</button>
+    </div>
+  </section>
+
+  <section id="v-sinav" class="gizli">
+    <div class="ilerleme"><i id="ilerleme"></i></div>
+    <div class="kart">
+      <div class="sno"><span><b id="sNo"></b> / <span id="sTop"></span></span><span id="sCevapli"></span></div>
+      <div class="soru" id="sMetin"></div>
+      <div class="siklar" id="sSik"></div>
+      <div class="numaralar" id="sNum"></div>
+    </div>
+  </section>
+
+  <section id="v-gonder" class="kart gizli" style="text-align:center"><h1>Cevaplarınız gönderiliyor…</h1><p class="not" id="gonM">Lütfen sayfayı kapatmayın.</p><button class="ana gizli" id="tekrarBtn">↻ Yeniden gönder</button></section>
+
+  <section id="v-sonuc" class="gizli"><div class="kart sonuc-b" id="sonuc"></div><div class="kart gizli" id="gozden"></div></section>
+  <p class="alt-imza">Dijital Din Öğretimi Atölyesi – Tevfik Cengiz · Bilgiyle aydınlan, değerlerle yaşa.</p>
+</main>
+
+<div class="alt gizli" id="alt"><div class="ic">
+  <button id="geriBtn" aria-label="Önceki soru">←</button><button id="isaretBtn" title="Sonra bakmak için işaretle">🚩</button>
+  <span class="bos"></span><button id="ileriBtn" class="ana">Sonraki →</button><button id="bitirBtn" class="altin">Bitir</button>
+</div></div>
+
+<dialog id="dlg"><h2>Sınavı bitirmek istiyor musunuz?</h2><p id="dlgM"></p><div style="display:flex;gap:10px;justify-content:flex-end"><button onclick="dlg.close()">Geri dön</button><button class="ana" id="dlgEvet">Evet, gönder</button></div></dialog>
+
+<script src="ortak.js?v=1"></script>
+<script>
+'use strict';
+const $ = s => document.querySelector(s), esc = SN.esc, H = SN.HARF;
+const P = Object.fromEntries(location.hash.slice(1).split('&').map(x => x.split('=')).filter(x => x[0]).map(([a, b]) => [a, decodeURIComponent(b || '')]));
+const KIM = P.k, SID = P.s, ANAH = 'sn-o-' + SID;
+let D = null;   // durum: {sinav, oturum, basT, sira, sik, cevap, sure, isaret, sekme, su, ad, sinif, no, bitti, sonuc}
+const kaydet = () => localStorage.setItem(ANAH, JSON.stringify(D));
+function goster(v) { ['yuk', 'hata', 'bekle', 'giris', 'sinav', 'gonder', 'sonuc'].forEach(x => $('#v-' + x).classList.toggle('gizli', x !== v)); $('#alt').classList.toggle('gizli', v !== 'sinav'); $('#saat').classList.toggle('gizli', v !== 'sinav'); }
+function hata(m) { $('#hataM').textContent = m; goster('hata'); }
+
+async function yukle() {
+  if (!KIM || !SID) return hata('Bağlantı eksik. Öğretmeninizin paylaştığı bağlantıyı tam olarak açın.');
+  try { D = JSON.parse(localStorage.getItem(ANAH) || 'null'); } catch (e) { D = null; }
+  if (D && D.sonuc) return sonucGoster();
+  if (D && D.oturum) { $('#hBaslik').textContent = D.sinav.baslik; document.title = D.sinav.baslik + ' | Dijital DKAB'; return D.bitti ? gonder() : sinavBasla(); }
+  let r; try { r = await SN.cagir(KIM, 'sinavAl', { id: SID }); } catch (e) { return hata(e.message); }
+  if (r.bekle) return bekle(r);
+  const s = r.sinav; $('#hBaslik').textContent = s.baslik; document.title = s.baslik + ' | Dijital DKAB';
+  $('#gBaslik').textContent = s.baslik; $('#gAcik').textContent = s.aciklama; $('#gSoru').textContent = s.sorular.length; $('#gSure').textContent = s.sure;
+  $('#gYG').classList.toggle('gizli', !s.yanlisGoturur);
+  try { const k = JSON.parse(localStorage.getItem('sn-kim') || '{}'); $('#gAd').value = k.ad || ''; $('#gSinif').value = k.sinif || ''; $('#gNo').value = k.no || ''; } catch (e) {}
+  goster('giris');
+  $('#gBasla').onclick = async () => {
+    const ad = $('#gAd').value.trim().replace(/\s+/g, ' '), sinif = $('#gSinif').value.trim().toLocaleUpperCase('tr'), no = $('#gNo').value.trim();
+    const he = m => { $('#gHata').textContent = m; $('#gHata').classList.remove('gizli'); };
+    if (ad.split(' ').length < 2 || ad.length < 5) return he('Lütfen adınızı ve soyadınızı tam yazın.');
+    if (!sinif) return he('Lütfen sınıfınızı yazın (örn. 7-A).');
+    $('#gBasla').disabled = true; $('#gBasla').textContent = 'Başlatılıyor…';
+    try {
+      const b = await SN.cagir(KIM, 'basla', { id: SID, ad, sinif, no });
+      localStorage.setItem('sn-kim', JSON.stringify({ ad, sinif, no }));
+      const n = s.sorular.length, rnd = SN.tohumlu(b.oturum), idx = [...Array(n).keys()];
+      let bitisT = Date.now() + s.sure * 60000; if (s.bitis) bitisT = Math.min(bitisT, Date.parse(s.bitis));
+      D = { sinav: s, oturum: b.oturum, basT: Date.now(), bitisT, sira: s.karistirSoru ? SN.karistir(idx, rnd) : idx,
+        sik: s.sorular.map(q => { const o = [...q.s.keys()]; return s.karistirSik ? SN.karistir(o, rnd) : o; }),
+        cevap: Array(n).fill(null), sure: Array(n).fill(0), isaret: Array(n).fill(false), sekme: 0, su: 0, ad, sinif, no, bitti: false, sonuc: null };
+      kaydet(); sinavBasla();
+    } catch (e) { he(e.message); $('#gBasla').disabled = false; $('#gBasla').textContent = 'Sınava başla ▶'; }
+  };
+}
+function bekle(r) {
+  $('#bBaslik').textContent = r.baslik; $('#hBaslik').textContent = r.baslik;
+  const hedef = Date.parse(r.baslangic), fark = r.simdi - Date.now();
+  $('#bZaman').textContent = new Date(hedef).toLocaleString('tr-TR', { dateStyle: 'medium', timeStyle: 'short' }); goster('bekle');
+  const t = setInterval(() => { const k = (hedef - (Date.now() + fark)) / 1000;
+    if (k <= 0) { clearInterval(t); setTimeout(() => location.reload(), 1500 + Math.random() * 3000); $('#bSayac').textContent = 'Açılıyor…'; return; }
+    const sa = Math.floor(k / 3600); $('#bSayac').textContent = (sa ? sa + ':' : '') + SN.sure(k % 3600).padStart(sa ? 5 : 4, '0'); }, 500);
+}
+
+/* ---------- Sınav ---------- */
+let soruBas = 0, saatT = null;
+function sinavBasla() {
+  goster('sinav'); $('#sTop').textContent = D.sinav.sorular.length; ciz();
+  soruBas = Date.now(); clearInterval(saatT); saatT = setInterval(saat, 250); saat();
+}
+function sureEkle() { const o = D.sira[D.su], t = Date.now(); if (!document.hidden) D.sure[o] += t - soruBas; soruBas = t; }
+function saat() {
+  const k = (D.bitisT - Date.now()) / 1000;
+  $('#saat').textContent = SN.sure(k); $('#saat').classList.toggle('az', k < 60);
+  if (k <= 0) { clearInterval(saatT); sureEkle(); D.bitti = true; D.otomatik = true; kaydet(); gonder(); }
+}
+function git(i) { if (i < 0 || i >= D.sira.length) return; sureEkle(); D.su = i; kaydet(); ciz(); scrollTo({ top: 0, behavior: 'smooth' }); }
+function ciz() {
+  const s = D.sinav, o = D.sira[D.su], q = s.sorular[o], n = s.sorular.length, cvp = D.cevap.filter(c => c !== null).length;
+  $('#sNo').textContent = 'Soru ' + (D.su + 1); $('#sCevapli').textContent = cvp + ' / ' + n + ' cevaplandı'; $('#ilerleme').style.width = (cvp / n * 100) + '%';
+  $('#sMetin').textContent = q.m;
+  $('#sSik').innerHTML = D.sik[o].map((j, g) => `<button class="sik ${D.cevap[o] === j ? 'sec' : ''}" data-j="${j}"><span class="h">${H[g]}</span><span>${esc(q.s[j])}</span></button>`).join('');
+  $('#sNum').innerHTML = D.sira.map((oo, i) => `<button data-i="${i}" class="${D.cevap[oo] !== null ? 'cv' : ''} ${i === D.su ? 'su' : ''} ${D.isaret[oo] ? 'is' : ''}" aria-label="Soru ${i + 1}">${i + 1}</button>`).join('');
+  $('#geriBtn').disabled = D.su === 0; $('#ileriBtn').classList.toggle('gizli', D.su === n - 1);
+  $('#isaretBtn').classList.toggle('on', D.isaret[o]);
+}
+$('#sSik').onclick = e => { const b = e.target.closest('.sik'); if (!b) return; const o = D.sira[D.su], j = +b.dataset.j;
+  D.cevap[o] = D.cevap[o] === j ? null : j; kaydet(); ciz();
+  if (D.cevap[o] !== null && D.su < D.sira.length - 1) setTimeout(() => { if (D.cevap[D.sira[D.su]] === j && D.sira[D.su] === o) git(D.su + 1); }, 450); };
+$('#sNum').onclick = e => { const b = e.target.closest('button'); if (b) git(+b.dataset.i); };
+$('#geriBtn').onclick = () => git(D.su - 1); $('#ileriBtn').onclick = () => git(D.su + 1);
+$('#isaretBtn').onclick = () => { const o = D.sira[D.su]; D.isaret[o] = !D.isaret[o]; kaydet(); ciz(); };
+addEventListener('keydown', e => { if ($('#v-sinav').classList.contains('gizli') || dlg.open || e.target.tagName === 'INPUT') return;
+  const k = e.key.toUpperCase(), g = 'ABCDE'.indexOf(k) >= 0 ? 'ABCDE'.indexOf(k) : '12345'.indexOf(k);
+  if (g >= 0) { const b = $('#sSik').children[g]; if (b) b.click(); }
+  if (e.key === 'ArrowRight') git(D.su + 1); if (e.key === 'ArrowLeft') git(D.su - 1); });
+$('#bitirBtn').onclick = () => { const bos = D.cevap.filter(c => c === null).length, is = D.isaret.filter(Boolean).length;
+  $('#dlgM').innerHTML = (bos ? `<b>${bos}</b> soruyu boş bıraktınız. ` : 'Tüm soruları cevapladınız. ') + (is ? `<b>${is}</b> işaretli sorunuz var. ` : '') + 'Gönderdikten sonra cevaplarınızı değiştiremezsiniz.'; dlg.showModal(); };
+$('#dlgEvet').onclick = () => { dlg.close(); clearInterval(saatT); sureEkle(); D.bitti = true; kaydet(); gonder(); };
+let uyariT, ayriliyor = false;
+document.addEventListener('visibilitychange', () => {
+  if (!D || D.bitti || ayriliyor || $('#v-sinav').classList.contains('gizli')) return;
+  if (document.hidden) { sureEkle(); D.sekme++; kaydet(); }
+  else { soruBas = Date.now(); const u = document.createElement('div'); u.className = 'uyari'; u.textContent = '⚠ Sınav sayfasından ayrıldınız. Bu durum öğretmeninize bildirilir.'; document.body.appendChild(u); clearTimeout(uyariT); uyariT = setTimeout(() => u.remove(), 4000); }
+});
+addEventListener('beforeunload', e => { if (D && !D.bitti && !$('#v-sinav').classList.contains('gizli')) { sureEkle(); kaydet(); ayriliyor = true; setTimeout(() => { ayriliyor = false; soruBas = Date.now(); }, 1500); e.preventDefault(); e.returnValue = ''; } });
+
+/* ---------- Gönderim ---------- */
+async function gonder(deneme = 0) {
+  goster('gonder'); $('#tekrarBtn').classList.add('gizli');
+  $('#gonM').textContent = D.otomatik ? 'Süre doldu; cevaplarınız gönderiliyor. Lütfen sayfayı kapatmayın.' : 'Lütfen sayfayı kapatmayın.';
+  try {
+    const r = await SN.cagir(KIM, 'gonder', { id: SID, oturum: D.oturum, cevaplar: D.cevap, sureler: D.sure.map(Math.round), sekme: D.sekme });
+    D.sonuc = r; kaydet(); sonucGoster();
+  } catch (e) {
+    $('#gonM').innerHTML = '⚠ ' + esc(e.message) + '<br>Cevaplarınız bu cihazda saklandı; internet gelince tekrar deneyin.';
+    $('#tekrarBtn').classList.remove('gizli'); $('#tekrarBtn').onclick = () => gonder(0);
+    if (deneme < 5) setTimeout(() => { if (!D.sonuc) gonder(deneme + 1); }, 4000 * (deneme + 1));
+  }
+}
+function sonucGoster() {
+  const r = D.sonuc, s = D.sinav; goster('sonuc'); $('#hBaslik').textContent = s.baslik; document.title = s.baslik + ' | Dijital DKAB';
+  if (r.goster === 'yok' || r.not === undefined) { $('#sonuc').innerHTML = `<div class="buyuk">✓</div><h1>Cevaplarınız öğretmeninize ulaştı</h1><p>${esc(D.ad)} · ${esc(D.sinif)}</p><p class="not">Sonucunuzu öğretmeniniz açıklayacak. Bu sayfayı kapatabilirsiniz.</p>`; return; }
+  const mesaj = r.not >= 85 ? 'Harika! 🌟' : r.not >= 70 ? 'Çok iyi! 👏' : r.not >= 50 ? 'İyi, biraz daha tekrar 💪' : 'Konuyu tekrar etmekte fayda var 📖';
+  $('#sonuc').innerHTML = `<p class="not" style="margin:0">${esc(D.ad)} · ${esc(D.sinif)}</p><h1>${mesaj}</h1><div class="buyuk">${r.not}</div><div class="not">100 üzerinden not</div>
+    <div class="puan">⚡ ${r.puan} puan</div><div class="dyb"><div class="d1"><b>${r.dogru}</b>doğru</div><div class="d2"><b>${r.yanlis}</b>yanlış</div><div class="d3"><b>${r.bos}</b>boş</div></div>
+    <p class="not">Süreniz: ${SN.sure(r.sureSn)}${s.yanlisGoturur ? ' · net: ' + r.net : ''}. Sonucunuz öğretmeninize ulaştı.</p>`;
+  if (r.goster === 'detay' && r.dogrular) {
+    $('#gozden').classList.remove('gizli');
+    $('#gozden').innerHTML = '<h2>Cevaplarınız</h2><div class="gozden">' + D.sira.map((o, i) => { const q = s.sorular[o], c = r.cevaplar[o], d = r.dogrular[o];
+      return `<div class="g"><p>${c === d ? '✅' : c === null ? '◻️' : '❌'} ${i + 1}. ${esc(q.m)}</p><ol type="A">${D.sik[o].map(j => `<li class="${j === d ? 'd' : j === c ? 'y' : ''}">${esc(q.s[j])}${j === c ? ' ← cevabınız' : ''}</li>`).join('')}</ol></div>`; }).join('') + '</div>';
+  }
+}
+yukle();
+</script>
+</body>
+</html>
