@@ -109,7 +109,7 @@ dialog{border:0;border-radius:18px;max-width:440px;width:92vw;padding:22px}dialo
 
 <dialog id="dlg"><h2>Sınavı bitirmek istiyor musunuz?</h2><p id="dlgM"></p><div style="display:flex;gap:10px;justify-content:flex-end"><button onclick="dlg.close()">Geri dön</button><button class="ana" id="dlgEvet">Evet, gönder</button></div></dialog>
 
-<script src="ortak.js?v=2"></script>
+<script src="ortak.js?v=3"></script>
 <script>
 'use strict';
 const $ = s => document.querySelector(s), esc = SN.esc, H = SN.HARF;
@@ -142,7 +142,8 @@ async function yukle() {
       const b = await SN.cagir(KIM, 'basla', { id: SID, ad, sinif, no });
       localStorage.setItem('sn-kim', JSON.stringify({ ad, sinif, no }));
       const n = s.sorular.length, rnd = SN.tohumlu(b.oturum), idx = [...Array(n).keys()];
-      let bitisT = Date.now() + s.sure * 60000; if (s.bitis) bitisT = Math.min(bitisT, Date.parse(s.bitis));
+      const kalan = s.bitis ? Math.min(s.sure * 60000, Date.parse(s.bitis) - b.baslama) : s.sure * 60000;
+      const bitisT = Date.now() + Math.max(0, kalan);
       D = { sinav: s, oturum: b.oturum, basT: Date.now(), bitisT, sira: s.karistirSoru ? SN.karistir(idx, rnd) : idx,
         sik: s.sorular.map(q => { const o = [...q.s.keys()]; return s.karistirSik ? SN.karistir(o, rnd) : o; }),
         cevap: Array(n).fill(null), sure: Array(n).fill(0), isaret: Array(n).fill(false), sekme: 0, su: 0, ad, sinif, no, bitti: false, sonuc: null };
@@ -203,7 +204,11 @@ document.addEventListener('visibilitychange', () => {
 addEventListener('beforeunload', e => { if (D && !D.bitti && !$('#v-sinav').classList.contains('gizli')) { sureEkle(); kaydet(); ayriliyor = true; setTimeout(() => { ayriliyor = false; soruBas = Date.now(); }, 1500); e.preventDefault(); e.returnValue = ''; } });
 
 /* ---------- Gönderim ---------- */
+let gonderimSuruyor = false, tekrarZamani;
 async function gonder(deneme = 0) {
+  if (gonderimSuruyor || D.sonuc) return;
+  clearTimeout(tekrarZamani);
+  gonderimSuruyor = true;
   goster('gonder'); $('#tekrarBtn').classList.add('gizli');
   $('#gonM').textContent = D.otomatik ? 'Süre doldu; cevaplarınız gönderiliyor. Lütfen sayfayı kapatmayın.' : 'Lütfen sayfayı kapatmayın.';
   try {
@@ -212,7 +217,9 @@ async function gonder(deneme = 0) {
   } catch (e) {
     $('#gonM').innerHTML = '⚠ ' + esc(e.message) + '<br>Cevaplarınız bu cihazda saklandı; internet gelince tekrar deneyin.';
     $('#tekrarBtn').classList.remove('gizli'); $('#tekrarBtn').onclick = () => gonder(0);
-    if (deneme < 5) setTimeout(() => { if (!D.sonuc) gonder(deneme + 1); }, 4000 * (deneme + 1));
+    if (deneme < 5) tekrarZamani = setTimeout(() => gonder(deneme + 1), 4000 * (deneme + 1));
+  } finally {
+    gonderimSuruyor = false;
   }
 }
 function sonucGoster() {

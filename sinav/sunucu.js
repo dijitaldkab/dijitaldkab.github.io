@@ -6,7 +6,7 @@
    Sonuçlar Google Drive'ınızda kendiliğinden oluşan “DKAB Sınav Sonuçları” E-Tablosu'nun “Sinavlar”, “Oturumlar”,
    “Sonuclar” sayfalarında durur; veriler yalnız sizin Google hesabınızdadır. Cevap anahtarı öğrenciye gönderilmez,
    puanlama burada yapılır. */
-const SURUM = '1.1';
+const SURUM = '1.2';
 
 /* E-Tablo: betik bir E-Tablo'ya bağlıysa o, değilse ilk kullanımda oluşturulan “DKAB Sınav Sonuçları” */
 let _tablo = null;
@@ -25,10 +25,13 @@ function doPost(e) {
   const kilit = LockService.getScriptLock(); kilit.waitLock(25000);
   try {
     const g = JSON.parse(e.postData.contents), f = ISLEM[g.islem];
-    if (!f) throw new Error('Bilinmeyen işlem.');
+    if (!Object.prototype.hasOwnProperty.call(ISLEM, g.islem)) throw new Error('Bilinmeyen işlem.');
     return cikti(Object.assign({ ok: true }, f(g)));
   } catch (err) { return cikti({ ok: false, hata: String(err && err.message || err) }); }
-  finally { kilit.releaseLock(); }
+  finally {
+    try { if (SpreadsheetApp.flush) SpreadsheetApp.flush(); }
+    finally { kilit.releaseLock(); }
+  }
 }
 function cikti(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
 
@@ -126,17 +129,34 @@ const ISLEM = {
   },
   gonder(g) {
     const b = sinavBul(g.id); if (!b) throw new Error('Sınav bulunamadı.');
-    const once = satirlar('Sonuclar').find(r => String(r[1]) === String(g.oturum));
+    const sonuclar = satirlar('Sonuclar').filter(r => String(r[0]) === String(g.id));
+    const once = sonuclar.find(r => String(r[1]) === String(g.oturum));
     const ot = satirlar('Oturumlar').find(r => String(r[0]) === String(g.oturum) && String(r[1]) === String(g.id));
     if (!ot) throw new Error('Oturum bulunamadı; sınava yeniden giriş yapın.');
     const s = b.sinav, n = s.sorular.length;
+    const gos = s.sonucGoster || 'puan', r = { gonderildi: true, goster: gos };
+    // Yanıt kaybolduğunda ilk kaydın puanını ve cevaplarını döndür.
+    if (once) {
+      if (gos !== 'yok') Object.assign(r, {
+        dogru: once[8], yanlis: once[9], bos: once[10], net: once[11],
+        not: once[12], puan: once[13], sureSn: once[7], soru: once[8] + once[9] + once[10]
+      });
+      if (gos === 'detay') {
+        r.dogrular = s.sorular.map(q => q.d);
+        r.cevaplar = JSON.parse(once[17]);
+      }
+      return r;
+    }
+    // İkinci sekme de sınava başladıysa tek hak kuralını kayıt öncesinde tekrar denetle.
+    if (s.tekHak !== false && sonuclar.some(k => anahtarAd(k[2], k[3]) === anahtarAd(ot[2], ot[3]))) {
+      throw new Error('Bu ad ve sınıfla sınav zaten gönderilmiş. Sorun varsa öğretmeninize başvurun.');
+    }
     const cev = Array.from({ length: n }, (_, i) => { const c = (g.cevaplar || [])[i]; return c === null || c === undefined ? null : Number(c); });
     const sur = Array.from({ length: n }, (_, i) => Math.max(0, Math.round(Number((g.sureler || [])[i]) || 0)));
     const p = puanla(s, cev, sur), bitis = new Date(), basl = new Date(ot[5]), sureSn = Math.round((bitis - basl) / 1000);
-    const gec = sureSn > s.sure * 60 + 90;
-    if (!once) sayfa('Sonuclar').appendRow([String(g.id), String(g.oturum), ot[2], ot[3], ot[4], basl, bitis, sureSn, p.dogru, p.yanlis, p.bos, p.net, p.not, p.puan,
+    const gec = bitis.getTime() > sonZaman(s, basl.getTime()) + 90000;
+    sayfa('Sonuclar').appendRow([String(g.id), String(g.oturum), ot[2], ot[3], ot[4], basl, bitis, sureSn, p.dogru, p.yanlis, p.bos, p.net, p.not, p.puan,
       Math.max(0, Number(g.sekme) || 0), gec, temiz(g.ogrNot, 500), JSON.stringify(cev), JSON.stringify(sur)]);
-    const gos = s.sonucGoster || 'puan', r = { gonderildi: true, goster: gos };
     if (gos !== 'yok') Object.assign(r, p, { soru: n, sureSn });
     if (gos === 'detay') { r.dogrular = s.sorular.map(q => q.d); r.cevaplar = cev; }
     return r;
@@ -148,7 +168,18 @@ const ISLEM = {
       o.cevaplar = JSON.parse(o.cevaplar || '[]'); o.sureler = JSON.parse(o.sureler || '[]');
       o.baslama = new Date(o.baslama).getTime(); o.bitis = new Date(o.bitis).getTime(); o.gec = o.gec === true || o.gec === 'TRUE'; return o; });
     const bitenler = new Set(liste.map(o => o.oturum));
-    const devam = satirlar('Oturumlar').filter(r => String(r[1]) === String(g.id) && !bitenler.has(String(r[0]))).map(r => ({ ad: r[2], sinif: r[3], no: r[4], baslama: new Date(r[5]).getTime() }));
+    const tamamlayanlar = new Set(liste.map(o => anahtarAd(o.ad, o.sinif)));
+    const simdi = Date.now();
+    const devam = satirlar('Oturumlar').filter(r => {
+      if (String(r[1]) !== String(g.id) || bitenler.has(String(r[0]))) return false;
+      if (b.sinav.tekHak !== false && tamamlayanlar.has(anahtarAd(r[2], r[3]))) return false;
+      return simdi < sonZaman(b.sinav, new Date(r[5]).getTime());
+    }).map(r => ({ ad: r[2], sinif: r[3], no: r[4], baslama: new Date(r[5]).getTime() }));
     return { sinav: b.sinav, acik: b.acik, sonuclar: liste, devam };
   }
 };
+
+function sonZaman(sinav, baslama) {
+  const sureSonu = baslama + sinav.sure * 60000;
+  return sinav.bitis ? Math.min(sureSonu, Date.parse(sinav.bitis)) : sureSonu;
+}
