@@ -98,7 +98,15 @@ dialog{border:0;border-radius:18px;max-width:440px;width:92vw;padding:22px}dialo
 
   <section id="v-gonder" class="kart gizli" style="text-align:center"><h1>Cevaplarınız gönderiliyor…</h1><p class="not" id="gonM">Lütfen sayfayı kapatmayın.</p><button class="ana gizli" id="tekrarBtn">↻ Yeniden gönder</button></section>
 
-  <section id="v-sonuc" class="gizli"><div class="kart sonuc-b" id="sonuc"></div><div class="kart gizli" id="gozden"></div></section>
+  <section id="v-sonuc" class="gizli">
+    <div class="kart sonuc-b">
+      <p id="teslim" role="status"></p>
+      <p class="not" id="sinavBilgi"></p>
+      <button id="yenidenGonder" class="gizli">Aynı oturumla yeniden gönder</button>
+      <div id="sonuc"></div>
+    </div>
+    <div class="kart gizli" id="gozden"></div>
+  </section>
   <p class="alt-imza">Dijital Din Öğretimi Atölyesi – Tevfik Cengiz · Bilgiyle aydınlan, değerlerle yaşa.</p>
 </main>
 
@@ -114,7 +122,11 @@ dialog{border:0;border-radius:18px;max-width:440px;width:92vw;padding:22px}dialo
 'use strict';
 const $ = s => document.querySelector(s), esc = SN.esc, H = SN.HARF;
 const P = Object.fromEntries(location.hash.slice(1).split('&').map(x => x.split('=')).filter(x => x[0]).map(([a, b]) => [a, decodeURIComponent(b || '')]));
-const KIM = P.k, SID = P.s, ANAH = 'sn-o-' + SID;
+const KIM = P.k, SID = P.s, ANAH = 'sn-o-' + KIM + ':' + SID;
+const ilkBaglanti = location.hash;
+addEventListener('hashchange', () => {
+  if (location.hash !== ilkBaglanti) location.reload();
+});
 let D = null;   // durum: {sinav, oturum, basT, sira, sik, cevap, sure, isaret, sekme, su, ad, sinif, no, bitti, sonuc}
 const kaydet = () => localStorage.setItem(ANAH, JSON.stringify(D));
 function goster(v) { ['yuk', 'hata', 'bekle', 'giris', 'sinav', 'gonder', 'sonuc'].forEach(x => $('#v-' + x).classList.toggle('gizli', x !== v)); $('#alt').classList.toggle('gizli', v !== 'sinav'); $('#saat').classList.toggle('gizli', v !== 'sinav'); }
@@ -122,8 +134,13 @@ function hata(m) { $('#hataM').textContent = m; goster('hata'); }
 
 async function yukle() {
   if (!KIM || !SID) return hata('Bağlantı eksik. Öğretmeninizin paylaştığı bağlantıyı tam olarak açın.');
-  try { D = JSON.parse(localStorage.getItem(ANAH) || 'null'); } catch (e) { D = null; }
-  if (D && D.sonuc) return sonucGoster();
+  try {
+    const kayit = localStorage.getItem(ANAH);
+    D = JSON.parse(kayit || localStorage.getItem('sn-o-' + SID) || 'null');
+    if (D && D.sinav.id !== SID) D = null;
+    if (D && !kayit) D.eskiKayit = true;
+  } catch (e) { D = null; }
+  if (D && D.sonuc) return sonucGoster(true);
   if (D && D.oturum) { $('#hBaslik').textContent = D.sinav.baslik; document.title = D.sinav.baslik + ' | Dijital DKAB'; return D.bitti ? gonder() : sinavBasla(); }
   let r; try { r = await SN.cagir(KIM, 'sinavAl', { id: SID }); } catch (e) { return hata(e.message); }
   if (r.bekle) return bekle(r);
@@ -205,16 +222,25 @@ addEventListener('beforeunload', e => { if (D && !D.bitti && !$('#v-sinav').clas
 
 /* ---------- Gönderim ---------- */
 let gonderimSuruyor = false, tekrarZamani;
-async function gonder(deneme = 0) {
-  if (gonderimSuruyor || D.sonuc) return;
+async function gonder(deneme = 0, tekrar = false) {
+  if (gonderimSuruyor || (D.sonuc && !tekrar)) return;
   clearTimeout(tekrarZamani);
   gonderimSuruyor = true;
   goster('gonder'); $('#tekrarBtn').classList.add('gizli');
   $('#gonM').textContent = D.otomatik ? 'Süre doldu; cevaplarınız gönderiliyor. Lütfen sayfayı kapatmayın.' : 'Lütfen sayfayı kapatmayın.';
   try {
     const r = await SN.cagir(KIM, 'gonder', { id: SID, oturum: D.oturum, cevaplar: D.cevap, sureler: D.sure.map(Math.round), sekme: D.sekme });
-    D.sonuc = r; kaydet(); sonucGoster();
+    if (r.gonderildi !== true) throw new Error('Sunucu teslimi doğrulamadı.');
+    D.sonuc = r;
+    D.onayAni = Date.now();
+    try { kaydet(); } catch (e) { /* Sunucu kaydı başarılı, cihaz belleği dolu olabilir. */ }
+    sonucGoster();
   } catch (e) {
+    if (tekrar) {
+      sonucGoster(true);
+      $('#teslim').textContent = 'Önceki sonuç gösteriliyor. Yeniden gönderim doğrulanamadı. ' + e.message;
+      return;
+    }
     $('#gonM').innerHTML = '⚠ ' + esc(e.message) + '<br>Cevaplarınız bu cihazda saklandı; internet gelince tekrar deneyin.';
     $('#tekrarBtn').classList.remove('gizli'); $('#tekrarBtn').onclick = () => gonder(0);
     if (deneme < 5) tekrarZamani = setTimeout(() => gonder(deneme + 1), 4000 * (deneme + 1));
@@ -222,13 +248,22 @@ async function gonder(deneme = 0) {
     gonderimSuruyor = false;
   }
 }
-function sonucGoster() {
+$('#yenidenGonder').onclick = () => gonder(0, true);
+function sonucGoster(onceki = false) {
   const r = D.sonuc, s = D.sinav; goster('sonuc'); $('#hBaslik').textContent = s.baslik; document.title = s.baslik + ' | Dijital DKAB';
-  if (r.goster === 'yok' || r.not === undefined) { $('#sonuc').innerHTML = `<div class="buyuk">✓</div><h1>Cevaplarınız öğretmeninize ulaştı</h1><p>${esc(D.ad)} · ${esc(D.sinif)}</p><p class="not">Sonucunuzu öğretmeniniz açıklayacak. Bu sayfayı kapatabilirsiniz.</p>`; return; }
+  const yerel = KIM === 'yerel';
+  $('#teslim').textContent = yerel ? 'Deneme modu · Sonuç yalnızca bu tarayıcıda saklanır.'
+    : onceki ? 'Bu cihazda saklanan önceki sonuç gösteriliyor. Bu açılışta yeni gönderim yapılmadı.'
+    : 'Sınav sunucusu cevaplarınızın kaydını doğruladı.';
+  const zaman = D.onayAni ? ' · Son onay ' + new Date(D.onayAni).toLocaleString('tr-TR') : '';
+  $('#sinavBilgi').textContent = 'Sınav kodu ' + SID + zaman;
+  $('#yenidenGonder').classList.toggle('gizli', !onceki || yerel || Boolean(D.eskiKayit));
+  $('#gozden').classList.add('gizli');
+  if (r.goster === 'yok' || r.not === undefined) { $('#sonuc').innerHTML = `<p>${esc(D.ad)} · ${esc(D.sinif)}</p><p class="not">Sonucunuzu öğretmeniniz açıklayacak. Bu sayfayı kapatabilirsiniz.</p>`; return; }
   const mesaj = r.not >= 85 ? 'Harika! 🌟' : r.not >= 70 ? 'Çok iyi! 👏' : r.not >= 50 ? 'İyi, biraz daha tekrar 💪' : 'Konuyu tekrar etmekte fayda var 📖';
   $('#sonuc').innerHTML = `<p class="not" style="margin:0">${esc(D.ad)} · ${esc(D.sinif)}</p><h1>${mesaj}</h1><div class="buyuk">${r.not}</div><div class="not">100 üzerinden not</div>
     <div class="puan">⚡ ${r.puan} puan</div><div class="dyb"><div class="d1"><b>${r.dogru}</b>doğru</div><div class="d2"><b>${r.yanlis}</b>yanlış</div><div class="d3"><b>${r.bos}</b>boş</div></div>
-    <p class="not">Süreniz: ${SN.sure(r.sureSn)}${s.yanlisGoturur ? ' · net: ' + r.net : ''}. Sonucunuz öğretmeninize ulaştı.</p>`;
+    <p class="not">Süreniz: ${SN.sure(r.sureSn)}${s.yanlisGoturur ? ' · net: ' + r.net : ''}.</p>`;
   if (r.goster === 'detay' && r.dogrular) {
     $('#gozden').classList.remove('gizli');
     $('#gozden').innerHTML = '<h2>Cevaplarınız</h2><div class="gozden">' + D.sira.map((o, i) => { const q = s.sorular[o], c = r.cevaplar[o], d = r.dogrular[o];
