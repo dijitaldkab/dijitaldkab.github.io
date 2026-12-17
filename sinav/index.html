@@ -13,6 +13,9 @@ header h1{font-family:Georgia,serif;font-size:22px;margin:0;font-weight:600}head
 header .sag{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 header a{color:#fff;font-size:14px}
 #baglanti{font-size:13px;background:rgba(255,255,255,.1);padding:5px 10px;border-radius:99px}
+#cikBtn{background:var(--a);color:var(--y);border:1px solid var(--a);font-size:15px;font-weight:700;min-height:44px;justify-content:center}
+#cikBtn:hover{background:#f5f0e5}#cikBtn:focus-visible{outline:3px solid white;outline-offset:3px}
+@media(max-width:640px){header .sag{width:100%}#cikBtn{width:100%;order:-1}}
 main{max-width:1180px;margin:0 auto;padding:22px 18px 60px}
 .kart{background:#fff;border:1px solid var(--c);border-radius:16px;padding:20px 22px;margin-bottom:18px;box-shadow:0 2px 10px rgba(23,63,53,.05)}
 h2{font-family:Georgia,serif;color:var(--y);margin:0 0 12px;font-size:22px}h3{color:var(--y);margin:16px 0 8px;font-size:16px}
@@ -86,7 +89,11 @@ code{background:#f3eee1;border-radius:5px;padding:1px 5px;font-size:13px}
 <body>
 <header>
   <div><small>DİJİTAL DİN ÖĞRETİMİ ATÖLYESİ</small><h1>📝 Çevrim İçi Sınav</h1></div>
-  <div class="sag"><span id="baglanti">Bağlı değil</span><a id="tabloLink" class="gizli" target="_blank" rel="noopener">E-Tabloyu aç ↗</a><a href="?rehber=1" target="_blank" rel="noopener" id="rehberLink">Kurulum rehberi ↗</a><a href="../ogretmen/">Öğretmen Paneli</a><a href="https://dijitaldkab.blogspot.com/">Blog</a></div>
+  <div class="sag">
+    <span id="baglanti">Bağlı değil</span>
+    <button type="button" id="cikBtn" class="gizli">Bağlantıyı kapat</button>
+    <a id="tabloLink" class="gizli" target="_blank" rel="noopener">E-Tabloyu aç ↗</a><a href="?rehber=1" target="_blank" rel="noopener" id="rehberLink">Kurulum rehberi ↗</a><a href="../ogretmen/">Öğretmen Paneli</a><a href="https://dijitaldkab.blogspot.com/">Blog</a>
+  </div>
 </header>
 <main>
 
@@ -96,7 +103,7 @@ code{background:#f3eee1;border-radius:5px;padding:1px 5px;font-size:13px}
     <h2>Hoş geldiniz</h2>
     <p>Sınavınızı hazırlayıp öğrencilere bağlantı veya QR kod ile gönderin.</p>
     <p class="uyari">Her öğretmen kurulumu <b>kendi Google hesabıyla</b> yapar. Sınav sonuçları <b>yalnızca o öğretmenin</b> Google Drive hesabındaki tabloya kaydedilir.</p>
-    <p><b>Ortak bilgisayarda</b> her öğretmen ayrı bir tarayıcı profili kullanmalı. Aynı profili kullanıyorsanız işiniz bitince panelin üstündeki <b>“Google E-Tablo bağlı”</b> yazısına tıklayıp bağlantıyı kapatmayı onaylayın.</p>
+    <p><b>Ortak bilgisayarda</b> ayrı bir tarayıcı profili kullanın veya işiniz bitince üstteki <b>Bağlantıyı kapat</b> düğmesine basıp onaylayın. Google hesabınızdan ayrıca çıkış yapın.</p>
   </div>
   <div class="kart rehber">
     <p id="rehberDon" class="gizli"><b>Bu tarayıcı zaten bağlı.</b> Yeniden kurulum gerekmez. <a href="./">Sınavlarıma dön</a></p>
@@ -258,6 +265,7 @@ const tarihYaz = t => t ? new Date(t).toLocaleString('tr-TR', { day: 'numeric', 
 
 /* ---------- Kurulum ---------- */
 async function basla() {
+  $('#cikBtn').classList.toggle('gizli', !ayar || ayar.kimlik === 'yerel');
   if (!ayar) { goster('kurulum'); $('#baglanti').textContent = 'Bağlı değil'; return; }
   $('#baglanti').textContent = ayar.kimlik === 'yerel' ? '🧪 Deneme modu' : '🟢 Google E-Tablo bağlı';
   $('#tabloLink').classList.toggle('gizli', !ayar.tablo); if (ayar.tablo) $('#tabloLink').href = ayar.tablo;
@@ -288,10 +296,24 @@ $('#kurBtn').onclick = async () => {
     $('#kurMesaj').textContent = r.yeni ? 'Kurulum tamamlandı.' : 'Bağlandı.'; basla(); }
   catch (e) { $('#kurMesaj').textContent = '⚠ ' + e.message; } finally { bit(); }
 };
-function cik() { if (!confirm(ayar.kimlik === 'yerel' ? 'Deneme modundan çıkılsın mı? (Deneme verileri bu tarayıcıda kalır.)' : 'Bu bilgisayarda bağlantı bilgileri silinsin mi? Sınavlarınız E-Tablo\'da kalır.')) return;
-  localStorage.removeItem('sn-ogretmen'); ayar = null; basla(); }
+function cik() {
+  if (!ayar) return;
+  const mesaj = ayar.kimlik === 'yerel' ? 'Deneme modundan çıkılsın mı? Deneme verileri bu tarayıcıda kalır.'
+    : 'Bu tarayıcıdaki öğretmen bağlantısı kapatılsın mı? Sınavlarınız ve sonuçlarınız korunur. Google hesabınız açık kalır.';
+  if (!confirm(mesaj + '\nKaydedilmemiş değişiklikler kaybolabilir.')) return;
+  localStorage.removeItem('sn-ogretmen');
+  location.replace(location.pathname);
+}
+// Açık kalan öğretmen sekmelerinde önceki hesabın sonuçlarını göstermeyin.
+function baglantiDenetle() {
+  if (ayar && localStorage.getItem('sn-ogretmen') !== JSON.stringify(ayar)) location.reload();
+}
+window.addEventListener('storage', e => {
+  if (e.key === 'sn-ogretmen' || e.key === null) baglantiDenetle();
+});
+window.addEventListener('pageshow', e => { if (e.persisted) baglantiDenetle(); });
+$('#cikBtn').onclick = cik;
 $('#cikBtn2').onclick = cik;
-$('#baglanti').onclick = () => ayar && cik(); $('#baglanti').style.cursor = 'pointer'; $('#baglanti').title = 'Bağlantıyı kapat';
 
 /* ---------- Sınav listesi ---------- */
 let sinavlar = [];
@@ -492,6 +514,7 @@ if (new URLSearchParams(location.search).get('rehber') === '1') {
   goster('kurulum');
   $('#rehberLink').classList.add('gizli');
   if (ayar) {
+    $('#cikBtn').classList.toggle('gizli', ayar.kimlik === 'yerel');
     $('#baglanti').classList.add('gizli');
     $('#rehberDon').classList.remove('gizli');
     $('#denemeBtn').closest('.kart').classList.add('gizli');
