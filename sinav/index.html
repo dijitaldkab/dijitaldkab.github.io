@@ -69,6 +69,12 @@ dialog .bas h3{color:#fff;margin:0}
 .lider li .s{font-family:Georgia,serif;font-size:26px;color:var(--a);text-align:center}
 .lider li:nth-child(1){background:var(--a);color:var(--y)}.lider li:nth-child(1) .s{color:var(--y)}
 .lider small{font-size:15px;opacity:.8}
+.rehber{overflow-wrap:anywhere}.rehber details{border-top:1px solid #ded7c6;margin-bottom:12px}
+.rehber summary{cursor:pointer;color:var(--y);font-weight:700;padding:12px 0}
+.rehber h3{margin:16px 0 4px}.rehber a{color:var(--y);text-decoration:underline}
+.rehber kbd{background:#f5f0e5;padding:2px 4px;border-radius:4px}
+.rehber #kUrl{scroll-margin-top:110px}.rehber .izgara{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.rehber .al{min-width:0}.rehber #kodDurum{display:block}
 .adim{counter-reset:a;padding:0;list-style:none}.adim li{counter-increment:a;position:relative;padding:6px 0 6px 40px;font-size:14.5px}
 .adim li::before{content:counter(a);position:absolute;left:0;top:5px;width:28px;height:28px;border-radius:50%;background:var(--a);color:var(--y);font-weight:700;display:grid;place-items:center}
 code{background:#f3eee1;border-radius:5px;padding:1px 5px;font-size:13px}
@@ -80,7 +86,7 @@ code{background:#f3eee1;border-radius:5px;padding:1px 5px;font-size:13px}
 <body>
 <header>
   <div><small>DİJİTAL DİN ÖĞRETİMİ ATÖLYESİ</small><h1>📝 Çevrim İçi Sınav</h1></div>
-  <div class="sag"><span id="baglanti">Bağlı değil</span><a id="tabloLink" class="gizli" target="_blank" rel="noopener">E-Tabloyu aç ↗</a><a href="../ogretmen/">Öğretmen Paneli</a><a href="https://dijitaldkab.blogspot.com/">Blog</a></div>
+  <div class="sag"><span id="baglanti">Bağlı değil</span><a id="tabloLink" class="gizli" target="_blank" rel="noopener">E-Tabloyu aç ↗</a><a href="?rehber=1" target="_blank" rel="noopener" id="rehberLink">Kurulum rehberi ↗</a><a href="../ogretmen/">Öğretmen Paneli</a><a href="https://dijitaldkab.blogspot.com/">Blog</a></div>
 </header>
 <main>
 
@@ -91,26 +97,53 @@ code{background:#f3eee1;border-radius:5px;padding:1px 5px;font-size:13px}
     <p>Sınavlarınızı burada hazırlar, öğrencilerinize bir bağlantı (veya QR kod) ile gönderirsiniz. Öğrenciler adını ve sınıfını yazarak süreli sınava girer; doğru sayısı ve hıza göre puanlanır, <b>tüm sonuçlar size gelir</b>.</p>
     <p class="not">Sonuçlar <b>sizin Google hesabınızdaki</b> bir Google E-Tablo'da toplanır: öğrenci adları başka bir yere gitmez, cevap anahtarı öğrenciye gönderilmez, puanlama orada yapılır.</p>
   </div>
-  <div class="izgara" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
-    <div class="kart">
-      <h2>1) Önce deneyin</h2>
-      <p>Kurulum yapmadan sistemi tanıyın. Deneme modunda her şey <b>yalnız bu tarayıcıda</b> çalışır: öğrenci sayfasını ikinci bir sekmede açıp kendiniz sınava girebilirsiniz. Gerçek sınıf için uygun değildir.</p>
-      <button class="altin" id="denemeBtn">▶ Deneme modunu aç</button>
-    </div>
-    <div class="kart">
-      <h2>2) Gerçek sınav için kurulum <small class="not">(bir kez, ~3 dakika)</small></h2>
+  <div class="kart rehber">
+    <p id="rehberDon" class="gizli"><b>Bu tarayıcı zaten bağlı.</b> Yeniden kurulum gerekmez. <a href="./">Sınavlarıma dön</a></p>
+    <h2>Öğretmen paneline bağlanın</h2>
+    <p><b>Daha önce kurdunuz mu?</b> <a href="#kUrl">Bağlantı ve şifre alanına geçin</a>. Önceki web uygulaması adresinizi ve öğretmen şifrenizi kullanın.</p>
+    <details>
+      <summary>Adresimi nereden bulabilirim?</summary>
+      <p><a href="https://script.google.com/home" target="_blank" rel="noopener">Apps Script projelerinizi açın ↗</a>. Sınav projenizi seçin. <b>Dağıt → Dağıtımları yönet</b> bölümünde etkin dağıtımı açın. <b>Web uygulaması</b> altındaki <b>/exec</b> ile biten URL’yi kopyalayın.</p>
+    </details>
+    <details open>
+      <summary>İlk kez kuruyorum</summary>
+      <p>Bilgisayarda başlayın. Bu sekmeyi açık tutun. Kurulumu yalnızca bir kez yapacaksınız.</p>
+      <h3>Kodu kaydedin</h3>
       <ol class="adim">
-        <li><a href="https://script.google.com/home/projects/create" target="_blank" rel="noopener">script.google.com</a> adresinde <b>Yeni proje</b> açın (Google hesabınızla). İçindeki kodu silin, aşağıdaki düğmeyle kopyaladığınız kodu yapıştırıp <b>Kaydet</b>'e (💾) basın. Sonuçların tutulacağı <i>DKAB Sınav Sonuçları</i> E-Tablosu Drive'ınızda kendiliğinden oluşur.<br><button class="kucuk" id="kodKopyala">📋 Sunucu kodunu kopyala</button> <a class="not" href="sunucu.js" target="_blank">kodu görüntüle</a></li>
-        <li><b>Dağıt → Yeni dağıtım</b> → tür olarak <b>Web uygulaması</b> → <i>Yürüten: Ben</i>, <i>Erişimi olan: Herkes</i> → <b>Dağıt</b>. Google izin isterse hesabınızı seçip izin verin (“Gelişmiş → … sayfasına git”).</li>
-        <li>Çıkan <b>Web uygulaması URL'sini</b> aşağıya yapıştırın ve kendinize bir <b>öğretmen şifresi</b> belirleyin.</li>
+        <li><button class="kucuk" id="kodKopyala">Sunucu kodunu kopyala</button> <a href="sunucu.js?v=4" target="_blank" rel="noopener">Kodu görüntüle</a><span id="kodDurum" role="status"></span></li>
+        <li><a href="https://script.google.com/home/projects/create" target="_blank" rel="noopener"><b>Google Apps Script’te yeni proje açın ↗</b></a>. Sonuçları saklayacağınız Google hesabını seçin. Proje listesi açılırsa <b>Yeni proje</b> düğmesine basın.</li>
+        <li>Yeni projede <b>Kod.gs</b> veya <b>Code.gs</b> içindeki örnek yazıya tıklayın. <kbd>Ctrl+A</kbd> ile tümünü seçin. <kbd>Ctrl+V</kbd> ile kodu yapıştırın.</li>
+        <li><kbd>Ctrl+S</kbd> ile kaydedin. Mac’te Ctrl yerine Command kullanın. <b>Çalıştır</b> düğmesine basmanız gerekmez.</li>
       </ol>
-      <div class="izgara">
-        <label class="al">Web uygulaması URL'si<input id="kUrl" placeholder="https://script.google.com/macros/s/…/exec"></label>
-        <label class="al">Öğretmen şifresi<input id="kSifre" type="password" placeholder="en az 6 karakter" autocomplete="new-password"><span>Sınavları ve sonuçları yalnız bu şifreyle görebilirsiniz.</span></label>
-      </div>
-      <p class="satir" style="margin-top:12px"><button class="ana" id="kurBtn">Bağlan</button><span id="kurMesaj" class="not"></span></p>
-      <p class="not">Başka bir bilgisayarda kullanmak için aynı URL'yi ve şifreyi girmeniz yeterlidir.</p>
+      <h3>Öğrencilerin erişimini açın</h3>
+      <ol class="adim" start="5" style="counter-reset:a 4">
+        <li>Sağ üstte <b>Dağıt → Yeni dağıtım</b> yolunu izleyin.</li>
+        <li><b>Tür seçin</b> yanındaki dişliye tıklayın. <b>Web uygulaması</b> seçin.</li>
+        <li><b>Yürüten</b> alanında <b>Ben</b>, <b>Erişimi olanlar</b> alanında <b>Herkes</b> seçin. <b>Dağıt</b> düğmesine basın.</li>
+        <li>Google izin isterse <b>Erişimi yetkilendir</b> düğmesine basın. Aynı hesabı seçin. İzinleri inceleyin ve uygun bulursanız <b>İzin ver</b> düğmesine basın.</li>
+      </ol>
+      <details><summary>İzin ekranında takıldım</summary>
+        <p>“Google bu uygulamayı doğrulamadı” uyarısında proje adını ve hesabı kontrol edin. Yalnızca kendi oluşturduğunuz projede, kodu ve izinleri doğruladıysanız <b>Gelişmiş</b> bölümünde projenize giden bağlantıyı seçin. Emin değilseniz durun.</p>
+        <p>“Herkes” seçeneği yoksa veya erişim engellenmişse okulunuzun Google hesap yöneticisine danışın.</p>
+      </details>
+      <h3>Bu sayfaya dönün</h3>
+      <ol class="adim" start="9" style="counter-reset:a 8">
+        <li>Dağıtım tamamlanınca <b>Web uygulaması</b> altındaki <b>URL</b> için <b>Kopyala</b> düğmesine basın. Doğru adres <b>/exec</b> ile biter. Üstteki dağıtım kimliğini atlayın.</li>
+        <li>Bu sekmeye dönün. Adresi aşağıya yapıştırın. Yeni bir öğretmen şifresi belirleyin. Adresi ve şifreyi güvenli bir yerde saklayın. <b>Bağlan</b> düğmesine basın.</li>
+      </ol>
+    </details>
+    <div class="izgara">
+      <label class="al">Web uygulaması URL’si<input id="kUrl" placeholder="https://script.google.com/macros/s/…/exec" autocapitalize="none" spellcheck="false"></label>
+      <label class="al">Öğretmen şifresi<input id="kSifre" type="password" placeholder="En az 6 karakter" autocomplete="new-password"><span>Google şifrenizi kullanmayın. Bu cihaz bağlantıyı hatırlar.</span></label>
     </div>
+    <p class="satir" style="margin-top:12px"><button class="ana" id="kurBtn">Bağlan</button><span id="kurMesaj" role="status" class="not"></span></p>
+    <p><b>Sınavlarım</b> açıldığında bağlantı hazırdır. <b>Yeni sınav</b> ile soruları ekleyin. <b>Kaydet ve yayınla</b> sonrası öğrencilerle yalnızca öğrenci bağlantısını veya QR kodunu paylaşın. Teslimleri <b>Sonuçlar</b> bölümünden izleyin.</p>
+    <p class="not">İlk bağlantıda Google Drive hesabınızda <b>DKAB Sınav Sonuçları</b> tablosu otomatik oluşur.</p>
+  </div>
+  <div class="kart">
+    <h2>Kurulum yapmadan denemek ister misiniz?</h2>
+    <p>Deneme modunda öğrenci sayfasını aynı tarayıcıda ikinci bir sekmede açın. Kayıtlar yalnızca bu tarayıcıda tutulur.</p>
+    <button class="altin" id="denemeBtn">Deneme modunu aç</button>
   </div>
 </section>
 
@@ -231,7 +264,20 @@ async function basla() {
   goster('liste'); listele();
 }
 $('#denemeBtn').onclick = async () => { ayar = { kimlik: 'yerel', anahtar: 'deneme-modu' }; await cagir('kurulum'); localStorage.setItem('sn-ogretmen', JSON.stringify(ayar)); basla(); };
-$('#kodKopyala').onclick = async () => { const t = await (await fetch('sunucu.js?v=' + SN.SURUM)).text(); await navigator.clipboard.writeText(t); $('#kodKopyala').textContent = '✓ Kopyalandı – Apps Script\'e yapıştırın'; };
+$('#kodKopyala').onclick = async () => {
+  const durum = $('#kodDurum');
+  durum.textContent = 'Kod hazırlanıyor…';
+  try {
+    const r = await fetch('sunucu.js?v=' + SN.SURUM);
+    if (!r.ok) throw Error();
+    const t = await r.text();
+    if (!t.includes('function doPost(')) throw Error();
+    await navigator.clipboard.writeText(t);
+    durum.textContent = 'Kod kopyalandı. Şimdi 2. adıma geçin.';
+  } catch {
+    durum.textContent = 'Kodu görüntüle bağlantısını açın. Ctrl+A ve Ctrl+C ile kodu kopyalayıp bu sekmeye dönün.';
+  }
+};
 $('#kurBtn').onclick = async () => {
   const kimlik = SN.kimlik($('#kUrl').value.trim()), anahtar = $('#kSifre').value;
   if (!kimlik) { $('#kurMesaj').textContent = 'URL “https://script.google.com/macros/s/…/exec” biçiminde olmalı.'; return; }
@@ -441,7 +487,15 @@ $('#rCsv').onclick = () => {
 };
 $('#rYaz').onclick = () => print();
 
-basla();
+if (new URLSearchParams(location.search).get('rehber') === '1') {
+  goster('kurulum');
+  $('#rehberLink').classList.add('gizli');
+  if (ayar) {
+    $('#baglanti').classList.add('gizli');
+    $('#rehberDon').classList.remove('gizli');
+    $('#denemeBtn').closest('.kart').classList.add('gizli');
+  }
+} else basla();
 </script>
 </body>
 </html>
