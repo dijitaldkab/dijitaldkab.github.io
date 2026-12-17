@@ -3,7 +3,7 @@
 const SN = {};
 SN.esc = t => String(t == null ? '' : t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 SN.HARF = ['A', 'B', 'C', 'D', 'E'];
-SN.SURUM = '3';
+SN.SURUM = '4';
 SN.KOK = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? 'https://dijitaldkab.github.io/' : '../';
 /* Sitedeki soru bankasından soruları getir → [{m,s,d}] */
 SN.bankaGetir = async yol => {
@@ -27,10 +27,23 @@ SN.cagir = async (kimlik, islem, veri = {}) => {
     j = JSON.parse(doPost({ postData: { contents: govde } }).getContent());
   }
   else {
-    let r;
-    try { r = await fetch(SN.adres(kimlik), { method: 'POST', body: govde, redirect: 'follow' }); }
-    catch (e) { throw new Error('Sunucuya ulaşılamadı. İnternet bağlantınızı kontrol edin.'); }
-    try { j = await r.json(); } catch (e) { throw new Error('Sunucu yanıtı okunamadı. Apps Script dağıtımında “Erişim: Herkes” seçili olmalı.'); }
+    const ogrenci = ['sinavAl','basla','gonder'].includes(islem);
+    for (let i = 0; ; i++) {
+      let r, metin;
+      try {
+        r = await fetch(SN.adres(kimlik), { method: 'POST', body: govde, redirect: 'follow' });
+        metin = await r.text();
+      } catch (e) { throw new Error('Sunucuya ulaşılamadı. İnternet bağlantınızı kontrol edin.'); }
+      try { j = JSON.parse(metin); }
+      catch (e) {
+        if (r.status === 429 || /Kilitleme zaman aşımı|Lock timeout|too many scripts running simultaneously/i.test(metin))
+          j = { ok: false, yogun: true, hata: 'Sunucu meşgul. Lütfen tekrar deneyin.' };
+        else throw new Error('Sunucudan geçerli yanıt alınamadı. Lütfen tekrar deneyin.');
+      }
+      // Sadece işlem başlamadan reddedilen istekleri farklı aralıklarla tekrarla.
+      if (!ogrenci || !j.yogun || i >= 3) break;
+      await new Promise(ok => setTimeout(ok, (1000 + Math.random() * 3000) * (i + 1)));
+    }
   }
   if (!j.ok) throw new Error(j.hata || 'Bilinmeyen hata');
   return j;
@@ -60,7 +73,7 @@ SN.yerelHazirla = () => {
     getSheetByName: ad => (oku().sayfalar[ad] ? sayfaNesne(ad) : null),
     insertSheet: ad => { const db = oku(); db.sayfalar[ad] = []; yaz(db); return sayfaNesne(ad); } }) };
   window.PropertiesService = { getScriptProperties: () => ({ getProperty: k => oku().ozellik[k] || null, setProperty: (k, v) => { const db = oku(); db.ozellik[k] = v; yaz(db); } }) };
-  window.LockService = { getScriptLock: () => ({ waitLock() {}, releaseLock() {} }) };
+  window.LockService = { getScriptLock: () => ({ tryLock: () => true, releaseLock() {} }) };
   window.Utilities = { getUuid: () => crypto.randomUUID() };
   window.ContentService = { MimeType: { JSON: 'json' }, createTextOutput: s => ({ setMimeType() { return this; }, getContent: () => s }) };
 };

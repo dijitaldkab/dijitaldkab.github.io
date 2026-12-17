@@ -6,7 +6,7 @@
    Sonuçlar Google Drive'ınızda kendiliğinden oluşan “DKAB Sınav Sonuçları” E-Tablosu'nun “Sinavlar”, “Oturumlar”,
    “Sonuclar” sayfalarında durur; veriler yalnız sizin Google hesabınızdadır. Cevap anahtarı öğrenciye gönderilmez,
    puanlama burada yapılır. */
-const SURUM = '1.2';
+const SURUM = '1.3';
 
 /* E-Tablo: betik bir E-Tablo'ya bağlıysa o, değilse ilk kullanımda oluşturulan “DKAB Sınav Sonuçları” */
 let _tablo = null;
@@ -22,16 +22,24 @@ function tablo() {
 
 function doGet() { return cikti({ ok: true, surum: SURUM, mesaj: 'Dijital DKAB sınav sunucusu çalışıyor.' }); }
 function doPost(e) {
-  const kilit = LockService.getScriptLock(); kilit.waitLock(25000);
   try {
     const g = JSON.parse(e.postData.contents), f = ISLEM[g.islem];
     if (!Object.prototype.hasOwnProperty.call(ISLEM, g.islem)) throw new Error('Bilinmeyen işlem.');
-    return cikti(Object.assign({ ok: true }, f(g)));
+    const yanit = () => cikti(Object.assign({ ok: true }, f(g)));
+    // Dosyayı açarken diğer öğrencileri bekletme. Satırları ancak kilitten sonra oku.
+    if (['sinavAl', 'basla', 'gonder'].includes(g.islem)) {
+      if (!PropertiesService.getScriptProperties().getProperty('ANAHTAR')) throw new Error('Kurulum tamamlanmamış.');
+      tablo();
+      if (g.islem === 'sinavAl' && _tablo.getSheetByName('Sinavlar')) return yanit();
+    }
+    const kilit = LockService.getScriptLock();
+    if (!kilit.tryLock(20000)) return cikti({ ok: false, yogun: true, hata: 'Sunucu meşgul. Lütfen tekrar deneyin.' });
+    try { return yanit(); }
+    finally {
+      try { if (SpreadsheetApp.flush) SpreadsheetApp.flush(); }
+      finally { kilit.releaseLock(); }
+    }
   } catch (err) { return cikti({ ok: false, hata: String(err && err.message || err) }); }
-  finally {
-    try { if (SpreadsheetApp.flush) SpreadsheetApp.flush(); }
-    finally { kilit.releaseLock(); }
-  }
 }
 function cikti(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
 
